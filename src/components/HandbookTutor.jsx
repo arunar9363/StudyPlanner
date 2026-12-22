@@ -13,6 +13,10 @@ const actions = {
   answers: { button: 'See interview answers', label: 'Interview answers', icon: ListChecks },
 }
 
+const courseActions = {
+  chat: { button: 'Ask the tutor about this chapter', icon: MessageCircle },
+}
+
 function scrollToTurn(thread, index) {
   const turn = thread?.querySelector('[data-tutor-turn="' + index + '"]')
   turn?.scrollIntoView({ block: 'start' })
@@ -27,7 +31,7 @@ function secondsUntil(retryAt) {
   return Math.max(0, Math.ceil(((retryAt ?? 0) - Date.now()) / 1000))
 }
 
-export default function HandbookTutor({ chapter, bookId, track, preparedContent, saved }) {
+export default function HandbookTutor({ chapter, bookId, track, course = false, preparedContent, saved }) {
   const [open, setOpen] = useState(false)
   const [turns, setTurns] = useState([])
   const [draft, setDraft] = useState('')
@@ -92,6 +96,7 @@ export default function HandbookTutor({ chapter, bookId, track, preparedContent,
     opener.current = button
     if (open) revealChat(heading.current)
     setOpen(true)
+    if (action === 'chat') return
     const previous = turns.findIndex((turn) => turn.action === action)
     if (previous >= 0) {
       setSelectedTurn(previous)
@@ -124,12 +129,12 @@ export default function HandbookTutor({ chapter, bookId, track, preparedContent,
         item,
         item.id,
       ))}
-      {Object.entries(actions).map(([action, { button, icon: Icon }]) => createPortal(
+      {Object.entries(course ? courseActions : actions).map(([action, { button, icon: Icon }]) => createPortal(
         <button type="button" data-tutor-action={action} aria-controls={panelId} aria-expanded={open}
           onClick={(event) => openAction(action, event.currentTarget)}>
           <Icon size={16} aria-hidden="true" /> {button}
         </button>,
-        chapter[action],
+        action === 'chat' ? chapter.answers : chapter[action],
         action,
       ))}
       {createPortal(

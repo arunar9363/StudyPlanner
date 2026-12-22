@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
-import { ArrowRight, BookOpen, CircleCheck, ClipboardList, CodeXml, Heart, LampDesk, Layers, Lightbulb, MessageSquarePlus, Palette, Send, SlidersHorizontal, Wrench } from 'lucide-react'
+import { ArrowRight, BookOpen, CircleCheck, ClipboardList, CodeXml, GraduationCap, Heart, LampDesk, Layers, Lightbulb, MessageSquarePlus, Palette, Send, SlidersHorizontal, Wrench } from 'lucide-react'
 import { FEEDBACK_CATEGORIES, FEEDBACK_FEED_LIMIT, FEEDBACK_LIMIT } from '../lib/feedback'
 import { studyApiUrl } from '../lib/siteOrigins'
 import { makeId } from '../lib/study'
@@ -81,6 +81,8 @@ function RecentUpdates({ onOpenSettings }) {
           <a className="secondary-link" href="#handbooks/java-software-engineer/chapter/s1">Open reader <ArrowRight size={14} aria-hidden="true" /></a></div></li>
         <li><Palette size={18} aria-hidden="true" /><div><h3>Hogwarts palettes</h3><p>Choose a house palette to change the workspace and reader colors.</p>
           <button type="button" className="text-button" onClick={onOpenSettings}>Open theme settings <ArrowRight size={14} aria-hidden="true" /></button></div></li>
+        <li><GraduationCap size={18} aria-hidden="true" /><div><h3>Digital Marketing course</h3><p>Go from beginner to expert with lessons, diagrams, labs, calculators and a capstone.</p>
+          <a className="secondary-link" href="#handbooks/digital-marketing">Open course <ArrowRight size={14} aria-hidden="true" /></a></div></li>
         <li><BookOpen size={18} aria-hidden="true" /><div><h3>Three new handbooks</h3><p>Explore Frontend Engineer, Backend Engineer, and Business Analyst interview prep.</p>
           <a className="secondary-link" href="#handbooks">View library <ArrowRight size={14} aria-hidden="true" /></a></div></li>
       </ul>

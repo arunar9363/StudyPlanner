@@ -1,11 +1,12 @@
 import { lazy, Suspense, useEffect, useMemo, useRef, useState, useSyncExternalStore } from 'react'
-import { ArrowLeft, ArrowRight, ArrowUpRight, BookOpen, LampDesk, Pause, Play } from 'lucide-react'
+import { ArrowLeft, ArrowRight, ArrowUpRight, BookOpen, GraduationCap, LampDesk, Pause, Play } from 'lucide-react'
 import serifFont from '@fontsource/instrument-serif/files/instrument-serif-latin-400-normal.woff2?url'
 import readerStyles from '../handbook-reader.css?raw'
+import courseStyles from '../course-reader.css?raw'
 import paletteStyles from '../palettes.css?raw'
 import wandStyles from '../wand-cursor.css?raw'
 import '../wand-cursor.css'
-import { fetchHandbook, HANDBOOKS, handbookAssetPath } from '../lib/handbooks'
+import { fetchHandbook, HANDBOOKS, handbookAssetPath, isCourse } from '../lib/handbooks'
 import { loadHandbookContent } from '../lib/handbookBuiltIn'
 import { handbookCodeLabel } from '../lib/handbookCode'
 import { getReadingLocation, getReadingPath, markReadingAnchors, parseReadingPosition, restoreReadingPosition } from '../lib/handbookPosition'
@@ -14,6 +15,9 @@ import { revisionKey } from '../lib/handbookRevision'
 import { updateWorkspace, useWorkspace } from '../lib/workspace'
 import { attachWandCursor } from '../lib/wandCursor'
 import { PageHeading } from './ui'
+
+const COURSES = HANDBOOKS.filter(isCourse)
+const INTERVIEW_HANDBOOKS = HANDBOOKS.filter((book) => !isCourse(book))
 
 const HandbookTutor = lazy(() => import('./HandbookTutor'))
 
@@ -31,11 +35,14 @@ function HandbookCard({ book, Heading }) {
       return 0
     }
   })
+  const course = isCourse(book)
+  const Icon = course ? GraduationCap : BookOpen
   return (
-    <article className="handbook-card" data-book={book.id}>
+    <article className={course ? 'handbook-card course-card' : 'handbook-card'} data-book={book.id}>
       <div className="handbook-cover">
-        <BookOpen size={20} strokeWidth={1.6} />
+        {course ? <span className="course-badge"><Icon size={18} strokeWidth={1.6} aria-hidden="true" /> Course</span> : <Icon size={20} strokeWidth={1.6} />}
         <Heading>{book.title}</Heading>
+        {book.levels && <ol className="course-levels" aria-label="Course levels">{book.levels.map((level) => <li key={level}>{level}</li>)}</ol>}
       </div>
       <div className="handbook-card-body">
         <p>{book.description}</p>
@@ -44,14 +51,14 @@ function HandbookCard({ book, Heading }) {
           <progress value={done} max={book.checks} aria-label={book.title + ' checklist progress'} />
           <span>{done} / {book.checks} checked</span>
         </div>
-        <a className="secondary-link" href={'#handbooks/' + book.id}>Open handbook <ArrowRight size={16} /></a>
+        <a className="secondary-link" href={'#handbooks/' + book.id}>{course ? 'Open course' : 'Open handbook'} <ArrowRight size={16} /></a>
       </div>
     </article>
   )
 }
 
 export function HandbookShelf({ onHome = false, autoScroll = true }) {
-  const Heading = onHome ? 'h3' : 'h2'
+  const Heading = 'h3'
   const scroller = useRef(null)
   const [playing, setPlaying] = useState(() => onHome && autoScroll && !window.matchMedia('(prefers-reduced-motion: reduce)').matches)
 
@@ -92,10 +99,10 @@ export function HandbookShelf({ onHome = false, autoScroll = true }) {
   }, [onHome, playing])
 
   return (
-    <section className={onHome ? 'handbook-shelf home-shelf' : 'handbook-shelf'} aria-label="Interview handbooks">
+    <section className={onHome ? 'handbook-shelf home-shelf' : 'handbook-shelf'} aria-label={onHome ? 'Courses and handbooks' : 'Library'}>
       {onHome && (
         <header className="handbook-shelf-heading">
-          <h2>Interview handbooks</h2>
+          <h2>Courses and handbooks</h2>
           <div className="handbook-shelf-actions">
             <button type="button" className="secondary-link" aria-controls="overview-handbooks"
               onClick={() => setPlaying((current) => !current)}>
@@ -106,13 +113,20 @@ export function HandbookShelf({ onHome = false, autoScroll = true }) {
           </div>
         </header>
       )}
-      <div className={onHome ? 'handbook-grid handbook-scroll-row' : 'handbook-grid'}
-        ref={onHome ? scroller : null} id={onHome ? 'overview-handbooks' : undefined}
-        role={onHome ? 'region' : undefined} aria-label={onHome ? 'Scrollable handbook cards' : undefined}
-        tabIndex={onHome ? 0 : undefined} onPointerDown={onHome ? () => setPlaying(false) : undefined}
-        onWheel={onHome ? (event) => { if (event.deltaX || event.shiftKey) setPlaying(false) } : undefined}>
-        {HANDBOOKS.map((book) => <HandbookCard key={book.id} book={book} Heading={Heading} />)}
-      </div>
+      {onHome ? (
+        <div className="handbook-grid handbook-scroll-row" ref={scroller} id="overview-handbooks"
+          role="region" aria-label="Scrollable course and handbook cards" tabIndex={0} onPointerDown={() => setPlaying(false)}
+          onWheel={(event) => { if (event.deltaX || event.shiftKey) setPlaying(false) }}>
+          {[...COURSES, ...INTERVIEW_HANDBOOKS].map((book) => <HandbookCard key={book.id} book={book} Heading={Heading} />)}
+        </div>
+      ) : (
+        <>
+          <h2 className="library-heading">Courses</h2>
+          <div className="course-grid">{COURSES.map((book) => <HandbookCard key={book.id} book={book} Heading={Heading} />)}</div>
+          <h2 className="library-heading">Interview handbooks</h2>
+          <div className="handbook-grid">{INTERVIEW_HANDBOOKS.map((book) => <HandbookCard key={book.id} book={book} Heading={Heading} />)}</div>
+        </>
+      )}
     </section>
   )
 }
@@ -126,10 +140,11 @@ function buildReader(source, { theme, palette, textSize, lumos }, book) {
   document.documentElement.dataset.palette = palette
   document.documentElement.dataset.textSize = textSize
   document.documentElement.dataset.lumos = lumos
+  if (isCourse(book)) document.documentElement.dataset.kind = 'course'
   document.head.querySelectorAll('style').forEach((style) => style.remove())
   const style = document.createElement('style')
   const font = new URL(serifFont, window.location.href).href
-  style.textContent = '@font-face{font-family:Instrument Serif;src:url("' + font + '") format("woff2");font-display:swap}' + paletteStyles + readerStyles + wandStyles
+  style.textContent = '@font-face{font-family:Instrument Serif;src:url("' + font + '") format("woff2");font-display:swap}' + paletteStyles + readerStyles + (isCourse(book) ? courseStyles : '') + wandStyles
   document.head.append(style)
 
   for (const link of document.querySelectorAll('a[data-handbook-download]')) {
@@ -231,9 +246,9 @@ function attachChapterTutors(document, book) {
     const questionBlock = section.querySelector('.questions')
     const title = section.querySelector('h2')?.textContent.trim()
     const topics = [...section.querySelectorAll('.topic')].map((topic) =>
-      [...topic.children].map((part) => part.textContent.trim()).filter(Boolean).join(' — '))
+      [topic.querySelector(':scope > label'), topic.querySelector(':scope > p')].filter(Boolean).map((part) => part.textContent.trim()).filter(Boolean).join(' — '))
     const questionItems = [...(questionBlock?.querySelectorAll('ol > li') ?? [])]
-    const questions = questionItems.map((item) => item.textContent.trim())
+    const questions = questionItems.map((item) => (item.querySelector('h4') ?? item).textContent.trim())
     if (!title || !topics.length || !questions.length) continue
 
     const reference = [...section.querySelectorAll(':scope > .reader-code > pre')].map((code) => code.textContent.trim()).join('\n\n')
@@ -396,14 +411,14 @@ function HandbookDocument({ book, theme, palette, textSize, lumos, sectionId, re
   const anchor = readingPosition?.anchor ?? sectionId
   return (
     <>
-      <iframe ref={frame} className="handbook-frame" title={book.title + ' interview handbook'} src={anchor ? source + '#' + anchor : source} onLoad={initializeReader} />
+      <iframe ref={frame} className="handbook-frame" title={book.title + (isCourse(book) ? ' course' : ' interview handbook')} src={anchor ? source + '#' + anchor : source} onLoad={initializeReader} />
       {reader && (
         <>
           <ReadingProgress document={reader.document} bookId={book.id} anchor={anchor}
             progress={readingPosition?.progress} promptOpen={readingPosition?.promptOpen} />
           <Suspense fallback={null}>
             {preparedContent !== undefined && reader.chapters.map((chapter) =>
-              <HandbookTutor key={chapter.id} chapter={chapter} bookId={book.id} track={book.track}
+              <HandbookTutor key={chapter.id} chapter={chapter} bookId={book.id} track={book.track} course={isCourse(book)}
                 preparedContent={preparedContent} saved={saved} />)}
           </Suspense>
         </>
@@ -443,7 +458,7 @@ function HandbookReader({ book, theme, palette, textSize, sectionId, readingPosi
     <section ref={reader} className={fullPage ? 'handbook-reader handbook-reader-full' : 'handbook-reader'} aria-label={book.title}>
       <div className="reader-wand" aria-hidden="true" ref={wand}><span className="reader-wand-light" /></div>
       <header className="handbook-reader-bar">
-        <a className="secondary-link" href="#handbooks"><ArrowLeft size={16} /> All handbooks</a>
+        <a className="secondary-link" href="#handbooks"><ArrowLeft size={16} /> Library</a>
         <h1>{book.title}</h1>
         <div className="handbook-reader-actions">
           <button type="button" className="button button-outline lumos-switch" aria-label="Lumos Reading Mode"
@@ -481,7 +496,7 @@ export default function Handbooks({ bookId, theme, palette = 'classic', textSize
 
   return (
     <>
-      <PageHeading title="Interview handbooks" />
+      <PageHeading title="Library" />
       <HandbookShelf />
     </>
   )

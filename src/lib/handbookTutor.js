@@ -3,6 +3,8 @@ export const TUTOR_HISTORY_TURNS = 3
 export const TUTOR_HISTORY_REPLY_LIMIT = 4500
 export const TUTOR_CODE_EXAMPLE_META = 'handbook-example'
 
+export const PRACTICAL_SAMPLE_LABELS = { handbook: 'For interviews', course: 'In practice' }
+
 export const TUTOR_CODE_GUIDANCE = 'When code helps demonstrate a concept or is called for by the question, give a short, correct example in the appropriate language. Use meaningful names, consistent indentation, and only the imports needed. Explain what the example demonstrates or what output to expect in one sentence.'
 
 export const TUTOR_EXPLANATION_GUIDANCE = [

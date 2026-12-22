@@ -1,0 +1,802 @@
+{
+  "s1": {
+    "topics": {
+      "Digital marketing and its purpose": [
+        "Digital marketing uses online channels, content and data to attract, convert and retain customers. Its purpose is a business outcome such as profitable sales, qualified leads or repeat purchases.",
+        "I start from the business goal and the customer, then choose channels that can move that goal, and I measure the result against a baseline."
+      ],
+      "Owned, earned and paid media": [
+        "Owned media is what the brand controls, such as its site and email list. Earned media is attention others give, such as reviews and press. Paid media is bought reach. They work best together because paid can start demand that owned channels retain.",
+        "I use paid media to learn and scale quickly, owned media to build a lasting asset, and earned media to build trust."
+      ],
+      "Marketing funnel and customer loop": [
+        "The funnel describes how a large audience narrows to customers. Real journeys jump between stages, so many teams also use a loop in which retained customers create referrals, reviews and data that bring in new customers.",
+        "I use the funnel to find the weakest stage, and I remember that actual journeys are not linear."
+      ],
+      "Goals, KPIs and vanity metrics": [
+        "A goal is the desired business change. A KPI shows progress toward it. A vanity metric, such as raw impressions or follower count, can grow without changing the business result.",
+        "If a metric can double without affecting revenue, leads or retention, I report it only as context."
+      ],
+      "B2C, B2B and local marketing": [
+        "B2C purchases are often faster and made by one person. B2B decisions usually involve several people, longer cycles and sales teams. Local marketing depends on proximity, reviews and map visibility.",
+        "For B2B I measure qualified pipeline as well as leads, and for a local business I start with its Business Profile and reviews."
+      ],
+      "Marketing roles and working with a team": [
+        "Common roles include SEO, performance marketing, content, social, lifecycle, analytics and brand. A T-shaped marketer knows the basics of every area and goes deep in one or two.",
+        "I aim for a T-shape: broad enough to plan across channels and deep enough in one to deliver results independently."
+      ]
+    },
+    "answers": {
+      "What is digital marketing, and how is it different from advertising?": "Digital marketing covers the full online relationship: research, content, search, email, community, advertising and measurement. Advertising is the paid part. A business can do digital marketing with no ad spend, for example through SEO and email.",
+      "What is the difference between owned, earned and paid media?": "Owned is controlled by the brand, such as a website. Earned is given by others, such as reviews. Paid is bought, such as search ads. Paid reach stops when spending stops, while owned assets can keep working.",
+      "How would you explain the marketing funnel?": "It maps the path from awareness to consideration, purchase and retention. Use it to find where people drop out. Real journeys are not linear, and retention feeds new demand through referrals.",
+      "What is a vanity metric?": "A number that looks good but does not guide a decision or relate to the goal. Page likes are a common example. The same metric can be useful as a diagnostic when it explains a change in a real KPI.",
+      "How do you choose channels for a new business?": "Start with where the customer looks when the need appears, then consider budget, purchase cycle, margin and team skills. Test one or two channels properly before adding more."
+    },
+    "example": {
+      "topic": "Goals, KPIs and vanity metrics",
+      "language": "example",
+      "note": "Turn a vague request into a goal, a KPI tree and a guardrail before choosing channels."
+    }
+  },
+  "s2": {
+    "topics": {
+      "Customer interviews and voice of customer": [
+        "Voice of customer research gathers how people describe their needs and experiences through interviews, reviews, surveys and support messages. It informs both the offer and the copy.",
+        "I ask about recent real behavior and reuse the exact words customers use, because those words often outperform internal language."
+      ],
+      "Segmentation and targeting": [
+        "Segmentation divides a market into groups with similar needs or behavior. Targeting selects the groups the business can serve well and profitably.",
+        "I segment by need and behavior first, then use demographics only where they help me reach the group."
+      ],
+      "Personas and jobs to be done": [
+        "A persona summarizes a researched customer type. Jobs to be done describes the progress a person wants in a situation, including the alternatives they might choose.",
+        "I write a short persona based on evidence and include the job, trigger, objection and alternative."
+      ],
+      "Competitor and market research": [
+        "Competitor research compares alternatives, pricing, positioning, search visibility and active ads. Public ad libraries show what brands are running, but not whether those ads are profitable.",
+        "I use ad libraries for patterns and gaps, and I do not assume a competitor ad works just because it is live."
+      ],
+      "Positioning and value proposition": [
+        "Positioning defines the place a product should hold in the customer mind relative to alternatives. A value proposition states the benefit and the reason to believe it.",
+        "I test positioning by asking whether a competitor could say the same sentence. If they could, it is not specific enough."
+      ],
+      "Customer journey mapping": [
+        "A journey map lists stages, what the customer is trying to do, the touchpoints used and the friction at each step. It shows where content or product changes would help.",
+        "I map the journey with evidence for each stage and choose the most damaging friction point to fix first."
+      ]
+    },
+    "answers": {
+      "How do you research a target audience with no budget?": "Interview a few customers, read reviews and forum threads, study search suggestions, check support messages and look at existing analytics. Summarize repeated needs with quotes as evidence.",
+      "What is the difference between segmentation and targeting?": "Segmentation divides the market into meaningful groups. Targeting decides which of those groups to serve. For example, separate gift buyers from daily drinkers, then choose daily drinkers first.",
+      "What makes a good value proposition?": "It is specific, relevant to a real need, different from alternatives and supported by proof. A reader should understand who it is for and what they get within a few seconds.",
+      "How do you analyze a competitor?": "Compare audience, offer, price, message, content, search visibility, ads and reviews. Look for unmet needs in their negative reviews. Traffic and spend figures from third-party tools are estimates.",
+      "Can AI replace customer research?": "It speeds up summarizing and finding patterns, but it does not know your customers. Use it on real transcripts and reviews, and verify each claim against the source."
+    },
+    "example": {
+      "topic": "Positioning and value proposition",
+      "language": "example",
+      "note": "A positioning template filled in for the practice brand used in this course."
+    }
+  },
+  "s3": {
+    "topics": {
+      "Domains, hosting and CMS": [
+        "A domain is a readable address, hosting stores and serves the site, and a CMS manages content. WordPress suits flexible content sites, Shopify suits stores and Webflow suits design-led marketing sites.",
+        "I choose the platform from the business model, the content needs, the budget and who will maintain it."
+      ],
+      "Landing page structure": [
+        "A landing page focuses on one goal. Typical parts are a clear headline, a supporting visual, benefits, proof, answers to objections and a visible call to action.",
+        "I design each landing page around one audience and one action, and I repeat the promise that brought the visitor."
+      ],
+      "Core Web Vitals and speed": [
+        "LCP measures loading, INP measures responsiveness and CLS measures visual stability. Good thresholds are 2.5 seconds, 200 milliseconds and 0.1, evaluated at the 75th percentile for mobile and desktop.",
+        "I check field data first because it reflects real users, then use lab tests to find causes such as large images or heavy scripts."
+      ],
+      "Mobile-first design": [
+        "Mobile-first means designing the core experience for a phone before expanding it to larger screens. It covers readable text, large tap targets, short forms and light pages.",
+        "I review pages on a real mid-range phone on mobile data because that is how many visitors actually arrive."
+      ],
+      "Accessibility and trust signals": [
+        "Accessibility means people with disabilities can use the page, through contrast, labels, alt text and keyboard support. Trust signals include clear pricing, policies, contact details and authentic reviews.",
+        "Accessibility widens the audience and usually improves clarity for everyone, so I include it from the start."
+      ],
+      "Forms and lead capture": [
+        "A form trades effort and privacy for value. Fewer fields usually lower friction, while extra fields can improve lead quality. The purpose of collection should be clear.",
+        "I ask for the minimum needed for the next step and explain how the information will be used."
+      ]
+    },
+    "answers": {
+      "What is the difference between a website and a landing page?": "A website serves many audiences and tasks. A landing page is designed for one campaign, audience and action, so it removes distractions and matches the message that brought the visitor.",
+      "What are Core Web Vitals?": "LCP for loading, INP for responsiveness and CLS for visual stability. Good is 2.5 seconds, 200 milliseconds and 0.1 at the 75th percentile. INP replaced FID in 2024.",
+      "What is message match?": "The page repeats the promise, wording and offer from the ad or result that the visitor clicked. It reassures them that they are in the right place and usually improves conversion.",
+      "How would you improve a landing page with a high bounce rate?": "Check traffic intent and message match first, then speed, clarity of the headline, proof and the action. Confirm with recordings or a test instead of guessing.",
+      "Which CMS would you suggest for a small online store?": "Shopify is a practical default because payments, stock and checkout are managed. WooCommerce fits teams that already use WordPress and can maintain it. Compare monthly fees with maintenance time."
+    },
+    "example": {
+      "topic": "Landing page structure",
+      "language": "example",
+      "note": "A landing page brief that a designer or a no-code builder can work from."
+    }
+  },
+  "s4": {
+    "topics": {
+      "Copywriting fundamentals": [
+        "Copywriting is writing designed to help a reader take an action. Clear copy identifies the problem, states a relevant benefit, supports it with proof and asks for one next step.",
+        "I write for one reader, replace adjectives with evidence and read it aloud to remove anything unnecessary."
+      ],
+      "Frameworks such as AIDA and PAS": [
+        "AIDA stands for attention, interest, desire and action. PAS stands for problem, agitate and solve. They organize a message but do not replace customer insight.",
+        "I use a framework as a checklist for the first draft and then edit until it sounds like the customer."
+      ],
+      "Headlines, hooks and calls to action": [
+        "A headline or hook gives a reason to continue. A call to action tells the reader what happens next. Both should be honest about what follows.",
+        "I draft many headlines, choose the most specific one and make the button describe the result, such as Get the 10-cup pack."
+      ],
+      "Content pillars and editorial calendar": [
+        "Content pillars are recurring themes tied to audience needs and business strengths. An editorial calendar assigns topics, formats, channels, owners and publication dates.",
+        "I keep a few pillars, plan a month ahead and leave space for timely topics."
+      ],
+      "Content formats and repurposing": [
+        "Repurposing adapts a core idea to the behavior of each channel. A guide can become a short video, a carousel, an email and a sales answer, each rewritten for its context.",
+        "I produce one strong source piece with original insight and adapt it, rather than posting identical content everywhere."
+      ],
+      "Editing, brand voice and originality": [
+        "Brand voice is a consistent personality in wording. Editing checks clarity, facts, tone and rights. Originality comes from experience, data or perspective that others do not have.",
+        "I use a short voice guide with examples and check every fact and claim before publishing, especially in AI-assisted drafts."
+      ]
+    },
+    "answers": {
+      "How do you write a good headline?": "Know the reader and the promise, be specific and truthful, and write several versions. Test when there is enough traffic. Avoid clickbait because a disappointed visitor leaves.",
+      "What is the difference between features and benefits?": "A feature is what the product has. A benefit is what it changes for the customer. Whole spices is a feature. A fresher taste without extra effort is the benefit.",
+      "How do you create a content strategy?": "Start with business goals and audience questions, choose pillars and formats, plan distribution, assign owners and measure outcomes. Review and update older content as well as creating new pieces.",
+      "How do you make AI-assisted content useful?": "Provide real source material, add first-hand experience and data, check facts, edit for voice and remove filler. A named person should be responsible for the final piece.",
+      "How do you measure content?": "Match the measure to its job: qualified search traffic and engaged reading for awareness, assisted conversions or sign-ups for consideration, and lower support volume or repeat orders for retention."
+    },
+    "example": {
+      "topic": "Frameworks such as AIDA and PAS",
+      "language": "example",
+      "note": "The same product written with PAS. Each claim has a fact behind it that the brand can prove."
+    }
+  },
+  "s5": {
+    "topics": {
+      "Crawling, indexing and ranking": [
+        "Crawling discovers pages, indexing stores and interprets them, and ranking orders eligible results for a query. Robots rules, noindex tags, canonical tags and server errors can affect these steps.",
+        "When a page has no traffic, I first confirm that it is indexed before I change the content."
+      ],
+      "Keyword research and search intent": [
+        "Keyword research finds the queries people use along with their demand, difficulty and business value. Intent is usually informational, commercial, transactional or navigational.",
+        "I group keywords by intent and assign each group to one page so that pages do not compete with each other."
+      ],
+      "On-page optimization": [
+        "On-page optimization makes a page clear to people and search engines through a useful title, descriptive headings, complete content, alt text, readable URLs and internal links.",
+        "I write the title for the searcher, answer the main question early and link to the next useful page."
+      ],
+      "Technical SEO basics": [
+        "Technical SEO makes sure pages can be crawled, rendered, indexed and used. It covers sitemaps, robots.txt, canonical URLs, redirects, HTTPS, mobile usability and performance.",
+        "I crawl the site, compare it with Search Console and fix issues that block valuable pages first."
+      ],
+      "Backlinks and digital PR": [
+        "A backlink is a link from another site. Relevant editorial links can signal trust. Digital PR earns them through original research, tools, expert comments and stories.",
+        "I create something worth citing and contact relevant publishers. I avoid paid link schemes because they violate spam policies."
+      ],
+      "Local SEO and Business Profile": [
+        "Local SEO helps a business appear for nearby searches. A complete and accurate Google Business Profile, consistent details, local pages and genuine reviews all contribute.",
+        "For a local shop I would complete the profile, choose accurate categories, add photos and ask real customers for honest reviews."
+      ]
+    },
+    "answers": {
+      "How does a search engine work?": "It crawls to discover pages, indexes what it can understand and ranks eligible pages for each query. Each step can fail: a blocked URL, a noindex tag or content that misses the intent.",
+      "What is search intent and why does it matter?": "It is the goal behind a query. If the results show comparison guides, a product page will usually struggle because it does not serve the need. Match the format and depth to the intent.",
+      "What is the difference between on-page, off-page and technical SEO?": "On-page is content and structure, off-page is reputation such as links and mentions, and technical is crawling, indexing and performance. All three support each other.",
+      "How long does SEO take?": "It depends on competition, site history and quality, and commonly takes months. Never guarantee a ranking. Share leading indicators such as indexing, impressions and rankings for less competitive queries.",
+      "How would you diagnose a drop in organic traffic?": "Confirm tracking, then compare by page, query, country and device. Check indexing, technical changes, seasonality, known search updates and changes in the results page. Fix the cause that matches the affected segment."
+    },
+    "example": {
+      "topic": "On-page optimization",
+      "language": "html",
+      "note": "On-page elements for one commercial-intent page. The title and description help the searcher choose."
+    }
+  },
+  "s6": {
+    "topics": {
+      "Platform selection": [
+        "Platform selection weighs where the audience is active, which formats the team can sustain and what the business needs. Doing two platforms well is usually better than five badly.",
+        "I choose platforms from audience evidence and production capacity, then review after a fixed test period."
+      ],
+      "Native content and short video": [
+        "Native content fits the format and culture of its platform. Short video needs a clear opening, one idea, readable captions and a reason to watch to the end.",
+        "I plan the first three seconds, design for sound off and study retention to see where people leave."
+      ],
+      "Recommendation feeds and signals": [
+        "Recommendation systems predict what each person will value using signals such as watch time, shares, saves and past behavior. Exact weights are not public and change.",
+        "I optimize for real viewer value, and I treat claims about exact algorithm weights as unverified."
+      ],
+      "Community management": [
+        "Community management covers replies, moderation, conversation and member recognition. It needs a tone guide, response times and an escalation path for sensitive issues.",
+        "I answer questions quickly, move private details to a secure channel and record repeated issues for the product team."
+      ],
+      "Social customer care and crisis response": [
+        "A crisis response acknowledges the issue, confirms facts, explains the action and updates people. Scheduled promotional posts should pause while the issue is open.",
+        "I acknowledge quickly without guessing, involve the responsible owner and publish one verified source of updates."
+      ],
+      "Social metrics and reporting": [
+        "Useful social metrics include reach, watch time, saves, shares, profile actions, qualified visits and assisted conversions. Engagement rate must state its denominator.",
+        "I report one measure for reach, one for quality and one for business effect, and I explain what we will change next."
+      ]
+    },
+    "answers": {
+      "How do you choose a social platform for a brand?": "Use audience evidence, content fit, business goal and team capacity. Pick one or two, define a test period and success measure, and expand only when the process is sustainable.",
+      "How do you increase organic reach?": "Improve the idea and opening, use native formats, make content worth saving or sharing, publish consistently and learn from retention data. Do not promise virality.",
+      "How would you handle a negative viral comment?": "Verify the facts, acknowledge publicly in a calm tone, move personal details to a private channel, involve the owner and return with the resolution. Do not argue or delete fair criticism.",
+      "What is engagement rate?": "Engagements divided by a stated base such as reach, impressions or followers. Always name the base because the results are not comparable otherwise.",
+      "Why should a brand not rely only on social media?": "Reach and rules can change, and the brand does not control the relationship. Use social to discover and engage, and invite people to owned channels such as email, site and community."
+    },
+    "example": {
+      "topic": "Native content and short video",
+      "language": "example",
+      "note": "A 20-second script with a job for each part. Plan the edit before filming."
+    }
+  },
+  "s7": {
+    "topics": {
+      "Permission and list growth": [
+        "Permission marketing contacts people who have agreed to hear from the brand. List growth offers a clear benefit, records consent and sets expectations about content and frequency.",
+        "I never buy lists. I grow slowly with clear consent because engaged subscribers protect deliverability and trust."
+      ],
+      "Email deliverability and authentication": [
+        "Deliverability is the ability to reach the inbox. SPF lists allowed senders, DKIM signs messages and DMARC defines policy and reporting for aligned domains. Reputation depends on complaints, bounces and engagement.",
+        "I authenticate the domain, warm up volume gradually, remove invalid addresses and watch complaint rates in Postmaster Tools."
+      ],
+      "Lifecycle flows and triggers": [
+        "A flow is a sequence triggered by behavior or time, with rules for who enters and exits. Typical flows are welcome, abandoned cart, replenishment and win-back.",
+        "I always define exit rules, so someone who has just purchased stops receiving cart reminders."
+      ],
+      "Segmentation and personalization": [
+        "Lifecycle segments can use recency, frequency, monetary value, product interest and stated preferences. Personalization should be useful and should not reveal sensitive inferences.",
+        "I begin with simple behavior segments such as new, active and lapsing, and add detail only when it changes the message."
+      ],
+      "WhatsApp Business messaging": [
+        "The WhatsApp Business Platform allows approved templates for marketing, utility and authentication, and free-form replies within a 24-hour service window opened by the customer. Pricing depends on category and market.",
+        "I use WhatsApp for timely, high-value messages with explicit opt-in and an easy stop option, and I budget per delivered message."
+      ],
+      "CRM and lifecycle measurement": [
+        "A CRM stores customer records and interactions. Lifecycle results should use clicks, conversions, unsubscribes and holdout groups. Open rates are unreliable because privacy features can load images automatically.",
+        "I use a holdout group to see what a flow really adds, because many buyers would have returned without the message."
+      ]
+    },
+    "answers": {
+      "What are SPF, DKIM and DMARC?": "SPF authorizes sending servers, DKIM signs the message so changes can be detected, and DMARC tells receivers how to handle failures and sends reports. Together they reduce spoofing and support deliverability.",
+      "Why is open rate unreliable?": "Privacy features such as Apple Mail Privacy Protection can load content without the person opening the message, which inflates opens. Use clicks, conversions, replies and holdouts instead.",
+      "Which automated flows would you build first?": "Usually welcome, abandoned cart and post-purchase, because they address high-intent moments. Add replenishment and win-back once there is enough purchase data.",
+      "How do you improve a poor sender reputation?": "Pause broad sends, verify authentication, remove invalid and inactive contacts, send first to engaged subscribers and increase volume gradually while watching complaints.",
+      "How do you use WhatsApp without annoying customers?": "Get explicit opt-in, send only timely and useful messages, cap frequency, offer a clear stop option and measure blocks as well as sales."
+    },
+    "example": {
+      "topic": "Lifecycle flows and triggers",
+      "language": "example",
+      "note": "A cart recovery flow with entry, exit and frequency rules. The holdout shows what the flow adds."
+    }
+  },
+  "s8": {
+    "topics": {
+      "Ad auction, Ad Rank and Quality Score": [
+        "Ad Rank decides whether and where an ad shows. It considers bid, ad and landing page quality, auction competition, search context and expected impact of assets. Quality Score is a diagnostic from 1 to 10 at keyword level and is not itself an auction input.",
+        "I use Quality Score components to find weak relevance or landing pages, but I optimize for profit rather than the score."
+      ],
+      "Campaign structure and keyword match types": [
+        "Campaigns hold budget and settings, while ad groups hold related keywords and ads. Exact match is the tightest, phrase is wider and broad reaches related meanings. Negative keywords exclude unwanted searches.",
+        "I separate brand and non-brand searches, group keywords by intent and review search terms to add negatives."
+      ],
+      "Responsive search ads and assets": [
+        "A responsive search ad combines several headlines and descriptions. Assets such as sitelinks, images and callouts add information. Variety gives the system useful options.",
+        "I write headlines for need, benefit, proof and action, and I pin only what must always appear."
+      ],
+      "Smart Bidding and conversion values": [
+        "Smart Bidding sets bids per auction using signals and conversion data. Strategies include maximize conversions with an optional target CPA and maximize conversion value with an optional target ROAS.",
+        "Before I set a target I check conversion tracking, volume and value, because the system will optimize whatever I send it."
+      ],
+      "Performance Max, AI Max and Demand Gen": [
+        "Performance Max serves across Google channels toward a goal. AI Max adds broader matching and asset optimization to Search campaigns. Demand Gen uses visual formats to create interest. Features and eligibility change often.",
+        "I add automation where tracking and creative are strong, keep brand and URL exclusions, and test it against the existing setup."
+      ],
+      "Search terms, budgets and optimization routine": [
+        "Optimization reviews search terms, landing pages, budget limits, ad strength, conversion quality and profit. Frequent large changes make results hard to interpret.",
+        "I follow a weekly routine: check tracking, search terms, budget and pages, then make one documented change at a time."
+      ]
+    },
+    "answers": {
+      "What is Ad Rank?": "It is the value used to decide ad position and eligibility. It reflects bid, ad and landing page quality, thresholds, competition, search context and expected asset impact. A higher bid alone does not guarantee the top position.",
+      "What is the difference between broad, phrase and exact match?": "Exact targets searches with the same meaning, phrase includes the meaning of the keyword, and broad reaches related searches. Broad works best with good conversion data, Smart Bidding and negatives.",
+      "How do you calculate break-even ROAS?": "Divide 1 by the contribution margin before advertising. At 55% it is 1 / 0.55, or about 1.82. Returns below that lose money on the first order, although repeat purchases may justify it.",
+      "What is AI Max for Search?": "It is a suite of targeting and creative features for existing Search campaigns, not a new campaign type. It adds search term matching and asset optimization with controls such as brand and URL exclusions.",
+      "A campaign has clicks but no conversions. What do you check?": "Test tracking first, then search terms, intent, location, landing page match, mobile speed, price and stock. Confirm that there are enough clicks to expect a conversion before changing everything."
+    },
+    "example": {
+      "topic": "Search terms, budgets and optimization routine",
+      "language": "example",
+      "note": "Plan the economics before launch. These figures are assumptions for practice, not benchmarks."
+    }
+  },
+  "s9": {
+    "topics": {
+      "Campaign objectives and structure": [
+        "Paid social platforms optimize delivery for the selected objective and event. Campaigns set the objective, ad sets often hold audience and placement choices, and ads hold creative.",
+        "I optimize for the deepest event with enough volume and avoid splitting a small budget into many ad sets."
+      ],
+      "Audiences and automated targeting": [
+        "Broad audiences let the system find likely responders. Custom audiences use first-party or engagement data, and lookalikes model similar people. Automation such as Advantage+ can expand beyond suggestions.",
+        "I start broad with strong creative, exclude existing customers when the goal is acquisition, and test narrower audiences only for a clear reason."
+      ],
+      "Creative concepts and diversification": [
+        "A concept is the core idea of an ad. Diversification means offering distinct reasons to care for different people. Minor edits of one advert are iterations, not new concepts.",
+        "I plan concepts in a matrix of customer motivation and format so that every ad tests a different belief."
+      ],
+      "Creative testing and fatigue": [
+        "Creative testing compares ideas using a stated success measure. Fatigue happens when repeated exposure lowers response, often seen as rising frequency and cost with falling click rate.",
+        "I define the decision rule before launch and look at cost per result with enough data, not one good day."
+      ],
+      "B2B advertising on LinkedIn": [
+        "LinkedIn supports targeting by job function, seniority, industry and company. Costs per click are often higher, so offer quality and lead qualification matter.",
+        "I judge B2B social by qualified pipeline and sales feedback, because cheap leads can waste the time of the sales team."
+      ],
+      "Signals, Pixel and Conversions API": [
+        "A browser pixel records site events, and a server connection such as the Conversions API sends them from the server. Event IDs prevent the same conversion from being counted twice.",
+        "I send the same event ID from browser and server for deduplication, and I share data only according to consent."
+      ]
+    },
+    "answers": {
+      "How is paid social different from paid search?": "Search responds to an expressed need, while social usually reaches people before they search. Social depends more on creative and often needs softer offers and longer evaluation windows.",
+      "What do you do when an ad stops performing?": "Check tracking, auction costs, stock and landing page first. Then compare frequency, click rate and conversion rate. If the creative is fatigued, introduce a new concept rather than a small edit.",
+      "How many ads should you test?": "As many distinct ideas as the budget can evaluate fairly. Estimate spend per concept from target CPA. Five real concepts can teach more than twenty near-duplicates.",
+      "What is the Conversions API?": "It sends events from a server to Meta alongside or instead of the browser pixel. It improves reliability, but it still needs a lawful basis or consent, matching parameters and deduplication.",
+      "How do you scale a winning campaign?": "Increase budget gradually, watch marginal cost per new customer, add new concepts and expand placements or regions. Average ROAS can look healthy while the last rupee spent loses money."
+    },
+    "example": {
+      "topic": "Creative concepts and diversification",
+      "language": "example",
+      "note": "A creative matrix. Each row is a different reason to buy, so results teach you about customers."
+    }
+  },
+  "s10": {
+    "topics": {
+      "Measurement plan": [
+        "A measurement plan connects business goals to KPIs, events, parameters, reports and people responsible. It also defines data quality checks and consent needs.",
+        "I ask which decision a number will support before I add tracking for it."
+      ],
+      "GA4 events, parameters and key events": [
+        "GA4 uses events with parameters. Some are collected automatically, some are recommended and others are custom. Key events mark actions that matter most to the business.",
+        "I use recommended event names where they exist, because reports and integrations understand them."
+      ],
+      "Google Tag Manager and data layer": [
+        "Tag Manager uses tags to send data, triggers to decide when and variables to supply values. A data layer passes structured page or product information to it.",
+        "I read values from a data layer rather than page text, test in preview mode and publish with a clear version note."
+      ],
+      "UTM parameters and naming": [
+        "UTM parameters identify source, medium, campaign and optional details in a link. Inconsistent capitalization or naming splits one campaign into several rows.",
+        "I keep a shared naming sheet, use lowercase and never tag internal links."
+      ],
+      "Reports, dashboards and segments": [
+        "A dashboard summarizes a few measures with context such as target and comparison period. Segments reveal differences by channel, device, page or customer type.",
+        "Every dashboard I build begins with the question it answers and ends with an owner for the next action."
+      ],
+      "Data quality and reconciliation": [
+        "Reconciliation compares analytics with a trusted source such as the order database. Differences come from consent, blockers, time zones, duplicates, refunds and attribution windows.",
+        "I do not expect a perfect match. I look for a stable, explained difference and investigate when it changes."
+      ]
+    },
+    "answers": {
+      "What is an event in GA4?": "It records an interaction, such as a page view or purchase, with parameters that describe it. Important events can be marked as key events. Consistent names and testing keep reports usable.",
+      "Why do Google Ads and GA4 show different conversions?": "They can use different attribution models, windows, counting rules, time attribution, consent coverage and modeling. Compare definitions and use the order system for actual revenue.",
+      "What are UTM parameters?": "Tags added to external campaign links to identify source, medium and campaign. Use consistent lowercase names and avoid them on internal links because they can change attribution.",
+      "What is Google Tag Manager used for?": "It deploys and controls tracking tags through triggers and variables with preview and version history. It does not analyze data. That is the job of a tool such as GA4.",
+      "How do you verify that purchase tracking is correct?": "Place test orders, check the data layer and debug view, confirm value, currency and ID, reload the confirmation page to test duplicates, then reconcile a few days with the order database."
+    },
+    "example": {
+      "topic": "GA4 events, parameters and key events",
+      "language": "javascript",
+      "note": "A purchase event in the data layer. The transaction ID allows duplicates to be recognized."
+    }
+  },
+  "s11": {
+    "topics": {
+      "Video strategy and formats": [
+        "A video strategy assigns a role to each format. Short clips create discovery, long videos explain, live sessions interact and product demonstrations support conversion.",
+        "I plan one deeper video around a customer question and extract several short clips with their own hooks."
+      ],
+      "YouTube discovery and retention": [
+        "YouTube discovery depends on whether people choose a video and whether it satisfies them. The title and thumbnail set an expectation, and the opening must meet it.",
+        "I use click-through rate and retention together, because a high click rate with early exits suggests a misleading promise."
+      ],
+      "Creator selection and vetting": [
+        "Creator vetting examines audience location and interest, content quality, comment authenticity, past partnerships, brand safety and real performance data supplied by the creator.",
+        "I ask for audience screenshots and recent results, read comments and check for sudden unnatural follower growth."
+      ],
+      "Creator briefs, contracts and usage rights": [
+        "A brief states the objective, audience, truthful claims, required disclosure and prohibited content. A contract defines payment, deadlines, usage rights, exclusivity and removal terms.",
+        "I agree on paid usage and AI likeness rights in writing before production, because posting rights do not automatically include advertising rights."
+      ],
+      "Disclosure and endorsement rules": [
+        "Disclosure tells the audience about payment, free products or another material connection. It should be prominent, understandable and placed where people will notice it.",
+        "I require a clear label at the start in the language of the content, and I keep evidence that the creator followed the rule."
+      ],
+      "Creator performance measurement": [
+        "Creator impact appears in direct clicks, codes, branded search, surveys and incremental sales. Codes miss people who buy later and may also be shared with existing customers.",
+        "I combine trackable links with a post-purchase survey and reuse strong creator videos in ads to measure them more fairly."
+      ]
+    },
+    "answers": {
+      "How do you select an influencer?": "Check audience match, content quality, credible comments, past brand work, risk and price. Ask for first-party audience data. Follower count comes last.",
+      "How do you detect fake followers?": "Look for sudden growth, generic comments, unusual audience countries and weak views compared with followers. Request platform analytics and treat third-party scores as estimates.",
+      "How do you measure influencer ROI?": "Compare incremental profit with total cost, including product and management. Use tracked links, codes, surveys and, when scale allows, a regional or time-based test. Reused content also has value.",
+      "What disclosure does paid creator content need?": "A clear and prominent statement of the commercial relationship, following local rules and platform tools. In India, follow ASCI and consumer authority guidance. A vague thank you is not enough.",
+      "What makes a strong YouTube video?": "A topic people want, an accurate title and thumbnail, a fast start, useful structure and satisfying delivery. Use retention graphs to find confusing or slow sections."
+    },
+    "example": {
+      "topic": "Creator briefs, contracts and usage rights",
+      "language": "example",
+      "note": "A short creator brief. It fixes facts and rights and leaves the creative idea open."
+    }
+  },
+  "s12": {
+    "topics": {
+      "Product pages and merchandising": [
+        "A product page helps people judge fit and risk through images, clear benefits, specifications, price, reviews, delivery and returns. Merchandising decides which products receive attention.",
+        "I mine reviews and support questions for missing information and add it near the purchase decision."
+      ],
+      "Product feeds and Merchant Center": [
+        "A product feed is structured data about items. Merchant Center uses fields such as title, price, availability, brand and identifiers for shopping experiences. Mismatches can cause disapproval.",
+        "I treat the feed as a product: descriptive titles, correct identifiers, automated price updates and regular error checks."
+      ],
+      "Marketplace search and listings": [
+        "Marketplace ranking generally rewards relevance and likely purchase. Listings need accurate titles, attributes, images, competitive offers, stock and genuine reviews.",
+        "I fix stock, content and reviews before buying ads, because ads cannot repair a weak listing."
+      ],
+      "Retail media advertising": [
+        "Retail media sells advertising on or through retailer platforms using shopping data. Sponsored product ads appear close to purchase, so some sales would have happened without them.",
+        "I track total sales and new-to-brand customers as well as ACOS, to avoid paying only for existing demand."
+      ],
+      "Quick commerce and social commerce": [
+        "Quick commerce delivers within minutes from local stock. Social commerce lets people discover and buy through social platforms or chat. Availability by location becomes a marketing factor.",
+        "I limit campaigns to locations with stock and compare the higher platform fees with the value of new customers."
+      ],
+      "Contribution margin and unit economics": [
+        "Contribution margin is revenue minus variable costs such as product, packaging, delivery, payment fees and returns. Advertising should be judged against this contribution.",
+        "I calculate contribution per order before setting a target CPA, so growth does not increase losses."
+      ]
+    },
+    "answers": {
+      "What is ACOS, and how is it related to ROAS?": "ACOS is ad spend divided by ad-attributed sales. It is the inverse of ROAS, so 25% ACOS equals a ROAS of 4. Compare it with contribution margin to judge profit.",
+      "How do you improve a product listing?": "Check stock and price, then improve title, images, attributes, benefits, reviews and answers to common questions. Measure conversion rate and organic position after the change.",
+      "What is retail media?": "Advertising sold by retailers on their properties or using their shopping data. It reaches people near purchase, but it needs incrementality checks because some buyers were already going to buy.",
+      "Why might ROAS rise while profit falls?": "The mix may shift to low-margin products, discounts or existing customers, or returns may rise. Use contribution profit and new customer cost with ROAS.",
+      "How would you reduce cart abandonment?": "Find the step where people leave. Show total cost early, offer familiar payment methods, allow guest checkout, fix errors and speed, and use a respectful reminder flow. Test the largest cause first."
+    },
+    "example": {
+      "topic": "Contribution margin and unit economics",
+      "language": "example",
+      "note": "Contribution per order sets the ceiling for acquisition cost. All values are practice assumptions."
+    }
+  },
+  "s13": {
+    "topics": {
+      "Conversion research": [
+        "Conversion research combines quantitative evidence about where problems happen with qualitative evidence about why. It produces a ranked list of opportunities.",
+        "I look for agreement between analytics, recordings and customer comments before I propose a change."
+      ],
+      "Hypotheses and prioritization": [
+        "A hypothesis links an observed problem to a change and an expected result. Prioritization weighs impact, confidence and effort so that the team starts with valuable work.",
+        "My hypothesis format is: because we saw this evidence, changing this should improve this metric for this audience."
+      ],
+      "A/B test design and sample size": [
+        "An A/B test randomly assigns users to versions. Sample size depends on baseline rate, minimum detectable effect, significance and power. Smaller effects need far more visitors.",
+        "I calculate sample size first and run complete weeks, so that weekday patterns do not distort the result."
+      ],
+      "Reading experiment results": [
+        "A result should include the estimated effect, its confidence interval, guardrails and data checks. A p-value is not the probability that the idea is correct.",
+        "I check the traffic split and guardrails first, then decide whether the likely effect is large enough to matter."
+      ],
+      "Persuasion and dark patterns": [
+        "Ethical persuasion uses true proof, clear value and helpful defaults. Dark patterns trick people through false urgency, hidden costs or difficult cancellation and can be illegal.",
+        "I would not ship a winning variant that works by confusing people, because it harms trust and creates legal risk."
+      ],
+      "Personalization and adaptive testing": [
+        "Personalization changes an experience by context or segment. Adaptive methods such as bandits move traffic toward better options. Both need a control group and limits on data use.",
+        "I personalize only when segments truly need different content, and I keep a holdout to prove that the complexity is worthwhile."
+      ]
+    },
+    "answers": {
+      "How do you start a CRO project?": "Confirm tracking and the business goal, find the biggest drop in the funnel, study behavior and feedback, rank hypotheses and then test or fix. Do not begin with a list of button colors.",
+      "What is statistical significance?": "It indicates that a result at least this extreme would be unlikely if there were no real difference, at the chosen threshold. It does not prove the effect is large or guarantee that it will repeat.",
+      "Why should you not stop an A/B test early?": "Repeatedly checking and stopping at a favorable moment raises the false positive rate. Use the planned sample size or a method designed for sequential monitoring.",
+      "What can you do when traffic is too low for A/B testing?": "Fix obvious problems, run usability tests, test bolder changes, use a more frequent upstream metric carefully or compare periods with caveats. Do not present weak tests as proof.",
+      "What is a guardrail metric?": "A measure that must not get worse while improving the main metric, such as return rate or page speed. It prevents a local gain from damaging the business."
+    },
+    "example": {
+      "topic": "A/B test design and sample size",
+      "language": "example",
+      "note": "Plan the test before building it. The rule of thumb is close enough for a feasibility check."
+    }
+  },
+  "s14": {
+    "topics": {
+      "AI Overviews, AI Mode and assistants": [
+        "AI search features generate answers using a model together with search results or other sources. They may run several related queries, a process often called query fan-out, and show supporting links.",
+        "I plan for being cited as well as ranked, and I track the two separately because an answer can reduce clicks."
+      ],
+      "GEO and AEO in practice": [
+        "GEO and AEO describe improving how a brand appears in generated answers. Google says SEO fundamentals still apply to its AI features and that no special file or schema is needed. Results in assistants vary between runs.",
+        "I treat GEO as SEO plus reputation and clear facts, and I am careful with vendors who guarantee citations."
+      ],
+      "Entities, structured data and consistency": [
+        "An entity is a distinct thing such as a brand, product or person. Structured data labels page facts for search features. Consistent information across trusted sources reduces confusion.",
+        "I add structured data that matches visible content for supported rich results, and I do not claim it guarantees AI citations."
+      ],
+      "Topical authority and original research": [
+        "Topical authority is a practical description of strong, connected coverage and reputation in a subject. Original data, tests, tools and expert experience give others a reason to cite the page.",
+        "I would rather publish one original benchmark each quarter than fifty rewritten articles."
+      ],
+      "Crawler access and content controls": [
+        "Robots rules can treat search crawlers and AI training crawlers differently. For example, Googlebot supports Search, and OpenAI documents separate bots for search and training. Blocking the wrong one can remove visibility.",
+        "I decide access by purpose and document it, and I check server logs before and after a change."
+      ],
+      "Measuring AI search visibility": [
+        "Evidence includes generative AI reporting in Search Console where available, referral traffic from assistants, branded search, buyer surveys and repeated prompt samples. Prompt trackers are samples, not market share.",
+        "I run a fixed prompt set several times, record the date and model, and report ranges instead of a single rank."
+      ]
+    },
+    "answers": {
+      "Is SEO dead because of AI?": "No. People still search, and AI features rely on indexed sources. Simple informational clicks may fall, so focus on original value, strong brand demand and measurement beyond sessions.",
+      "What is the difference between SEO and GEO?": "SEO improves visibility in search. GEO is a newer label for visibility in generated answers. The fundamentals overlap heavily, and Google calls optimization for its AI features still SEO.",
+      "Do you need an llms.txt file?": "Google says its Search does not use it. Other tools may choose to read it, so it is optional and low priority. Crawlable, useful pages matter much more.",
+      "How would you respond to a fall in clicks while impressions stay stable?": "Check whether result features changed, segment by query type and compare conversions. Improve pages for deeper intent, make snippets compelling and measure brand demand. Low-value clicks may have disappeared.",
+      "What is scaled content abuse?": "Producing many pages mainly to manipulate rankings without helping users, whether made by AI or people. The purpose and value matter, not simply the production method."
+    },
+    "example": {
+      "topic": "Entities, structured data and consistency",
+      "language": "html",
+      "note": "Product structured data must match what visitors see on the page. Never mark up reviews that do not exist."
+    }
+  },
+  "s15": {
+    "topics": {
+      "Prompting with context and constraints": [
+        "A strong prompt gives the task, audience, source facts, constraints, output format and examples. Good inputs reduce generic answers and unsupported claims.",
+        "I provide approved facts and tell the model to mark anything it cannot support, then I verify the result."
+      ],
+      "AI-assisted research and insight": [
+        "AI can cluster reviews, summarize interviews and compare documents. The output is a draft interpretation, so every theme should lead back to original evidence.",
+        "I ask for quotes with source IDs for every theme and check a sample by hand."
+      ],
+      "AI creative production": [
+        "Generative tools can create images, video, voice and layout variations. Teams must check brand fit, accuracy of the product, licenses, likeness consent and disclosure needs.",
+        "I use AI to explore and version ideas, but I show the real product and get written consent for any real person."
+      ],
+      "Evaluation and human review": [
+        "Evaluation compares outputs with a rubric covering accuracy, relevance, voice, compliance and usefulness. Human review should be stronger for claims that affect health, money or safety.",
+        "I keep a small test set and a rubric, so I can compare prompts and models using evidence rather than taste."
+      ],
+      "Data protection and confidential input": [
+        "Customer data, unreleased plans and contracts can be sensitive. Teams should use approved tools, understand retention and training settings, and remove personal data that is not needed.",
+        "I use synthetic or anonymized data by default and check company policy before uploading any customer information."
+      ],
+      "Disclosure and synthetic media": [
+        "Disclosure tells people when content is artificial and could be mistaken for real. Rules vary by country and platform. EU deployers must disclose deepfakes, with adapted treatment for evidently creative work.",
+        "I check the market and platform rules, label realistic synthetic media clearly and never create fake customers or reviews."
+      ]
+    },
+    "answers": {
+      "What does a reliable AI workflow look like?": "It has a defined input, a prompt template, approved facts, a review checklist, an owner and a measure. Past mistakes go into a small test set, so the same error is caught next time.",
+      "How do you prevent AI from inventing facts?": "Provide approved sources, limit claims to them, ask for citations, verify originals and require human approval. A prompt alone cannot remove the risk.",
+      "Will AI replace digital marketers?": "It automates parts of production and optimization, so routine tasks shrink. Customer insight, strategy, original ideas, measurement and accountability matter more. Marketers who use AI to raise quality are in a stronger position.",
+      "How do you keep a brand voice with AI?": "Create a voice guide with good and bad examples, use approved source copy, review against a rubric and update the guide when patterns appear.",
+      "When should AI-generated content be disclosed?": "When law, platform policy or honesty requires it, particularly for realistic people, voices or events. Rules differ by market, so check current guidance and keep a record of the decision."
+    },
+    "example": {
+      "topic": "Prompting with context and constraints",
+      "language": "example",
+      "note": "A reusable prompt that limits claims to approved facts and prepares the output for review."
+    }
+  },
+  "s16": {
+    "topics": {
+      "Workflow automation fundamentals": [
+        "An automation has a trigger, conditions, actions and error handling. It should avoid duplicate actions and tell an owner when something fails.",
+        "I document the manual process first, automate the stable part and add an alert for failure."
+      ],
+      "Lead scoring and routing": [
+        "Lead scoring estimates sales readiness from fit and behavior. Routing sends the lead to the correct person. Scores must be checked against actual sales outcomes.",
+        "I start with a simple score, agree on definitions with sales and compare it with closed deals every quarter."
+      ],
+      "AI agents in marketing": [
+        "An AI agent uses a model to plan steps and call tools toward a goal. Marketing uses include research, reporting, content checks and campaign drafts. It can fail or misread instructions.",
+        "I use an agent when the steps vary, and a fixed workflow when they do not, because fixed workflows are easier to test."
+      ],
+      "MCP and connected ad accounts": [
+        "MCP is an open protocol for connecting AI applications to external tools and data. An ads MCP server may expose reporting or campaign actions, subject to account permissions and server features.",
+        "I connect with a separate least-privilege account, begin with read-only tools and confirm what each tool can change."
+      ],
+      "Approval gates and spending limits": [
+        "An approval gate pauses an action until a responsible person accepts it. Hard limits in the platform protect the budget even if the agent makes a mistake.",
+        "I require approval for budgets, audiences, claims and publishing, and I set account-level limits outside the agent."
+      ],
+      "Monitoring, logs and prompt injection": [
+        "Logs show inputs, decisions and actions. Prompt injection is text in a page, email or comment that tries to redirect an agent. External content must never be treated as an instruction.",
+        "I separate reading untrusted content from taking actions, limit tools and review unusual behavior."
+      ]
+    },
+    "answers": {
+      "What is the difference between automation and an AI agent?": "Automation follows predefined steps. An agent chooses steps toward a goal using tools. Agents handle variation but need stronger limits, evaluation and monitoring.",
+      "What is MCP?": "The Model Context Protocol is an open standard for connecting AI applications to tools and data. In marketing it can let an assistant query ad or analytics accounts, limited by the server and permissions.",
+      "How would you safely give an AI agent access to an ad account?": "Use a separate least-privilege user, start read-only, require approval for changes, set platform budget limits, log actions and test in a low-risk account first.",
+      "How do you build a lead score?": "Combine fit, such as company size, with intent, such as a pricing page visit. Agree on thresholds with sales, then compare scores with actual conversion and adjust.",
+      "What would you automate first?": "A frequent, stable and low-risk task with clear rules, such as weekly report preparation or lead notifications. Measure time saved and error rate."
+    },
+    "example": {
+      "topic": "Approval gates and spending limits",
+      "language": "yaml",
+      "note": "A policy for a reporting and optimization agent. Limits are enforced in the platform and not only in the prompt."
+    }
+  },
+  "s17": {
+    "topics": {
+      "First-party and zero-party data": [
+        "First-party data is collected through a direct relationship. Zero-party data is deliberately provided by the customer, such as preferences. Quality and permission matter more than volume.",
+        "I ask for information when it improves the experience, and I show the customer how it is used."
+      ],
+      "Consent and privacy law basics": [
+        "Privacy laws such as GDPR and the Indian DPDP Act set duties around purpose, notice, lawful processing, security and individual rights. Details and timelines differ by jurisdiction.",
+        "I work with legal advisers, collect only what a stated purpose needs and make withdrawal as easy as giving consent."
+      ],
+      "Consent mode and tag behavior": [
+        "Google consent mode communicates consent choices to Google tags, which adjust their behavior. It does not collect consent by itself, so a consent banner or platform is still needed.",
+        "I test that tags respect both accept and reject choices, because an installed banner does not prove that tracking follows it."
+      ],
+      "Cookies after Privacy Sandbox": [
+        "Chrome retained third-party cookies and Google retired APIs such as Topics, Protected Audience and Attribution Reporting. Safari and Firefox limit cross-site tracking, so coverage is incomplete.",
+        "I plan as if cross-site tracking is partial and shrinking, and I invest in first-party relationships and aggregate measurement."
+      ],
+      "Server-side tagging and data sharing": [
+        "Server-side tagging sends data through a server that the business controls before passing it to vendors. It can improve control and page performance, but it does not remove consent duties.",
+        "I use server-side tagging to minimize and check outgoing data, never to work around a rejected consent."
+      ],
+      "Data governance and retention": [
+        "Governance defines who owns data, who may access it, why it is kept, how long and how it is deleted. It also covers vendors, incidents and audits.",
+        "I keep a simple data inventory with purpose, owner, vendor and deletion date for every marketing field."
+      ]
+    },
+    "answers": {
+      "What is first-party data, and why is it important?": "It is data from a direct relationship, such as purchases and preferences. It is more reliable and less dependent on cross-site tracking, but it still requires a valid purpose, notice and protection.",
+      "Did Chrome remove third-party cookies?": "No. Google dropped that plan and later retired most Privacy Sandbox ad APIs. Other browsers and user choices still limit tracking, so marketers should not depend on it.",
+      "What is consent mode?": "A way to pass consent choices to Google tags so that they adjust their behavior. It works with a consent solution and does not replace a banner, notice or legal assessment.",
+      "Does server-side tracking remove the need for consent?": "No. It changes where data is processed, not the rights of the person. It can support minimization and control when configured correctly.",
+      "How would you prepare a brand for the Indian DPDP Rules?": "Map data and vendors, define purposes, rewrite notices, build consent and withdrawal records, strengthen security and prepare for individual requests. Confirm dates and interpretation with counsel."
+    },
+    "example": {
+      "topic": "Consent mode and tag behavior",
+      "language": "javascript",
+      "note": "Defaults are denied before any tag loads, then updated after a choice. A consent platform normally manages this."
+    }
+  },
+  "s18": {
+    "topics": {
+      "Attribution models and windows": [
+        "An attribution model assigns credit for conversions to touchpoints within a time window. Last click uses one touchpoint, while data-driven models distribute credit statistically. None directly measures the no-ad outcome.",
+        "I use attribution to compare similar tactics quickly and avoid adding up platform totals, because platforms can claim the same sale."
+      ],
+      "Incrementality and counterfactuals": [
+        "Incrementality is the additional outcome caused by an activity. It compares the observed result with a counterfactual, normally estimated by a randomized or matched control.",
+        "The question I ask is how many of these sales we would have received without the ad."
+      ],
+      "Geo experiments and lift tests": [
+        "A lift test compares exposed and control groups. A geo experiment assigns regions rather than people, so it works without user tracking. Good design needs comparable regions, sufficient duration and few outside changes.",
+        "I choose regions with similar history, run a pre-test check and define the decision before seeing the result."
+      ],
+      "Marketing mix modeling": [
+        "MMM uses aggregate time series to estimate channel effects. Adstock represents delayed effects, and saturation curves represent diminishing returns. Results depend on data variation, assumptions and priors.",
+        "I treat MMM as a range of estimates, check it with experiments and avoid presenting one exact ROI as truth."
+      ],
+      "Triangulation and calibration": [
+        "Triangulation compares evidence from attribution, experiments and models. Calibration uses experimental results to inform a model. Disagreement is a useful signal to investigate.",
+        "When methods disagree, I trust the best-designed test for that question and use it to correct the others."
+      ],
+      "Communicating uncertainty": [
+        "Measurement always contains uncertainty. A useful report states the estimate, plausible range, assumptions, limitations and the action that follows.",
+        "I tell leaders what we know, how sure we are and which budget decision would change if the estimate were wrong."
+      ]
+    },
+    "answers": {
+      "What is the difference between attribution and incrementality?": "Attribution assigns credit to observed touchpoints. Incrementality estimates additional sales caused by the activity compared with no activity. A channel can have high attributed ROAS and low incrementality.",
+      "How would you test whether brand search ads are incremental?": "Pause or reduce them in randomly chosen matched regions, keep them in others and compare total clicks and orders, including organic. Watch competitors on the brand term and define a stopping rule.",
+      "What is marketing mix modeling?": "A statistical model of aggregated sales and drivers such as media, price and season. It helps with strategic budgets and works without individual tracking, but needs quality history and careful assumptions.",
+      "What are adstock and saturation?": "Adstock is the delayed or carried-over effect of advertising. Saturation means extra spend adds progressively less. Both matter when deciding where the next rupee should go.",
+      "Platform reports show 500 orders, but the store has 350. What happened?": "Several platforms may claim the same order, and view-through credit, windows, duplicates and modeling can inflate totals. Use store orders as the reference and test incrementality for major channels."
+    },
+    "example": {
+      "topic": "Geo experiments and lift tests",
+      "language": "example",
+      "note": "A simplified regional test. The platform reported twice as many orders as the ads actually caused."
+    }
+  },
+  "s19": {
+    "topics": {
+      "CAC, LTV and payback": [
+        "CAC is the cost of acquiring a new customer. LTV is the contribution expected from a customer over time. Payback is the time needed to recover CAC. LTV should use margin, not revenue.",
+        "I calculate LTV from actual cohorts using contribution margin and check payback, because a good ratio can still create a cash problem."
+      ],
+      "Marginal returns and budget allocation": [
+        "Marginal return is the extra outcome from additional spend. It usually falls as spend grows. Allocation compares marginal returns instead of channel averages.",
+        "I ask what the last ten percent of spend produced before I recommend an increase."
+      ],
+      "Growth loops and retention": [
+        "A growth loop uses the output of one cycle as the input to the next, such as customers creating reviews that attract new customers. Strong retention makes acquisition more valuable.",
+        "I check retention before scaling acquisition, because growth on weak retention is a leaking bucket."
+      ],
+      "Brand building and performance balance": [
+        "Brand building creates memory and preference over time. Performance marketing captures nearer demand. The appropriate balance depends on category, growth stage and evidence.",
+        "I set separate goals and time horizons for brand and performance so that one is not judged by the measures of the other."
+      ],
+      "Go-to-market and annual planning": [
+        "A marketing plan links business targets to audience, positioning, channels, budget, team, milestones and risks. Scenarios show what will change if assumptions fail.",
+        "I present three budget scenarios with assumptions and the signals that would move us from one to another."
+      ],
+      "Leading marketing teams and agencies": [
+        "Marketing leadership sets priorities, decision rights, quality standards and a learning routine. Agency work needs a clear brief, access rights, shared data and outcome-based reviews.",
+        "I keep account and data ownership with the company, review learning as well as results and give people clear decision rights."
+      ]
+    },
+    "answers": {
+      "How do you calculate LTV to CAC, and what is a good ratio?": "Use contribution-based LTV divided by fully loaded CAC. Three to one is a common rule of thumb, not a law. Cash, payback, retention and growth stage decide what is healthy.",
+      "How would you allocate a budget of INR 10 lakh?": "Start with goals, margins and past marginal results. Fund proven channels to their efficient limit, protect brand and retention work, and reserve a share for tests. Set review dates and stop rules in advance.",
+      "What is the difference between average and marginal ROAS?": "Average uses all spend and all revenue. Marginal looks at extra revenue from extra spend. Budget increases should be judged by marginal return.",
+      "How do you balance brand and performance?": "Use different time horizons and measures, understand category growth and test. Avoid a fixed universal split. Show how falling brand demand would eventually raise acquisition costs.",
+      "How do you handle a marketing target that seems impossible?": "Break it into drivers, show the needed conversion, traffic and budget, offer scenarios with risks and agree on the assumption to test first. Do not accept it silently."
+    },
+    "example": {
+      "topic": "CAC, LTV and payback",
+      "language": "example",
+      "note": "LTV uses contribution, not revenue. Replace these practice assumptions with real cohort data."
+    }
+  },
+  "s20": {
+    "topics": {
+      "Advertising in AI assistants": [
+        "AI assistant ads appear in or near a conversation, usually with a sponsored label. Access, formats, targeting and measurement are new and vary by platform and country.",
+        "I would run a small test with a clear incremental goal and confirm that the ad is labeled and suitable for the context."
+      ],
+      "Agentic commerce and open protocols": [
+        "Agentic commerce lets software agents help people discover, compare and buy. Protocols such as ACP and UCP aim to standardize communication between assistants, merchants and payment providers.",
+        "I explain the protocols as shared languages for assistants and stores, and I note that adoption is still developing."
+      ],
+      "Machine-readable brand and product data": [
+        "Machine-readable data includes feeds, structured data, APIs and clear pages. Assistants need accurate price, availability, attributes and policies to compare a product correctly.",
+        "My first step for agentic commerce is fixing product data, because it improves shopping ads and search today as well."
+      ],
+      "Low-regret planning and scenarios": [
+        "Scenario planning describes plausible futures and the signals that would show each one emerging. A low-regret action is useful in most scenarios.",
+        "I separate actions that help in every scenario from bets, and I give each bet a budget limit and review date."
+      ],
+      "Portfolio and case studies": [
+        "A portfolio demonstrates how a person thinks and works. A strong case states the problem, role, constraints, actions, result, evidence and what would change next time.",
+        "I show two or three deep cases, label practice data clearly and explain one decision that turned out to be wrong."
+      ],
+      "Career path and continuous learning": [
+        "A marketing career often moves from execution to channel ownership, then strategy and leadership. Continuous learning combines current documentation, small experiments and peer feedback.",
+        "I spend regular time testing one new capability on a real problem and write down what it changed."
+      ]
+    },
+    "answers": {
+      "What is agentic commerce?": "Software agents help people find, compare and buy, sometimes completing checkout. Brands need accurate data, clear policies and supported integrations. Adoption is early, so test and avoid exaggeration.",
+      "How do ads in ChatGPT work?": "OpenAI describes labeled ads that are separate from answers for eligible users on certain plans, with exclusions around sensitive topics. Availability and formats change, so check the current help page.",
+      "How do you stay current in digital marketing?": "Follow primary documentation and release notes, select a few trusted publications, test on small projects and keep a learning log. Verify each reported change in the official documentation before acting on it.",
+      "How can a fresher get experience without a job?": "Run a small site or channel, help a local business or nonprofit, complete the practice project and publish honest case studies. Document decisions and results, and label simulated data.",
+      "Which marketing skills are safest for the future?": "Customer understanding, clear writing, strategy, measurement, experimentation and responsible use of AI. Tool knowledge is useful but changes quickly, so pair it with these foundations."
+    },
+    "example": {
+      "topic": "Low-regret planning and scenarios",
+      "language": "example",
+      "note": "Prepare for uncertainty with signals and limits. Avoid presenting any scenario as a certain prediction."
+    }
+  }
+}

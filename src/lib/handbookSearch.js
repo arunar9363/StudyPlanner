@@ -11,12 +11,12 @@ function searchField(label, value, kind, weight) {
 }
 
 export function prepareHandbookSearch(chapters) {
-  return chapters.map(({ topics, questions, ...chapter }) => {
+  return chapters.map(({ topics, questions, course, ...chapter }) => {
     const heading = searchField(chapter.chapterTitle, chapter.chapterTitle, null, 6)
     const role = searchField(chapter.bookTitle, chapter.bookTitle, null, 1)
     const fields = [
       ...topics.map(([label, description]) => searchField(label, label + ' ' + description, 'Topic', 4)),
-      ...questions.map((question) => searchField(question, question, 'Interview question', 3)),
+      ...questions.map((question) => searchField(question, question, course ? 'Practice question' : 'Interview question', 3)),
     ]
     const terms = new Set([heading, role, ...fields].flatMap((field) => Array.from(field.words)))
     return { chapter, heading, role, fields, terms }

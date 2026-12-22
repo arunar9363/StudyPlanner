@@ -1,6 +1,6 @@
 ﻿import {
   AI_TRACK, BACKEND_TRACK, BUSINESS_ANALYSIS_TRACK, DATA_ANALYSIS_TRACK,
-  DATA_ENGINEERING_TRACK, DEVOPS_TRACK, FRONTEND_TRACK, QA_TRACK, SOFTWARE_TRACK,
+  DATA_ENGINEERING_TRACK, DEVOPS_TRACK, DIGITAL_MARKETING_TRACK, FRONTEND_TRACK, QA_TRACK, SOFTWARE_TRACK,
 } from './tracks.js'
 
 export const HANDBOOKS = [
@@ -94,7 +94,30 @@ export const HANDBOOKS = [
     storageKey: 'business-analyst-handbook-v1',
     checks: 217,
   },
+  {
+    id: 'digital-marketing',
+    kind: 'course',
+    title: 'Digital Marketing',
+    track: DIGITAL_MARKETING_TRACK,
+    description: 'SEO, AI search, content, ads, analytics and growth strategy, from first lesson to expert level.',
+    practice: '20 assignments · 40 labs · 20 decision cases · capstone',
+    levels: ['Beginner', 'Intermediate', 'Advanced', 'Expert'],
+    plans: {
+      full: { title: '60-day course plan', length: 60, label: '60-day plan' },
+      short: { title: '14-day quick start', length: 14, label: '14-day quick start' },
+    },
+    storageKey: 'digital-marketing-course-v1',
+    checks: 222,
+  },
 ]
+
+export function isCourse(book) {
+  return book?.kind === 'course'
+}
+
+export function isCourseTitle(title) {
+  return isCourse(HANDBOOKS.find((book) => book.title === title))
+}
 
 export function handbookAssetPath(filename) {
   return import.meta.env.BASE_URL + 'handbooks/' + filename

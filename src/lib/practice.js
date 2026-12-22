@@ -1,6 +1,6 @@
 ﻿import {
   AI_TRACK, BACKEND_TRACK, BUSINESS_ANALYSIS_TRACK, DATA_ANALYSIS_TRACK,
-  DATA_ENGINEERING_TRACK, DEVOPS_TRACK, FRONTEND_TRACK, QA_TRACK, SOFTWARE_TRACK,
+  DATA_ENGINEERING_TRACK, DEVOPS_TRACK, DIGITAL_MARKETING_TRACK, FRONTEND_TRACK, QA_TRACK, SOFTWARE_TRACK,
 } from './tracks'
 
 export const practice = {
@@ -439,6 +439,68 @@ export const practice = {
         options: ['Any engineer on the project', 'The last test participant', 'The accountable business owner or nominated acceptance authority', 'An automation tool'],
         answerIndex: 2,
         explanation: 'The designated business authority makes the acceptance decision using test evidence, scope and known risks.',
+      },
+    ],
+  },
+  [DIGITAL_MARKETING_TRACK]: {
+    'Marketing foundations': [
+      {
+        question: 'A page has high traffic but does not match what searchers want. What should you review first?',
+        options: ['The logo color', 'The number of social followers', 'Search intent and page type', 'The domain renewal date'],
+        answerIndex: 2,
+        explanation: 'A page has to serve the need behind the query. Compare the results that already satisfy it, then change the format or content.',
+      },
+      {
+        question: 'Which message is the strongest value proposition?',
+        options: ['Premium quality for everyone', 'Whole-spice chai with no added sugar, ready in two minutes', 'We are passionate about tea', 'The best brand in the market'],
+        answerIndex: 1,
+        explanation: 'It states a specific benefit that a customer can understand and verify. The others could describe almost any brand.',
+      },
+      {
+        question: 'What should be the first check when a new page gets no search traffic?',
+        options: ['Whether it is indexed', 'Whether it has a video', 'Whether it has 3,000 words', 'Whether it uses an llms.txt file'],
+        answerIndex: 0,
+        explanation: 'A page that is not indexed cannot rank. Confirm indexing before you change the content.',
+      },
+    ],
+    'Campaigns & measurement': [
+      {
+        question: 'Contribution margin before ads is 50%. What is the break-even ROAS?',
+        options: ['0.5', '1.0', '1.5', '2.0'],
+        answerIndex: 3,
+        explanation: 'Break-even ROAS is 1 divided by contribution margin. Here, 1 / 0.50 equals 2.0.',
+      },
+      {
+        question: 'Three platforms claim 500 orders, but the store has 350. Which total should guide revenue reporting?',
+        options: ['500 orders', '350 store orders', 'The average of 500 and 350', 'The largest platform total'],
+        answerIndex: 1,
+        explanation: 'Several platforms can claim the same order. Use the store as the reference and test incrementality for major channels.',
+      },
+      {
+        question: 'What does an incrementality test estimate?',
+        options: ['Extra results caused by the activity', 'The number of ad impressions', 'The last link before purchase', 'The quality of a headline'],
+        answerIndex: 0,
+        explanation: 'It compares the result with an estimate of what would have happened without the activity, normally using a control group.',
+      },
+    ],
+    'AI & future marketing': [
+      {
+        question: 'What does Google say about special files or schema for its generative AI search features?',
+        options: ['An llms.txt file is mandatory', 'Special AI schema is mandatory', 'Neither is required, and SEO fundamentals still apply', 'Only paid advertisers can appear'],
+        answerIndex: 2,
+        explanation: 'Google says pages need to be indexed and eligible for a snippet. It does not require special files or AI-specific schema.',
+      },
+      {
+        question: 'What is the safest first permission for an AI agent on an ad account?',
+        options: ['Full administrator access', 'Read-only reporting access', 'Permission to raise budgets', 'Access to payment settings'],
+        answerIndex: 1,
+        explanation: 'Start with read-only access. Add drafts and approvals before allowing any action that can spend money.',
+      },
+      {
+        question: 'Which action helps in most agentic commerce scenarios?',
+        options: ['Moving the whole budget to assistant ads', 'Publishing thousands of AI pages', 'Hiding prices from every bot', 'Keeping product data, price and stock accurate'],
+        answerIndex: 3,
+        explanation: 'Accurate product data supports shopping ads, search and assistants. It is useful even if adoption is slow.',
       },
     ],
   },

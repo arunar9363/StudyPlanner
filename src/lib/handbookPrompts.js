@@ -1,4 +1,5 @@
 ﻿import { TUTOR_CODE_GUIDANCE, TUTOR_EXPLANATION_GUIDANCE } from './handbookTutor'
+import { isCourse } from './handbooks'
 
 const aiEngineer = {
   s1: "Explain Python data structures, functions, OOP, iterators, generators, decorators, typing, validation, and error handling. Show a pipeline with a generator and typed inputs. Compare asyncio, threads, and processes for I/O-bound and CPU-bound work. Explain when to use NumPy or pandas and how to isolate dependencies.",
@@ -280,6 +281,34 @@ const businessAnalyst = {
   mock: 'Run the 75-minute Business Analyst mock interview one question at a time using requirements, process, stakeholder and UAT scenarios.',
 }
 
+const digitalMarketing = {
+  s1: 'Use a small business I choose. Help me connect one goal to a KPI, a funnel stage and a suitable channel.',
+  s2: 'Role-play a customer so I can practice an interview. Then help me turn the evidence into a segment and a position.',
+  s3: 'Review a landing page I describe. Ask about its audience, promise, proof, speed and main action.',
+  s4: 'Give me a product and ask me to write a hook, a benefit and a call to action. Point out vague or unsupported claims.',
+  s5: 'Give me ten search queries. Ask me to group them by intent and plan one useful page.',
+  s6: 'Ask me to plan three native posts for one audience, then challenge the hook, value and measurement of each.',
+  s7: 'Help me design a lifecycle flow with consent, a trigger, an exit rule, a frequency limit and a holdout.',
+  s8: 'Give me search campaign numbers. Ask me to calculate CPA and break-even ROAS and diagnose the weakest step.',
+  s9: 'Ask me to create distinct ad concepts from customer motivations and set a fair testing rule.',
+  s10: 'Help me write a measurement plan. Then give me mismatched analytics and store totals to investigate.',
+  s11: 'Ask me to brief a creator, including truthful claims, usage rights, disclosure and measurement.',
+  s12: 'Give me product costs and ask me to calculate contribution, maximum CPA and the products worth advertising.',
+  s13: 'Give me evidence about a page problem. Ask me to write a hypothesis, sample size and stopping rule.',
+  s14: 'Explain AI search visibility using current official documentation. Separate confirmed guidance from speculation.',
+  s15: 'Help me turn one weekly marketing task into an AI workflow with approved facts and a review rubric.',
+  s16: 'Help me decide between a fixed automation and an AI agent, then define permissions, approval and limits.',
+  s17: 'Ask me to map customer data by purpose, owner, vendor and retention. Tell me what needs legal review.',
+  s18: 'Give me conflicting attribution and geo test results. Ask me what the evidence supports and what to do next.',
+  s19: 'Act as a founder with a limited budget. Challenge my marginal return, LTV and brand investment assumptions.',
+  s20: 'Help me separate confirmed developments in AI assistants and agentic commerce from predictions, then plan low-regret actions.',
+  labs: 'Ask for my level and available time, then guide me through one practice lab without giving the full answer first.',
+  cases: 'Give me one decision case. Wait for my checks and first action, then add new information that may change my mind.',
+  project: 'Coach me through the next Chai Theory capstone milestone. Ask for my calculation and evidence before giving feedback.',
+  schedule: 'Ask which plan and day I am on and how much time I have. Turn that day into reading, practice and a short review.',
+  final: 'Listen to my capstone presentation as a founder. Ask about evidence, economics and risk, then score it with the rubric I paste.',
+}
+
 const notesByBook = {
   'ai-engineer': aiEngineer,
   'ai-full-stack-engineer': aiFullStackEngineer,
@@ -291,9 +320,25 @@ const notesByBook = {
   'frontend-engineer': frontendEngineer,
   'backend-engineer': backendEngineer,
   'business-analyst': businessAnalyst,
+  'digital-marketing': digitalMarketing,
+}
+
+function makeCoursePrompt(book, title, instruction, isModule) {
+  const prompt = [
+    'Teach me ' + book.title.toLowerCase() + ' for real work. I am taking a course that goes from beginner to expert. Explain ideas in clear English and define technical terms.',
+    'Chapter — ' + title,
+    instruction,
+  ]
+  if (isModule) {
+    prompt.push('For each concept, say what it is, why it matters and how a marketer uses it, with one realistic example. Show the steps in any calculation.')
+    prompt.push('Work through one concept at a time. Then give me a small task, wait for my answer and tell me what to improve.')
+  }
+  prompt.push('If I paste the chapter, cover the topics listed there. Check current official documentation for platform features, prices and laws, and tell me what you could not verify.')
+  return prompt.join('\n\n')
 }
 
 function makeTutorPrompt(book, title, instruction, isModule) {
+  if (isCourse(book)) return makeCoursePrompt(book, title, instruction, isModule)
   const prompt = [
     'Help me prepare for a junior ' + book.title + ' interview. Explain the material in clear English and use standard technical terms.',
     'Chapter — ' + title,
@@ -318,6 +363,7 @@ export function addHandbookPrompts(document, book) {
     note.className = 'chapter-prompt'
     note.lang = 'en'
     note.dataset.chapter = id
+    note.open = isCourse(book)
 
     const summary = document.createElement('summary')
     summary.textContent = 'Prompt for GPT or Claude'

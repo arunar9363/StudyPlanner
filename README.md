@@ -1,6 +1,6 @@
 # StudyDesk
 
-StudyDesk is a learning workspace for software engineering, AI engineering, data analysis, data engineering, software quality assurance and DevOps, built with React and Vite.
+StudyDesk is a learning workspace for software engineering, AI engineering, data analysis, data engineering, software quality assurance, DevOps and digital marketing, built with React and Vite.
 
 - **Roadmaps** read the 21-day and 7-day study schedules from each interview handbook. Pick a start date and add study days to the planner. Completing a linked task updates the roadmap.
 - **Study tools** have built-in quizzes and flashcards on data structures, backend development, testing, machine learning, retrieval, and evaluation. Built-in practice works without an API key.
@@ -8,7 +8,7 @@ StudyDesk is a learning workspace for software engineering, AI engineering, data
 
 ## Interview handbooks
 
-Open Handbooks from the StudyDesk sidebar. The AI Engineer and AI Full Stack Engineer handbooks retain their supplied HTML, including the study plans, exercises, checklist and hours calculator. The Java Software Engineer handbook adapts the Java, DSA and SQL practice into a general backend interview guide with Spring Boot, a transactional inventory project and Java-focused 21-day and 7-day plans.
+Open Library from the StudyDesk sidebar. The Overview shows course and handbook cards in one horizontally scrolling row with pause and resume controls. The AI Engineer and AI Full Stack Engineer handbooks retain their supplied HTML, including the study plans, exercises, checklist and hours calculator. The Java Software Engineer handbook adapts the Java, DSA and SQL practice into a general backend interview guide with Spring Boot, a transactional inventory project and Java-focused 21-day and 7-day plans.
 
 The Data Analyst handbook covers Excel, SQL, Python and pandas, statistics, experimentation, Power BI, Tableau and business metrics. Its 21-day and 7-day roadmaps link to the Data Analysis track. The Retail Pulse project includes a downloadable synthetic SQL dataset and reconciliation totals.
 
@@ -24,7 +24,15 @@ The Backend Engineer handbook covers Node.js, TypeScript, API design, SQL, concu
 
 The Business Analyst handbook covers stakeholder discovery, requirements, BPMN, agile delivery, change control, UAT and solution evaluation. Its Retail Pulse Returns case includes analysis artifacts and a downloadable 14-scenario UAT matrix.
 
-The Overview shows handbook cards in one horizontally scrolling row with pause and resume controls. The Handbooks library shows the full grid.
+## Digital Marketing course
+
+The Digital Marketing course is a practical course and not interview preparation. Its 20 chapters run from beginner to expert and cover research, SEO, content, social, lifecycle messaging, advertising, analytics, experimentation, AI search, AI workflows and agents, privacy, incrementality, strategy and agentic commerce. It includes diagrams, assignments, labs, decision cases, calculators, a tools directory and a glossary. The 60-day plan and 14-day quick start appear in Roadmaps.
+
+The Chai Theory capstone uses a downloadable brief and synthetic campaign data with control totals. Dated platform, market and legal facts were checked in December 2026.
+
+`src/course-reader.css` styles the course in the reader. `public/handbooks/digital-marketing.html` contains a copy of those rules for standalone viewing, so update both together.
+
+## Reading tools
 
 At the end of each numbered chapter, open **Prompt for GPT or Claude** to copy an English tutoring prompt for that chapter.
 

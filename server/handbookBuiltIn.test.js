@@ -6,10 +6,10 @@ import { createElement } from 'react'
 import { renderToStaticMarkup } from 'react-dom/server'
 import Markdown from 'react-markdown'
 import { getBuiltInHandbookReply } from '../src/lib/handbookBuiltIn.js'
-import { HANDBOOKS } from '../src/lib/handbooks.js'
+import { HANDBOOKS, isCourse } from '../src/lib/handbooks.js'
 import {
   BACKEND_TRACK, BUSINESS_ANALYSIS_TRACK, DATA_ANALYSIS_TRACK, DATA_ENGINEERING_TRACK,
-  DEVOPS_TRACK, FRONTEND_TRACK, normalizeLearningTrack, QA_TRACK,
+  DEVOPS_TRACK, DIGITAL_MARKETING_TRACK, FRONTEND_TRACK, normalizeLearningTrack, QA_TRACK,
 } from '../src/lib/tracks.js'
 import { createStudyHandler } from './studyAssistant.js'
 
@@ -32,7 +32,7 @@ async function publishedChapters(bookId) {
     topics: Array.from(section.matchAll(/<div class="topic">[\s\S]*?<span>(.*?)<\/span><\/label><p>(.*?)<\/p>/gs),
       ([, title, details]) => `${htmlText(title)} — ${htmlText(details)}`),
     questions: Array.from(section.match(/<div class="questions">([\s\S]*?)<\/div>/)[1].matchAll(/<li>(.*?)<\/li>/gs),
-      ([, question]) => htmlText(question)),
+      ([, item]) => htmlText(item.match(/<h4>(.*?)<\/h4>/)?.[1] ?? item)),
     reference: Array.from(section.matchAll(/<pre[^>]*>(.*?)<\/pre>/gs), ([, code]) => htmlText(code)).join('\n\n'),
   }))
 }
@@ -59,7 +59,7 @@ for (const [bookId, title] of Object.entries(books)) {
     for (const chapter of chapters) {
       if ([
         'data-engineer', 'qa-engineer', 'devops-cloud-engineer',
-        'frontend-engineer', 'backend-engineer', 'business-analyst',
+        'frontend-engineer', 'backend-engineer', 'business-analyst', 'digital-marketing',
       ].includes(bookId)) {
         assert.equal(chapter.topics.length, 6, chapter.title)
         assert.equal(chapter.questions.length, 5, chapter.title)
@@ -73,7 +73,9 @@ for (const [bookId, title] of Object.entries(books)) {
         assert.equal((markup.match(/<h2>/g) || []).length, count, label)
         if (action === 'explain') {
           assert.equal((markup.match(/<strong>Definition<\/strong>/g) || []).length, count, label)
-          assert.equal((markup.match(/<strong>For interviews<\/strong>/g) || []).length, count, label)
+          const course = isCourse(HANDBOOKS.find(({ id }) => id === bookId))
+          assert.equal((markup.match(/<strong>For interviews<\/strong>/g) || []).length, course ? 0 : count, label)
+          assert.equal((markup.match(/<strong>In practice<\/strong>/g) || []).length, course ? count : 0, label)
           assert.equal((markup.match(/<em>/g) || []).length, count, label)
           if (chapter.reference) assert.match(markup, /<pre><code/, label)
         }
@@ -142,6 +144,56 @@ for (const [bookId, track, assets, drillPrefix = 'sql'] of [
     assert.ok(downloads.every((asset) => asset.length > 0))
   })
 }
+
+test('Digital Marketing shows every explanation and answer on the page', async () => {
+  const [html, content] = await Promise.all([
+    readFile(new URL('../public/handbooks/digital-marketing.html', import.meta.url), 'utf8'),
+    readFile(new URL('../src/lib/handbook-digital-marketing.json', import.meta.url), 'utf8').then(JSON.parse),
+  ])
+  const text = htmlText(html)
+  for (const [id, { topics, answers }] of Object.entries(content)) {
+    for (const copy of [...Object.values(topics).flat(), ...Object.values(answers)]) assert.ok(text.includes(copy), id + ' ' + copy)
+  }
+  assert.equal((html.match(/<strong>Suggested response<\/strong>/g) || []).length, 20)
+  assert.doesNotMatch(html, /<details/)
+})
+
+test('Digital Marketing publishes its course plans, activities and a reconciled capstone', async () => {
+  const book = HANDBOOKS.find(({ id }) => id === 'digital-marketing')
+  const [html, csv, brief, courseStyles] = await Promise.all([
+    'public/handbooks/digital-marketing.html', 'public/handbooks/digital-marketing-campaign-data.csv',
+    'public/handbooks/digital-marketing-capstone-brief.md', 'src/course-reader.css',
+  ].map(async (path) => (await readFile(new URL('../' + path, import.meta.url), 'utf8')).replaceAll('\r\n', '\n')))
+  assert.equal(book.track, DIGITAL_MARKETING_TRACK)
+  assert.equal(normalizeLearningTrack(book.track), book.track)
+  assert.ok(html.includes(book.storageKey))
+  assert.ok(html.includes(courseStyles.trim()), 'The standalone course has the current course styles')
+
+  const ids = Array.from(html.matchAll(/<input type="checkbox" data-id="([^"]+)"/g), ([, id]) => id)
+  assert.equal(ids.length, book.checks)
+  assert.equal(new Set(ids).size, ids.length)
+  for (const [pattern, count] of [[/^s\d+-task$/, 20], [/^lab-/, 40], [/^case-/, 20]]) {
+    assert.equal(ids.filter((id) => pattern.test(id)).length, count)
+  }
+  for (const { title, length } of Object.values(book.plans)) {
+    const table = html.match(new RegExp(`<h3>${title}</h3>\\s*<p>[^<]+</p>\\s*<div class="tablewrap">([\\s\\S]+?)</div>`))[1]
+    const days = Array.from(table.matchAll(/<tr><td>(\d+)<\/td><td>[^<]+<\/td><\/tr>/g), ([, day]) => Number(day))
+    assert.deepEqual(days, Array.from({ length }, (_, index) => index + 1))
+  }
+  const targets = Array.from(html.matchAll(/href="#([^"]+)"/g), ([, id]) => id)
+  assert.ok(targets.every((id) => html.includes(`id="${id}"`)))
+  assert.match(brief, /synthetic/)
+
+  const [header, ...rows] = csv.trim().split('\n').map((line) => line.split(','))
+  assert.equal(rows.length, 20)
+  const total = (name) => rows.reduce((sum, row) => sum + Number(row[header.indexOf(name)]), 0)
+  const published = Array.from(html.match(/<tr><td>total<\/td>.*?<\/tr>/)[0].matchAll(/<td>(.*?)<\/td>/g),
+    ([, cell]) => cell.replace(/INR |,/g, ''))
+  const spend = total('spend_inr')
+  const sales = total('net_sales_inr')
+  assert.deepEqual(published, ['total', String(spend), String(total('platform_orders')), String(total('store_orders')),
+    String(total('new_customers')), String(sales), String(Math.round(spend / total('new_customers'))), (sales / spend).toFixed(2)])
+})
 
 test('Business Analyst returns requirements and UAT scenarios trace both ways', async () => {
   const [analysis, matrix, chapters] = await Promise.all([

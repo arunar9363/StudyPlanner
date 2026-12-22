@@ -1,3 +1,4 @@
+import { isCourseTitle } from '../src/lib/handbooks.js'
 import {
   TUTOR_CODE_EXAMPLE_META, TUTOR_CODE_GUIDANCE, TUTOR_EXPLANATION_GUIDANCE, TUTOR_HISTORY_REPLY_LIMIT,
   TUTOR_HISTORY_TURNS, TUTOR_QUESTION_LIMIT,
@@ -109,7 +110,9 @@ export function prepareHandbookTutor({ action, text, chapter, history = [] }) {
     || typeof reference !== 'string' || reference.length > 6000
     || !Array.isArray(history) || history.length > TUTOR_HISTORY_TURNS) return null
 
-  const context = ['Handbook: ' + book, 'Chapter: ' + title]
+  const course = isCourseTitle(book)
+  const context = [(course ? 'Course: ' : 'Handbook: ') + book, 'Chapter: ' + title]
+  if (course) context.push('This is a practical course, not interview preparation. Teach as an experienced ' + book.toLowerCase() + ' practitioner, relate answers to real work and do not frame them as interview answers.')
   if (reference.trim()) context.push('Worked reference from the handbook:\n' + reference)
   if (action !== 'chat') {
     const entries = action === 'explain' ? topics : questions
@@ -120,7 +123,7 @@ export function prepareHandbookTutor({ action, text, chapter, history = [] }) {
   const material = [
     ...context,
     'Chapter topics:\n' + topics.map((topic, index) => (index + 1) + '. ' + topic).join('\n'),
-    'Interview questions:\n' + questions.map((item, index) => (index + 1) + '. ' + item).join('\n'),
+    (course ? 'Practice questions:\n' : 'Interview questions:\n') + questions.map((item, index) => (index + 1) + '. ' + item).join('\n'),
   ]
   const messages = [{ role: 'user', content: material.join('\n\n') }]
   for (const turn of history) {

@@ -2,11 +2,13 @@ import { createContext, useContext } from 'react'
 import remarkMath from 'remark-math'
 import rehypeKatex from 'rehype-katex'
 import { handbookCodeLabel } from '../lib/handbookCode'
+import { PRACTICAL_SAMPLE_LABELS } from '../lib/handbookTutor'
 import { remarkHandbookMarkdown } from '../lib/handbookMarkdown'
 import StudyResponse from './StudyResponse'
 
 const remarkPlugins = [[remarkMath, { singleDollarTextMath: false }], remarkHandbookMarkdown]
 const rehypePlugins = [[rehypeKatex, { output: 'mathml', trust: false }]]
+const sampleLabels = Object.values(PRACTICAL_SAMPLE_LABELS)
 const BookmarkContext = createContext(null)
 
 function nodeText(node) {
@@ -19,7 +21,7 @@ function remarkMarkInterviewSamples() {
     for (const [index, block] of tree.children.entries()) {
       if (block.type === 'heading') topic = nodeText(block)
       const sample = tree.children[index + 1]
-      if (topic && block.type === 'paragraph' && nodeText(block) === 'For interviews' && sample?.type === 'paragraph') {
+      if (topic && block.type === 'paragraph' && sampleLabels.includes(nodeText(block)) && sample?.type === 'paragraph') {
         sample.data = { ...sample.data, hProperties: { 'data-revision-topic': topic } }
       }
     }

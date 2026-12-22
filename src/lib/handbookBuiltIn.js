@@ -1,4 +1,5 @@
-import { TUTOR_CODE_EXAMPLE_META } from './handbookTutor.js'
+import { isCourseTitle } from './handbooks.js'
+import { PRACTICAL_SAMPLE_LABELS, TUTOR_CODE_EXAMPLE_META } from './handbookTutor.js'
 
 const loadAiEngineer = () => import('./handbook-ai-engineer.json', { with: { type: 'json' } })
 const contentLoaders = new Map([
@@ -32,6 +33,7 @@ const contentLoaders = new Map([
   ['Frontend Engineer', () => import('./handbook-frontend-engineer.json', { with: { type: 'json' } })],
   ['Backend Engineer', () => import('./handbook-backend-engineer.json', { with: { type: 'json' } })],
   ['Business Analyst', () => import('./handbook-business-analyst.json', { with: { type: 'json' } })],
+  ['Digital Marketing', () => import('./handbook-digital-marketing.json', { with: { type: 'json' } })],
 ])
 
 export async function loadHandbookContent(book) {
@@ -195,11 +197,11 @@ function markdownHeading(value) {
   return value.replace(/[\\`*_[\]<>]/g, '\\$&')
 }
 
-function formatCodeExample(example, reference) {
+function formatCodeExample(example, reference, label) {
   const code = (example.code || reference)?.trimEnd()
   if (!code?.trim()) return []
   const fence = '`'.repeat(Math.max(3, ...Array.from(code.matchAll(/`{3,}/g), ([ticks]) => ticks.length + 1)))
-  return ['**Code example**', `${fence}${example.language} ${TUTOR_CODE_EXAMPLE_META}\n${code}\n${fence}`, ...(example.note ? [example.note] : [])]
+  return [`**${label}**`, `${fence}${example.language} ${TUTOR_CODE_EXAMPLE_META}\n${code}\n${fence}`, ...(example.note ? [example.note] : [])]
 }
 
 export function formatBuiltInHandbookReply(chapter, action, handbookContent) {
@@ -218,12 +220,14 @@ export function formatBuiltInHandbookReply(chapter, action, handbookContent) {
   }
   if (action !== 'explain') return null
 
+  const course = isCourseTitle(book)
+  const sampleLabel = course ? PRACTICAL_SAMPLE_LABELS.course : PRACTICAL_SAMPLE_LABELS.handbook
   const titles = topics.map((topic) => topic.split(' — ')[0])
   if (!titles.every((name) => Object.hasOwn(content.topics, name))) return null
   return titles.map((name) => {
     const [definition, interviewAnswer] = content.topics[name]
-    const parts = [`## ${markdownHeading(name)}`, '**Definition**', definition, '**For interviews**', `*${interviewAnswer}*`]
-    if (content.example?.topic === name) parts.push(...formatCodeExample(content.example, reference))
+    const parts = [`## ${markdownHeading(name)}`, '**Definition**', definition, `**${sampleLabel}**`, `*${interviewAnswer}*`]
+    if (content.example?.topic === name) parts.push(...formatCodeExample(content.example, reference, course ? 'Worked example' : 'Code example'))
     return parts.join('\n\n')
   }).join('\n\n')
 }

@@ -1,0 +1,160 @@
+/* Course layout. Handbooks keep the shared reader styles. The course page inlines a copy for standalone viewing. */
+.nav-level {
+  display: block;
+  margin: 15px 7px 4px;
+  color: var(--reading-rust);
+  font-size: 11px;
+  font-weight: 720;
+  letter-spacing: .05em;
+  text-transform: uppercase;
+}
+:root[data-kind="course"] { --level: var(--reading-link); --level-1: #1f6a58; --level-2: #285e94; --level-3: #6a4596; --level-4: #9c432b; }
+:root[data-kind="course"][data-theme="dark"] { --level-1: #8fd0bb; --level-2: #a5cbee; --level-3: #cdb3ee; --level-4: #f1ac8a; }
+:root[data-kind="course"][data-lumos="true"] { --level-1: var(--reading-link); --level-2: var(--reading-link); --level-3: var(--reading-link); --level-4: var(--reading-link); }
+.module[data-priority="Beginner"] { --level: var(--level-1); }
+.module[data-priority="Intermediate"] { --level: var(--level-2); }
+.module[data-priority="Advanced"] { --level: var(--level-3); }
+.module[data-priority="Expert"] { --level: var(--level-4); }
+
+.chapter-banner {
+  margin: calc(-1 * var(--chapter-pad)) calc(-1 * var(--chapter-pad)) 24px;
+  padding: clamp(20px, 3vw, 34px) var(--chapter-pad);
+  border-radius: 11px 11px 0 0;
+  color: var(--reading-bg);
+  background: var(--level);
+}
+.chapter-banner h2 { margin: 7px 0 12px; color: inherit; }
+.chapter-banner p { max-width: 68ch; margin: 0; font-size: 1.07em; line-height: 1.6; }
+.chapter-level { font-size: 13px; font-weight: 700; }
+.course-task, .course-mistakes { margin: 20px 0; padding: 16px 20px; border-radius: 10px; }
+.course-lesson { max-width: 74ch; }
+.course-lesson p { margin: 0 0 15px; line-height: 1.75; }
+.course-lesson p:first-child { font-size: 1.12em; line-height: 1.65; }
+
+.concept-grid, .case-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 310px), 1fr)); gap: 14px; }
+:root[data-kind="course"] .topic, .case-card {
+  padding: 16px 18px;
+  border: 1px solid var(--reading-rule);
+  border-radius: 10px;
+}
+:root[data-kind="course"] .topic .check { color: var(--level); font-size: 1.08em; line-height: 1.4; }
+:root[data-kind="course"] .topic p { margin: 9px 0 0; color: var(--reading-ink); }
+:root[data-kind="course"] .topic .check + p { color: var(--reading-muted); }
+:root[data-kind="course"] .topic .concept-practice, .case-card p { margin: 12px 0 0; padding: 10px 13px; border-radius: 7px; background: var(--reading-soft); }
+.concept-practice strong, .case-card p strong { display: block; color: var(--level); font-size: 13px; }
+.case-card .check { padding: 0; font-weight: 680; }
+
+:root[data-kind="course"] .questions { margin-top: 26px; padding: 0; background: none; }
+:root[data-kind="course"] .questions ol, .answer-list { display: grid; gap: 12px; margin: 0; padding: 0; list-style: none; counter-reset: answer; }
+:root[data-kind="course"] .questions li, .answer-list li {
+  position: relative;
+  margin: 0;
+  padding: 15px 18px 15px 58px;
+  border-radius: 10px;
+  background: var(--reading-soft);
+  counter-increment: answer;
+}
+:root[data-kind="course"] .questions li::before, .answer-list li::before {
+  content: counter(answer);
+  position: absolute;
+  top: 15px;
+  left: 17px;
+  width: 27px;
+  height: 27px;
+  border-radius: 50%;
+  color: var(--reading-bg);
+  background: var(--level);
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 27px;
+  text-align: center;
+}
+.questions li h4, .answer-list li h4 { margin: 1px 0 6px; font-size: 1.05em; line-height: 1.4; }
+.questions li p, .answer-list li p { max-width: 74ch; margin: 0; }
+:root[data-kind="course"] .questions .revision-bookmark { margin: 9px 0 0; }
+.course-task { border: 2px solid var(--level); }
+.course-task h3, .course-mistakes h3 { margin-top: 0; }
+.course-mistakes { border-left: 3px solid var(--reading-rust); border-radius: 0 8px 8px 0; background: var(--reading-soft); }
+.course-mistakes ul { margin: 0; }
+.tool-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 9px; margin: 9px 0; }
+.tool-grid a {
+  display: block;
+  padding: 10px 12px;
+  border: 1px solid var(--reading-rule);
+  border-radius: 8px;
+  text-decoration: none;
+}
+.tool-grid a:hover { border-color: var(--reading-link); }
+.tool-grid strong { display: block; }
+.tool-grid span { display: block; color: var(--reading-muted); font-size: 13px; line-height: 1.45; }
+.course-calculator { margin: 12px 0; padding: 14px 16px; border: 1px solid var(--reading-rule); border-radius: 8px; }
+.course-calculator h3 { margin-top: 0; }
+.calculator-fields { display: grid; grid-template-columns: repeat(auto-fill, minmax(165px, 1fr)); gap: 10px; }
+.calculator-fields label { display: grid; gap: 4px; font-size: 13px; font-weight: 650; }
+.calculator-fields input {
+  width: 100%;
+  min-width: 0;
+  min-height: 40px;
+  padding: 7px 9px;
+  border: 1px solid var(--reading-rule);
+  border-radius: 6px;
+  color: var(--reading-ink);
+  background: var(--reading-bg);
+  font: inherit;
+}
+.calculator-results { display: grid; grid-template-columns: repeat(auto-fit, minmax(118px, 1fr)); gap: 8px; margin: 14px 0 0; }
+.calculator-results div { padding: 8px 11px; border-radius: 6px; background: var(--reading-soft); }
+.calculator-results dt { color: var(--reading-muted); font-size: 12px; }
+.calculator-results dd { margin: 0; font-size: 18px; font-weight: 680; }
+.utm-output { display: block; margin-top: 12px; padding: 10px 12px; border-radius: 6px; background: var(--reading-soft); overflow-wrap: anywhere; }
+
+.course-figure { margin: 18px 0; padding: 14px; border: 1px solid var(--reading-rule); border-radius: 8px; }
+.figure-scroll { overflow-x: auto; }
+.course-figure svg { display: block; width: 100%; min-width: 610px; max-width: 880px; height: auto; margin-inline: auto; }
+.course-figure figcaption { margin-top: 10px; color: var(--reading-muted); font-size: 13px; line-height: 1.5; }
+.course-figure text { fill: var(--reading-ink); font: 13px system-ui, 'Segoe UI', sans-serif; }
+.course-figure .fig-strong { font-weight: 680; }
+.course-figure .fig-small { fill: var(--reading-muted); font-size: 12px; }
+.course-figure .fig-on { fill: var(--reading-bg); }
+.fig-box { fill: var(--reading-soft); stroke: var(--reading-rule); }
+.fig-fill { fill: var(--reading-bg); stroke: var(--reading-rule); }
+.fig-solid { fill: var(--reading-link); }
+.fig-warm { fill: var(--reading-bg); stroke: var(--reading-rust); stroke-width: 2; }
+.fig-line { fill: none; stroke: var(--reading-muted); stroke-width: 1.5; }
+.fig-head { fill: var(--reading-muted); }
+.fig-axis { stroke: var(--reading-rule); }
+.fig-bar { fill: var(--reading-link); }
+.fig-hit { fill: transparent; }
+.fig-hit:hover { fill: var(--reading-soft); }
+.fig-curve { fill: none; stroke: var(--reading-link); stroke-width: 2; }
+.fig-dot { fill: var(--reading-link); stroke: var(--reading-bg); stroke-width: 2; }
+
+:root[data-kind="course"] .hero {
+  padding: clamp(20px, 3.4vw, 42px);
+  border: 0;
+  border-radius: 12px;
+  color: var(--reading-bg);
+  background: var(--reading-link);
+}
+:root[data-kind="course"] .hero :is(h1, p, .eyebrow) { color: inherit; }
+:root[data-kind="course"] section.module {
+  --chapter-pad: clamp(16px, 2.6vw, 32px);
+  margin: 28px 0;
+  padding: var(--chapter-pad);
+  border: 1px solid var(--reading-rule);
+  border-radius: 12px;
+}
+:root[data-kind="course"] section > h3, :root[data-kind="course"] .questions > h3 { margin: 30px 0 12px; font-size: calc(21px * var(--reading-scale, 1)); line-height: 1.3; }
+:root[data-kind="course"][data-theme="dark"] .hero { color: var(--reading-ink); background: color-mix(in srgb, var(--reading-link) 22%, var(--reading-bg)); }
+:root[data-kind="course"][data-theme="dark"] .chapter-banner { color: var(--reading-ink); background: color-mix(in srgb, var(--level) 22%, var(--reading-bg)); }
+[data-theme="dark"] .chapter-level { color: var(--level); }
+.case-grid > :last-child:nth-child(odd) { grid-column: 1 / -1; }
+.module :is(.fig-solid, .fig-bar, .fig-dot) { fill: var(--level); }
+.module .fig-curve { stroke: var(--level); }
+
+@media print {
+  .course-calculator { display: none; }
+  .course-figure, .course-task, .case-card { break-inside: avoid; }
+  .chapter-banner { padding-inline: 0; margin-inline: 0; color: #111; background: none; }
+  .course-figure svg { min-width: 0; }
+}

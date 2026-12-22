@@ -27,7 +27,7 @@ const pages = [
   { id: 'overview', label: 'Overview', icon: LayoutGrid },
   { id: 'planner', label: 'Planner', icon: ClipboardList },
   { id: 'roadmap', label: 'Roadmaps', icon: Map },
-  { id: 'handbooks', label: 'Handbooks', icon: Library },
+  { id: 'handbooks', label: 'Library', icon: Library },
   { id: 'focus', label: 'Focus timer', icon: Timer },
   { id: 'tools', label: 'Study tools', icon: BookOpen },
   { id: 'progress', label: 'Progress', icon: TrendingUp },

@@ -25,12 +25,12 @@ export default function HandbookSearch({ onClose, onOpenResult }) {
   }, [])
 
   const hasQuery = Boolean(query.trim())
-  let status = 'Search by a topic or interview question.'
+  let status = 'Search by a topic or question.'
   if (!index) status = 'Loading handbook index…'
   else if (hasQuery) {
     status = results.length
       ? results.length + (results.length === 1 ? ' matching chapter' : ' matching chapters')
-      : 'No chapters match. Try another keyword or choose a different role.'
+      : 'No chapters match. Try another keyword or choose a different course or role.'
   }
 
   return (
@@ -52,12 +52,12 @@ export default function HandbookSearch({ onClose, onOpenResult }) {
           </span>
         </label>
         <label className="handbook-search-role">
-          <span>Role</span>
+          <span>Course or role</span>
           <select value={bookId} onChange={(event) => {
             setBookId(event.target.value)
             setVisibleCount(pageSize)
           }}>
-            <option value="">All roles</option>
+            <option value="">All courses and roles</option>
             {HANDBOOKS.map(({ id, title }) => <option key={id} value={id}>{title}</option>)}
           </select>
         </label>

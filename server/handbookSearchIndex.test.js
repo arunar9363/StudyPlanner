@@ -30,6 +30,12 @@ test('keyword search spans books and the role filter returns deep links to match
   assert.ok(backend.some(({ href }) => href === '#handbooks/backend-engineer/chapter/s7'))
 })
 
+test('course questions are labeled as practice', () => {
+  const [result] = searchHandbooks(index, 'What is agentic commerce?', 'digital-marketing')
+  assert.equal(result.chapterId, 's20')
+  assert.deepEqual(result.match, { kind: 'Practice question', label: 'What is agentic commerce?' })
+})
+
 test('interview questions are searchable and blank or unmatched searches have no results', () => {
   const [result] = searchHandbooks(index, 'What does a token bucket permit?', 'backend-engineer')
   assert.equal(result.chapterId, 's10')

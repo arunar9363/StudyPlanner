@@ -694,6 +694,19 @@ progress::-moz-progress-bar { background: var(--accent-mid); }
 .handbook-card[data-book="frontend-engineer"] { --cover: #694357; }
 .handbook-card[data-book="backend-engineer"] { --cover: #375652; }
 .handbook-card[data-book="business-analyst"] { --cover: #68512f; }
+.handbook-card[data-book="digital-marketing"] { --cover: #45315f; }
+.library-heading { margin: 0 0 12px; font: 400 32px/1.1 var(--serif); }
+.course-grid { display: grid; gap: 15px; margin-bottom: 30px; }
+.course-badge { display: inline-flex; align-items: center; gap: 7px; font-size: 13px; font-weight: 650; }
+.course-levels { display: flex; flex-wrap: wrap; gap: 5px; margin: 0; padding: 0; list-style: none; font-size: 12px; }
+.handbook-scroll-row .course-levels { display: none; }
+.course-levels li { padding: 2px 9px; border: 1px solid #ffffff59; border-radius: 99px; }
+@media (min-width: 720px) {
+  .course-grid .course-card { display: grid; grid-template-columns: minmax(260px, 2fr) 3fr; }
+  .course-grid .handbook-cover { min-height: 196px; border-radius: 4px 0 0 4px; }
+  .course-grid .handbook-card-body { justify-content: center; padding: 22px 26px; }
+  .course-grid .handbook-card p { flex: 0 1 auto; font-size: 16px; }
+}
 .handbook-cover {
   display: flex;
   flex-direction: column;

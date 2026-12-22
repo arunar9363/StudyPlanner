@@ -1,7 +1,7 @@
 import { readFile } from 'node:fs/promises'
 import { resolve } from 'node:path'
 import { parse } from 'parse5'
-import { HANDBOOKS } from '../src/lib/handbooks.js'
+import { HANDBOOKS, isCourse } from '../src/lib/handbooks.js'
 
 const moduleId = 'virtual:handbook-search-index'
 const resolvedModuleId = '\0' + moduleId
@@ -47,8 +47,9 @@ export function buildHandbookSearchEntries(book, html) {
       return label ? [[label, description]] : []
     })
     const questions = descendants.filter((node) => hasClass(node, 'questions')).flatMap((block) =>
-      Array.from(elements(block)).filter((node) => node.tagName === 'li').map(plainText).filter(Boolean))
-    return [{ bookId: book.id, bookTitle: book.title, chapterId, chapterTitle, topics, questions }]
+      Array.from(elements(block)).filter((node) => node.tagName === 'li')
+        .map((item) => plainText(item.childNodes.find((node) => node.tagName === 'h4') ?? item)).filter(Boolean))
+    return [{ bookId: book.id, bookTitle: book.title, chapterId, chapterTitle, topics, questions, course: isCourse(book) }]
   })
 }
 

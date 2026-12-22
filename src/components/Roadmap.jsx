@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react'
 import { ArrowRight, Check, Plus } from 'lucide-react'
-import { fetchHandbook, HANDBOOKS } from '../lib/handbooks'
-import { readHandbookSchedule } from '../lib/roadmaps'
+import { fetchHandbook, HANDBOOKS, isCourse } from '../lib/handbooks'
+import { readHandbookSchedule, roadmapPlans } from '../lib/roadmaps'
 import { addDays, formatDay } from '../lib/study'
 import { PageHeading } from './ui'
 
@@ -40,7 +40,7 @@ function PlanDays({ book, plan, routine, tasks, today, onPlan }) {
       </div>
       {routine && (
         <details className="roadmap-routine">
-          <summary>Daily routine from the handbook</summary>
+          <summary>Daily routine</summary>
           <p>{routine}</p>
         </details>
       )}
@@ -67,7 +67,7 @@ function PlanDays({ book, plan, routine, tasks, today, onPlan }) {
                           date,
                           subject: book.track,
                           title: day.focus,
-                          notes: book.title + ' handbook · ' + plan.title + ' · Day ' + day.number,
+                          notes: book.title + (isCourse(book) ? ' course · ' : ' handbook · ') + plan.title + ' · Day ' + day.number,
                           roadmapStep: day.id,
                         })}><Plus size={16} /> Add to planner</button>
                       )}
@@ -92,17 +92,17 @@ function HandbookPlan({ book, short, tasks, today, onPlan }) {
     const request = new AbortController()
     fetchHandbook(book.id, request.signal)
       .then((source) => {
-        if (!request.signal.aborted) setSchedule(readHandbookSchedule(source))
+        if (!request.signal.aborted) setSchedule(readHandbookSchedule(source, roadmapPlans(book)))
       })
       .catch(() => {
         if (!request.signal.aborted) setFailed(true)
       })
     return () => request.abort()
-  }, [book.id, attempt])
+  }, [book, attempt])
 
   if (failed) return (
     <div className="notice notice-danger" role="alert">
-      <p>The handbook’s study schedule couldn’t load.</p>
+      <p>The study schedule couldn’t load.</p>
       <button className="text-button" type="button" onClick={() => {
         setFailed(false)
         setAttempt((previous) => previous + 1)
@@ -117,17 +117,18 @@ function HandbookPlan({ book, short, tasks, today, onPlan }) {
 
 export default function Roadmap({ bookId, track, short, tasks, today, onPlan }) {
   const book = HANDBOOKS.find(({ id }) => id === bookId) || HANDBOOKS.find((source) => source.track === track)
+  const plans = roadmapPlans(book)
   return (
     <div className="study-workbook">
-      <PageHeading title="Interview roadmaps" action={<a className="secondary-link" href={'#handbooks/' + book.id + '/schedule'}>Open handbook schedule <ArrowRight size={15} /></a>} />
-      <nav className="track-picker" aria-label="Handbook roadmaps">
+      <PageHeading title="Study roadmaps" action={<a className="secondary-link" href={'#handbooks/' + book.id + '/schedule'}>{isCourse(book) ? 'Open course plans' : 'Open handbook schedule'} <ArrowRight size={15} /></a>} />
+      <nav className="track-picker" aria-label="Course and handbook roadmaps">
         {HANDBOOKS.map((source) => (
           <a key={source.id} href={roadmapPath(source.id, short)} aria-current={source.id === book.id ? 'page' : undefined}>{source.title}</a>
         ))}
       </nav>
       <nav className="roadmap-duration" aria-label="Plan duration">
-        <a href={roadmapPath(book.id, false)} aria-current={!short ? 'page' : undefined}>21-day plan</a>
-        <a href={roadmapPath(book.id, true)} aria-current={short ? 'page' : undefined}>7-day plan</a>
+        <a href={roadmapPath(book.id, false)} aria-current={!short ? 'page' : undefined}>{plans.full.label}</a>
+        <a href={roadmapPath(book.id, true)} aria-current={short ? 'page' : undefined}>{plans.short.label}</a>
       </nav>
       <HandbookPlan key={book.id} book={book} short={short} tasks={tasks} today={today} onPlan={onPlan} />
     </div>
