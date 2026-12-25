@@ -1,0 +1,1696 @@
+[
+  {
+    "n": 9,
+    "goal": "pass behaviour to a method with a lambda, and turn a list into a clear report with a stream.",
+    "lesson": [
+      "Think of a kirana shop owner giving instructions to a helper: \"take every bill above 300 rupees, write down the item, and add up the amounts\". The owner says what should happen and does not explain how to walk through the pile of bills. A stream lets you write Java in the same way. A loop describes each small step. A stream describes the result you want.",
+      "To give such instructions, you need to pass behaviour to a method. A lambda expression is a small piece of code that you can store in a variable or pass as an argument. The code sale -> sale.rupees() > 300 means: given a sale, answer whether it is above 300. Java accepts a lambda wherever it expects a functional interface, which is an interface with exactly one abstract method.",
+      "A stream pipeline has three parts. The source gives the values, such as a list. Intermediate steps, such as filter, map and sorted, describe the work and return another stream. One terminal step, such as toList, sum or collect, starts the work and gives the result. Nothing runs before the terminal step. The original list stays as it was, and a stream can be used only once.",
+      "Teams use streams for reports, for converting objects and for grouping data. They keep each lambda short and move longer logic into a named method. Trouble starts when a lambda changes a variable or list outside the stream, because the order of work is then hard to follow. A plain loop is still a good choice when you must stop in several places or handle checked exceptions."
+    ],
+    "topics": [
+      {
+        "name": "Lambda expressions",
+        "what": "A lambda is a short function without a name that you can pass to a method.",
+        "explain": "Write the parameters, an arrow and the result: rupees -> rupees * 90 / 100. With two parameters, use brackets: (a, b) -> a + b. If you need several statements, use curly braces and return. Java works out the parameter types from the place where you use the lambda. A lambda may read a local variable only if that variable never changes after it is set. Java calls such a variable effectively final.",
+        "tip": "If a lambda grows past two or three lines, move the code into a method with a good name and call that method."
+      },
+      {
+        "name": "Functional interfaces",
+        "what": "A functional interface has exactly one abstract method, so a lambda can implement it.",
+        "explain": "Java already has the common ones in java.util.function. Predicate<T> takes a value and returns true or false. Function<T, R> turns a T into an R. Consumer<T> uses a value and returns nothing. Supplier<T> takes nothing and returns a value. For example, Predicate<String> isShort = name -> name.length() <= 4; and then isShort.test(\"Rice\") returns true. You can write your own and mark it with @FunctionalInterface, so the compiler checks it.",
+        "tip": "Use the ready-made interfaces first. Write your own only when a name such as Discount makes the code easier to read."
+      },
+      {
+        "name": "Method references",
+        "what": "A method reference is a shorter lambda that only calls one existing method.",
+        "explain": "The lambda sale -> sale.item() only calls one method, so you can write Sale::item. The double colon means \"use this method\", not \"call it now\". The common forms are String::length for a method of the value itself, Integer::parseInt for a static method, System.out::println for a method of one known object, and ArrayList::new for a constructor. The meaning stays the same as the lambda.",
+        "tip": "Use a method reference when it reads well. Keep the lambda when the reader would have to stop and guess which argument goes where."
+      },
+      {
+        "name": "Stream pipelines",
+        "what": "A pipeline is a source, some intermediate steps and one terminal step.",
+        "explain": "In sales.stream().filter(s -> s.rupees() >= 300).map(Sale::item).toList(), the list is the source. filter keeps some values. map changes each value into another value. toList is the terminal step that starts the work. The list returned by toList cannot be changed. For numbers, mapToInt gives an IntStream, which has sum, average and max. Put filter early, so that later steps have less to do.",
+        "tip": "Write one step per line. A teammate can then read the pipeline from top to bottom like a list of instructions."
+      },
+      {
+        "name": "Collecting and grouping",
+        "what": "collect gathers stream values into a list, map, string or summary.",
+        "explain": "A collector says how to gather the values. Collectors.joining(\", \") makes one string. Collectors.groupingBy(Sale::area) makes a map from each area to its list of sales. You can pass a second collector to summarise each group: groupingBy(Sale::area, Collectors.counting()) counts the sales in each area. Collectors.toMap builds a map from a key and a value, and throws an exception if two items have the same key.",
+        "tip": "For a large table in a database, group with SQL and not in Java. Loading a million rows only to add them up is slow."
+      },
+      {
+        "name": "Optional",
+        "what": "An Optional holds one value or nothing, and makes the caller handle both cases.",
+        "explain": "A search may find nothing. Returning null hides that fact, and the program fails later with a NullPointerException. A return type of Optional<Customer> shows it clearly. Use map to change the value if it is present, orElse to give a default, ifPresent to act only when there is a value, and orElseThrow when a missing value is an error. Avoid get, because it throws an exception when the Optional is empty.",
+        "tip": "Use Optional as a return type for \"may not be found\". Do not use it for fields or parameters, and return an empty list in place of an Optional list."
+      }
+    ],
+    "examples": [
+      {
+        "title": "Pass a discount rule as a lambda",
+        "lang": "java",
+        "code": "import java.util.List;\nimport java.util.function.Function;\nimport java.util.function.Predicate;\n\npublic class LambdaBasics {\n    // Our own functional interface: exactly one abstract method\n    @FunctionalInterface\n    interface Discount {\n        int apply(int rupees);\n    }\n\n    static int bill(int rupees, Discount discount) {\n        return discount.apply(rupees);\n    }\n\n    public static void main(String[] args) {\n        Discount festival = rupees -> rupees * 90 / 100;\n        System.out.println(bill(500, festival));\n        System.out.println(bill(500, rupees -> rupees - 50));\n\n        Predicate<String> isShort = name -> name.length() <= 4;\n        Function<String, Integer> length = String::length;\n        System.out.println(isShort.test(\"Rice\") + \" \"\n                + length.apply(\"Paneer\"));\n\n        List<String> items = List.of(\"Rice\", \"Atta\", \"Paneer\");\n        items.forEach(System.out::println);\n    }\n}",
+        "output": "450\n450\ntrue 6\nRice\nAtta\nPaneer",
+        "explain": "The bill method does not know which discount it will get. The caller passes the rule as a lambda. Discount is our own functional interface. Predicate and Function come from Java. The last line passes the println method itself, so forEach calls it once for each item."
+      },
+      {
+        "title": "Build a sales report with streams",
+        "lang": "java",
+        "code": "import java.util.Comparator;\nimport java.util.List;\nimport java.util.Map;\nimport java.util.TreeMap;\nimport java.util.stream.Collectors;\n\npublic class SalesReport {\n    // A record is a small data class. Chapter 10 explains it.\n    record Sale(String item, String area, int rupees) {}\n\n    public static void main(String[] args) {\n        List<Sale> sales = List.of(\n                new Sale(\"Rice\", \"Andheri\", 640),\n                new Sale(\"Atta\", \"Dadar\", 310),\n                new Sale(\"Oil\", \"Andheri\", 180),\n                new Sale(\"Dal\", \"Dadar\", 450));\n\n        List<String> bigItems = sales.stream()\n                .filter(sale -> sale.rupees() >= 300)\n                .sorted(Comparator.comparingInt(Sale::rupees)\n                        .reversed())\n                .map(Sale::item)\n                .toList();\n        System.out.println(bigItems);\n\n        int total = sales.stream().mapToInt(Sale::rupees).sum();\n        System.out.println(\"Total: \" + total);\n\n        Map<String, Integer> byArea = sales.stream()\n                .collect(Collectors.groupingBy(\n                        Sale::area,\n                        TreeMap::new,\n                        Collectors.summingInt(Sale::rupees)));\n        System.out.println(byArea);\n    }\n}",
+        "output": "[Rice, Dal, Atta]\nTotal: 1580\n{Andheri=820, Dadar=760}",
+        "explain": "The first pipeline keeps the larger sales, sorts them from high to low and takes the item names. The second adds all the amounts. The third groups by area and adds the rupees inside each group. TreeMap::new asks for a map with sorted keys, so the areas always print in the same order."
+      },
+      {
+        "title": "Handle a missing customer with Optional",
+        "lang": "java",
+        "code": "import java.util.List;\nimport java.util.Optional;\n\npublic class FindCustomer {\n    record Customer(String name, String phone) {}\n\n    static final List<Customer> CUSTOMERS = List.of(\n            new Customer(\"Asha\", \"9800000001\"),\n            new Customer(\"Imran\", \"9800000002\"));\n\n    static Optional<Customer> findByName(String name) {\n        return CUSTOMERS.stream()\n                .filter(customer -> customer.name().equals(name))\n                .findFirst();\n    }\n\n    public static void main(String[] args) {\n        String phone = findByName(\"Asha\")\n                .map(Customer::phone)\n                .orElse(\"no phone saved\");\n        System.out.println(phone);\n\n        System.out.println(findByName(\"Ravi\")\n                .map(Customer::phone)\n                .orElse(\"no phone saved\"));\n\n        findByName(\"Imran\").ifPresent(\n                customer -> System.out.println(customer.name()));\n\n        // Fails with a clear message when the value must exist\n        try {\n            findByName(\"Ravi\").orElseThrow(\n                    () -> new IllegalStateException(\"Unknown: Ravi\"));\n        } catch (IllegalStateException e) {\n            System.out.println(e.getMessage());\n        }\n    }\n}",
+        "output": "9800000001\nno phone saved\nImran\nUnknown: Ravi",
+        "explain": "findFirst returns an Optional because there may be no match. For Asha, map takes the phone number. For Ravi, the Optional is empty, so map does nothing and orElse gives the default text. orElseThrow is for cases where a missing customer means that something is wrong."
+      }
+    ],
+    "table": {
+      "title": "Common stream steps",
+      "head": [
+        "Step",
+        "What it does",
+        "Kind"
+      ],
+      "rows": [
+        [
+          "filter",
+          "Keeps values that pass a test",
+          "Intermediate"
+        ],
+        [
+          "map",
+          "Changes each value into another",
+          "Intermediate"
+        ],
+        [
+          "sorted",
+          "Puts values in order",
+          "Intermediate"
+        ],
+        [
+          "distinct",
+          "Removes repeated values",
+          "Intermediate"
+        ],
+        [
+          "toList",
+          "Returns an unchangeable list",
+          "Terminal"
+        ],
+        [
+          "collect",
+          "Gathers into a map, string or list",
+          "Terminal"
+        ],
+        [
+          "anyMatch",
+          "Says if at least one value passes",
+          "Terminal"
+        ],
+        [
+          "findFirst",
+          "Returns the first value, if any",
+          "Terminal"
+        ]
+      ]
+    },
+    "lab": {
+      "title": "Make a month-end report for a kirana shop",
+      "steps": [
+        "Create a class MonthReport and copy the Sale record from the example. Make a list of at least ten sales in three areas.",
+        "Print the names of all items sold for more than 200 rupees, in alphabetical order. Use filter, map, sorted and toList.",
+        "Print the total rupees of all sales with mapToInt and sum.",
+        "Print the number of sales in each area with groupingBy and counting.",
+        "Find the most expensive sale with max(Comparator.comparingInt(Sale::rupees)). The result is an Optional. Print the item with map and orElse.",
+        "Run the report again with an empty list, List.of(). Check that nothing crashes."
+      ],
+      "result": "With ten sales you see the item names, a total, a count for each area and the top item. With an empty list you see empty results, a total of 0 and your default text."
+    },
+    "remember": [
+      "A lambda can go wherever Java expects an interface with one abstract method.",
+      "Nothing in a stream runs until you call a terminal step.",
+      "A stream does not change its source, and you can use it only once.",
+      "Return Optional when a single value may not be found."
+    ],
+    "mistakes": [
+      "Using the same stream variable twice. Java throws an IllegalStateException. Fix: call list.stream() again for each pipeline.",
+      "Adding to an outside list inside forEach or map. Fix: let the pipeline build the result with toList or collect.",
+      "Calling get on an Optional without checking. Fix: use orElse, ifPresent or orElseThrow, so the empty case is always handled."
+    ],
+    "task": "Write a program with a list of 12 college students, each with a name, a branch and marks. Using streams only, print the names of students with 75 marks or more sorted by marks, the average marks of each branch, and the topper of one branch as an Optional. The program must also work when that branch has no students.",
+    "questions": [
+      {
+        "q": "Where can you use a lambda expression?",
+        "options": [
+          "Wherever Java expects any class",
+          "Only inside a stream",
+          "Wherever Java expects an interface with one abstract method",
+          "Only as the body of a constructor"
+        ],
+        "answer": 2,
+        "why": "A lambda gives the body of that single abstract method. Such an interface is called a functional interface."
+      },
+      {
+        "q": "What happens when you run list.stream().filter(s -> s.length() > 3); with nothing after it?",
+        "options": [
+          "No value is tested, because there is no terminal step",
+          "The short strings are removed from the list",
+          "A new filtered list is printed",
+          "The compiler reports an error"
+        ],
+        "answer": 0,
+        "why": "Intermediate steps only describe work. A terminal step such as toList or count starts it."
+      },
+      {
+        "q": "You have orders and want the total rupees for each city. Which code fits best?",
+        "options": [
+          "filter with one city, then toList",
+          "map(Order::city), then distinct",
+          "sorted(Comparator.comparing(Order::city))",
+          "collect(groupingBy(Order::city, summingInt(Order::rupees)))"
+        ],
+        "answer": 3,
+        "why": "groupingBy makes one group for each city, and summingInt adds the rupees inside each group."
+      },
+      {
+        "q": "findByName(\"Ravi\") returns an empty Optional. What does .map(Customer::phone).orElse(\"none\") give?",
+        "options": [
+          "null",
+          "An Optional holding \"none\"",
+          "The text \"none\"",
+          "A NullPointerException"
+        ],
+        "answer": 2,
+        "why": "map on an empty Optional gives another empty Optional. orElse then returns the default value itself, not an Optional."
+      },
+      {
+        "q": "A lambda uses the local variable limit, and the next line does limit = limit + 1. What happens?",
+        "options": [
+          "The code does not compile",
+          "The lambda sees the new value",
+          "The lambda sees the old value",
+          "It fails while running"
+        ],
+        "answer": 0,
+        "why": "A lambda can use a local variable only if the variable is never changed after it is set. The compiler checks this."
+      }
+    ],
+    "prompt": "I am learning Java lambdas and streams. Give me a small list of train tickets with passenger, class and fare. Ask me one question at a time that I must answer with a stream pipeline, from easy to hard. After each answer, point out mistakes and show a clearer version only if mine works.",
+    "links": [
+      {
+        "name": "dev.java: Lambda Expressions",
+        "url": "https://dev.java/learn/lambdas/"
+      },
+      {
+        "name": "dev.java: The Stream API",
+        "url": "https://dev.java/learn/api/streams/"
+      },
+      {
+        "name": "dev.java: Optionals",
+        "url": "https://dev.java/learn/api/streams/optionals/"
+      }
+    ]
+  },
+  {
+    "n": 10,
+    "goal": "model real data with records, enums and sealed types, and let the compiler find the cases you forgot.",
+    "lesson": [
+      "A college fee form has printed boxes: name, course, amount paid. The course box has a fixed list to tick, so nobody can write a course that does not exist. Good Java types work like that form. They allow only values that make sense. When a wrong value cannot be created, you do not need to check for it in every part of the program.",
+      "Four tools do this together. A record is a class made only to carry data. An enum is a fixed list of named values. A sealed type names exactly which classes may implement it. Pattern matching checks the type of an object and takes out its parts in one step. A switch expression joins them: it returns a value, and the compiler reports an error if you forget a case.",
+      "Take payments as an example. A payment is a UPI payment, a card payment or cash, and each has different details. You write one sealed interface and three records. Then one switch handles all three. When the business adds wallets next year, you add a fourth record, and the compiler shows every switch that needs a new line. A long chain of if statements gives you no such help.",
+      "Dates need the same care. Teams use the java.time classes and do not store dates as plain text, because text cannot tell you how many days lie between two dates. Two mistakes are common. People write default in every switch, which hides forgotten cases. People also use a local date and time without a time zone for events that happen at one exact moment around the world."
+    ],
+    "topics": [
+      {
+        "name": "Records",
+        "what": "A record is a short class that carries fixed data.",
+        "explain": "The line record Point(int x, int y) {} gives you a constructor, the methods x() and y(), equals, hashCode and toString. The fields are final, so you cannot change them later. You make a new record when something changes. A compact constructor, written as Point { ... } without brackets, is the place to check the values. If a field is a list, copy it with List.copyOf in that constructor, because the record does not protect the list itself.",
+        "tip": "Use records for request and response data, map keys and small results that hold several values."
+      },
+      {
+        "name": "Enums",
+        "what": "An enum is a type with a fixed list of named values.",
+        "explain": "enum Status { PLACED, COOKING, DELIVERED } allows three values and nothing else. A misspelt name does not compile, while a misspelt text such as \"DELIVERD\" would fail much later. An enum can also have fields, a constructor and methods, so Course.BSC can carry its own fee. Status.values() lists all values, and Status.valueOf(\"PLACED\") finds one by name, or throws an exception if there is none. Compare enum values with ==.",
+        "tip": "Save the name of an enum in a database, not its position from ordinal(). The position changes when someone adds a value in the middle."
+      },
+      {
+        "name": "Sealed types",
+        "what": "A sealed type lists the only classes that may extend or implement it.",
+        "explain": "sealed interface Payment permits Upi, Card, Cash {} says that a payment is one of three things. Each permitted class must be final, sealed or non-sealed. Records are always final, so they fit well. If all the types are in the same file, you can leave out the permits part. An enum fits when every value has the same shape. A sealed type fits when each case has its own fields.",
+        "tip": "Use a sealed type for results too, such as Success and Failure. The caller cannot forget that failure exists."
+      },
+      {
+        "name": "Pattern matching",
+        "what": "Pattern matching tests the type of a value and names its parts in one step.",
+        "explain": "Old code checked instanceof and then wrote a cast. Now you write if (value instanceof String text && text.length() > 3), and text is ready to use. A record pattern goes further: value instanceof Upi(String id, int rupees) also takes the record apart. Use an underscore for a part that you do not need. Patterns on primitive types such as int are still a preview feature in Java 25, so do not use them at work yet.",
+        "tip": "Name only the parts you use. The underscore tells the reader that the other part is not important here."
+      },
+      {
+        "name": "Switch expressions",
+        "what": "A switch expression chooses between cases and returns a value.",
+        "explain": "Write int days = switch (plan) { case WEEKLY -> 7; case MONTHLY -> 30; }; and notice the semicolon at the end. The arrow form does not fall into the next case, so you need no break. If a case needs several statements, use braces and yield to give the value. A case can have a guard: case Upi u when u.rupees() > 5000. The compiler checks that all possible values are covered.",
+        "tip": "Leave out default when you switch over an enum or a sealed type. Then a new value causes a compile error and not a silent mistake."
+      },
+      {
+        "name": "Dates and times",
+        "what": "java.time has separate types for a date, a local time and an exact moment.",
+        "explain": "Use LocalDate for a birthday or a due date. Use LocalDateTime for a date with a clock time but no zone. Use Instant for an exact moment, such as when a payment happened. ZonedDateTime joins a local time to a zone such as Asia/Kolkata. These objects never change, so date.plusDays(7) returns a new date that you must store. ChronoUnit.DAYS.between(a, b) counts the days, and DateTimeFormatter turns a date into text.",
+        "tip": "Store exact moments as Instant in UTC, and change them to the zone of the user only when you show them."
+      }
+    ],
+    "examples": [
+      {
+        "title": "Fees with an enum and a record",
+        "lang": "java",
+        "code": "import java.util.Objects;\n\npublic class CollegeFees {\n    enum Course {\n        BSC(\"B.Sc.\", 18000), BTECH(\"B.Tech.\", 95000);\n\n        private final String label;\n        private final int yearlyFee;\n\n        Course(String label, int yearlyFee) {\n            this.label = label;\n            this.yearlyFee = yearlyFee;\n        }\n\n        int yearlyFee() { return yearlyFee; }\n        String label() { return label; }\n    }\n\n    record Student(String name, Course course, int paid) {\n        Student {\n            Objects.requireNonNull(course, \"course\");\n            if (paid < 0) {\n                throw new IllegalArgumentException(\"paid: \" + paid);\n            }\n        }\n\n        int due() { return course.yearlyFee() - paid; }\n    }\n\n    public static void main(String[] args) {\n        var meera = new Student(\"Meera\", Course.BSC, 10000);\n        var same = new Student(\"Meera\", Course.BSC, 10000);\n        System.out.println(meera);\n        System.out.println(meera.equals(same));\n        System.out.println(meera.course().label()\n                + \" due: \" + meera.due());\n    }\n}",
+        "output": "Student[name=Meera, course=BSC, paid=10000]\ntrue\nB.Sc. due: 8000",
+        "explain": "Each course carries its label and yearly fee. The compact constructor of Student stops a missing course or a negative payment when the object is created. Two students with the same data are equal, because a record compares its values. A normal class would compare as false here."
+      },
+      {
+        "title": "Payments with a sealed type and patterns",
+        "lang": "java",
+        "code": "import java.util.List;\n\npublic class PaymentMessages {\n    sealed interface Payment permits Upi, Card, Cash {}\n    record Upi(String upiId, int rupees) implements Payment {}\n    record Card(String lastFour, int rupees) implements Payment {}\n    record Cash(int rupees) implements Payment {}\n\n    static String message(Payment payment) {\n        return switch (payment) {\n            case Upi(String id, int rupees) when rupees > 5000 ->\n                    \"Large UPI payment from \" + id;\n            case Upi(String id, _) -> \"UPI payment from \" + id;\n            case Card(String lastFour, int rupees) ->\n                    \"Rs \" + rupees + \" on card \" + lastFour;\n            case Cash cash -> \"Cash: Rs \" + cash.rupees();\n        };\n    }\n\n    public static void main(String[] args) {\n        List<Payment> payments = List.of(\n                new Upi(\"asha@bank\", 240),\n                new Upi(\"ravi@bank\", 9000),\n                new Card(\"4821\", 1500),\n                new Cash(60));\n        for (Payment payment : payments) {\n            System.out.println(message(payment));\n        }\n    }\n}",
+        "output": "UPI payment from asha@bank\nLarge UPI payment from ravi@bank\nRs 1500 on card 4821\nCash: Rs 60",
+        "explain": "The switch covers all three kinds of payment, so it needs no default. The case with the guard comes first, because Java tries cases from top to bottom. The underscore skips the amount. This example needs Java 22 or later, so it works on Java 25. Delete the Cash line and read the compiler error."
+      },
+      {
+        "title": "Dates for a train booking",
+        "lang": "java",
+        "code": "import java.time.LocalDate;\nimport java.time.LocalDateTime;\nimport java.time.ZoneId;\nimport java.time.ZonedDateTime;\nimport java.time.format.DateTimeFormatter;\nimport java.time.temporal.ChronoUnit;\nimport java.util.Locale;\n\npublic class TrainBooking {\n    public static void main(String[] args) {\n        LocalDate booked = LocalDate.of(2027, 1, 20);\n        LocalDate journey = LocalDate.parse(\"2027-02-14\");\n\n        System.out.println(ChronoUnit.DAYS.between(booked, journey));\n        System.out.println(journey.getDayOfWeek());\n\n        // plusDays returns a new object. It never changes journey.\n        LocalDate back = journey.plusDays(15);\n        var style = DateTimeFormatter.ofPattern(\n                \"d MMM uuuu\", Locale.ENGLISH);\n        System.out.println(back.format(style));\n\n        ZonedDateTime departs = LocalDateTime\n                .of(2027, 2, 14, 6, 15)\n                .atZone(ZoneId.of(\"Asia/Kolkata\"));\n        System.out.println(departs.toInstant());\n    }\n}",
+        "output": "25\nSUNDAY\n1 Mar 2027\n2027-02-14T00:45:00Z",
+        "explain": "LocalDate handles the days. The train leaves at 6:15 in India, so the time gets the zone Asia/Kolkata. The last line shows the same moment in UTC, which is 5 hours 30 minutes behind. The pattern uses Locale.ENGLISH, so the month name does not depend on the computer."
+      }
+    ],
+    "table": {
+      "title": "Which type should I use?",
+      "head": [
+        "You need",
+        "Use",
+        "Example"
+      ],
+      "rows": [
+        [
+          "A fixed list of simple values",
+          "enum",
+          "Order status"
+        ],
+        [
+          "A few values that travel together",
+          "record",
+          "Name and phone"
+        ],
+        [
+          "A fixed set of different shapes",
+          "sealed interface with records",
+          "Payment kinds"
+        ],
+        [
+          "An object with changing state",
+          "class",
+          "Shopping cart"
+        ],
+        [
+          "A calendar date",
+          "LocalDate",
+          "Due date"
+        ],
+        [
+          "An exact moment",
+          "Instant",
+          "Payment time"
+        ]
+      ]
+    },
+    "lab": {
+      "title": "Model tiffin subscriptions",
+      "steps": [
+        "Create an enum Plan with WEEKLY and MONTHLY. Give each one a number of days and a price.",
+        "Create a record Subscription with customer, plan and start, which is a LocalDate. In a compact constructor, reject a customer name that is blank.",
+        "Add a method end() to the record. It returns the start date plus the number of days of the plan.",
+        "Create a sealed interface Status with the records Active(long daysLeft) and Expired(LocalDate on).",
+        "Write a method statusOn(Subscription s, LocalDate today) that returns Active if today is before the end date, and Expired otherwise.",
+        "Write a switch expression that turns a Status into a message. Use record patterns and no default.",
+        "Add a third status, Paused(String reason), and compile. Read the error, then add the missing case."
+      ],
+      "result": "A weekly plan that starts on 1 March 2027 has 4 days left on 4 March and is expired on 8 March. After you add Paused, the compiler points to the switch that needs a new case."
+    },
+    "remember": [
+      "Records carry data, and their fields cannot be set again.",
+      "An enum fits simple fixed values. A sealed type fits fixed cases with different data.",
+      "Without default, the compiler can tell you about a forgotten case.",
+      "java.time objects never change, so always use the returned value."
+    ],
+    "mistakes": [
+      "Calling date.plusDays(7); and ignoring the result. The date stays the same. Fix: write date = date.plusDays(7) or store the result in a new variable.",
+      "Adding default to every switch over an enum. A new value then goes to default without a warning. Fix: list all the values and leave default out.",
+      "Using text for a status, such as \"Paid\" in one place and \"PAID\" in another. Fix: create an enum and use its values everywhere."
+    ],
+    "task": "Model the result of a train booking as a sealed type with three records: Confirmed with coach and seat, Waiting with a position, and Failed with a reason. Write one method that turns a result into a message for the passenger, with a special message when the waiting position is 5 or less. Add the journey date and show how many days are left.",
+    "questions": [
+      {
+        "q": "What does Java write for you when you declare record Item(String name, int rupees) {}?",
+        "options": [
+          "Setters for name and rupees",
+          "A constructor, accessor methods, equals, hashCode and toString",
+          "Only a constructor",
+          "A database table"
+        ],
+        "answer": 1,
+        "why": "A record gets all of these from its components. It has no setters, because the fields are final."
+      },
+      {
+        "q": "Which type is best for a payment that is UPI with an id, card with four digits, or cash?",
+        "options": [
+          "An enum with three values",
+          "A text field called type",
+          "A sealed interface with three records",
+          "One class with many fields that may be null"
+        ],
+        "answer": 2,
+        "why": "Each case has different data. A sealed interface fixes the list of cases, and each record holds only the fields that it needs."
+      },
+      {
+        "q": "A switch expression covers every value of an enum and has no default. A teammate adds a new value. What happens?",
+        "options": [
+          "The switch no longer compiles until the value is handled",
+          "The new value returns null",
+          "The first case is used",
+          "Nothing, because Java ignores the new value"
+        ],
+        "answer": 0,
+        "why": "A switch expression must cover all values. When you compile the code again, the compiler reports the missing one."
+      },
+      {
+        "q": "What does this print? LocalDate d = LocalDate.of(2027, 1, 31); d.plusDays(1); System.out.println(d);",
+        "options": [
+          "2027-02-01",
+          "2027-01-32",
+          "An error message",
+          "2027-01-31"
+        ],
+        "answer": 3,
+        "why": "plusDays returns a new date. The code ignores it, so d still holds 31 January."
+      },
+      {
+        "q": "A payment happens in Mumbai, and a server in another country must record exactly when. What should you store?",
+        "options": [
+          "A LocalDateTime without a zone",
+          "An Instant",
+          "A LocalDate",
+          "Text such as \"10:30 am\""
+        ],
+        "answer": 1,
+        "why": "An Instant is one exact moment for the whole world. A LocalDateTime does not say which zone its clock time belongs to."
+      }
+    ],
+    "prompt": "I am learning records, enums, sealed types and switch patterns in Java 25. Describe a small business situation to me, such as a library or a parcel service. Let me propose the types first. Then tell me which wrong values my types still allow, and give me hints to fix them without writing the full answer.",
+    "links": [
+      {
+        "name": "dev.java: Records",
+        "url": "https://dev.java/learn/records/"
+      },
+      {
+        "name": "Java 25 Language Guide: Pattern Matching",
+        "url": "https://docs.oracle.com/en/java/javase/25/language/pattern-matching.html"
+      },
+      {
+        "name": "dev.java: Date and Time",
+        "url": "https://dev.java/learn/date-time/"
+      }
+    ]
+  },
+  {
+    "n": 11,
+    "goal": "choose a data structure and an algorithm that stay fast when the amount of data grows.",
+    "lesson": [
+      "Suppose you look for one student in a paper register of 1,000 names. If the names are in no order, you may read all of them. If they are sorted, you open the middle page, see which half has the name, and repeat. You finish in about 10 looks. The register is the same size, but the way it is arranged, and the way you search, changes the work completely.",
+      "A data structure is a way to arrange data in memory. An algorithm is a fixed list of steps that solves a problem. They work together: binary search needs sorted data, and a route search needs a queue. To compare choices, we ask how the number of steps grows when the data grows. This is called Big O. It ignores small details and looks at the shape of the growth.",
+      "Some shapes appear again and again. A hash map finds a key in about the same time at any size. A single loop grows in step with the data. A loop inside a loop grows with the square: 1,000 items need about a million steps, and 10,000 items need about a hundred million. That is why a page that is quick with test data can stop responding with real data.",
+      "At work you rarely write your own sort or linked list. Java already has fast and tested ones. Your job is to choose the right one, and to notice hidden loops, such as calling contains on a list inside another loop. Write the simple version first. Then ask how large the data can become. Working code for 50 items does not need a clever trick."
+    ],
+    "topics": [
+      {
+        "name": "Big O",
+        "what": "Big O describes how the work grows when the input grows.",
+        "explain": "O(1) means that the steps stay about the same at any size, like map.get(key) on a HashMap. O(log n) means that each step removes half of the data, like binary search. O(n) is one loop over the data. O(n log n) is a good general sort. O(n * n) is a loop inside a loop. Big O can also describe memory. It does not give seconds, so for small inputs the simpler code may even be faster.",
+        "tip": "Before you merge code, ask what happens with a hundred times more data. This question finds many problems early."
+      },
+      {
+        "name": "Searching and sorting",
+        "what": "Linear search checks every item. Binary search halves sorted data at each step.",
+        "explain": "For unsorted data, you must check items one by one. If the data is sorted, look at the middle item and throw away the half that cannot contain the answer. Java has Arrays.binarySearch and Collections.binarySearch for this. To sort, use list.sort(Comparator.comparing(Student::name)). Sorting takes O(n log n), so sorting only to find one item is more work than one simple loop. It helps when you search many times.",
+        "tip": "If you look things up by an id many times, put them in a HashMap. It is usually simpler than keeping a list sorted."
+      },
+      {
+        "name": "Stacks and queues",
+        "what": "A stack gives back the newest item first. A queue gives back the oldest first.",
+        "explain": "A stack is like a pile of plates: the last plate on top is the first one you take. An undo button works this way. A queue is like a ticket line: the first person to arrive is served first. Use ArrayDeque for both. For a stack, call push and pop. For a queue, call add and remove. If the most important item must come first, use PriorityQueue, which always removes the smallest item by your order.",
+        "tip": "Do not use the old Stack class in new code. The Java documentation itself points you to Deque."
+      },
+      {
+        "name": "Linked lists",
+        "what": "A linked list is a chain of nodes where each node points to the next.",
+        "explain": "Think of a treasure hunt: each note tells you where the next note is. A simple node is class Node { int value; Node next; }. Adding a node at the front is quick, because only one link changes. But to reach item 500 you must follow 500 links. An ArrayList jumps straight to an item by its index. It also keeps its references side by side in memory, which the processor reads quickly.",
+        "tip": "Use ArrayList by default. Learn linked lists because the idea of nodes and links is the base of trees and graphs."
+      },
+      {
+        "name": "Trees and graphs",
+        "what": "A tree is nodes in levels with one root. A graph is nodes with any connections.",
+        "explain": "Folders on your computer form a tree: every folder has one parent. Railway stations form a graph: a station can link to many others, and routes can form a circle. In Java you can store a graph as Map<String, List<String>>, from each station to its neighbours. Breadth-first search uses a queue and visits near nodes before far ones, so it finds the route with the fewest links. Always remember the visited nodes, or a circle keeps you going forever.",
+        "tip": "TreeMap keeps its keys sorted by using a balanced tree inside. Use it when you need keys in order or a range of keys."
+      },
+      {
+        "name": "Recursion",
+        "what": "A recursive method solves a problem by calling itself on a smaller part.",
+        "explain": "Every recursive method needs a base case, where it stops, and a step that moves towards it. To count the products in a category, add its own products and the count of each child category. A category with no children makes no more calls, so that is the base case. Each call uses some memory on the stack until it returns. If the calls go too deep, Java throws a StackOverflowError.",
+        "tip": "Use recursion for nested data such as folders, menus and comments. Use a loop for simple counting."
+      }
+    ],
+    "examples": [
+      {
+        "title": "Count the steps of two searches",
+        "lang": "java",
+        "code": "public class SearchSteps {\n    static int linearSteps(int[] sorted, int target) {\n        int steps = 0;\n        for (int value : sorted) {\n            steps++;\n            if (value == target) break;\n        }\n        return steps;\n    }\n\n    static int binarySteps(int[] sorted, int target) {\n        int low = 0, high = sorted.length - 1, steps = 0;\n        while (low <= high) {\n            steps++;\n            int middle = low + (high - low) / 2;\n            if (sorted[middle] == target) break;\n            if (sorted[middle] < target) low = middle + 1;\n            else high = middle - 1;\n        }\n        return steps;\n    }\n\n    public static void main(String[] args) {\n        for (int size : new int[] {1_000, 1_000_000}) {\n            int[] rollNumbers = new int[size];\n            for (int i = 0; i < size; i++) rollNumbers[i] = i + 1;\n\n            System.out.println(size + \" items: linear \"\n                    + linearSteps(rollNumbers, size) + \", binary \"\n                    + binarySteps(rollNumbers, size));\n        }\n    }\n}",
+        "output": "1000 items: linear 1000, binary 10\n1000000 items: linear 1000000, binary 20",
+        "explain": "Both methods look for the last roll number, which is the worst case for the linear search. When the data becomes 1,000 times larger, the linear search takes 1,000 times more steps. The binary search needs only 10 more. The middle is calculated as low plus half the distance, so the sum can never become too large for an int."
+      },
+      {
+        "title": "Walk a category tree with recursion",
+        "lang": "java",
+        "code": "import java.util.List;\n\npublic class CategoryTree {\n    record Category(String name, int products,\n                    List<Category> children) {}\n\n    static int countProducts(Category category) {\n        int total = category.products();\n        for (Category child : category.children()) {\n            total += countProducts(child);\n        }\n        return total;\n    }\n\n    static void print(Category category, int depth) {\n        System.out.println(\"  \".repeat(depth) + category.name());\n        for (Category child : category.children()) {\n            print(child, depth + 1);\n        }\n    }\n\n    public static void main(String[] args) {\n        var rice = new Category(\"Rice\", 12, List.of());\n        var dal = new Category(\"Dal\", 9, List.of());\n        var grains = new Category(\"Grains\", 0, List.of(rice, dal));\n        var soap = new Category(\"Soap\", 15, List.of());\n        var shop = new Category(\"Shop\", 0, List.of(grains, soap));\n\n        print(shop, 0);\n        System.out.println(\"Products: \" + countProducts(shop));\n    }\n}",
+        "output": "Shop\n  Grains\n    Rice\n    Dal\n  Soap\nProducts: 36",
+        "explain": "Each category holds a list of child categories. Both methods do a little work for the current category and then call themselves for each child. When the list of children is empty, the loop does not run and the call ends. The depth value controls how far each name moves to the right."
+      },
+      {
+        "title": "Find the fewest stops with a queue",
+        "lang": "java",
+        "code": "import java.util.ArrayDeque;\nimport java.util.HashMap;\nimport java.util.List;\nimport java.util.Map;\nimport java.util.Queue;\n\npublic class FewestStops {\n    static final Map<String, List<String>> LINKS = Map.of(\n            \"Pune\", List.of(\"Mumbai\", \"Solapur\"),\n            \"Mumbai\", List.of(\"Pune\", \"Surat\"),\n            \"Solapur\", List.of(\"Pune\", \"Hyderabad\"),\n            \"Surat\", List.of(\"Mumbai\", \"Ahmedabad\"),\n            \"Ahmedabad\", List.of(\"Surat\"),\n            \"Hyderabad\", List.of(\"Solapur\"));\n\n    static int hops(String from, String to) {\n        Map<String, Integer> distance = new HashMap<>();\n        Queue<String> waiting = new ArrayDeque<>();\n        distance.put(from, 0);\n        waiting.add(from);\n\n        while (!waiting.isEmpty()) {\n            String city = waiting.remove();\n            if (city.equals(to)) return distance.get(city);\n            for (String next : LINKS.get(city)) {\n                if (!distance.containsKey(next)) {\n                    distance.put(next, distance.get(city) + 1);\n                    waiting.add(next);\n                }\n            }\n        }\n        return -1; // no route\n    }\n\n    public static void main(String[] args) {\n        System.out.println(hops(\"Pune\", \"Ahmedabad\"));\n        System.out.println(hops(\"Pune\", \"Pune\"));\n    }\n}",
+        "output": "3\n0",
+        "explain": "This is breadth-first search on a small graph. The queue holds the cities that wait to be checked. The distance map stores how many links each city is from the start, and it also shows which cities we have already seen. Because near cities leave the queue first, the first distance we store is the smallest."
+      }
+    ],
+    "table": {
+      "title": "Typical cost of common structures",
+      "head": [
+        "Structure",
+        "Find a value",
+        "Good for"
+      ],
+      "rows": [
+        [
+          "ArrayList",
+          "O(n), or O(1) by index",
+          "Most lists"
+        ],
+        [
+          "LinkedList",
+          "O(n)",
+          "Rarely the best choice"
+        ],
+        [
+          "HashMap",
+          "O(1) by key, usually",
+          "Look up by id"
+        ],
+        [
+          "TreeMap",
+          "O(log n) by key",
+          "Keys in sorted order"
+        ],
+        [
+          "HashSet",
+          "O(1), usually",
+          "Seen it before?"
+        ],
+        [
+          "ArrayDeque",
+          "O(1) at both ends",
+          "Stacks and queues"
+        ],
+        [
+          "PriorityQueue",
+          "O(1) to see the smallest",
+          "Most urgent item first"
+        ]
+      ]
+    },
+    "lab": {
+      "title": "Find duplicate phone numbers in two ways",
+      "steps": [
+        "Write a method that makes a list of n phone numbers as text. Use a loop, and make the last number a copy of the one just before it.",
+        "Write slowDuplicate, which uses a loop inside a loop and compares each number only with the later ones. It returns the first number that appears twice.",
+        "Write fastDuplicate, which goes through the list once. Add each number to a HashSet. The add method returns false when the number is already there.",
+        "In both methods, count how many steps you take, and print the count.",
+        "Run both with 1,000, 10,000 and 20,000 numbers.",
+        "Write the Big O of each method in a comment, and compare it with the step counts you saw."
+      ],
+      "result": "Both methods find the same number. The fast count grows in step with n. The slow count becomes about four times larger when n doubles, from about 50 million at 10,000 to about 200 million at 20,000."
+    },
+    "remember": [
+      "Big O is about growth, not seconds.",
+      "Binary search works only on sorted data.",
+      "Use ArrayDeque for stacks and queues, and HashMap for looking up by key.",
+      "Every recursive method needs a case where it stops."
+    ],
+    "mistakes": [
+      "Calling list.contains inside a loop over another large list. This is a hidden loop inside a loop. Fix: put the second list into a HashSet first.",
+      "Running binary search on data that is not sorted. It can miss a value that is there. Fix: sort first with the same order that you search with.",
+      "Searching a graph without storing visited nodes. The program goes around a circle forever. Fix: keep a set or map of the nodes you have seen."
+    ],
+    "task": "Write a program that checks whether the brackets in a line of code are balanced. It must handle round, square and curly brackets, and use a stack. Then write a second program that stores a family tree with at least three generations, and prints the number of people and the number of generations by using recursion. State the Big O of both.",
+    "questions": [
+      {
+        "q": "A binary search on 1,000 sorted items takes at most about 10 steps. About how many steps for 1,000,000 items?",
+        "options": [
+          "20",
+          "1,000",
+          "10,000",
+          "500,000"
+        ],
+        "answer": 0,
+        "why": "Each step removes half of the data. Making the data 1,000 times larger adds only about 10 more halvings."
+      },
+      {
+        "q": "Which structure fits an undo button, where the last action is undone first?",
+        "options": [
+          "A queue",
+          "A stack",
+          "A TreeMap",
+          "A HashSet"
+        ],
+        "answer": 1,
+        "why": "A stack returns the newest item first, and the newest action is the one to undo."
+      },
+      {
+        "q": "A loop over 10,000 orders calls blockedList.contains(phone) on a list of 10,000 numbers. What is the best change?",
+        "options": [
+          "Sort the orders by phone",
+          "Change blockedList to a LinkedList",
+          "Use a while loop",
+          "Put the blocked numbers in a HashSet"
+        ],
+        "answer": 3,
+        "why": "A list checks its items one by one, so the total can reach 100 million steps. A HashSet usually finds a value in a fixed time."
+      },
+      {
+        "q": "Why does breadth-first search find the route with the fewest links?",
+        "options": [
+          "It sorts the stations by name",
+          "It visits stations in order of their distance from the start",
+          "It tries every possible route",
+          "It always picks the shortest track in kilometres"
+        ],
+        "answer": 1,
+        "why": "The queue makes sure that all stations one link away come before those two links away. It counts links, not kilometres."
+      },
+      {
+        "q": "A recursive method throws StackOverflowError on correct, small input. What is the most likely reason?",
+        "options": [
+          "The heap is too small",
+          "The method returns an int",
+          "The base case is missing or never reached",
+          "The list was not sorted"
+        ],
+        "answer": 2,
+        "why": "Without a reachable stopping case, the method keeps calling itself until the stack memory is full."
+      }
+    ],
+    "prompt": "I am practising data structures in Java. Give me one everyday problem at a time, such as a ticket line or a list of contacts. Ask me which structure I would use and what its Big O is. Do not show the answer until I have tried. Then explain what would go wrong with a poor choice at 100,000 items.",
+    "links": [
+      {
+        "name": "dev.java: The Collections Framework",
+        "url": "https://dev.java/learn/api/collections-framework/"
+      },
+      {
+        "name": "Java 25 API: Arrays",
+        "url": "https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/Arrays.html"
+      },
+      {
+        "name": "Java 25 API: ArrayDeque",
+        "url": "https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/ArrayDeque.html"
+      },
+      {
+        "name": "Java 25 API: PriorityQueue",
+        "url": "https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/PriorityQueue.html"
+      }
+    ]
+  },
+  {
+    "n": 12,
+    "goal": "set up a Maven project, save your work with Git and prove with tests that your code is correct.",
+    "lesson": [
+      "A tiffin kitchen that cooks for 500 people needs more than good recipes. It needs a fixed place for each ingredient, a supplier list, a notebook of what changed, and someone who tastes the food before it leaves. A software team needs the same things. Maven gives the fixed places and the supplier list. Git is the notebook. Tests are the tasting.",
+      "Maven is a build tool. It reads one file, pom.xml, which names your project and the libraries it needs. It downloads those libraries, compiles the code, runs the tests and packs the result into a JAR file, which is one file that holds your compiled classes. You type mvn test, and the same steps run on every computer. Nobody has to explain which button to press in which editor.",
+      "A unit test is a small method that runs one piece of your code and checks the answer. JUnit finds and runs these methods. When the code needs something slow or outside your control, such as an SMS service, you give it a stand-in object called a mock. Mockito makes mocks. The test then checks only your own logic, in milliseconds and without sending a real message.",
+      "In a team, you work on a branch, commit small steps, push them and ask someone to review. An automatic check runs the tests on every push. Things go wrong when people commit passwords, mix ten changes in one commit, or write tests only for the easy case. Test the edges: zero, one, the exact limit, and wrong input. That is where most mistakes live."
+    ],
+    "topics": [
+      {
+        "name": "Project structure",
+        "what": "Maven expects your code, resources and tests in fixed folders.",
+        "explain": "Your code goes in src/main/java, and files such as settings go in src/main/resources. Tests go in src/test/java, usually in the same package as the class they test. So com.tiffin.price.PriceCalculator has a test called com.tiffin.price.PriceCalculatorTest. Maven puts its results in the target folder. You can delete target at any time, because Maven makes it again. Because all projects look the same, a new developer finds things quickly.",
+        "tip": "Add target/ to the .gitignore file on the first day, so that built files never enter your Git history."
+      },
+      {
+        "name": "Maven and dependencies",
+        "what": "Maven downloads the libraries you name and runs the build steps in order.",
+        "explain": "A library is named by three values: groupId, artifactId and version. A library that you use is called a dependency. The scope test means that it is used only for tests. Maven also brings the libraries that your libraries need. The build runs in phases, and each phase runs the ones before it: mvn test compiles and tests, and mvn package also makes the JAR. Use mvn dependency:tree to see where each library comes from.",
+        "tip": "Many projects contain a Maven wrapper. Run ./mvnw test, or mvnw.cmd test in the Windows command prompt, and you get the Maven version the team chose."
+      },
+      {
+        "name": "Gradle in brief",
+        "what": "Gradle is another build tool, with a script in place of an XML file.",
+        "explain": "Gradle does the same job as Maven and uses the same folders. Its file is build.gradle.kts, written in Kotlin, or build.gradle, written in Groovy. A dependency is one line, such as testImplementation(\"org.junit.jupiter:junit-jupiter:6.1.3\"). You run ./gradlew test or ./gradlew build. Gradle reuses earlier results, which helps in large projects. Android apps use it. Maven has less freedom, so its projects look more alike.",
+        "tip": "Use the tool that the project already uses. Changing the build tool is a project of its own and rarely helps the customer."
+      },
+      {
+        "name": "Git for daily work",
+        "what": "Git stores the history of your code in small saved steps called commits.",
+        "explain": "Start a branch with git switch -c add-discount. Change some files. See the changes with git status and git diff. Choose them with git add, and save them with git commit -m \"Add discount for ten meals\". Send the branch with git push -u origin add-discount and open a pull request, where a teammate reads your change before it joins the main branch. Bring in the work of others with git pull.",
+        "tip": "Make one commit for one idea, and say why in the message. If a password gets into a commit, change the password at once, because the history keeps it."
+      },
+      {
+        "name": "Unit tests with JUnit",
+        "what": "A unit test runs a small piece of code and checks the result.",
+        "explain": "Mark a method with @Test. Inside it, prepare the data, call the code and check the answer with assertEquals(expected, actual). Use assertThrows to check that wrong input is refused. A name such as givesTenPercentOffFromTenMeals tells you what broke without opening the file. To run one test with many inputs, use @ParameterizedTest with @CsvSource. Each test must work alone and in any order.",
+        "tip": "When you fix a bug, first write a test that fails because of it. The fix makes it pass, and the bug cannot quietly return."
+      },
+      {
+        "name": "Mocks with Mockito",
+        "what": "A mock is a stand-in object whose answers you control in a test.",
+        "explain": "Suppose BillSender uses a Messenger that sends real messages. In the test, write Messenger m = mock(Messenger.class). Tell it what to answer with when(m.send(\"98000\", \"Hi\")).thenReturn(false). After running your code, verify(m).send(\"98000\", \"Hi\") checks that the call was made. This lets you test failures that are hard to cause for real. It works only if the class receives its Messenger from outside, for example through the constructor.",
+        "tip": "Mock things outside your code, such as a payment service. Use real objects for simple data and calculations. On Java 21 or later, Mockito may print a warning, and its documentation shows the setting that removes it."
+      }
+    ],
+    "examples": [
+      {
+        "title": "pom.xml for a small tested project",
+        "lang": "xml",
+        "code": "<project xmlns=\"http://maven.apache.org/POM/4.0.0\">\n  <modelVersion>4.0.0</modelVersion>\n  <groupId>com.tiffin</groupId>\n  <artifactId>price-calculator</artifactId>\n  <version>1.0.0</version>\n  <properties>\n    <maven.compiler.release>25</maven.compiler.release>\n    <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>\n  </properties>\n  <dependencies>\n    <dependency>\n      <groupId>org.junit.jupiter</groupId>\n      <artifactId>junit-jupiter</artifactId>\n      <version>6.1.3</version>\n      <scope>test</scope>\n    </dependency>\n    <dependency>\n      <groupId>org.mockito</groupId>\n      <artifactId>mockito-junit-jupiter</artifactId>\n      <version>5.25.0</version>\n      <scope>test</scope>\n    </dependency>\n  </dependencies>\n  <build>\n    <plugins>\n      <plugin>\n        <artifactId>maven-compiler-plugin</artifactId>\n        <version>3.16.0</version>\n      </plugin>\n      <plugin>\n        <artifactId>maven-surefire-plugin</artifactId>\n        <version>3.7.0</version>\n      </plugin>\n    </plugins>\n  </build>\n</project>",
+        "explain": "The property maven.compiler.release sets the Java version. Both libraries have the scope test, so they are not part of your finished program. The compiler plugin compiles the code, and the surefire plugin runs the tests. Newer versions will appear, so check Maven Central when you start a project."
+      },
+      {
+        "title": "A class and its JUnit test",
+        "lang": "java",
+        "code": "// src/main/java/com/tiffin/price/PriceCalculator.java\npackage com.tiffin.price;\n\npublic class PriceCalculator {\n    public int total(int meals, int pricePerMeal) {\n        if (meals <= 0) {\n            throw new IllegalArgumentException(\"meals: \" + meals);\n        }\n        int total = meals * pricePerMeal;\n        return meals >= 10 ? total * 90 / 100 : total;\n    }\n}\n\n// src/test/java/com/tiffin/price/PriceCalculatorTest.java\npackage com.tiffin.price;\n\nimport static org.junit.jupiter.api.Assertions.*;\nimport org.junit.jupiter.api.Test;\n\nclass PriceCalculatorTest {\n    private final PriceCalculator prices = new PriceCalculator();\n\n    @Test\n    void chargesFullPriceBelowTenMeals() {\n        assertEquals(1080, prices.total(9, 120));\n    }\n\n    @Test\n    void givesTenPercentOffFromTenMeals() {\n        assertEquals(1080, prices.total(10, 120));\n    }\n\n    @Test\n    void rejectsZeroMeals() {\n        assertThrows(IllegalArgumentException.class,\n                () -> prices.total(0, 120));\n    }\n}",
+        "explain": "These are two files, and the comment above each shows its path. The tests check nine meals and ten meals, because the rule changes exactly there. Both answers are 1080, which is correct: nine at full price, and ten with ten percent off. The last test checks that zero meals are refused."
+      },
+      {
+        "title": "Replace a message service with a mock",
+        "lang": "java",
+        "code": "// src/main/java/com/tiffin/price/Messenger.java\npackage com.tiffin.price;\n\npublic interface Messenger {\n    boolean send(String phone, String text);\n}\n\n// src/main/java/com/tiffin/price/BillSender.java\npackage com.tiffin.price;\n\npublic class BillSender {\n    private final Messenger messenger;\n    public BillSender(Messenger messenger) {\n        this.messenger = messenger;\n    }\n\n    public String sendBill(String phone, int rupees) {\n        boolean sent = messenger.send(phone, \"Bill: Rs \" + rupees);\n        return sent ? \"SENT\" : \"RETRY\";\n    }\n}\n\n// src/test/java/com/tiffin/price/BillSenderTest.java\npackage com.tiffin.price;\n\nimport static org.junit.jupiter.api.Assertions.assertEquals;\nimport static org.mockito.Mockito.*;\nimport org.junit.jupiter.api.Test;\n\nclass BillSenderTest {\n    @Test\n    void asksForRetryWhenMessageFails() {\n        Messenger messenger = mock(Messenger.class);\n        when(messenger.send(\"98000\", \"Bill: Rs 540\"))\n                .thenReturn(false);\n        var sender = new BillSender(messenger);\n        assertEquals(\"RETRY\", sender.sendBill(\"98000\", 540));\n        verify(messenger).send(\"98000\", \"Bill: Rs 540\");\n    }\n}",
+        "explain": "BillSender gets its Messenger through the constructor, so the test can pass a mock. The mock answers false, as if the message failed. The test then checks two things: the result is RETRY, and the exact message was sent once. No real message leaves the computer."
+      }
+    ],
+    "table": {
+      "title": "Commands for a normal day",
+      "head": [
+        "Command",
+        "What it does"
+      ],
+      "rows": [
+        [
+          "git switch -c my-change",
+          "Makes a new branch and moves to it"
+        ],
+        [
+          "git status",
+          "Shows changed files"
+        ],
+        [
+          "git diff",
+          "Shows changed lines not yet added"
+        ],
+        [
+          "git add src",
+          "Chooses changes for the next commit"
+        ],
+        [
+          "git commit -m \"Why\"",
+          "Saves the chosen changes"
+        ],
+        [
+          "git restore Name.java",
+          "Throws away unsaved edits to a file"
+        ],
+        [
+          "mvn test",
+          "Compiles and runs the tests"
+        ],
+        [
+          "mvn package",
+          "Tests and builds the JAR file"
+        ]
+      ]
+    },
+    "lab": {
+      "title": "Build and test a price calculator",
+      "steps": [
+        "Install Maven and check it with mvn -version. The output must show Java 25. Also check git --version.",
+        "Create a folder price-calculator with the pom.xml from the first example. Create the folders src/main/java/com/tiffin/price and src/test/java/com/tiffin/price.",
+        "Add PriceCalculator and its test from the second example. Run mvn test and wait for BUILD SUCCESS.",
+        "Run git init. Create a .gitignore file with the line target/. Then run git add . and git commit -m \"Add price calculator\". If Git asks who you are, set your name and email with git config as it shows.",
+        "Run git switch -c bigger-discount. Write a new test that expects 15 percent off from 20 meals. Run it and watch it fail.",
+        "Change PriceCalculator until all tests pass. Look at git diff, then add and commit your change.",
+        "Run git log --oneline. Go back to the first branch with git switch - and see that the new rule is gone from the file."
+      ],
+      "result": "The new test fails before the change and passes after it. Git shows two commits on your new branch, and the old branch still has the old rule."
+    },
+    "remember": [
+      "The file pom.xml describes the whole build, so every computer builds in the same way.",
+      "Commit small steps with a message that says why.",
+      "Test the limits and the wrong input, not only the normal case.",
+      "Pass outside services in through the constructor, so that a test can replace them."
+    ],
+    "mistakes": [
+      "Leaving out the version of a dependency when nothing else sets it. Maven stops with an error. Fix: add the version, or use a parent such as Spring Boot that manages it.",
+      "Committing passwords or the target folder. Fix: list them in .gitignore before the first commit, and keep secrets in environment variables.",
+      "Mocking the class you want to test. The test then checks only the mock. Fix: create the real class and mock only the services it calls."
+    ],
+    "task": "Create a Maven project for a library fine calculator. The first 7 days late are free, then the fine is 2 rupees per day, up to 100 rupees. Write tests for day 0, 7, 8 and a very late book, and for a negative number of days. Add a ReminderService that uses a mocked message sender. Commit your work in at least four small steps.",
+    "questions": [
+      {
+        "q": "Where does Maven expect the file OrderTest.java?",
+        "options": [
+          "src/main/java",
+          "src/test/java",
+          "target/classes",
+          "src/main/resources"
+        ],
+        "answer": 1,
+        "why": "Tests live under src/test/java, in the folder of their package. Code from there does not go into the JAR."
+      },
+      {
+        "q": "What does the scope test on a dependency mean?",
+        "options": [
+          "The library is still being tested by its authors",
+          "Maven tests the library first",
+          "The library is not downloaded",
+          "The library is available only for compiling and running tests"
+        ],
+        "answer": 3,
+        "why": "JUnit and Mockito are not needed by the finished program, so the test scope keeps them out of it."
+      },
+      {
+        "q": "You run git commit, but your last edit is not in it. What is the usual reason?",
+        "options": [
+          "The file was not added with git add after the edit",
+          "The branch has no pull request",
+          "You must push before a commit",
+          "Git saves only new files"
+        ],
+        "answer": 0,
+        "why": "A commit contains only the changes you chose with git add. Edits made after that must be added again."
+      },
+      {
+        "q": "A discount starts at 10 meals. Which tests are the most useful?",
+        "options": [
+          "100 and 200 meals",
+          "1 and 2 meals",
+          "9 and 10 meals",
+          "Only 50 meals"
+        ],
+        "answer": 2,
+        "why": "Mistakes such as writing > in place of >= appear exactly at the limit, so test both sides of it."
+      },
+      {
+        "q": "BillSender creates its Messenger with new SmsMessenger() inside its own method. Why is this hard to test?",
+        "options": [
+          "JUnit cannot call methods that use new",
+          "The test cannot put a mock in place of the real messenger",
+          "Mockito works only with static methods",
+          "The method must return void"
+        ],
+        "answer": 1,
+        "why": "The class chooses the messenger itself. If the constructor receives a Messenger, the test can pass a mock."
+      }
+    ],
+    "prompt": "Act as my teammate who reviews pull requests. I will paste a small Java class and its JUnit tests. Tell me which cases I did not test, which test names are unclear, and whether I mock too much. Ask me to fix one thing at a time, and do not write the tests for me.",
+    "links": [
+      {
+        "name": "Maven in 5 Minutes",
+        "url": "https://maven.apache.org/guides/getting-started/maven-in-five-minutes.html"
+      },
+      {
+        "name": "JUnit User Guide",
+        "url": "https://docs.junit.org/6.1.3/overview.html"
+      },
+      {
+        "name": "Mockito",
+        "url": "https://site.mockito.org/"
+      },
+      {
+        "name": "Git tutorial",
+        "url": "https://git-scm.com/docs/gittutorial"
+      }
+    ]
+  },
+  {
+    "n": 13,
+    "goal": "run work at the same time without losing data, and choose between a thread pool and virtual threads.",
+    "lesson": [
+      "A railway counter with one clerk serves one person at a time. Open five counters and the line moves faster. But all five clerks sell seats from the same chart. If two clerks see that seat 21 is free at the same moment, both may sell it. Threads bring the same gift and the same danger. A thread is one line of work inside a program, and many threads can run together and share memory.",
+      "There are two reasons to use threads. The first is waiting: while one request waits for a database, another request can run. The second is heavy calculation, which can be divided over the cores of the processor. Shared data that changes is the hard part. The line count++ looks like one step, but the computer reads the value, adds one and writes it back. Another thread can come in between.",
+      "The safest answer is not to share. Use local variables, records and other objects that never change. If threads must share a value, protect it with a lock, or use a ready-made class such as AtomicInteger or ConcurrentHashMap. Do not create threads by hand for each small job. Give tasks to an ExecutorService, which runs them for you and hands back the results.",
+      "Java 21 added virtual threads, which are so light that you can have thousands of them waiting together. They suit servers, which mostly wait for databases and other services. They do not make calculations faster. At work, concurrency mistakes are hard to find, because they appear only sometimes, often under heavy load. Teams keep the shared part of the code very small and put a time limit on every wait."
+    ],
+    "topics": [
+      {
+        "name": "Threads",
+        "what": "A thread is one line of work that runs beside others in the same program.",
+        "explain": "Every Java program starts with one main thread. To start another, write Thread t = new Thread(() -> System.out.println(\"Hello\")); and then t.start(). Calling run() by mistake runs the code in the current thread, so nothing happens in parallel. t.join() waits until the thread ends. Each thread has its own stack for local variables, but all threads share the objects on the heap. You cannot predict which thread runs first, so never depend on the order.",
+        "tip": "In real projects you rarely write new Thread. Give the task to an executor and give your threads clear names, so that logs are easy to read."
+      },
+      {
+        "name": "Race conditions",
+        "what": "A race condition is a wrong result that depends on which thread runs first.",
+        "explain": "Two threads run seats = seats - 1 when seats is 10. Both read 10, both calculate 9 and both write 9. Two seats are sold, but the count went down by one. The same happens with \"check, then act\": if (seats > 0) sell(); can let two buyers through for the last seat. A test may pass a thousand times and still hide this. Another danger is that one thread does not see a new value written by another.",
+        "tip": "Look for shared fields that change. A service object in a web application is used by many threads at once, so do not keep request data in its fields."
+      },
+      {
+        "name": "Locks and atomic values",
+        "what": "A lock lets one thread at a time enter a part of the code.",
+        "explain": "Write synchronized (lock) { ... } around the lines that must run together. A second thread waits until the first one leaves. All code that touches the shared data must use the same lock. ReentrantLock does the same job and can also give up after a time with tryLock. For one number, AtomicInteger is simpler: count.incrementAndGet() is a single safe step. If two threads each hold a lock that the other needs, both wait forever. This is called a deadlock.",
+        "tip": "Keep the locked part short, and never call a slow service inside it. If you need two locks, always take them in the same order."
+      },
+      {
+        "name": "Executors",
+        "what": "An ExecutorService takes tasks, runs them on threads and returns Future results.",
+        "explain": "Creating a normal thread costs time and memory. A pool keeps a few threads and gives them one task after another, like a kitchen with four cooks and a line of orders. Create one with Executors.newFixedThreadPool(4). Call submit with a task and you get a Future. future.get() waits for the answer, and throws an ExecutionException if the task failed. In a try-with-resources block, the executor closes at the end after waiting for its tasks.",
+        "tip": "For calculations, start with about as many threads as processor cores. If you ignore the Future, you will not notice that a task failed."
+      },
+      {
+        "name": "CompletableFuture",
+        "what": "A CompletableFuture is a result that comes later and can start the next step.",
+        "explain": "Start work with CompletableFuture.supplyAsync(() -> price(), pool). Add steps with thenApply to change the result, or thenCombine to join two results that run at the same time. Use orTimeout to stop waiting, and exceptionally to give a backup value if something fails. join() waits for the final value. If each of two calls takes half a second, running both together takes about half a second and not one full second.",
+        "tip": "Always pass your own executor. Without it, the tasks share one common pool, and a few slow calls can block the work of others."
+      },
+      {
+        "name": "Virtual threads",
+        "what": "Virtual threads are very light threads made for tasks that mostly wait.",
+        "explain": "A normal thread, now called a platform thread, uses a thread of the operating system. A virtual thread uses one only while it is really working. When it waits for the network, it steps aside and another virtual thread runs. So you give each task its own virtual thread with Executors.newVirtualThreadPerTaskExecutor() and never pool them. Since Java 24, waiting inside synchronized no longer blocks the platform thread below it. A few cases, such as calls into native code, still do.",
+        "tip": "You can have 10,000 virtual threads but only 10 database connections. Use a Semaphore or the limit of the connection pool to protect the slower side."
+      }
+    ],
+    "examples": [
+      {
+        "title": "See a race condition and two fixes",
+        "lang": "java",
+        "code": "import java.util.concurrent.atomic.AtomicInteger;\n\npublic class SeatCounter {\n    static int unsafe = 0;\n    static int locked = 0;\n    static final Object LOCK = new Object();\n    static final AtomicInteger ATOMIC = new AtomicInteger();\n\n    static void book() {\n        for (int i = 0; i < 100_000; i++) {\n            unsafe++;                  // read, add, write: 3 steps\n            synchronized (LOCK) {      // one thread at a time\n                locked++;\n            }\n            ATOMIC.incrementAndGet();  // one step, no lock\n        }\n    }\n\n    public static void main(String[] args)\n            throws InterruptedException {\n        Thread first = new Thread(SeatCounter::book);\n        Thread second = new Thread(SeatCounter::book);\n        first.start();\n        second.start();\n        first.join();   // wait until the thread has finished\n        second.join();\n\n        System.out.println(\"Unsafe: \" + unsafe);\n        System.out.println(\"Locked: \" + locked);\n        System.out.println(\"Atomic: \" + ATOMIC.get());\n    }\n}",
+        "output": "Unsafe: 197539\nLocked: 200000\nAtomic: 200000",
+        "explain": "Two threads each add 100,000, so the right answer is 200,000. The unsafe number is usually too small, and it changes in each run, so yours will differ. The lock and the atomic value both give the right answer. The main thread calls join before it reads the results."
+      },
+      {
+        "title": "Ask two slow services at the same time",
+        "lang": "java",
+        "code": "import java.util.concurrent.CompletableFuture;\nimport java.util.concurrent.ExecutorService;\nimport java.util.concurrent.Executors;\nimport java.util.concurrent.TimeUnit;\n\npublic class TripPlanner {\n    // Pretends to call a slow service\n    static int slowPrice(String service, int rupees) {\n        try {\n            Thread.sleep(500);\n        } catch (InterruptedException e) {\n            Thread.currentThread().interrupt();\n            throw new IllegalStateException(\"Stopped: \" + service, e);\n        }\n        return rupees;\n    }\n\n    public static void main(String[] args) {\n        long start = System.nanoTime();\n        try (ExecutorService pool = Executors.newFixedThreadPool(2)) {\n            var train = CompletableFuture.supplyAsync(\n                    () -> slowPrice(\"train\", 850), pool);\n            var hotel = CompletableFuture.supplyAsync(\n                    () -> slowPrice(\"hotel\", 1400), pool);\n\n            int total = train\n                    .thenCombine(hotel, Integer::sum)\n                    .orTimeout(3, TimeUnit.SECONDS)\n                    .join();\n            System.out.println(\"Total: Rs \" + total);\n        }\n        long millis = (System.nanoTime() - start) / 1_000_000;\n        System.out.println(\"Under 1 second: \" + (millis < 1000));\n    }\n}",
+        "output": "Total: Rs 2250\nUnder 1 second: true",
+        "explain": "Each price takes half a second. Both tasks start at once in a pool with two threads, so the total time stays under one second. thenCombine adds the two prices when both are ready. If they take longer than three seconds, orTimeout makes join fail with an exception. The pool closes itself at the end of the try block."
+      },
+      {
+        "title": "Ten thousand waiting tasks",
+        "lang": "java",
+        "code": "import java.time.Duration;\nimport java.util.ArrayList;\nimport java.util.List;\nimport java.util.concurrent.Executors;\nimport java.util.concurrent.Future;\n\npublic class ManyWaits {\n    static int checkPayment(int id) throws InterruptedException {\n        Thread.sleep(Duration.ofSeconds(1)); // waiting, not working\n        return id;\n    }\n\n    public static void main(String[] args) throws Exception {\n        long start = System.nanoTime();\n        List<Future<Integer>> results = new ArrayList<>();\n\n        try (var executor =\n                Executors.newVirtualThreadPerTaskExecutor()) {\n            for (int i = 1; i <= 10_000; i++) {\n                int id = i;\n                results.add(executor.submit(() -> checkPayment(id)));\n            }\n        } // close waits for every task\n\n        long sum = 0;\n        for (Future<Integer> result : results) sum += result.get();\n\n        long seconds = (System.nanoTime() - start) / 1_000_000_000;\n        System.out.println(\"Checked: \" + results.size());\n        System.out.println(\"Sum of ids: \" + sum);\n        System.out.println(\"Under 10 seconds: \" + (seconds < 10));\n    }\n}",
+        "output": "Checked: 10000\nSum of ids: 50005000\nUnder 10 seconds: true",
+        "explain": "Every task waits for one second. In a pool of 100 normal threads, this would take about 100 seconds. With one virtual thread for each task, all of them wait together and the program ends in a few seconds. Closing the executor waits for every task, so each result is ready when we add them."
+      }
+    ],
+    "table": {
+      "title": "Which tool for which job?",
+      "head": [
+        "Situation",
+        "Use"
+      ],
+      "rows": [
+        [
+          "Many tasks that wait for a network or database",
+          "Virtual threads"
+        ],
+        [
+          "Heavy calculations",
+          "Fixed pool, about one thread per core"
+        ],
+        [
+          "One shared counter",
+          "AtomicInteger or LongAdder"
+        ],
+        [
+          "A shared map",
+          "ConcurrentHashMap"
+        ],
+        [
+          "Several values that must change together",
+          "synchronized or ReentrantLock"
+        ],
+        [
+          "Join a few results that come later",
+          "CompletableFuture"
+        ],
+        [
+          "At most 10 calls at once",
+          "Semaphore"
+        ]
+      ]
+    },
+    "lab": {
+      "title": "Sell 50 seats to 200 buyers",
+      "steps": [
+        "Create a class SeatShop with a field seats = 50 and a method boolean buy(). It returns false if no seat is left. Otherwise it lowers the count and returns true.",
+        "Between the check and the change, add Thread.sleep(1) to make the race easier to see. Handle InterruptedException.",
+        "In main, open Executors.newVirtualThreadPerTaskExecutor() in a try block and submit 200 tasks that call buy(). Keep all the Future objects in a list.",
+        "After the block, count how many futures returned true. Print the count and the seats left. Run the program a few times.",
+        "Put the check and the change inside one synchronized block, and run it again.",
+        "Write a second version without a lock. Use a Semaphore with 50 permits and tryAcquire(), and compare the results."
+      ],
+      "result": "The first version sells more than 50 seats, and the number changes between runs. Both fixed versions always sell exactly 50 seats."
+    },
+    "remember": [
+      "count++ is three steps, so it is not safe when threads share it.",
+      "Data that never changes is safe to share.",
+      "Every access to shared data must use the same lock.",
+      "Virtual threads help with waiting, not with calculation."
+    ],
+    "mistakes": [
+      "Using if (map.containsKey(k)) and then put on a shared map. Another thread can act in between. Fix: use a ConcurrentHashMap and one call, such as putIfAbsent or merge.",
+      "Catching InterruptedException and doing nothing. The request to stop is lost. Fix: call Thread.currentThread().interrupt() and leave the method.",
+      "Putting virtual threads in a small pool to save them. This removes their benefit. Fix: use one virtual thread for each task, and limit the slow resource with a Semaphore."
+    ],
+    "task": "Write a program that checks the price of one book in five pretend shops. Each shop answers after a random wait of up to two seconds, and one shop always fails with an exception. Ask all of them at the same time, ignore the failed one, wait no longer than one and a half seconds in total, and print the lowest price among the answers that came in time.",
+    "questions": [
+      {
+        "q": "Two threads each run count++ 1,000 times on a shared int that starts at 0. What can the final value be?",
+        "options": [
+          "Always 2,000",
+          "Always 1,000",
+          "Often less than 2,000",
+          "More than 2,000"
+        ],
+        "answer": 2,
+        "why": "count++ reads, adds and writes. When both threads read the same value, one update is lost."
+      },
+      {
+        "q": "What is the difference between t.start() and t.run() for a new Thread t?",
+        "options": [
+          "start runs the code in a new thread, and run uses the current thread",
+          "run is faster but does the same thing",
+          "start waits until the thread ends",
+          "There is no difference"
+        ],
+        "answer": 0,
+        "why": "run is an ordinary method call. Only start creates a new line of work."
+      },
+      {
+        "q": "A server handles 5,000 requests that each wait one second for another service. What suits this best?",
+        "options": [
+          "One platform thread",
+          "A pool of 4 threads",
+          "A synchronized method",
+          "One virtual thread for each request"
+        ],
+        "answer": 3,
+        "why": "The requests mostly wait. Waiting virtual threads are cheap, so all of them can wait at the same time."
+      },
+      {
+        "q": "Thread A holds lock 1 and waits for lock 2. Thread B holds lock 2 and waits for lock 1. How do you prevent this?",
+        "options": [
+          "Use more threads",
+          "Make every thread take the locks in the same order",
+          "Call sleep before each lock",
+          "Make both locks static"
+        ],
+        "answer": 1,
+        "why": "This is a deadlock. If everyone takes lock 1 first, two threads can never wait for each other in a circle."
+      },
+      {
+        "q": "A calculation uses all 8 cores fully. You move it from a pool of 8 threads to 1,000 virtual threads. What do you expect?",
+        "options": [
+          "It runs 125 times faster",
+          "It uses no memory",
+          "About the same speed, because the cores are already busy",
+          "It does not compile"
+        ],
+        "answer": 2,
+        "why": "Virtual threads help when tasks wait. They do not add processor cores."
+      }
+    ],
+    "prompt": "I am learning concurrency in Java 25. Show me a short class with one concurrency mistake, based on something like seat booking or a wallet balance. Ask me what can go wrong and in which order the threads must run for it to happen. After I answer, ask me to fix it and check my fix for deadlocks and lost updates.",
+    "links": [
+      {
+        "name": "Java 25: Virtual Threads",
+        "url": "https://docs.oracle.com/en/java/javase/25/core/virtual-threads.html"
+      },
+      {
+        "name": "JEP 491: Synchronize Virtual Threads without Pinning",
+        "url": "https://openjdk.org/jeps/491"
+      },
+      {
+        "name": "Java 25 API: java.util.concurrent",
+        "url": "https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/concurrent/package-summary.html"
+      }
+    ]
+  },
+  {
+    "n": 14,
+    "goal": "explain where Java keeps your data, find a memory leak, and speed up code after measuring it.",
+    "lesson": [
+      "Picture a small hotel kitchen. Each cook has a little table for the dish in hand, and it is wiped clean when the dish is done. There is also one big store room that everyone shares. A helper walks through it and throws away what nobody needs. In Java, the small table is the stack, the store room is the heap, and the helper is the garbage collector.",
+      "You create objects with new, and you never delete them yourself. The garbage collector finds objects that your program can still reach, starting from places such as local variables and static fields. Everything else can go. So memory problems in Java are usually about objects that are still reachable although nobody needs them, for example a static map that only grows. When the heap is full, the program fails with an OutOfMemoryError.",
+      "Slow programs need a method, not guesses. First, write down what is slow and how fast it should be. Second, measure with realistic data and find the part that takes the most time. Third, change one thing. Fourth, measure again and keep the change only if it helped. In business applications, the slow part is very often the database or a network call, and not the Java code around it.",
+      "The JDK includes free tools for this. jcmd asks a running program about its memory and threads. Java Flight Recorder records what a program does with little extra cost, so teams can use it on live servers. The most common mistake is to change many JVM flags copied from an old article. The default settings of modern Java are good. Begin with your own code and your own measurements."
+    ],
+    "topics": [
+      {
+        "name": "Stack and heap",
+        "what": "The stack holds method calls and local variables. The heap holds objects.",
+        "explain": "Each thread has its own stack. When a method starts, it gets a frame with its local variables. When it returns, the frame is gone. Objects live on the heap, which all threads share. In int age = 20; String name = new String(\"Asha\"); the number is in the frame, and so is a reference called name. The String object itself is on the heap. If you pass name to a method, Java copies the reference, not the object.",
+        "tip": "StackOverflowError usually means recursion that does not stop. OutOfMemoryError: Java heap space means that too many objects are still reachable, or that the heap is too small."
+      },
+      {
+        "name": "Garbage collection",
+        "what": "The garbage collector frees objects that the program can no longer reach.",
+        "explain": "After order = null; the old Order object can be removed if nothing else points to it. Most objects die young, so collectors clean the area for new objects often and quickly, and look at older objects less often. On most machines Java 25 uses the G1 collector, which balances speed and short pauses. ZGC aims for very short pauses, even with a very large heap. During a pause, your threads stop for a moment.",
+        "tip": "Do not call System.gc() in your code. Look at the collections with -Xlog:gc before you think about changing the collector."
+      },
+      {
+        "name": "Memory leaks",
+        "what": "A leak is memory held by objects that are reachable but no longer useful.",
+        "explain": "A static Map used as a cache keeps every entry for the life of the program. Each request adds one more, and after some days the server fails. Other common causes are listeners that are never removed, and values left in a ThreadLocal of a pooled thread. The sign is a heap that stays higher after each full collection. The fix is to set a limit: a maximum size, a time after which entries go away, or a remove call.",
+        "tip": "Before you add a cache, answer two questions: how large can it become, and when does an entry leave?"
+      },
+      {
+        "name": "Measuring before changing",
+        "what": "Measure with real data, change one thing and measure again.",
+        "explain": "Guesses about slow code are often wrong. A single timing with System.nanoTime() can mislead you too. The JVM first runs your code slowly, then compiles the busy methods into fast machine code. This is called warm-up. For small pieces of code, use JMH, the benchmark tool from the OpenJDK project, which handles warm-up for you. For a whole service, look at the slow requests, not only at the average.",
+        "tip": "Write the number before and after your change in the pull request. \"Report time fell from 8 s to 1 s with 50,000 rows\" is easy to trust."
+      },
+      {
+        "name": "JVM tools",
+        "what": "The JDK has built-in tools to look inside a running program.",
+        "explain": "jcmd -l lists the running Java programs with their process ids. Then jcmd 12345 Thread.print shows what each platform thread is doing, which helps when a program hangs. GC.class_histogram shows which classes use the most memory. GC.heap_dump file.hprof saves the whole heap to a file, which you can open in a tool such as Eclipse Memory Analyzer. JFR.start makes a recording, and jfr view hot-methods shows where the processor time went.",
+        "tip": "A heap dump can contain passwords and customer data. Treat the file as private and delete it after your work."
+      },
+      {
+        "name": "Common slow code",
+        "what": "Most slow code repeats work inside a loop.",
+        "explain": "Building text with += in a loop copies the whole text each time, so use StringBuilder. Calling list.contains in a loop checks the list again and again, so use a HashSet. Compiling the same regular expression for each line is a waste, so keep one Pattern in a constant. Asking the database once for each row is the worst case, because each call travels over the network. Ask once for all the rows. Reading a huge file fully into memory is also risky, so read it line by line.",
+        "tip": "Search for loops around slow calls first. One query in place of a hundred beats any small trick in Java code."
+      }
+    ],
+    "examples": [
+      {
+        "title": "A map that leaks and a cache with a limit",
+        "lang": "java",
+        "code": "import java.util.HashMap;\nimport java.util.LinkedHashMap;\nimport java.util.Map;\n\npublic class CacheGrowth {\n    // Leak: static, and nothing is ever removed\n    static final Map<Integer, byte[]> FOREVER = new HashMap<>();\n\n    // Keeps only the 100 most recently used entries\n    static class SmallCache extends LinkedHashMap<Integer, byte[]> {\n        SmallCache() {\n            super(16, 0.75f, true); // true = order by last use\n        }\n\n        @Override\n        protected boolean removeEldestEntry(\n                Map.Entry<Integer, byte[]> eldest) {\n            return size() > 100;\n        }\n    }\n\n    public static void main(String[] args) {\n        Map<Integer, byte[]> small = new SmallCache();\n        for (int id = 1; id <= 5_000; id++) {\n            FOREVER.put(id, new byte[1_024]);\n            small.put(id, new byte[1_024]);\n        }\n        System.out.println(\"Forever: \" + FOREVER.size());\n        System.out.println(\"Small: \" + small.size());\n        System.out.println(\"Has 1: \" + small.containsKey(1));\n        System.out.println(\"Has 5000: \" + small.containsKey(5_000));\n    }\n}",
+        "output": "Forever: 5000\nSmall: 100\nHas 1: false\nHas 5000: true",
+        "explain": "FOREVER is static and nothing removes its entries, so it grows with each call. SmallCache is a LinkedHashMap that removes its least recently used entry when it holds more than 100. After 5,000 inserts, the first entry is gone and the newest is still there. This small class is not safe for several threads."
+      },
+      {
+        "title": "Time two ways to build a receipt",
+        "lang": "java",
+        "code": "public class ReceiptTiming {\n    static String slow(int lines) {\n        String text = \"\";\n        for (int i = 0; i < lines; i++) {\n            text += \"item \" + i + \"\\n\"; // copies all text again\n        }\n        return text;\n    }\n\n    static String fast(int lines) {\n        StringBuilder text = new StringBuilder();\n        for (int i = 0; i < lines; i++) {\n            text.append(\"item \").append(i).append('\\n');\n        }\n        return text.toString();\n    }\n\n    static long millis(Runnable work) {\n        long start = System.nanoTime();\n        work.run();\n        return (System.nanoTime() - start) / 1_000_000;\n    }\n\n    public static void main(String[] args) {\n        int lines = 40_000;\n        // Repeat: early rounds include JVM warm-up\n        for (int round = 1; round <= 3; round++) {\n            System.out.println(\"Round \" + round\n                    + \": slow \" + millis(() -> slow(lines))\n                    + \" ms, fast \" + millis(() -> fast(lines))\n                    + \" ms\");\n        }\n        System.out.println(slow(500).equals(fast(500)));\n    }\n}",
+        "output": "Round 1: slow 1864 ms, fast 5 ms\nRound 2: slow 1652 ms, fast 3 ms\nRound 3: slow 1707 ms, fast 1 ms\ntrue",
+        "explain": "The slow version creates a new, longer text in every step, so the total copying grows with the square of the number of lines. StringBuilder adds to the same buffer. The times here come from one laptop, and yours will differ. The last line checks that both give the same text. Speed is useless if the answer is wrong."
+      },
+      {
+        "title": "Look inside a running program",
+        "lang": "bash",
+        "code": "# See each garbage collection while the program runs\njava -Xlog:gc ReceiptTiming.java\n\n# List running Java programs with their process ids\njcmd -l\n\n# Replace 12345 with your process id\njcmd 12345 GC.heap_info\njcmd 12345 GC.class_histogram\njcmd 12345 Thread.print\n\n# Record 60 seconds, then see which methods used the CPU\njcmd 12345 JFR.start duration=60s filename=recording.jfr\njfr summary recording.jfr\njfr view hot-methods recording.jfr",
+        "explain": "Run these one by one while a long-running Java program works in another terminal. The first command prints a line for every collection. The jcmd commands ask a program that is already running. The jfr commands read the recording after the 60 seconds are over. The file is saved in the folder where your Java program was started."
+      }
+    ],
+    "table": {
+      "title": "From sign to first tool",
+      "head": [
+        "What you see",
+        "Possible cause",
+        "Look first with"
+      ],
+      "rows": [
+        [
+          "The program hangs",
+          "Deadlock or a slow service",
+          "jcmd Thread.print"
+        ],
+        [
+          "Memory grows for days",
+          "Leak or a cache without a limit",
+          "GC.class_histogram"
+        ],
+        [
+          "OutOfMemoryError",
+          "Too many live objects",
+          "Heap dump"
+        ],
+        [
+          "Processor always busy",
+          "Slow loop or endless loop",
+          "Flight Recorder"
+        ],
+        [
+          "Slow page, processor idle",
+          "Database or network wait",
+          "Query times and logs"
+        ],
+        [
+          "Short regular stops",
+          "Garbage collection pauses",
+          "-Xlog:gc"
+        ]
+      ]
+    },
+    "lab": {
+      "title": "Cause a leak and catch it",
+      "steps": [
+        "Write a class LeakDemo with a static List<byte[]>. In an endless loop, add new byte[100_000] and then sleep for 10 milliseconds.",
+        "Run it with a small heap: java -Xmx200m -Xlog:gc LeakDemo.java",
+        "Watch the numbers such as 60M->55M(200M). They mean used before, used after and the total size. See how the \"after\" value climbs.",
+        "In a second terminal, run jcmd -l to find the process id. Then run jcmd with that id and GC.class_histogram. Find the class [B, which means byte arrays.",
+        "Wait for the OutOfMemoryError. Java may print only its name, because no memory is left for the full message.",
+        "Fix it: when the list holds more than 100 items, remove the first one. Run it again for a minute, then stop it with Ctrl+C."
+      ],
+      "result": "The first version fails within about a minute with an OutOfMemoryError. In the fixed version, the memory used after each collection stays at about the same level."
+    },
+    "remember": [
+      "The garbage collector removes only what your program cannot reach.",
+      "Every cache needs a limit.",
+      "Measure, change one thing, then measure again.",
+      "Check the database and network before you tune Java code."
+    ],
+    "mistakes": [
+      "Making the heap bigger to hide a leak. The failure only comes later. Fix: take two class histograms some time apart and find the class that keeps growing.",
+      "Timing a method once and trusting the number. Fix: repeat it after warm-up, or use JMH for small pieces of code.",
+      "Making code hard to read to save a few microseconds in a method that runs once a day. Fix: improve only the parts that a recording shows as slow."
+    ],
+    "task": "Write a program that reads a text file of at least 100,000 lines, which you can create with a loop, and prints the ten most common words. Write a simple version first and measure it. Make a Flight Recorder recording, find the slowest part, improve it, and write a short note with the time before and after, and one change that did not help.",
+    "questions": [
+      {
+        "q": "In String city = new String(\"Pune\"); inside a method, where is the String object?",
+        "options": [
+          "On the heap",
+          "On the stack",
+          "In the class file only",
+          "In the processor cache only"
+        ],
+        "answer": 0,
+        "why": "Objects live on the heap. The local variable city is in the stack frame, and it holds a reference to the object."
+      },
+      {
+        "q": "When may the garbage collector remove an object?",
+        "options": [
+          "When its method has been called once",
+          "When it is older than one minute",
+          "When the program can no longer reach it",
+          "Only when you call System.gc()"
+        ],
+        "answer": 2,
+        "why": "The collector keeps everything that can be reached from live variables and static fields. The rest can be freed."
+      },
+      {
+        "q": "A static HashMap stores the result of every search a user makes. Memory grows for days. What is the best fix?",
+        "options": [
+          "Call System.gc() every hour",
+          "Double the heap size",
+          "Change to another collector",
+          "Set a maximum size or an expiry time for the entries"
+        ],
+        "answer": 3,
+        "why": "All entries are still reachable from the static field, so no collector can remove them. The map itself needs a limit."
+      },
+      {
+        "q": "You time a method once with System.nanoTime() and get 40 ms. Why is this number weak evidence?",
+        "options": [
+          "nanoTime does not work on laptops",
+          "The first run includes warm-up, and one run can be affected by other work",
+          "Java methods always take the same time",
+          "The number must be in seconds"
+        ],
+        "answer": 1,
+        "why": "The JVM compiles busy code while it runs, so later rounds are often faster. Repeat the measurement, or use JMH."
+      },
+      {
+        "q": "A page takes 4 seconds, but the processor is almost idle. Where should you look first?",
+        "options": [
+          "At the += in a small loop",
+          "At the collector flags",
+          "At database queries and calls to other services",
+          "At the size of the stack"
+        ],
+        "answer": 2,
+        "why": "An idle processor means the program is waiting. The usual reasons are the database and the network."
+      }
+    ],
+    "prompt": "Act as a patient performance coach for Java. Describe a sign, such as memory that grows or a page that hangs, and let me choose which JDK tool to run. Then show me a short, realistic output and ask what I conclude. Correct me if I guess without evidence. Give me three cases, one at a time.",
+    "links": [
+      {
+        "name": "Java 25: The jcmd command",
+        "url": "https://docs.oracle.com/en/java/javase/25/docs/specs/man/jcmd.html"
+      },
+      {
+        "name": "Java 25: The jfr command",
+        "url": "https://docs.oracle.com/en/java/javase/25/docs/specs/man/jfr.html"
+      },
+      {
+        "name": "Java 25: Garbage collection ergonomics",
+        "url": "https://docs.oracle.com/en/java/javase/25/gctuning/ergonomics.html"
+      },
+      {
+        "name": "JMH on GitHub",
+        "url": "https://github.com/openjdk/jmh"
+      }
+    ]
+  },
+  {
+    "n": 15,
+    "goal": "design small tables, ask questions with SQL and change data safely from Java with JDBC.",
+    "lesson": [
+      "A tiffin owner keeps two registers. One has customers with their phone numbers. The other has orders, and each order shows a customer number and not the full address again. When a phone number changes, only one line is corrected. A relational database works in the same way. It keeps data in tables, links them by numbers and saves everything safely on disk, even when many people write at the same time.",
+      "SQL is the language of these databases. You say what you want, not how to find it. SELECT reads rows, INSERT adds them, UPDATE changes them and DELETE removes them. The database decides the fastest way to answer. It can also refuse bad data: a quantity of zero, or an order for a customer who does not exist. These rules hold even if one of your programs has a mistake.",
+      "From Java you talk to a database with JDBC, a set of standard classes in the package java.sql. You open a connection, prepare a statement with question marks, fill in the values and run it. A library called a driver translates for one specific database. Because of this, almost the same Java code works with PostgreSQL, MySQL or H2, a small database that needs no installation.",
+      "Professionals are careful in three places. They never join user input into the SQL text, because an attacker can then change the command. They put changes that belong together in one transaction, so that half a payment is never saved. And they reuse connections from a pool, because opening one takes time. The classic mistake is an UPDATE without WHERE, which changes every row in the table."
+    ],
+    "topics": [
+      {
+        "name": "Tables, keys and relations",
+        "what": "A primary key names one row. A foreign key points to a row in another table.",
+        "explain": "In the table customers, the column id is the primary key, so no two rows share it. In orders, the column customer_id is a foreign key that points to customers(id). One customer can have many orders, which is a one-to-many relation. When both sides can have many, such as students and courses, add a third table with a pair of ids in each row. Rules such as NOT NULL, UNIQUE and CHECK keep wrong data out.",
+        "tip": "Put the most important rules in the database as well as in Java. Store money as NUMERIC or as a whole number of paise, never as a floating-point number."
+      },
+      {
+        "name": "Queries and joins",
+        "what": "A query chooses rows and columns. A join puts matching rows of two tables together.",
+        "explain": "SELECT name FROM customers WHERE id = 1 reads one name. JOIN orders o ON o.customer_id = c.id places each order beside its customer. A plain JOIN drops customers without orders, while LEFT JOIN keeps them and fills the missing columns with NULL. GROUP BY makes one row for each group, for COUNT or SUM. WHERE filters rows before grouping, and HAVING filters the groups after it. Without ORDER BY, the order of the rows is not promised.",
+        "tip": "Name the columns you need and avoid SELECT * in programs. To find missing values, write IS NULL, because = NULL never matches."
+      },
+      {
+        "name": "Indexes",
+        "what": "An index is a sorted helper structure that finds rows without reading the whole table.",
+        "explain": "The index at the back of a textbook takes you to a page without reading the book. CREATE INDEX orders_customer ON orders(customer_id) does this for the orders of one customer. The primary key already has an index. An index is not free: it takes space, and each insert must update it too. An index on (customer_id, created_at) helps a search by customer, or by customer and date, but usually not a search by date alone.",
+        "tip": "Look at the columns in WHERE and JOIN of your slow queries. Write EXPLAIN before a query to see if the database uses the index."
+      },
+      {
+        "name": "Transactions",
+        "what": "A transaction is a group of changes that are all saved or all undone.",
+        "explain": "A transfer takes 500 rupees from one account and adds it to another. If the program stops in between, the money must not disappear. Start a transaction, make both changes, then COMMIT to save them. If anything fails, ROLLBACK undoes everything. Other users normally do not see your changes before the commit. Two transactions can still read the same old value, so write updates such as SET packs = packs - 3 WHERE packs >= 3 and check how many rows changed.",
+        "tip": "Keep transactions short. Do not wait for a payment service or an email inside one, because the locked rows make other users wait."
+      },
+      {
+        "name": "JDBC",
+        "what": "JDBC is the standard way for Java to send SQL to a database.",
+        "explain": "Get a Connection, then a PreparedStatement from SQL with question marks: SELECT dish FROM orders WHERE customer_id = ?. Call setInt(1, 7) to fill the first mark, because counting starts at 1. executeQuery returns a ResultSet, and you call next() before you read each row. executeUpdate returns the number of changed rows. The values travel apart from the SQL text, so they cannot change the command. Open all of these in try-with-resources, so they always close.",
+        "tip": "Most teams use a tool on top of JDBC, such as Spring Data JPA in chapter 18. Knowing JDBC helps you understand its errors and its speed."
+      },
+      {
+        "name": "Connection pools",
+        "what": "A pool keeps some connections open and lends them to your code.",
+        "explain": "Opening a connection needs a network call and a login, so doing it for each request is slow. A pool works like a cycle stand: take one, use it, return it. HikariCP is the pool that Spring Boot chooses by default. You ask with dataSource.getConnection(), and close() then gives the connection back and does not really end it. If all of them are in use, the next caller waits, and gets an error after a time limit.",
+        "tip": "A larger pool is not always faster, because the database also has limits. If the pool runs empty, first look for slow queries and for connections that are never closed."
+      }
+    ],
+    "examples": [
+      {
+        "title": "schema.sql: customers and orders",
+        "lang": "sql",
+        "code": "CREATE TABLE customers (\n  id    INTEGER PRIMARY KEY,\n  name  VARCHAR(80) NOT NULL,\n  phone VARCHAR(15) NOT NULL UNIQUE\n);\n\nCREATE TABLE orders (\n  id          INTEGER PRIMARY KEY,\n  customer_id INTEGER NOT NULL REFERENCES customers(id),\n  dish        VARCHAR(80) NOT NULL,\n  quantity    INTEGER NOT NULL CHECK (quantity > 0),\n  rupees      INTEGER NOT NULL\n);\n\nCREATE INDEX orders_customer ON orders(customer_id);\n\nINSERT INTO customers (id, name, phone) VALUES\n  (1, 'Asha', '9800000001'),\n  (2, 'Imran', '9800000002'),\n  (3, 'Meera', '9800000003');\n\nINSERT INTO orders (id, customer_id, dish, quantity, rupees) VALUES\n  (1, 1, 'Veg thali', 2, 240),\n  (2, 2, 'Curd rice', 1, 80),\n  (3, 1, 'Curd rice', 3, 240);",
+        "explain": "An order stores only the customer id. The rules refuse an order without a customer, a quantity of zero and two customers with the same phone. The table is called orders, because ORDER is a reserved word in SQL. To keep the example short, the program gives the ids. Real tables usually let the database create them."
+      },
+      {
+        "title": "Two reports with joins",
+        "lang": "sql",
+        "code": "-- 1. Each order with its customer's name\nSELECT o.id, c.name, o.dish\nFROM orders o\nJOIN customers c ON c.id = o.customer_id\nWHERE o.rupees >= 100\nORDER BY o.id;\n\n-- 2. Every customer, even those with no order\nSELECT c.name,\n       COUNT(o.id) AS order_count,\n       COALESCE(SUM(o.rupees), 0) AS spent\nFROM customers c\nLEFT JOIN orders o ON o.customer_id = c.id\nGROUP BY c.id, c.name\nORDER BY spent DESC;",
+        "output": "id | name | dish\n1  | Asha | Veg thali\n3  | Asha | Curd rice\n\nname  | order_count | spent\nAsha  | 2           | 480\nImran | 1           | 80\nMeera | 0           | 0",
+        "explain": "The first query shows orders of 100 rupees or more with the name of the customer. The second counts orders for each customer. Meera has no order, but LEFT JOIN keeps her row. SUM gives NULL for her, and COALESCE turns it into 0. COUNT(o.id) counts only real orders."
+      },
+      {
+        "title": "PlaceSale.java: a safe transaction",
+        "lang": "java",
+        "code": "import java.sql.*;\n\npublic class PlaceSale {\n    static boolean sell(Connection db, int id, int count)\n            throws SQLException {\n        db.setAutoCommit(false); // changes now wait for commit\n        try (var sale = db.prepareStatement(\n                     \"INSERT INTO sales VALUES (?, ?)\");\n             var stock = db.prepareStatement(\n                     \"UPDATE stock SET packs = packs - ? \"\n                     + \"WHERE id = ? AND packs >= ?\")) {\n            sale.setInt(1, id);\n            sale.setInt(2, count);\n            sale.executeUpdate();\n            stock.setInt(1, count);\n            stock.setInt(2, id);\n            stock.setInt(3, count);\n            boolean enough = stock.executeUpdate() == 1;\n            if (enough) db.commit(); else db.rollback();\n            return enough;\n        } catch (SQLException e) {\n            db.rollback();\n            throw e;\n        }\n    }\n\n    public static void main(String[] args) throws SQLException {\n        try (var db = DriverManager.getConnection(\"jdbc:h2:mem:\");\n             var sql = db.createStatement()) {\n            sql.execute(\"CREATE TABLE stock (id INT, packs INT)\");\n            sql.execute(\"CREATE TABLE sales (id INT, packs INT)\");\n            sql.execute(\"INSERT INTO stock VALUES (1, 10)\");\n            System.out.println(sell(db, 1, 3));\n            System.out.println(sell(db, 1, 9));\n            var rows = sql.executeQuery(\"SELECT packs FROM stock\");\n            while (rows.next()) System.out.println(rows.getInt(1));\n        }\n    }\n}",
+        "explain": "The method first saves the sale and then lowers the stock. The UPDATE changes a row only when enough packs are left. If it changes no row, rollback removes the sale as well. The second sale asks for 9 packs when only 7 are left, so it returns false and the stock stays at 7."
+      }
+    ],
+    "table": {
+      "title": "SQL words you will use every day",
+      "head": [
+        "Word",
+        "Meaning",
+        "Small example"
+      ],
+      "rows": [
+        [
+          "WHERE",
+          "Keep some rows",
+          "WHERE rupees > 100"
+        ],
+        [
+          "JOIN",
+          "Matching rows of both tables",
+          "JOIN orders o ON ..."
+        ],
+        [
+          "LEFT JOIN",
+          "All left rows, matched or not",
+          "LEFT JOIN orders o ON ..."
+        ],
+        [
+          "GROUP BY",
+          "One row for each group",
+          "GROUP BY dish"
+        ],
+        [
+          "HAVING",
+          "Keep some groups",
+          "HAVING COUNT(*) > 5"
+        ],
+        [
+          "ORDER BY",
+          "Sort the result",
+          "ORDER BY rupees DESC"
+        ],
+        [
+          "LIMIT",
+          "Return only some rows",
+          "LIMIT 10"
+        ]
+      ]
+    },
+    "lab": {
+      "title": "Run a real transaction with H2",
+      "steps": [
+        "Create a Maven project as in chapter 12. Add the dependency with groupId com.h2database, artifactId h2 and version 2.6.260, or a newer 2.x version from Maven Central.",
+        "Copy PlaceSale.java into src/main/java and run it from your IDE. H2 runs inside your program, so you do not start any server.",
+        "After the last query, also print SELECT COUNT(*) FROM sales. Check that only one sale was saved.",
+        "Replace db.rollback() in the else part with db.commit() and run it again. Count the sales, and explain the wrong result. Then change it back.",
+        "Change the address to jdbc:h2:./shop so that the data stays in a file. Run it twice. The second run fails, because the tables already exist.",
+        "Fix this by writing CREATE TABLE IF NOT EXISTS, and by adding the first stock row only when the table is empty.",
+        "Optional now, useful for chapter 18: install PostgreSQL from postgresql.org. Create a database, then run schema.sql and queries.sql from the examples with the psql tool."
+      ],
+      "result": "In the first run you see true, false and 7, and later a count of 1 sale. With the wrong commit you see 2 sales, although the stock went down only once."
+    },
+    "remember": [
+      "Keep each fact in one place, and link tables with keys.",
+      "Put values in question marks, never in the SQL text.",
+      "Changes that belong together need one transaction.",
+      "Close every connection, statement and result with try-with-resources."
+    ],
+    "mistakes": [
+      "Writing \"WHERE name = '\" + name + \"'\" with input from a user. This allows SQL injection, where the input changes the command. Fix: use a PreparedStatement with a question mark.",
+      "Running UPDATE or DELETE without WHERE. Every row changes. Fix: run a SELECT with the same WHERE first, and work inside a transaction.",
+      "Sending one query for each customer inside a loop. Fix: read all the data with one JOIN, or with one query that has a list of ids."
+    ],
+    "task": "Design tables for a small college library: books, members and loans. A member can have many loans, and a loan has a due date and a return date that may be empty. Write queries for the overdue books, the most borrowed book, and the members who never borrowed anything. Then write a Java method that lends a book in one transaction, and refuses if the book is already out.",
+    "questions": [
+      {
+        "q": "Why does the orders table store customer_id and not the name and phone of the customer?",
+        "options": [
+          "Numbers cannot be wrong",
+          "SQL cannot store text in two tables",
+          "It makes every query shorter",
+          "A changed phone number then needs only one correction"
+        ],
+        "answer": 3,
+        "why": "Each fact is kept in one place. The foreign key leads from the order to the customer row."
+      },
+      {
+        "q": "You want all customers, including those with no order. Which join do you use?",
+        "options": [
+          "FROM customers c JOIN orders o",
+          "FROM customers c LEFT JOIN orders o",
+          "Only FROM orders",
+          "FROM orders o JOIN customers c"
+        ],
+        "answer": 1,
+        "why": "LEFT JOIN keeps every row of the left table. The order columns are NULL when nothing matches."
+      },
+      {
+        "q": "What does a PreparedStatement with question marks protect you from?",
+        "options": [
+          "SQL injection, because values cannot become part of the command",
+          "Slow networks",
+          "Tables without indexes",
+          "Forgetting to commit"
+        ],
+        "answer": 0,
+        "why": "The SQL text and the values are kept apart, so text typed by a user is only ever treated as data."
+      },
+      {
+        "q": "A transfer takes money from account A, and the program crashes before it adds the money to B. Both steps are in one transaction. What is saved?",
+        "options": [
+          "Only the change to A",
+          "Both changes",
+          "Neither change",
+          "It depends on the index"
+        ],
+        "answer": 2,
+        "why": "Without a commit, the database undoes everything in the transaction. Account A keeps its money."
+      },
+      {
+        "q": "Requests fail with a timeout while waiting for a pooled connection. Most queries are fast. What should you check first?",
+        "options": [
+          "Whether the table names are correct",
+          "Whether some code never closes its connection",
+          "Whether Java is installed",
+          "Whether the ids start at 1"
+        ],
+        "answer": 1,
+        "why": "A connection that is not closed never returns to the pool. After some time none are left, and every request waits."
+      }
+    ],
+    "prompt": "Be my SQL practice partner. Use two tables: customers(id, name, phone) and orders(id, customer_id, dish, quantity, rupees). Give me one business question at a time, from simple filters to LEFT JOIN with GROUP BY. I will write the query. Tell me the result my query would give on a small sample, and let me find my own mistake first.",
+    "links": [
+      {
+        "name": "PostgreSQL: Tutorial",
+        "url": "https://www.postgresql.org/docs/current/tutorial.html"
+      },
+      {
+        "name": "PostgreSQL: Introduction to indexes",
+        "url": "https://www.postgresql.org/docs/current/indexes-intro.html"
+      },
+      {
+        "name": "Java 25 API: java.sql",
+        "url": "https://docs.oracle.com/en/java/javase/25/docs/api/java.sql/java/sql/package-summary.html"
+      },
+      {
+        "name": "H2 Database: Quickstart",
+        "url": "https://www.h2database.com/html/quickstart.html"
+      }
+    ]
+  },
+  {
+    "n": 16,
+    "goal": "start a Spring Boot project, connect its classes with dependency injection and change its settings without changing code.",
+    "lesson": [
+      "Imagine that you open a tiffin business in a ready-made kitchen. The gas, water and stove are connected on the first day. You bring only your recipes, and you can still replace the stove later. Spring Boot is such a kitchen for Java servers. It gives you a web server, JSON handling, logging and settings that already work together, so that you write only the rules of your business.",
+      "At the centre is a container, called the application context. When the program starts, Spring looks through your package for classes marked with annotations such as @Service. It creates one object of each and calls it a bean. If one bean needs another, Spring passes it in through the constructor. You never write new OrderService(...) in your application code. The container builds the parts and joins them.",
+      "From this chapter on, we build one program: an order service for a tiffin business, in the package com.tiffin.orders. A controller receives web requests, a service holds the business rules and a repository stores the orders. For now, the repository keeps orders in memory, so they are lost when the program stops. Chapter 17 adds a full REST API, and chapter 18 adds a real database.",
+      "Good teams keep these layers clear and put every setting that changes between computers outside the code. Passwords come from environment variables, not from a file in Git. Beginners often lose time on two problems. A class outside the package of the main class is not found, so its bean is missing. And advice from old articles for Spring Boot 2 or 3 uses names that have changed since then."
+    ],
+    "topics": [
+      {
+        "name": "What Spring Boot does",
+        "what": "Spring Boot starts a ready-to-use Spring application with sensible default settings.",
+        "explain": "Spring is a large framework that creates and connects your objects. Spring Boot adds three things on top. Starters are dependencies that bring a set of libraries that fit together: spring-boot-starter-webmvc brings Spring MVC, JSON support and the Tomcat web server. Auto-configuration sets up what it finds among your libraries. And the finished program is one JAR file with the server inside, which you run with java -jar. If you define your own bean, the default one usually steps back.",
+        "tip": "Older projects use spring-boot-starter-web. In Spring Boot 4 that name is deprecated, and new projects use spring-boot-starter-webmvc."
+      },
+      {
+        "name": "Starting a project",
+        "what": "The page start.spring.io makes a new project with the parts you choose.",
+        "explain": "Choose Maven, Java, a stable Spring Boot version of 4.1 or later, and Java 25. Type com.tiffin as the group and orders as the artifact, and add the dependency Spring Web. The ZIP file contains a pom.xml, a Maven wrapper, a main class and one test. The parent in the pom.xml sets the versions of the libraries, so you add most dependencies without a version. Start the program with ./mvnw spring-boot:run and open http://localhost:8080.",
+        "tip": "Open the project folder in your IDE as a Maven project. Commit the empty project first, so that every later change is easy to see."
+      },
+      {
+        "name": "Dependency injection",
+        "what": "A class receives the objects it needs and does not create them itself.",
+        "explain": "A cook does not grow the vegetables. They are delivered. In the same way, OrderService does not create its repository. Its constructor says OrderService(OrderRepository repository), and Spring passes in the bean. If a class has only one constructor, you do not need @Autowired. The field can be final, so it cannot change later. In a test you call the constructor yourself with a mock or a simple object, and you do not need Spring at all.",
+        "tip": "Use constructor injection for every required part. A constructor with eight parameters tells you that the class does too much."
+      },
+      {
+        "name": "Beans and components",
+        "what": "A bean is an object that Spring creates and looks after.",
+        "explain": "Mark a class with @Component, and Spring creates one object of it at the start. @Service and @Repository are special forms that also show the role of the class, and @RestController marks a web class. Spring searches the package of the main class and all packages below it. For a class from a library, write a method with @Bean that returns the object. By default there is one shared object of each bean, and many requests use it at the same time.",
+        "tip": "Do not keep data of one user or one request in a field of a bean. Other requests would see it. Pass it as a parameter."
+      },
+      {
+        "name": "Configuration and profiles",
+        "what": "Settings live outside the code, and a profile chooses a set of them.",
+        "explain": "Write tiffin.meal-price=130 in application.properties. A record with @ConfigurationProperties(\"tiffin\") receives it as mealPrice. An environment variable is stronger than the file, so TIFFIN_MEALPRICE=150 wins: use capital letters, turn dots into underscores and remove dashes. A profile is a named set of settings. When the profile dev is active, Spring also reads application-dev.properties. Start it with the argument --spring.profiles.active=dev.",
+        "tip": "Never commit a real password. Write spring.datasource.password=${DB_PASSWORD} and set DB_PASSWORD on the server."
+      },
+      {
+        "name": "Layers of an application",
+        "what": "Each layer has one job: web, business rules or data.",
+        "explain": "The controller reads the request, calls the service and returns the answer. The service holds the rules, such as \"add the delivery charge\" or \"at least one meal\". The repository reads and saves data. Calls go one way: controller to service to repository. A price rule in the service works for the website, a mobile app and a nightly job. A price rule inside a controller works only for that one web address.",
+        "tip": "Ask of each line: would it still be needed if there were no web page? If yes, it belongs in the service."
+      }
+    ],
+    "examples": [
+      {
+        "title": "Settings, order and an in-memory repository",
+        "lang": "java",
+        "code": "// TiffinProperties.java\npackage com.tiffin.orders;\n\nimport org.springframework.boot.context.properties.*;\nimport org.springframework.boot.context.properties.bind.DefaultValue;\n@ConfigurationProperties(\"tiffin\")\npublic record TiffinProperties(\n        @DefaultValue(\"120\") int mealPrice,\n        @DefaultValue(\"30\") int deliveryCharge) {}\n\n// Order.java\npackage com.tiffin.orders;\n\npublic record Order(long id, String customerName,\n                    int meals, int totalRupees) {}\n\n// OrderRepository.java\npackage com.tiffin.orders;\n\nimport java.util.*;\nimport java.util.concurrent.ConcurrentHashMap;\nimport java.util.concurrent.atomic.AtomicLong;\nimport org.springframework.stereotype.Repository;\n\n@Repository\npublic class OrderRepository {\n    private final Map<Long, Order> orders = new ConcurrentHashMap<>();\n    private final AtomicLong nextId = new AtomicLong(1);\n\n    public Order save(String customerName, int meals, int total) {\n        long id = nextId.getAndIncrement();\n        var order = new Order(id, customerName, meals, total);\n        orders.put(id, order);\n        return order;\n    }\n\n    public List<Order> findAll() {\n        return List.copyOf(orders.values());\n    }\n}",
+        "explain": "These are three files, and each comment gives the file name. TiffinProperties reads settings that begin with tiffin and has default values. Order is a record. The repository uses a ConcurrentHashMap and an AtomicLong, because many requests share this one object. All files go in src/main/java/com/tiffin/orders."
+      },
+      {
+        "title": "OrderService.java: the business rules",
+        "lang": "java",
+        "code": "// OrderService.java\npackage com.tiffin.orders;\n\nimport java.util.List;\nimport org.springframework.stereotype.Service;\n\n@Service\npublic class OrderService {\n    private final OrderRepository repository;\n    private final TiffinProperties prices;\n\n    // Spring passes both beans in here\n    public OrderService(OrderRepository repository,\n                        TiffinProperties prices) {\n        this.repository = repository;\n        this.prices = prices;\n    }\n\n    public Order place(String customerName, int meals) {\n        if (meals < 1) {\n            throw new IllegalArgumentException(\"meals: \" + meals);\n        }\n        int total = meals * prices.mealPrice()\n                + prices.deliveryCharge();\n        return repository.save(customerName, meals, total);\n    }\n\n    public List<Order> all() {\n        return repository.findAll();\n    }\n}",
+        "explain": "The constructor asks for two objects, and Spring passes them in. The service refuses an order without meals, calculates the total and saves the order. It knows nothing about web addresses or JSON. Two meals cost 2 times 120 plus 30 for delivery, which is 270 rupees."
+      },
+      {
+        "title": "The main class and a first web address",
+        "lang": "java",
+        "code": "// OrdersApplication.java\npackage com.tiffin.orders;\n\nimport org.springframework.boot.*;\nimport org.springframework.boot.autoconfigure.SpringBootApplication;\nimport org.springframework.boot.context.properties.*;\nimport org.springframework.context.annotation.*;\n\n@SpringBootApplication\n@ConfigurationPropertiesScan\npublic class OrdersApplication {\n    public static void main(String[] args) {\n        SpringApplication.run(OrdersApplication.class, args);\n    }\n\n    @Bean\n    @Profile(\"dev\") // only when the dev profile is active\n    CommandLineRunner sampleOrder(OrderService service) {\n        return args -> service.place(\"Asha\", 2);\n    }\n}\n\n// OrderController.java\npackage com.tiffin.orders;\n\nimport java.util.List;\nimport org.springframework.web.bind.annotation.*;\n@RestController\npublic class OrderController {\n    private final OrderService service;\n\n    public OrderController(OrderService service) {\n        this.service = service;\n    }\n\n    @GetMapping(\"/orders\")\n    public List<Order> all() {\n        return service.all();\n    }\n}",
+        "explain": "The main class starts everything. @ConfigurationPropertiesScan finds the settings record. The @Bean method creates a small task that runs once after the start, but only in the dev profile, and saves a sample order. The controller answers GET /orders. Spring turns the list of records into JSON."
+      }
+    ],
+    "table": {
+      "title": "Annotations in this chapter",
+      "head": [
+        "Annotation",
+        "Put it on",
+        "What it does"
+      ],
+      "rows": [
+        [
+          "@SpringBootApplication",
+          "Main class",
+          "Turns on scanning and auto-configuration"
+        ],
+        [
+          "@Service",
+          "Class with business rules",
+          "Makes it a bean"
+        ],
+        [
+          "@Repository",
+          "Class for data",
+          "Makes it a bean"
+        ],
+        [
+          "@RestController",
+          "Web class",
+          "Makes it a bean whose results become the response"
+        ],
+        [
+          "@Bean",
+          "Method",
+          "Makes the returned object a bean"
+        ],
+        [
+          "@ConfigurationProperties",
+          "Settings record or class",
+          "Fills it from the settings"
+        ],
+        [
+          "@Profile",
+          "Class or @Bean method",
+          "Uses it only in the named profile"
+        ]
+      ]
+    },
+    "lab": {
+      "title": "Run the first version of the order service",
+      "steps": [
+        "On start.spring.io, choose Maven, Java, Spring Boot 4.1 or a later stable version, Jar and Java 25. Use the group com.tiffin and the artifact orders, and add Spring Web. Check that the package name is com.tiffin.orders.",
+        "Unzip the project and open it. Run ./mvnw test (in PowerShell: .\\mvnw.cmd test) and wait for BUILD SUCCESS.",
+        "Add the classes from the three examples. The main class already exists, so replace its content.",
+        "Run ./mvnw spring-boot:run and open http://localhost:8080/orders. You see an empty list, because the dev profile is not active. Stop the program with Ctrl+C.",
+        "Run ./mvnw spring-boot:run \"-Dspring-boot.run.profiles=dev\" with the quotes, and load the page again.",
+        "Create src/main/resources/application-dev.properties with the line tiffin.meal-price=100. Restart with the dev profile and look at the total.",
+        "Set the environment variable TIFFIN_MEALPRICE to 150 and restart in the same terminal. In bash, use export TIFFIN_MEALPRICE=150. In PowerShell, use $env:TIFFIN_MEALPRICE=\"150\"."
+      ],
+      "result": "Without dev you see []. With dev you see one order for Asha with 2 meals. The total is 270 at first, 230 with the dev file, and 330 with the environment variable, because it is stronger than both files."
+    },
+    "remember": [
+      "Spring creates the beans and passes them to constructors.",
+      "Keep all classes in or below the package of the main class.",
+      "Beans are shared, so do not store request data in their fields.",
+      "Settings and secrets stay outside the code."
+    ],
+    "mistakes": [
+      "Writing new OrderService(...) inside a controller. You then skip the object that Spring built. Fix: ask for the service in the constructor.",
+      "Placing a class in com.tiffin.payments while the main class is in com.tiffin.orders. Spring does not find it and reports a missing bean. Fix: move it below com.tiffin.orders.",
+      "Copying dependencies with fixed versions from an old article. The versions may not fit together. Fix: leave the version out when the Spring Boot parent manages that library."
+    ],
+    "task": "Add a loyalty rule to the order service: orders of 10 meals or more get a discount in percent, and both numbers come from settings with default values. Put the rule in the right layer. Write a unit test for it that calls the constructors directly and does not start Spring. Then create a profile called festival with a larger discount and show that it works.",
+    "questions": [
+      {
+        "q": "Who creates the OrderService object in a running Spring Boot application?",
+        "options": [
+          "The web browser",
+          "The controller, with new",
+          "The Spring container",
+          "The Maven wrapper"
+        ],
+        "answer": 2,
+        "why": "Spring finds the class marked @Service, creates one object and passes it to every class that asks for it."
+      },
+      {
+        "q": "Why is constructor injection helpful in a unit test?",
+        "options": [
+          "The test can pass its own objects without starting Spring",
+          "It makes JUnit run in parallel",
+          "It creates a database for the test",
+          "It removes the need for assertions"
+        ],
+        "answer": 0,
+        "why": "The class takes its parts as parameters, so a test simply calls the constructor with a mock or a simple object."
+      },
+      {
+        "q": "application.properties has tiffin.meal-price=130, and the environment has TIFFIN_MEALPRICE=150. Which price is used?",
+        "options": [
+          "130, because files are read first",
+          "Both prices are added",
+          "The default value in the record",
+          "150, because environment variables are stronger than the file"
+        ],
+        "answer": 3,
+        "why": "Spring Boot reads settings from several places in a fixed order. Environment variables replace values from application.properties."
+      },
+      {
+        "q": "Where should the rule \"delivery is free above 500 rupees\" be written?",
+        "options": [
+          "In the controller",
+          "In the service",
+          "In the repository",
+          "In the main class"
+        ],
+        "answer": 1,
+        "why": "It is a business rule. In the service, it works for every caller and is easy to test."
+      },
+      {
+        "q": "A developer stores the current customer name in a field of OrderService. What goes wrong with many users?",
+        "options": [
+          "Spring creates one service for each user, so nothing goes wrong",
+          "The program does not compile",
+          "Requests share the same object, so one user can get the name of another",
+          "The name is written to the properties file"
+        ],
+        "answer": 2,
+        "why": "By default a bean is one shared object, and many threads use it at once. Pass such data as a parameter."
+      }
+    ],
+    "prompt": "I am starting with Spring Boot 4 and Java 25. I will describe a small feature for a tiffin order service. Ask me which class each part belongs to: controller, service, repository or settings. Tell me when I put something in the wrong layer and why. Use constructor injection only, and do not show code until I have proposed the classes.",
+    "links": [
+      {
+        "name": "Spring Boot 4.1: First application",
+        "url": "https://docs.spring.io/spring-boot/4.1/tutorial/first-application/index.html"
+      },
+      {
+        "name": "Spring Boot 4.1: Externalized configuration",
+        "url": "https://docs.spring.io/spring-boot/4.1/reference/features/external-config.html"
+      },
+      {
+        "name": "Spring Boot 4.1: Profiles",
+        "url": "https://docs.spring.io/spring-boot/4.1/reference/features/profiles.html"
+      },
+      {
+        "name": "Spring Framework: Dependency injection",
+        "url": "https://docs.spring.io/spring-framework/reference/core/beans/dependencies/factory-collaborators.html"
+      }
+    ]
+  }
+]

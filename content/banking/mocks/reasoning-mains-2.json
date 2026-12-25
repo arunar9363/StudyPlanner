@@ -1,0 +1,416 @@
+{
+  "id": "reasoning-mains-2",
+  "title": "Reasoning Mains Mock 2",
+  "subject": "Reasoning",
+  "level": "Mains",
+  "minutes": 35,
+  "count": 30,
+  "about": "It mixes the patterns of recent PO, Clerk and RBI Grade B papers: circular seating with mixed facing, a numbers puzzle, ages on a fixed date, number input-output, coded distances and critical reasoning.",
+  "groups": [
+    {
+      "topic": "Circular seating with variables",
+      "passage": "Eight people - Aditi, Bhuvan, Charu, Dhruv, Ela, Farhan, Gopal and Hina - sit around a circular table at equal distances. Some of them face the centre and the others face outside. Each comes from a different city: Delhi, Pune, Kochi, Patna, Surat, Agra, Indore and Bhopal.\nHina sits third to the left of Aditi. Dhruv sits opposite Aditi. Exactly two people sit between Dhruv and Farhan. No three people sitting next to each other face the same direction. Gopal is an immediate neighbour of both Dhruv and Bhuvan. Gopal and Bhuvan face the same direction. Ela and Farhan face the same direction, but Gopal faces the opposite direction to them. Both immediate neighbours of Hina face outside. The one from Pune sits second to the right of Dhruv, faces the centre and is an immediate neighbour of Ela. The one from Agra sits second to the right of Hina. The one from Bhopal sits opposite Hina. The one from Patna faces the centre, and the one from Delhi sits third to the right of the one from Patna. The ones from Kochi and Surat face the centre. Aditi is from neither Indore nor Surat.",
+      "questions": [
+        {
+          "q": "Who sits third to the right of the one from Indore?",
+          "options": [
+            "Farhan",
+            "Charu",
+            "Aditi",
+            "Bhuvan",
+            "Ela"
+          ],
+          "answer": 4,
+          "why": "Going clockwise the seats are Aditi (Kochi), Farhan (Agra), Charu (Delhi), Hina (Surat), Dhruv (Indore), Gopal (Patna), Bhuvan (Pune) and Ela (Bhopal). Dhruv faces outside, so his right is the clockwise side. Three seats clockwise from him is Ela."
+        },
+        {
+          "q": "How many people sit between Farhan and the one from Patna when counted from the left of Farhan?",
+          "options": [
+            "Three",
+            "Two",
+            "Four",
+            "One",
+            "Five"
+          ],
+          "answer": 0,
+          "why": "Farhan faces outside, so his left is the anticlockwise side. Moving that way, Aditi, Ela and Bhuvan come before Gopal, who is from Patna. So three people sit between them."
+        },
+        {
+          "q": "In four of the following pairs, both people face the same direction. In which pair do they face opposite directions?",
+          "options": [
+            "Aditi and Gopal",
+            "Gopal and Dhruv",
+            "Farhan and Dhruv",
+            "Hina and Bhuvan",
+            "Charu and Ela"
+          ],
+          "answer": 1,
+          "why": "Aditi, Hina, Gopal and Bhuvan face the centre. Farhan, Charu, Dhruv and Ela face outside. So only Gopal and Dhruv face opposite directions."
+        },
+        {
+          "q": "Which of the following statements is true?",
+          "options": [
+            "Gopal is from Pune",
+            "Bhuvan sits opposite the one from Agra",
+            "Ela sits to the immediate left of Aditi",
+            "The one from Delhi sits second to the left of the one from Kochi",
+            "Hina faces outside"
+          ],
+          "answer": 3,
+          "why": "Aditi is from Kochi and faces the centre, so her left is the clockwise side, and Charu from Delhi is two seats that way. Gopal is from Patna, Bhuvan sits opposite Charu, Ela is to the immediate right of Aditi, and Hina faces the centre."
+        },
+        {
+          "q": "What is the position of the one from Surat with respect to the one from Agra?",
+          "options": [
+            "Second to the right",
+            "Second to the left",
+            "Third to the right",
+            "Third to the left",
+            "Fourth to the right"
+          ],
+          "answer": 0,
+          "why": "Farhan is from Agra and faces outside, so his right is the clockwise side. Charu is first and Hina, who is from Surat, is second on that side."
+        }
+      ]
+    },
+    {
+      "topic": "Category puzzle",
+      "passage": "Seven bank officers - Kiran, Leela, Manoj, Neha, Omkar, Pallavi and Ritesh - work in three departments: Credit, Treasury and Audit. At least two and at most three of them work in each department. In one week each of them cleared a different number of files: 12, 15, 18, 20, 24, 27 and 32.\nNote: a sentence such as 'the one who cleared 12 files works with X' means that X is a different person.\nManoj works in Audit with only one other officer. Leela and Omkar work in the same department, and together they cleared 47 files. Omkar cleared more files than Leela. Neha cleared exactly twice as many files as Kiran. Pallavi cleared more files than Ritesh but fewer than Leela. The one who cleared 27 files works in Credit. Ritesh works with neither Manoj nor Leela. The one who cleared 12 files works with the one who cleared 15 files. Neha works in the same department as Ritesh.",
+      "questions": [
+        {
+          "q": "What is the total number of files cleared by the officers in Treasury?",
+          "options": [
+            "47",
+            "50",
+            "59",
+            "36",
+            "51"
+          ],
+          "answer": 4,
+          "why": "Kiran cleared 12 and Neha 24, because 24 is the only listed number that is double another. Leela and Omkar cleared 20 and 27. Pallavi cleared 18, Ritesh 15 and Manoj 32. Kiran, Neha and Ritesh are in Treasury, and 12 + 24 + 15 = 51."
+        },
+        {
+          "q": "Which of the following combinations is correct?",
+          "options": [
+            "Omkar - Credit - 20",
+            "Ritesh - Treasury - 12",
+            "Manoj - Audit - 27",
+            "Pallavi - Audit - 18",
+            "Neha - Credit - 24"
+          ],
+          "answer": 3,
+          "why": "Credit has Leela (20) and Omkar (27). Treasury has Kiran (12), Neha (24) and Ritesh (15). Audit has Manoj (32) and Pallavi (18)."
+        },
+        {
+          "q": "How many officers cleared more files than Neha?",
+          "options": [
+            "One",
+            "Two",
+            "Three",
+            "Four",
+            "None"
+          ],
+          "answer": 1,
+          "why": "Neha cleared 24 files. Only Omkar with 27 and Manoj with 32 cleared more."
+        },
+        {
+          "q": "Who works in the same department as the one who cleared the highest number of files?",
+          "options": [
+            "Pallavi",
+            "Omkar",
+            "Kiran",
+            "Leela",
+            "Ritesh"
+          ],
+          "answer": 0,
+          "why": "Leela and Omkar have 47 files together, so they cleared 20 and 27. That leaves 32, the highest, for Manoj in Audit. His only partner is Pallavi, since Neha, Ritesh and Kiran fill Treasury."
+        }
+      ]
+    },
+    {
+      "topic": "Year-based puzzle",
+      "passage": "Eight people - Indu, Jayesh, Kabir, Lalita, Mohit, Naina, Om and Preeti - were all born on 15 August, but in eight different years: 1945, 1954, 1962, 1971, 1979, 1990, 1999 and 2008. Unless a question says otherwise, take every age in completed years as on 15 August 2026.\nThe age of Indu is found by reversing the two digits of the age of Jayesh, and Indu is older than Jayesh. The age of Lalita is the cube of a whole number. Exactly two people were born between Lalita and Om. Om is twice as old as Mohit. Preeti is older than Kabir but younger than Naina.",
+      "questions": [
+        {
+          "q": "Who was born in 1971?",
+          "options": [
+            "Lalita",
+            "Kabir",
+            "Om",
+            "Preeti",
+            "Indu"
+          ],
+          "answer": 3,
+          "why": "The ages are 81, 72, 64, 55, 47, 36, 27 and 18. The cubes are 64 and 27. Om is 36 and Mohit 18, as this is the only double that also leaves two births between Lalita (64) and Om. Indu and Jayesh are then 72 and 27. Of 81, 55 and 47, Naina takes 81, Preeti 55 and Kabir 47. Preeti was born in 1971."
+        },
+        {
+          "q": "How many people were born after Om?",
+          "options": [
+            "One",
+            "Three",
+            "Two",
+            "Four",
+            "Five"
+          ],
+          "answer": 2,
+          "why": "Om is 36 and was born in 1990. Jayesh was born in 1999 and Mohit in 2008, so two people were born after him."
+        },
+        {
+          "q": "What is the difference between the ages of Lalita and Jayesh?",
+          "options": [
+            "37 years",
+            "45 years",
+            "28 years",
+            "46 years",
+            "9 years"
+          ],
+          "answer": 0,
+          "why": "Lalita is 64 and Jayesh is 27. The difference is 64 - 27 = 37 years."
+        },
+        {
+          "q": "What will be the sum of the ages of Kabir and Mohit on 15 August 2030?",
+          "options": [
+            "65 years",
+            "69 years",
+            "77 years",
+            "91 years",
+            "73 years"
+          ],
+          "answer": 4,
+          "why": "In 2026 Kabir is 47 and Mohit is 18, a sum of 65. By 15 August 2030 each of them is 4 years older, so the sum is 65 + 8 = 73."
+        }
+      ]
+    },
+    {
+      "topic": "Input-output",
+      "passage": "A number machine takes an input line of eight two-digit numbers and changes it step by step, following fixed rules. An input and its steps are shown below.\nInput: 52 37 84 19 76 28 63 45\nStep I: 9 52 37 76 28 63 45 96\nStep II: 9 16 52 37 63 45 89 96\nStep III: 9 16 21 52 45 72 89 96\nStep IV: 9 16 21 20 59 72 89 96\nStep IV is the last step. Use the same rules on the input given below and answer the questions.\nInput: 68 23 91 46 75 34 57 89",
+      "questions": [
+        {
+          "q": "Which number is third from the right end in Step III?",
+          "options": [
+            "57",
+            "87",
+            "106",
+            "68",
+            "82"
+          ],
+          "answer": 1,
+          "why": "In each step the lowest number left goes to the left side as the product of its digits, and the highest number left goes to the right side as itself plus the sum of its digits. Step III is 6 12 24 68 57 87 106 101, so the third number from the right end is 87."
+        },
+        {
+          "q": "What is the sum of the third number from the left end and the third number from the right end in Step II?",
+          "options": [
+            "114",
+            "143",
+            "125",
+            "121",
+            "174"
+          ],
+          "answer": 2,
+          "why": "Step I is 6 68 46 75 34 57 89 101. Step II is 6 12 68 46 75 57 106 101. The two numbers are 68 and 57, and their sum is 125."
+        },
+        {
+          "q": "In which step do the numbers '75 57 106' appear next to each other in this order?",
+          "options": [
+            "Step I",
+            "Step III",
+            "Step IV",
+            "No such step",
+            "Step II"
+          ],
+          "answer": 4,
+          "why": "In Step II, 34 has left its place and 89 has become 106, which gives 6 12 68 46 75 57 106 101. In Step I the number 34 is still between 75 and 57, and in Step III the number 75 has moved."
+        },
+        {
+          "q": "If the two digits of 46 in the given input are interchanged, which number is fourth from the left end in the last step?",
+          "options": [
+            "24",
+            "35",
+            "82",
+            "46",
+            "12"
+          ],
+          "answer": 0,
+          "why": "The number becomes 64. The four lowest numbers in order are now 23, 34, 57 and 64, and their digit products are 6, 12, 35 and 24. So 24 is fourth from the left end."
+        }
+      ]
+    },
+    {
+      "topic": "Coded direction and distance",
+      "passage": "Points are related by the following code, where n is a number.\nP @ Q (n) means P is (n + 3) m to the north of Q.\nP # Q (n) means P is (n + 3) m to the south of Q.\nP $ Q (n) means P is 2n m to the east of Q.\nP % Q (n) means P is 2n m to the west of Q.\nGiven: B $ A (6), C @ B (5), D % C (10), E # D (20), F $ E (4).",
+      "questions": [
+        {
+          "q": "What is the shortest distance between point A and point E?",
+          "options": [
+            "13 m",
+            "17 m",
+            "15 m",
+            "23 m",
+            "20 m"
+          ],
+          "answer": 1,
+          "why": "Take A as the start. B is 12 m east of A, C is 8 m north of B, D is 20 m west of C and E is 23 m south of D. So E is 8 m west and 15 m south of A. The distance is the square root of 64 + 225, which is 17 m."
+        },
+        {
+          "q": "In which direction is point B with respect to point D?",
+          "options": [
+            "South-west",
+            "North-east",
+            "North-west",
+            "South-east",
+            "East"
+          ],
+          "answer": 3,
+          "why": "D is 20 m west of C, and C is 8 m north of B. So B is 20 m to the east and 8 m to the south of D, which is south-east."
+        },
+        {
+          "q": "Point G lies 9 m to the south of point A. Which of the following shows the position of G correctly?",
+          "options": [
+            "G @ F (6)",
+            "G # F (3)",
+            "G @ F (3)",
+            "G $ F (3)",
+            "G # A (9)"
+          ],
+          "answer": 2,
+          "why": "E is 8 m west and 15 m south of A, and F is 8 m east of E, so F is exactly 15 m south of A. G is 9 m south of A, so it is 6 m north of F. For 6 m north the code needs n = 3."
+        }
+      ]
+    },
+    {
+      "topic": "Data sufficiency",
+      "questions": [
+        {
+          "q": "The question is followed by two statements, I and II. Decide whether the data in the statements is sufficient to answer it.\nSix boxes P, Q, R, S, T and U are kept one above the other in a stack. Which box is at the top?\nI. Box R is immediately above box U. Exactly two boxes are kept between box S and box U. Box R is not next to box S.\nII. Box Q is somewhere above box U. Exactly three boxes are kept between box P and box Q. Box P is neither at the top nor at the bottom.",
+          "options": [
+            "Statement I alone is sufficient, but statement II alone is not",
+            "Statement II alone is sufficient, but statement I alone is not",
+            "Either statement I alone or statement II alone is sufficient",
+            "Statements I and II together are not sufficient",
+            "Both statements I and II together are needed"
+          ],
+          "answer": 1,
+          "why": "From II, P and Q are four places apart and P is not at an end, so Q must be at an end. Q is above U, so Q is at the top. From I alone, the top box can be R, S or another box."
+        },
+        {
+          "q": "The question is followed by two statements, I and II. Decide whether the data in the statements is sufficient to answer it.\nIn a code language, each word has one fixed code word, and the code words may be written in any order. What is the code for 'loan'?\nI. 'loan rate falls' is written as 'pa ni su', and 'rate card lost' is written as 'ni ze ko'.\nII. 'falls again today' is written as 'su mi ra'.",
+          "options": [
+            "Statement I alone is sufficient, but statement II alone is not",
+            "Statement II alone is sufficient, but statement I alone is not",
+            "Either statement I alone or statement II alone is sufficient",
+            "Statements I and II together are not sufficient",
+            "Both statements I and II together are needed"
+          ],
+          "answer": 4,
+          "why": "From I, 'rate' is 'ni', so 'loan' is 'pa' or 'su'. II alone does not contain 'loan'. With II, 'falls' is 'su', so 'loan' is 'pa'."
+        },
+        {
+          "q": "The question is followed by two statements, I and II. Decide whether the data in the statements is sufficient to answer it.\nIn a certain year 1 March was a Sunday. On which date in March of that year was Rohit's loan approved?\nI. It was approved on a Wednesday after 15 March but before 24 March.\nII. It was approved on a date that is a multiple of 9, but not on a Monday or a Friday.",
+          "options": [
+            "Statement I alone is sufficient, but statement II alone is not",
+            "Statement II alone is sufficient, but statement I alone is not",
+            "Either statement I alone or statement II alone is sufficient",
+            "Statements I and II together are not sufficient",
+            "Both statements I and II together are needed"
+          ],
+          "answer": 2,
+          "why": "From I, the Wednesdays are 4, 11, 18 and 25 March, and only 18 fits. From II, the dates are 9 (Monday), 18 (Wednesday) and 27 (Friday), and again only 18 fits. Each statement is enough by itself."
+        }
+      ]
+    },
+    {
+      "topic": "Reverse syllogism",
+      "questions": [
+        {
+          "q": "Conclusions:\nI. Some banks are not funds.\nII. Some funds are trusts.\nFrom which of the following sets of statements do both conclusions definitely follow?",
+          "options": [
+            "Only a few banks are funds. All funds are trusts. No trust is a broker.",
+            "All funds are banks. Some funds are trusts. No trust is a broker.",
+            "Some banks are brokers. No broker is a fund. All trusts are brokers.",
+            "Some banks are trusts. Some trusts are funds. No fund is a broker.",
+            "No bank is a fund. Some banks are trusts. All brokers are funds."
+          ],
+          "answer": 0,
+          "why": "'Only a few banks are funds' means some banks are funds and some are not, so I follows. All funds are trusts, so some funds are trusts and II follows. Each other set gives only one of the two conclusions."
+        },
+        {
+          "q": "Conclusions:\nI. All cards being wallets is a possibility.\nII. Some coupons are not wallets.\nFrom which of the following sets of statements do both conclusions follow?",
+          "options": [
+            "Some cards are vouchers. No voucher is a wallet. All coupons are vouchers.",
+            "All cards are coupons. Some coupons are wallets. No voucher is a card.",
+            "Only a few cards are wallets. All cards are coupons. Some vouchers are wallets.",
+            "Only a few cards are coupons. Some coupons are vouchers. No voucher is a wallet.",
+            "All wallets are coupons. Some cards are wallets. No card is a voucher."
+          ],
+          "answer": 3,
+          "why": "The coupons that are vouchers cannot be wallets, so II follows, and nothing in that set stops every card from being a wallet. 'Some cards are vouchers' with 'No voucher is a wallet', or 'Only a few cards are wallets', makes I impossible. The remaining two sets allow every coupon to be a wallet, so II does not follow."
+        }
+      ]
+    },
+    {
+      "topic": "Critical reasoning",
+      "questions": [
+        {
+          "q": "A bank offers a small cut in the interest rate to home loan borrowers who let the EMI (monthly instalment) be taken automatically from their salary account. The retail head says, 'This will bring down late payments, because most of our late payers have the money but forget the due date.' Which of the following is an assumption on which this argument depends?",
+          "options": [
+            "No other bank gives a lower rate for automatic payment of EMIs",
+            "The lower rate will not reduce the income of the bank at all",
+            "A good number of the borrowers who forget the due date will accept the automatic payment in return for the lower rate",
+            "Automatic payment is the only way to bring down late payments",
+            "Borrowers who pay late do not wish to repay their loans"
+          ],
+          "answer": 2,
+          "why": "The offer can cut late payments only if the people who forget actually take it up. The plan can still work if other banks have similar offers, if the bank loses some income or if other methods exist. The last idea, that late payers do not wish to repay, goes against what the retail head says."
+        },
+        {
+          "q": "A district cooperative bank gave 10,000 crop loans last year and 12,000 crop loans this year. The total amount given as crop loans was Rs 90 crore in both years. Which of the following can be inferred from this?",
+          "options": [
+            "Every farmer who borrowed in both years got a smaller loan this year",
+            "The average size of a crop loan from this bank was smaller this year than last year",
+            "Farmers of the district needed less money for their crops this year",
+            "The bank rejected more applications for large loans this year",
+            "The number of farmers in the district went up this year"
+          ],
+          "answer": 1,
+          "why": "The same Rs 90 crore was shared among more loans, so the average fell from Rs 90,000 to Rs 75,000. An average says nothing about each single farmer, and the reasons for the change are not given."
+        },
+        {
+          "q": "A bank kept 20 of its branches in Nagpur open till 8 pm. In the next six months, new accounts at these branches rose by 25 percent. The bank concludes that the longer hours brought in the new customers. Which of the following most strengthens this conclusion?",
+          "options": [
+            "New housing colonies came up near most of the 20 branches during these six months",
+            "Staff at the 20 branches were paid extra for the late hours",
+            "In the same six months, new accounts hardly rose at the bank's other Nagpur branches, which kept their old hours",
+            "Most people who came after 5 pm were old customers who wanted their passbooks printed",
+            "Another bank in Nagpur also plans to keep its branches open till 8 pm"
+          ],
+          "answer": 2,
+          "why": "If branches in the same city with old hours did not grow, a general rise in demand cannot explain the growth, so the longer hours look like the cause. New colonies or evening visits by old customers would point away from that, and the other facts do not touch the cause."
+        },
+        {
+          "q": "A state cut the stamp duty on flats from 6 percent to 4 percent from 1 April. Registrations of flats in April to June were 30 percent higher than in January to March. The minister says that the cut has created new demand for homes. Which of the following most weakens the minister's claim?",
+          "options": [
+            "Some neighbouring states charge a stamp duty of more than 6 percent",
+            "Interest rates on home loans did not change between January and June",
+            "Some buyers said that they had hoped for a bigger cut",
+            "The state earned less stamp duty on each flat after the cut",
+            "The cut was announced in January, and many buyers who had already chosen a flat put off registration till April to pay the lower duty"
+          ],
+          "answer": 4,
+          "why": "If buyers only moved their registration from one quarter to the next, the first quarter was low and the second was high without any new demand. Steady loan rates would help the claim by removing another cause, and the other facts say nothing about new demand."
+        },
+        {
+          "q": "All self-help groups that got a second loan from a bank had repaid their first loan on time. No group that missed two or more monthly meetings repaid its first loan on time. The Sakhi group got a second loan from the bank. Which of the following conclusions follows?",
+          "options": [
+            "The Sakhi group attended every monthly meeting",
+            "Every group that repaid its first loan on time got a second loan",
+            "The Sakhi group will repay its second loan on time",
+            "The Sakhi group did not miss two or more monthly meetings",
+            "Every group that attends all the meetings repays its loan on time"
+          ],
+          "answer": 3,
+          "why": "Sakhi got a second loan, so it repaid the first on time. Groups that missed two or more meetings did not do so, so Sakhi missed at most one. It may have missed one, so full attendance is not certain. The other conclusions reverse a statement or speak of the future."
+        }
+      ]
+    }
+  ]
+}

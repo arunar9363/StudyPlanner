@@ -1,0 +1,1636 @@
+[
+  {
+    "n": 9,
+    "goal": "build a React screen that loads data, shares state and stays correct when things go wrong.",
+    "lesson": [
+      "Think of a railway ticket counter. The clerk keeps one booking list. The number of free seats is not a second list, because it can be counted from the first. If the clerk kept both, one day they would disagree, and two people would hold the same seat. React screens break in the same way. Most bugs in real apps come from the same fact being stored in two places.",
+      "State is the data a component remembers between renders. Start by asking for the smallest set of facts that nothing else can give you. Work out everything else while rendering. When two components need the same fact, move it up to a parent they share. When many components need it, share it through context. Put repeated logic into a custom hook, which is a function that starts with \"use\" and calls other hooks.",
+      "Some work reaches outside React: a network call, a timer, a map library. That is what an Effect is for. It runs after the screen is drawn, and it can return a cleanup function. The cleanup matters. If a user taps Monday and then Tuesday, the Monday answer may arrive last. Without cleanup, the screen says Tuesday and shows Monday food.",
+      "Professionals design four views for every screen that loads data: loading, empty, error and ready. Beginners often build only the last one, because it is the only one they see on a fast laptop. Professionals also measure before they speed anything up. The React Compiler now does most of the careful remembering that people used to write by hand."
+    ],
+    "topics": [
+      {
+        "name": "Thinking in state",
+        "what": "Choosing the few facts a component must remember, and working out the rest.",
+        "explain": "Imagine a college fee page with a list of payments. The list is state. The total paid, the balance and the word \"Paid\" are not state, because you can calculate them from the list. Write const total = payments.reduce((sum, p) => sum + p.amount, 0) inside the component. It runs on every render, so it always matches the list. If you kept total in its own useState, you would have to remember to update it in every place.",
+        "tip": "Before you add a useState, ask if you can calculate the value from props or other state. If yes, calculate it."
+      },
+      {
+        "name": "Effects and when to avoid them",
+        "what": "An Effect keeps a component in step with something outside React.",
+        "explain": "Use useEffect for things React does not control, such as a network call, a timer or a browser event. Do not use it to calculate a value or to react to a click. For a click, put the code in the click handler. Return a cleanup function when the work can outlive the render. For example, an Effect that starts setInterval must return () => clearInterval(id), or the timer keeps running after the user leaves.",
+        "tip": "In development, React Strict Mode runs setup, cleanup and setup again. If that breaks your screen, the cleanup is missing something."
+      },
+      {
+        "name": "Custom hooks",
+        "what": "A function that starts with \"use\" and packs hook logic for reuse.",
+        "explain": "Suppose three screens load a menu. Copying the same useState and useEffect three times means fixing each bug three times. Move the code into useMenu(day) and let each screen call it. Each call gets its own separate state. The hook shares logic, not data. A good hook hides the how and returns only what the screen needs, such as { status, dishes }.",
+        "tip": "Name a hook after what it gives you, such as useMenu, not after how it works, such as useFetchEffect."
+      },
+      {
+        "name": "Sharing state",
+        "what": "Letting several components read and change the same fact.",
+        "explain": "First try the simple way: keep the state in the closest shared parent and pass it down as props. If it must travel through many layers that do not need it, use context. Context is like the notice board in a hostel: anyone inside can read it without asking each floor. Create it with createContext, wrap the tree in a provider, and read it with use(CartContext) or useContext.",
+        "tip": "Context suits data that changes rarely or is small, such as the cart, theme or language. Data from a server usually belongs in server components, which you meet in chapter 10."
+      },
+      {
+        "name": "Loading, empty and error states",
+        "what": "The three views a user sees when there is no data to show yet.",
+        "explain": "Take a tiffin menu. Loading means the answer has not come. Empty means the answer came and there is no food that day. Error means the request failed. They need different words, because the user should do different things: wait, choose another day, or try again. Use one status value such as \"loading\", \"error\" or \"ready\", not three separate booleans. Then two views can never show together.",
+        "tip": "Test these views on purpose. In browser developer tools, set the network to Slow or Offline and use the page."
+      },
+      {
+        "name": "Performance and the React Compiler",
+        "what": "A build tool that skips needless re-rendering for you.",
+        "explain": "When state changes, React renders that component and its children again. Usually this is fast. The React Compiler studies your components when you build, and reuses results that have not changed. In Next.js, install babel-plugin-react-compiler as a development package and set reactCompiler: true in next.config.ts. In new code you then rarely need useMemo, useCallback or memo. The compiler needs pure components: the same props and state must give the same output.",
+        "tip": "Measure first with the Profiler in React Developer Tools. A slow page is more often caused by big images or slow requests than by rendering."
+      }
+    ],
+    "examples": [
+      {
+        "title": "cart.tsx: one shared cart",
+        "lang": "tsx",
+        "code": "'use client'\nimport { createContext, use, useState, type ReactNode } from 'react'\n\nexport type Dish = { id: string; name: string; price: number }\ntype Cart = {\n  count: number\n  total: number\n  add: (dish: Dish) => void\n  remove: (id: string) => void\n}\n\nconst CartContext = createContext<Cart | null>(null)\n\nexport function CartProvider({ children }: { children: ReactNode }) {\n  // The only state: which dishes were added\n  const [dishes, setDishes] = useState<Dish[]>([])\n\n  // Worked out from the state, so they can never be wrong\n  const total = dishes.reduce((sum, dish) => sum + dish.price, 0)\n\n  const cart = {\n    count: dishes.length,\n    total,\n    add: (dish: Dish) => setDishes((old) => [...old, dish]),\n    // Takes out every plate of this dish\n    remove: (id: string) =>\n      setDishes((old) => old.filter((dish) => dish.id !== id)),\n  }\n  return <CartContext value={cart}>{children}</CartContext>\n}\n\nexport function useCart() {\n  const cart = use(CartContext)\n  if (!cart) throw new Error('useCart needs a CartProvider above it')\n  return cart\n}",
+        "explain": "The list of dishes is the only state. The count and total are worked out from it on each render. CartProvider puts the cart in context, and useCart reads it. The error message helps you find the mistake quickly if you forget the provider."
+      },
+      {
+        "title": "use-menu.ts: a hook that loads data",
+        "lang": "typescript",
+        "code": "'use client'\nimport { useEffect, useState } from 'react'\nimport type { Dish } from './cart'\n\ntype Result = { key: string; dishes?: Dish[]; failed?: boolean }\n\nexport function useMenu(day: string) {\n  const [attempt, setAttempt] = useState(0)\n  const [result, setResult] = useState<Result | null>(null)\n  const key = day + ':' + attempt\n\n  useEffect(() => {\n    const controller = new AbortController()\n    async function load() {\n      try {\n        const response = await fetch('/menu/' + day + '.json', {\n          signal: controller.signal,\n        })\n        if (!response.ok) throw new Error('Bad status')\n        const dishes: Dish[] = await response.json()\n        if (!controller.signal.aborted) setResult({ key, dishes })\n      } catch {\n        if (!controller.signal.aborted) {\n          setResult({ key, failed: true })\n        }\n      }\n    }\n    load()\n    return () => controller.abort() // the day changed or we left\n  }, [day, key])\n\n  const retry = () => setAttempt((old) => old + 1)\n  // An answer for another day or attempt does not count\n  if (result?.key !== key) return { status: 'loading' as const }\n  if (!result.dishes) return { status: 'error' as const, retry }\n  return { status: 'ready' as const, dishes: result.dishes }\n}",
+        "explain": "The menu files are plain JSON in the public folder. Each result remembers the key it was asked for, so an old answer never counts for a new day. The cleanup also cancels the old request. The hook returns one status, and TypeScript knows that dishes exists only when the status is \"ready\"."
+      },
+      {
+        "title": "menu-screen.tsx: every state on screen",
+        "lang": "tsx",
+        "code": "'use client'\nimport { useState } from 'react'\nimport { useCart } from './cart'\nimport { useMenu } from './use-menu'\n\nexport function MenuScreen() {\n  const [day, setDay] = useState('monday')\n  const { count, total } = useCart()\n  return (\n    <main>\n      <button onClick={() => setDay('monday')}>Monday</button>\n      <button onClick={() => setDay('tuesday')}>Tuesday</button>\n      <DishList day={day} />\n      <p>{count} dishes, Rs {total}</p>\n    </main>\n  )\n}\n\nfunction DishList({ day }: { day: string }) {\n  const menu = useMenu(day)\n  const { add } = useCart()\n\n  if (menu.status === 'loading') return <p>Loading the menu...</p>\n  if (menu.status === 'error') {\n    return (\n      <p role=\"alert\">\n        The menu did not load.{' '}\n        <button onClick={menu.retry}>Try again</button>\n      </p>\n    )\n  }\n  if (menu.dishes.length === 0) return <p>No food on {day}.</p>\n  return (\n    <ul>\n      {menu.dishes.map((dish) => (\n        <li key={dish.id}>\n          {dish.name}, Rs {dish.price}{' '}\n          <button onClick={() => add(dish)}>Add {dish.name}</button>\n        </li>\n      ))}\n    </ul>\n  )\n}",
+        "explain": "DishList handles loading, error, empty and ready in that order. By the last return, TypeScript knows the dishes are there. The day is state in the parent and a prop in the child. Show this screen inside CartProvider, or useCart will throw the error you wrote."
+      }
+    ],
+    "table": {
+      "title": "Where should this value live?",
+      "head": [
+        "Value",
+        "Where to keep it"
+      ],
+      "rows": [
+        [
+          "Text in one search box",
+          "useState in that component"
+        ],
+        [
+          "Total of a cart",
+          "Calculate it while rendering"
+        ],
+        [
+          "Filter used by two siblings",
+          "useState in their parent"
+        ],
+        [
+          "Cart used on many screens",
+          "Context with a provider"
+        ],
+        [
+          "Page number the user may share",
+          "The URL"
+        ],
+        [
+          "Notes saved for the user",
+          "The database, read on the server"
+        ]
+      ]
+    },
+    "lab": {
+      "title": "Build the tiffin menu screen",
+      "steps": [
+        "In your React project from chapter 8, create public/menu/monday.json with a list such as [{\"id\":\"d1\",\"name\":\"Rajma rice\",\"price\":90}].",
+        "Create public/menu/tuesday.json with an empty list: [].",
+        "Add cart.tsx, use-menu.ts and menu-screen.tsx from the examples to the same folder.",
+        "Show MenuScreen inside CartProvider on your main page.",
+        "Click Monday and add a dish twice. Then click Tuesday and read the empty message.",
+        "In developer tools, set the network to Offline and click Monday. Turn the network on again and click Try again.",
+        "Set the network to a slow setting and switch between the two days quickly."
+      ],
+      "result": "The count and total match the dishes you added. Tuesday shows the empty message, Offline shows the error with a working button, and fast switching always ends on the right day."
+    },
+    "remember": [
+      "Store the smallest set of facts. Calculate everything else.",
+      "Put work caused by a click in the click handler, not in an Effect.",
+      "Every Effect that starts something must know how to stop it.",
+      "Design loading, empty, error and ready for every screen that loads data.",
+      "Measure before you try to make a screen faster."
+    ],
+    "mistakes": [
+      "Copying props into state, so the screen stays old when the props change. Use the prop directly, or calculate from it.",
+      "Changing an array in state with push. React sees the same array and may not redraw. Create a new one: [...old, item].",
+      "Showing \"No results\" while data is still loading. Check the loading status first, then the length of the list."
+    ],
+    "task": "Build a train search screen. Put a few trains in a JSON file with name, from, to and free seats. Let the user type a station and tick \"only trains with seats\". Show how many trains match. Keep only the typed text, the tick and the loaded data in state, and handle loading, error and no matches.",
+    "questions": [
+      {
+        "q": "A page shows a list of payments and their sum. What should be in state?",
+        "options": [
+          "The list and the sum",
+          "Only the list",
+          "Only the sum",
+          "Neither, because both can change"
+        ],
+        "answer": 1,
+        "why": "The sum can be calculated from the list, so storing it adds a second fact that can become wrong."
+      },
+      {
+        "q": "Where should you put code that saves a form when the user presses Save?",
+        "options": [
+          "In an Effect that watches the form fields",
+          "In the body of the component",
+          "In a context provider",
+          "In the submit handler"
+        ],
+        "answer": 3,
+        "why": "The save happens because the user did something. Code for user actions belongs in event handlers."
+      },
+      {
+        "q": "Two components both call useMenu(\"monday\"). What do they share?",
+        "options": [
+          "The logic only. Each call has its own state",
+          "The same state, so one request is sent",
+          "Nothing works, because a hook can be used once",
+          "The same state, but only in the same file"
+        ],
+        "answer": 0,
+        "why": "A custom hook shares code. Every call creates separate state. To share data, lift the state up or use context."
+      },
+      {
+        "q": "A user picks Monday and then quickly Tuesday. Monday's answer arrives last. What keeps the screen correct?",
+        "options": [
+          "A longer timeout for Tuesday",
+          "A loading spinner",
+          "Ignoring any answer that is not for the current day",
+          "The React Compiler"
+        ],
+        "answer": 2,
+        "why": "Answers can come back in any order. The cleanup and the key make sure only the answer for the current day is used."
+      },
+      {
+        "q": "You turn on the React Compiler. A component adds an item to a global array each time it renders. What is the risk?",
+        "options": [
+          "None. The compiler removes global arrays",
+          "The compiler may skip a render, so the array no longer has what you expect",
+          "The component can no longer use props",
+          "The compiler makes the array read-only"
+        ],
+        "answer": 1,
+        "why": "The compiler reuses results and expects pure components. Side effects during render are not safe, with or without it."
+      }
+    ],
+    "prompt": "I am learning React state. Give me one small screen idea at a time, such as a seat picker or a fee tracker. Ask me to list the state and the values I would calculate. Then tell me which of my choices could store the same fact twice, and give me a hint before the full answer.",
+    "links": [
+      {
+        "name": "React: You Might Not Need an Effect",
+        "url": "https://react.dev/learn/you-might-not-need-an-effect"
+      },
+      {
+        "name": "React: React Compiler introduction",
+        "url": "https://react.dev/learn/react-compiler/introduction"
+      },
+      {
+        "name": "Next.js: Version 16 guide, React Compiler support",
+        "url": "https://nextjs.org/docs/app/guides/upgrading/version-16"
+      }
+    ]
+  },
+  {
+    "n": 10,
+    "goal": "build a Next.js app that reads data on the server, saves a form and shows fresh results.",
+    "lesson": [
+      "Think of a restaurant. Most cooking happens in the kitchen, where the knives and the stock are kept. Only a few things happen at the table, such as adding lemon. A plain React app does all the cooking at the table: the phone downloads the code, then asks for data, then draws the page. Next.js gives you the kitchen. Pages are prepared on the server, and the phone gets something ready to show.",
+      "Next.js uses folders as addresses. A file app/notes/page.tsx answers /notes. Components run on the server unless you say otherwise, so they can read a file or a database directly. When a part needs clicks, typing or state, you put \"use client\" at the top of its file. To save something, you write a server function and give it to a form. Next.js sends the form data for you.",
+      "Speed comes from splitting a page into parts. Some parts are the same for everyone and can be prepared early. Some need fresh data and take time. You mark work that may be saved with \"use cache\", and you wrap slow or personal parts in Suspense, which shows a fallback until they are ready. The visitor sees the page frame at once, and the rest flows in.",
+      "Professionals keep client components small and close to the button that needs them. They check every input again inside the server function, because anyone can send a request to it without your form. Where it goes wrong is usually caching: the data was saved, but the page still shows the old copy. Give cached data a tag, and clear that tag when the data changes."
+    ],
+    "topics": [
+      {
+        "name": "Files, routes and layouts",
+        "what": "Folders in app become addresses, and special files give each address its parts.",
+        "explain": "app/page.tsx is the home page and app/notes/page.tsx is /notes. A folder in square brackets is a slot: app/notes/[id]/page.tsx answers /notes/7. The page gets the 7 through params, which is a Promise, so write const { id } = await params. A layout.tsx wraps every page below it and stays in place while you move between them. Other special files are loading.tsx, error.tsx and not-found.tsx.",
+        "tip": "Use Link from next/link for pages inside your app. A plain anchor tag loads the whole page again."
+      },
+      {
+        "name": "Server and client components",
+        "what": "Server components run on the server. Client components also run in the browser.",
+        "explain": "Every component in app is a server component by default. It can be async and can read secrets, and its code is not sent to the phone. It cannot use useState or onClick. A file that starts with \"use client\" is a client component. Its code goes to the browser, so it can handle clicks. A server page can show a client button and pass it props, but the props must be plain data, not ordinary functions.",
+        "tip": "Add \"use client\" to the smallest piece, such as a like button, not to the whole page. Less code reaches the phone."
+      },
+      {
+        "name": "Fetching data on the server",
+        "what": "An async server component awaits its data and returns the finished HTML.",
+        "explain": "You do not need useEffect here. Write async function NoteList() and await listNotes() inside it. Then wrap it: <Suspense fallback={<p>Loading...</p>}><NoteList /></Suspense>. The visitor sees the heading and the fallback immediately, and the list arrives when it is ready. If a page needs two things that do not depend on each other, start both and wait with Promise.all, so the times do not add up.",
+        "tip": "With the default setup of new apps, Next.js tells you when slow or per-user data is outside Suspense. Read the message. It names the route and the fix."
+      },
+      {
+        "name": "Server functions and forms",
+        "what": "A function marked \"use server\" that the browser can call to change data.",
+        "explain": "Put \"use server\" at the top of a file and export async functions from it. Pass one to a form: <form action={saveNote}>. It receives a FormData object with the values of the named fields. With useActionState you also get back a message and a pending flag. React clears uncontrolled fields after the action finishes, even when you return an error. So return what the user typed, and use it as defaultValue.",
+        "tip": "A server function is a public address. Check the input and, once you have login, the user inside every one of them."
+      },
+      {
+        "name": "Caching",
+        "what": "Keeping the result of slow work so the next visitor gets it at once.",
+        "explain": "A sweet shop makes laddus in the morning, not one by one for each customer. Write \"use cache\" as the first line of an async function to do the same with data. cacheLife(\"hours\") sets how long the copy is good, and cacheTag(\"notes\") gives it a name. After a change, call updateTag(\"notes\") in the server function, and the next read is fresh. This needs cacheComponents: true in next.config.ts. New apps made with the default choices already have it.",
+        "tip": "Never cache private data under a shared key. The arguments of a cached function are part of its key, so pass the user id in."
+      },
+      {
+        "name": "Images, fonts and metadata",
+        "what": "Built-in helpers that make pages quick, steady and easy to find.",
+        "explain": "The Image component from next/image sends a size that suits the phone and loads pictures only when they are near the screen. Give it alt, width and height, so the text does not jump when the picture arrives. next/font downloads a font when you build and serves it from your own site. For the browser tab and search results, export const metadata = { title: \"My notes\", description: \"...\" } from a page or layout.",
+        "tip": "Pictures from another website must be allowed in next.config.ts under images.remotePatterns. Keep the pattern narrow."
+      }
+    ],
+    "examples": [
+      {
+        "title": "lib/notes.ts: read, cache and save",
+        "lang": "typescript",
+        "code": "import { cacheLife, cacheTag } from 'next/cache'\nimport { readFile, writeFile } from 'node:fs/promises'\nimport { z } from 'zod'\n\nconst FILE = './data/notes.json'\n\nexport type Note = { id: number; title: string; body: string }\n\nexport const NoteInput = z.object({\n  title: z.string().trim().min(1, 'Write a title').max(80),\n  body: z.string().trim().max(5000, 'Keep it under 5000 letters'),\n})\n\nasync function readNotes(): Promise<Note[]> {\n  return JSON.parse(await readFile(FILE, 'utf8'))\n}\n\nexport async function listNotes() {\n  'use cache'\n  cacheLife('hours') // how long the saved copy may be used\n  cacheTag('notes') // a name, so we can clear it later\n  return readNotes()\n}\n\nexport async function getNote(id: number) {\n  const notes = await listNotes()\n  return notes.find((note) => note.id === id)\n}\n\nexport async function addNote(input: z.infer<typeof NoteInput>) {\n  const notes = await readNotes()\n  const id = Math.max(0, ...notes.map((note) => note.id)) + 1\n  const note = { id, ...input }\n  await writeFile(FILE, JSON.stringify([...notes, note], null, 2))\n  return note\n}",
+        "explain": "The notes live in a JSON file for now. Chapter 12 replaces it with a database. listNotes may return a saved copy, but addNote always reads the real file, so it never overwrites newer notes. NoteInput is the Zod schema that checks every new note."
+      },
+      {
+        "title": "app/notes/page.tsx: a page made on the server",
+        "lang": "tsx",
+        "code": "// app/notes/page.tsx\nimport Link from 'next/link'\nimport { Suspense } from 'react'\nimport { listNotes } from '@/lib/notes'\nimport { NoteForm } from './note-form'\n\nexport const metadata = { title: 'My notes' }\n\nexport default function NotesPage() {\n  return (\n    <main>\n      <h1>My notes</h1>\n      <NoteForm />\n      <Suspense fallback={<p>Loading notes...</p>}>\n        <NoteList />\n      </Suspense>\n    </main>\n  )\n}\n\nasync function NoteList() {\n  const notes = await listNotes()\n  if (notes.length === 0) return <p>No notes yet. Write one.</p>\n  return (\n    <ul>\n      {notes.map((note) => (\n        <li key={note.id}>\n          <Link href={'/notes/' + note.id}>{note.title}</Link>\n        </li>\n      ))}\n    </ul>\n  )\n}",
+        "explain": "The heading and form are ready at once. NoteList is async and sits inside Suspense, so slow data does not hold back the page. The page itself has no \"use client\". Only the form, in the next example, needs the browser."
+      },
+      {
+        "title": "A server function and its form",
+        "lang": "tsx",
+        "code": "// app/notes/actions.ts\n'use server'\nimport { updateTag } from 'next/cache'\nimport { addNote, NoteInput } from '@/lib/notes'\n\ntype State = { error?: string; title?: string; body?: string }\n\nexport async function saveNote(_old: State, form: FormData) {\n  const title = String(form.get('title') ?? '')\n  const body = String(form.get('body') ?? '')\n  const checked = NoteInput.safeParse({ title, body })\n  if (!checked.success) {\n    return { error: checked.error.issues[0].message, title, body }\n  }\n  await addNote(checked.data)\n  updateTag('notes') // the list must show the new note now\n  return {}\n}\n\n// app/notes/note-form.tsx\n'use client'\nimport { useActionState } from 'react'\nimport { saveNote } from './actions'\n\nexport function NoteForm() {\n  const [state, action, pending] = useActionState(saveNote, {})\n  return (\n    <form action={action}>\n      <label htmlFor=\"title\">Title</label>\n      <input id=\"title\" name=\"title\" defaultValue={state.title} />\n      <label htmlFor=\"body\">Note</label>\n      <textarea id=\"body\" name=\"body\" defaultValue={state.body} />\n      {state.error && <p role=\"alert\">{state.error}</p>}\n      <button disabled={pending}>\n        {pending ? 'Saving...' : 'Save note'}\n      </button>\n    </form>\n  )\n}",
+        "explain": "Paste each part into the file named in its comment. saveNote checks the input, saves it and clears the \"notes\" tag, so the list updates in the same trip. On an error it returns the typed text, and defaultValue puts it back in the fields. The pending flag stops a double click."
+      }
+    ],
+    "table": {
+      "title": "Server or client component?",
+      "head": [
+        "You need to",
+        "Choose"
+      ],
+      "rows": [
+        [
+          "Read a file or database",
+          "Server"
+        ],
+        [
+          "Use an API key",
+          "Server"
+        ],
+        [
+          "Handle a click or typing",
+          "Client"
+        ],
+        [
+          "Use useState or useEffect",
+          "Client"
+        ],
+        [
+          "Read browser storage",
+          "Client"
+        ],
+        [
+          "Show text and links only",
+          "Server"
+        ]
+      ]
+    },
+    "lab": {
+      "title": "A notes app that saves",
+      "steps": [
+        "Run npx create-next-app@latest notes-app and accept the recommended defaults. Go into the folder and run npm install zod.",
+        "Create data/notes.json with this content: [].",
+        "Add the files from the three examples. Then run npm run dev and open http://localhost:3000/notes.",
+        "Save a note with an empty title. Then save a proper one.",
+        "Create app/notes/[id]/page.tsx. The page passes params to an async component inside Suspense. That component awaits params, calls getNote(Number(id)) and shows the note, or calls notFound() from next/navigation.",
+        "Delete the updateTag line, save another note and reload. Then put the line back."
+      ],
+      "result": "A good note appears in the list without a reload. An empty title shows \"Write a title\" and keeps the text you typed. Without updateTag the list stays old, so you have seen a caching bug with your own eyes."
+    },
+    "remember": [
+      "Components are server components until a file says \"use client\".",
+      "params and searchParams are Promises. Await them.",
+      "Wrap slow or personal parts in Suspense.",
+      "After you change data, clear its cache tag.",
+      "Check the input inside every server function."
+    ],
+    "mistakes": [
+      "Putting \"use client\" on a whole page because of one button. Move the button to its own file and mark only that file.",
+      "Trusting the required attribute on an input. A request can be sent without your form, so check with Zod on the server too.",
+      "Reading params.id directly. In Next.js 16 you must await params first, or the value is undefined."
+    ],
+    "task": "Build a small hostel notice board in Next.js. Show a cached list of notices, a page for each notice, and a form to add one with a title, a message and a last date. Give each page a proper title in the browser tab. A new notice must appear in the list immediately.",
+    "questions": [
+      {
+        "q": "Which file answers the address /notes/7?",
+        "options": [
+          "app/notes/7.tsx",
+          "app/[notes]/id/page.tsx",
+          "app/notes/[id]/page.tsx",
+          "app/notes/layout.tsx"
+        ],
+        "answer": 2,
+        "why": "Square brackets make a slot in the address, and page.tsx is the file that shows a page."
+      },
+      {
+        "q": "A page needs a database query and one button that opens a menu. What is the best split?",
+        "options": [
+          "Make the whole page a client component",
+          "Load the data in the browser with useEffect",
+          "Make two separate pages",
+          "A server page that shows a small client button"
+        ],
+        "answer": 3,
+        "why": "The query stays on the server, and only the code for the button is sent to the browser."
+      },
+      {
+        "q": "A form shows an error, and the fields become empty. Why?",
+        "options": [
+          "React resets uncontrolled fields when the action finishes without throwing",
+          "The server function deleted the data",
+          "useActionState can hold only one value",
+          "The browser blocks forms with errors"
+        ],
+        "answer": 0,
+        "why": "Returning an error still counts as finishing. Return the typed values and use them as defaultValue."
+      },
+      {
+        "q": "Users save a note, but the cached list stays old for an hour. What is the right fix?",
+        "options": [
+          "Set the cache life to one second",
+          "Ask users to reload the page",
+          "Give the cached list a tag, and clear the tag after saving",
+          "Move the list to a client component"
+        ],
+        "answer": 2,
+        "why": "A tag connects the change to the saved copy. updateTag in the server function makes the next read fresh."
+      },
+      {
+        "q": "Your delete button is shown only to teachers. Is the server function behind it safe?",
+        "options": [
+          "Yes, because students cannot see the button",
+          "No. Anyone can send a request to it, so it must check the user itself",
+          "Yes, because server functions are private",
+          "Only when the page is cached"
+        ],
+        "answer": 1,
+        "why": "Hiding a button changes the screen, not the server. The function needs its own check."
+      }
+    ],
+    "prompt": "I am learning Next.js with the App Router. Describe a small page to me, one at a time. Ask me to say which parts are server components, which are client components, what goes inside Suspense and what may be cached. Correct me with a short reason, and check that I await params.",
+    "links": [
+      {
+        "name": "Next.js: Caching",
+        "url": "https://nextjs.org/docs/app/getting-started/caching"
+      },
+      {
+        "name": "Next.js: Mutating data",
+        "url": "https://nextjs.org/docs/app/getting-started/mutating-data"
+      },
+      {
+        "name": "Next.js: Fetching data",
+        "url": "https://nextjs.org/docs/app/getting-started/fetching-data"
+      },
+      {
+        "name": "React: form component",
+        "url": "https://react.dev/reference/react-dom/components/form"
+      }
+    ]
+  },
+  {
+    "n": 11,
+    "goal": "build a small, predictable API that checks its input and explains its errors.",
+    "lesson": [
+      "Think of the enquiry window at a railway station. You do not walk into the back office. You ask at the window, using a form the clerk knows, and you get an answer or a clear reason why not. An API is that window for programs. Your own pages can use server functions, but a mobile app, a partner or a script needs a fixed address with fixed rules.",
+      "In Next.js, a file named route.ts answers requests. It exports functions called GET, POST, PATCH or DELETE. Each one receives a standard Request and returns a standard Response. Inside, the steps are nearly always the same: check who is asking, check the input, do the work, and send back JSON with the right status code. Doing them in the same order every time makes the code easy to read.",
+      "The status code is for the program, and the message is for the person. A 400 says the request must be changed. A 429 says wait. A 500 says it is our fault. If you return 200 for everything, the caller must guess. Long lists need pages, because sending ten thousand notes to a phone on a weak network is slow and costly.",
+      "Professionals treat every request as untrusted, even one from their own app. They log the real error for themselves and send a safe message to the caller. They also limit how often one caller may ask, since a loop in one script can slow the service for everyone. The usual failure is an API that works for good input and falls over on an empty body."
+    ],
+    "topics": [
+      {
+        "name": "REST and status codes",
+        "what": "A common way to name things by address and act on them with HTTP methods.",
+        "explain": "In REST the address names a thing and the method says what to do. GET /api/notes reads the list, POST /api/notes adds one, and DELETE /api/notes/7 removes note 7. So the address has a noun and never a verb like /getNotes. The status code gives the result: 200 worked, 201 created, 400 bad input, 401 not signed in, 403 not allowed, 404 not found, 429 too many, 500 server fault.",
+        "tip": "GET must never change data. Browsers, search engines and link previews may call it without asking the user."
+      },
+      {
+        "name": "Route handlers",
+        "what": "A route.ts file whose exported functions answer HTTP requests.",
+        "explain": "Create app/api/notes/route.ts and export async function GET(request: Request). Return Response.json(data). For one note, use app/api/notes/[id]/route.ts, where the second argument holds params as a Promise: const { id } = await params. A folder cannot have both page.tsx and route.ts, because both would answer the same address. If a method is missing, Next.js replies with 405 for you.",
+        "tip": "For a form in your own app, a server function is simpler. Write a route handler when something outside your React pages must call it."
+      },
+      {
+        "name": "Validating input",
+        "what": "Checking every value from outside before your code uses it.",
+        "explain": "Everything in an address is text, so ?page=2 arrives as \"2\". z.coerce.number() turns it into a number, and .min(1) refuses 0. A body may be missing or broken JSON, so request.json() can throw. Catch that and treat it as bad input. safeParse returns success or a list of problems and does not throw. After it succeeds, use only the parsed data, never the raw body.",
+        "tip": "Set a maximum for every text and list. Without one, a caller can send a huge value and make you store it or pay for it."
+      },
+      {
+        "name": "Errors users can understand",
+        "what": "A clear, safe reply that says what went wrong and what to do.",
+        "explain": "Compare \"Error: ECONNREFUSED 127.0.0.1:5432\" with \"We could not load your notes. Please try again.\" The first helps an attacker and confuses a student. Use one shape for all errors, such as { error: { code: \"bad_input\", message: \"Write a title\" } }. The code is stable, so a program can check it. The message may change. Write the full error to your server log.",
+        "tip": "Add a request id to the log and to the reply. When a user sends a screenshot, you can find the exact failure."
+      },
+      {
+        "name": "Pagination and filtering",
+        "what": "Sending a long list in small parts, with only the items asked for.",
+        "explain": "Filter first, then cut out one page. With 23 results and 10 on a page, page 3 holds 3 items. Send the total too, so the screen can show \"Page 3 of 3\". Page numbers are simple, but if someone adds an item while you read, an item can repeat on the next page. A cursor avoids this. It says \"give me 10 after note 57\", and suits feeds that never end.",
+        "tip": "Keep the filter and page in the address, such as ?q=bank&page=2. Then a user can share or bookmark the result."
+      },
+      {
+        "name": "Rate limits",
+        "what": "A rule for how many requests one caller may send in a time.",
+        "explain": "A ration shop gives each card a fixed amount per month. A rate limit does the same: 20 calls a minute for each user, for example. Count the calls per caller, start again when the minute ends, and answer 429 when the count is too high. The caller can be a user id or an IP address. A whole college may share one IP address, so prefer the user id when you have it.",
+        "tip": "A counter in memory works for one server only. With several servers, keep it in a shared store such as Redis or your database."
+      }
+    ],
+    "examples": [
+      {
+        "title": "Two helpers: pages and rate limits",
+        "lang": "typescript",
+        "code": "// lib/pages.ts\nexport function pageOf<T>(all: T[], page: number, size: number) {\n  const pages = Math.max(1, Math.ceil(all.length / size))\n  const start = (page - 1) * size\n  return {\n    items: all.slice(start, start + size),\n    page,\n    pages,\n    total: all.length,\n  }\n}\n\n// lib/rate-limit.ts\nconst seen = new Map<string, { count: number; endsAt: number }>()\n\n// True when this caller may go on. Default: 20 calls a minute.\nexport function allow(\n  caller: string,\n  max = 20,\n  windowMs = 60_000,\n  now = Date.now(),\n) {\n  const entry = seen.get(caller)\n  if (!entry || now >= entry.endsAt) {\n    seen.set(caller, { count: 1, endsAt: now + windowMs })\n    return true\n  }\n  entry.count += 1\n  return entry.count <= max\n}",
+        "explain": "Both helpers are plain functions, so they are easy to test in chapter 14. pageOf returns one page and the totals. allow counts the calls of one caller in a fixed window of time. The now argument lets a test choose the time."
+      },
+      {
+        "title": "app/api/notes/route.ts",
+        "lang": "typescript",
+        "code": "import { revalidateTag } from 'next/cache'\nimport { z } from 'zod'\nimport { addNote, listNotes, NoteInput } from '@/lib/notes'\nimport { pageOf } from '@/lib/pages'\nimport { allow } from '@/lib/rate-limit'\n\nconst Query = z.object({\n  q: z.string().trim().toLowerCase().max(50).default(''),\n  page: z.coerce.number().int().min(1).default(1),\n})\n\nfunction fail(status: number, code: string, message: string) {\n  return Response.json({ error: { code, message } }, { status })\n}\n\nexport async function GET(request: Request) {\n  const params = new URL(request.url).searchParams\n  const query = Query.safeParse(Object.fromEntries(params))\n  if (!query.success) {\n    return fail(400, 'bad_query', 'page must be 1 or more')\n  }\n  const { q, page } = query.data\n  const notes = await listNotes()\n  const found = notes.filter((n) => n.title.toLowerCase().includes(q))\n  return Response.json(pageOf(found, page, 10))\n}\n\nexport async function POST(request: Request) {\n  // One shared counter for now. Chapter 13 uses the user id.\n  if (!allow('add-note')) {\n    return fail(429, 'too_many', 'Wait a minute and try again.')\n  }\n  const body = await request.json().catch(() => null)\n  const input = NoteInput.safeParse(body)\n  if (!input.success) {\n    return fail(400, 'bad_input', input.error.issues[0].message)\n  }\n  const note = await addNote(input.data)\n  revalidateTag('notes', { expire: 0 })\n  return Response.json(note, { status: 201 })\n}",
+        "explain": "Object.fromEntries turns the address values into an object for Zod. A missing page becomes 1. The catch turns broken JSON into null, which then fails the check in the normal way. A route handler cannot call updateTag, so it uses revalidateTag with expire: 0 to drop the old copy."
+      },
+      {
+        "title": "Call the API from the terminal",
+        "lang": "bash",
+        "code": "# Read page 1 of the notes that have \"bank\" in the title\ncurl -i \"http://localhost:3000/api/notes?q=bank&page=1\"\n\n# Add a note\ncurl -i -X POST http://localhost:3000/api/notes \\\n  -H \"Content-Type: application/json\" \\\n  -d '{\"title\":\"Bank holidays\",\"body\":\"Second Saturday\"}'\n\n# Send a bad note and read the error\ncurl -i -X POST http://localhost:3000/api/notes \\\n  -H \"Content-Type: application/json\" \\\n  -d '{\"title\":\"\",\"body\":\"\"}'\n\n# Ask for a page that makes no sense\ncurl -i \"http://localhost:3000/api/notes?page=0\"",
+        "explain": "The -i option shows the status line, so you can check the code and not only the body. You should see 200, 201, 400 and 400, in that order. On Windows, run these in Git Bash, because PowerShell and the old Command Prompt treat quotes and line endings differently."
+      }
+    ],
+    "table": {
+      "title": "Which status code?",
+      "head": [
+        "Situation",
+        "Code"
+      ],
+      "rows": [
+        [
+          "The list was read",
+          "200"
+        ],
+        [
+          "A note was created",
+          "201"
+        ],
+        [
+          "The title is empty",
+          "400"
+        ],
+        [
+          "Not signed in",
+          "401"
+        ],
+        [
+          "Signed in, but not allowed",
+          "403"
+        ],
+        [
+          "No such note",
+          "404"
+        ],
+        [
+          "Too many calls in a minute",
+          "429"
+        ],
+        [
+          "The database is down",
+          "500"
+        ]
+      ]
+    },
+    "lab": {
+      "title": "Give the notes app an API",
+      "steps": [
+        "In the notes app from chapter 10, add lib/pages.ts, lib/rate-limit.ts and app/api/notes/route.ts.",
+        "Start the app and run the four commands from the last example. Compare each status code with the table.",
+        "Send a POST with the body {broken and check that you get 400, not 500.",
+        "Add 12 notes. Then read page 1 and page 2, and check total and pages in the replies.",
+        "Change the limit to allow(\"add-note\", 3) and send four quick POST requests. Put the number back after you see 429.",
+        "Add app/api/notes/[id]/route.ts with a GET that returns one note, or 404 in the same error shape."
+      ],
+      "result": "Every request, good or bad, gets JSON and a fitting status code. The fourth quick POST gets 429, and it works again after a minute."
+    },
+    "remember": [
+      "The address names a thing. The method says what to do with it.",
+      "Check, do the work, reply. Keep that order in every handler.",
+      "Use one error shape in the whole API.",
+      "Log the real error. Send a safe message.",
+      "Every list needs a page size, and every input needs a maximum."
+    ],
+    "mistakes": [
+      "Returning 200 with { error: \"...\" } inside. Programs think it worked. Send a 4xx or 5xx status with the error.",
+      "Sending error.message from a database to the user. It can show table names or secrets. Log it, and send your own words.",
+      "Letting the caller choose any page size. Someone will ask for a million rows. Set the size yourself, or set a maximum."
+    ],
+    "task": "Design and build an API for a college library: list books with a search and pages, read one book, and add a book. Decide the addresses, methods, status codes and error shape before you write code. Then test eight requests from the terminal, at least four of them wrong on purpose.",
+    "questions": [
+      {
+        "q": "Which request fits REST for deleting note 7?",
+        "options": [
+          "DELETE /api/notes/7",
+          "GET /api/deleteNote?id=7",
+          "POST /api/notes/delete/7",
+          "GET /api/notes/7/delete"
+        ],
+        "answer": 0,
+        "why": "The address names the note and the method says what to do. GET must not change data."
+      },
+      {
+        "q": "A caller sends broken JSON, and your API answers 500. What should change?",
+        "options": [
+          "Nothing, because the caller is wrong",
+          "Return 200 with an error message",
+          "Catch the parse error and answer 400",
+          "Return 404"
+        ],
+        "answer": 2,
+        "why": "A 500 says the server has a fault. Broken input is something the caller can fix, so 400 is right."
+      },
+      {
+        "q": "There are 41 results and the page size is 10. What is on page 5?",
+        "options": [
+          "10 items",
+          "1 item",
+          "No items",
+          "An error"
+        ],
+        "answer": 1,
+        "why": "Four full pages hold 40 items, so one item is left for page 5."
+      },
+      {
+        "q": "You limit calls by IP address. Students in one hostel complain about 429. Why?",
+        "options": [
+          "The limit counts failed calls twice",
+          "Their phones are too old",
+          "The hostel blocks your API",
+          "They share one IP address, so their calls are counted together"
+        ],
+        "answer": 3,
+        "why": "Many people can sit behind one address. After login, count by user id."
+      },
+      {
+        "q": "Your app runs on three servers and keeps the counter in memory, with a limit of 20. How many calls can one user make in a minute?",
+        "options": [
+          "Exactly 20",
+          "Up to 60, because each server counts alone",
+          "None after the first server is full",
+          "20 on the fastest server only"
+        ],
+        "answer": 1,
+        "why": "Each server sees only its own calls. A shared store gives one true count."
+      }
+    ],
+    "prompt": "Act as a careful API reviewer. I will show you the addresses, methods, status codes and error replies of an API I designed. Ask me what happens for an empty body, a huge page number and a missing item. Point out one problem at a time, and let me fix it before you go on.",
+    "links": [
+      {
+        "name": "Next.js: Route handlers",
+        "url": "https://nextjs.org/docs/app/getting-started/route-handlers"
+      },
+      {
+        "name": "Next.js: revalidateTag",
+        "url": "https://nextjs.org/docs/app/api-reference/functions/revalidateTag"
+      },
+      {
+        "name": "Zod: Formatting errors",
+        "url": "https://zod.dev/error-formatting"
+      },
+      {
+        "name": "MDN: HTTP status codes",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Status"
+      }
+    ]
+  },
+  {
+    "n": 12,
+    "goal": "design tables, write SQL and use Drizzle to store your app data in PostgreSQL.",
+    "lesson": [
+      "A small kirana shop can keep its credit in one notebook. When two people write at the same time, or a page tears, the numbers go wrong. Saving to a JSON file has the same problems. A database is the notebook with a strict keeper. It lets many people write safely, refuses entries that break the rules, and finds one line among millions quickly.",
+      "PostgreSQL stores data in tables. A table has columns, which say what is stored, and rows, which are the entries. Each row has a primary key, an id that is never repeated. A row in one table can point to a row in another with a foreign key. You ask questions in SQL. SELECT reads, INSERT adds, UPDATE changes and DELETE removes. A join puts matching rows from two tables side by side.",
+      "In a TypeScript app, you often use an ORM, a library that lets you write queries as typed code. This course uses Drizzle, which stays close to SQL. You describe the tables in one file. Drizzle then gives you types for every row and writes migrations. A migration is a small SQL file that changes the shape of the database, kept in Git with your code.",
+      "Professionals let the database protect the data. NOT NULL, UNIQUE, CHECK and foreign keys keep working even when the app has a bug. They group changes that belong together in a transaction, so half a payment is never saved. Things go wrong when people edit production tables by hand, forget a WHERE in an UPDATE, or add an index for every column."
+    ],
+    "topics": [
+      {
+        "name": "Tables and relations",
+        "what": "Tables hold one kind of thing each, and keys connect them.",
+        "explain": "Keep customers in one table and orders in another. An order does not repeat the name and phone. It stores customer_id, which points to the customer. If Asha changes her phone, you update one row. This is a one-to-many relation: one customer, many orders. For many-to-many, such as students and courses, add a third table with student_id and course_id. Its rows say who takes what.",
+        "tip": "Store money as whole paise or rupees in an integer or numeric column. A floating-point column can lose small amounts."
+      },
+      {
+        "name": "Queries and joins",
+        "what": "Asking for rows, and matching rows from two tables.",
+        "explain": "SELECT name FROM customers WHERE id = 1 reads one name. JOIN matches rows by a condition, such as ON o.customer_id = c.id. A plain join drops customers with no orders. A LEFT JOIN keeps them, with empty order columns. GROUP BY makes one row per group, so you can use count and sum. Never build SQL by joining strings with user input. Send values as parameters, which Drizzle does for you.",
+        "tip": "If a total looks too big, check your joins. Joining two one-to-many tables at once repeats rows and counts them twice."
+      },
+      {
+        "name": "Indexes",
+        "what": "A sorted lookup that finds rows without reading the whole table.",
+        "explain": "To find a word in a textbook, you use the index at the back and do not read every page. A database index works the same way. CREATE INDEX orders_customer_idx ON orders (customer_id) makes \"orders of this customer\" fast. A primary key and a UNIQUE column get an index automatically. A foreign key column does not, so add one if you search by it. Each index takes space and makes writes a little slower.",
+        "tip": "Put EXPLAIN ANALYZE before a slow SELECT. If it reads a huge table row by row for a few results, an index may help."
+      },
+      {
+        "name": "Transactions",
+        "what": "A group of changes that all happen, or none do.",
+        "explain": "In a UPI payment, money leaves one account and enters another. If the power fails between the two steps, nobody should lose money. BEGIN starts a transaction, COMMIT saves everything, and ROLLBACK cancels everything. In Drizzle, write db.transaction(async (tx) => { ... }) and use tx for each query inside. If the function throws an error, all its changes are cancelled.",
+        "tip": "Keep transactions short. Do not wait for an email or an AI answer inside one, because it may block other users."
+      },
+      {
+        "name": "Using an ORM",
+        "what": "A library that maps tables to typed code.",
+        "explain": "With Drizzle, db.select().from(notes).where(eq(notes.id, 7)) becomes SELECT ... WHERE id = $1, and the result is typed. Rename a column in the schema, and TypeScript shows every place that must change. select returns an array, so take the first item for one row. It may be undefined. You still need SQL, because you must understand what the ORM sends and what is slow.",
+        "tip": "Drizzle has a sql template for special cases. Values you put in it with ${} are sent as parameters, not pasted into the text."
+      },
+      {
+        "name": "Migrations",
+        "what": "Small, ordered SQL files that change the shape of the database.",
+        "explain": "You add a due_date column in lib/schema.ts. npx drizzle-kit generate compares it with the last version and writes a new SQL file. Read that file, then run npx drizzle-kit migrate to apply it. Drizzle remembers which files have run, so your teammate and the live server reach the same shape. Once a migration has run elsewhere, do not edit it. Make a new one.",
+        "tip": "Adding a NOT NULL column to a table with rows fails unless it has a default. Add it as optional, fill it, then make it NOT NULL."
+      }
+    ],
+    "examples": [
+      {
+        "title": "Tables, rows and a join in SQL",
+        "lang": "sql",
+        "code": "CREATE TABLE customers (\n  id integer GENERATED ALWAYS AS IDENTITY PRIMARY KEY,\n  name text NOT NULL,\n  phone text NOT NULL UNIQUE\n);\n\nCREATE TABLE orders (\n  id integer GENERATED ALWAYS AS IDENTITY PRIMARY KEY,\n  customer_id integer NOT NULL REFERENCES customers (id),\n  amount integer NOT NULL CHECK (amount > 0)\n);\n\nCREATE INDEX orders_customer_idx ON orders (customer_id);\n\nINSERT INTO customers (name, phone) VALUES\n  ('Asha', '9000000001'),\n  ('Ravi', '9000000002'),\n  ('Meena', '9000000003');\n\nINSERT INTO orders (customer_id, amount) VALUES\n  (1, 250), (1, 400), (2, 120);\n\n-- Every customer, even one with no orders\nSELECT c.name, count(o.id) AS orders,\n       coalesce(sum(o.amount), 0) AS total\nFROM customers c\nLEFT JOIN orders o ON o.customer_id = c.id\nGROUP BY c.id, c.name\nORDER BY total DESC;",
+        "output": " name  | orders | total\n-------+--------+-------\n Asha  |      2 |   650\n Ravi  |      1 |   120\n Meena |      0 |     0\n(3 rows)",
+        "explain": "The rules sit in the tables: no order without a customer, and no amount of zero. LEFT JOIN keeps Meena, who has no orders. Her sum would be empty, so coalesce turns it into 0. The output shows the result of the last query."
+      },
+      {
+        "title": "Three files: schema, connection and Drizzle Kit",
+        "lang": "typescript",
+        "code": "// lib/schema.ts\nimport {\n  index, integer, pgTable, text, timestamp,\n} from 'drizzle-orm/pg-core'\n\nconst id = () =>\n  integer('id').primaryKey().generatedAlwaysAsIdentity()\n\nexport const subjects = pgTable('subjects', {\n  id: id(),\n  name: text('name').notNull().unique(),\n})\n\nexport const notes = pgTable('notes', {\n  id: id(),\n  subjectId: integer('subject_id').references(() => subjects.id),\n  title: text('title').notNull(),\n  body: text('body').notNull().default(''),\n  createdAt: timestamp('created_at', { withTimezone: true })\n    .notNull()\n    .defaultNow(),\n}, (table) => [index('notes_subject_idx').on(table.subjectId)])\n\n// lib/db.ts\nimport { drizzle } from 'drizzle-orm/node-postgres'\n\nexport const db = drizzle(process.env.DATABASE_URL!)\n\n// drizzle.config.ts\nimport 'dotenv/config'\nimport { defineConfig } from 'drizzle-kit'\n\nexport default defineConfig({\n  dialect: 'postgresql',\n  schema: './lib/schema.ts',\n  out: './drizzle',\n  dbCredentials: { url: process.env.DATABASE_URL! },\n})",
+        "explain": "Paste each part into the file named in its comment. The schema describes the tables. lib/db.ts exports db, which the rest of the course uses. drizzle.config.ts tells the command-line tool where the schema is and where to write migrations. The database address comes from the .env file."
+      },
+      {
+        "title": "lib/notes.ts with a real database",
+        "lang": "typescript",
+        "code": "import { desc, eq } from 'drizzle-orm'\nimport { z } from 'zod'\nimport { db } from './db'\nimport { notes, subjects } from './schema'\n\nexport const NoteInput = z.object({\n  title: z.string().trim().min(1, 'Write a title').max(80),\n  body: z.string().trim().max(5000, 'Keep it under 5000 letters'),\n})\n\nexport function listNotes() {\n  return db\n    .select({\n      id: notes.id, title: notes.title, subject: subjects.name,\n    })\n    .from(notes)\n    .leftJoin(subjects, eq(notes.subjectId, subjects.id))\n    .orderBy(desc(notes.createdAt), desc(notes.id))\n}\n\nexport async function getNote(id: number) {\n  const [note] = await db.select().from(notes).where(eq(notes.id, id))\n  return note\n}\n\nexport async function addNote(input: z.infer<typeof NoteInput>) {\n  const [note] = await db.insert(notes).values(input).returning()\n  return note\n}\n\n// Move every note, then delete the empty subject. Both or neither.\nexport function mergeSubjects(from: number, into: number) {\n  if (from === into) throw new Error('Choose two subjects')\n  return db.transaction(async (tx) => {\n    await tx\n      .update(notes)\n      .set({ subjectId: into })\n      .where(eq(notes.subjectId, from))\n    await tx.delete(subjects).where(eq(subjects.id, from))\n  })\n}",
+        "explain": "This replaces the JSON file from chapter 10 and keeps the same function names, so your pages need almost no change. returning() gives back the new row with its id. In mergeSubjects, the move and the delete are one transaction, so a failure cannot leave the job half done."
+      }
+    ],
+    "table": {
+      "title": "Rules the database can keep for you",
+      "head": [
+        "Rule",
+        "What it stops"
+      ],
+      "rows": [
+        [
+          "PRIMARY KEY",
+          "Two rows with the same id"
+        ],
+        [
+          "NOT NULL",
+          "A missing value"
+        ],
+        [
+          "UNIQUE",
+          "The same phone number twice"
+        ],
+        [
+          "CHECK",
+          "An order of minus 50 rupees"
+        ],
+        [
+          "REFERENCES",
+          "An order for a customer who does not exist"
+        ]
+      ]
+    },
+    "lab": {
+      "title": "Move the notes app to PostgreSQL",
+      "steps": [
+        "Install Docker Desktop. Then run: docker run --name notes-db -e POSTGRES_PASSWORD=secret -p 5432:5432 -d pgvector/pgvector:pg18. Chapter 18 needs the pgvector part.",
+        "Open SQL with docker exec -it notes-db psql -U postgres, paste the first example and compare the result. Type \\q to leave.",
+        "In the notes app, run npm install drizzle-orm pg dotenv and npm install -D drizzle-kit @types/pg. The Drizzle site may show a newer built-in driver. The pg driver used here is also supported.",
+        "Put DATABASE_URL=postgres://postgres:secret@localhost:5432/postgres in a file named .env, and check that .gitignore covers it.",
+        "Add the three files from the second example. Run npx drizzle-kit generate, read the new SQL file, then run npx drizzle-kit migrate.",
+        "Replace lib/notes.ts with the third example. In actions.ts, import refresh from next/cache and call refresh() in place of updateTag, because this list is no longer cached. Remove revalidateTag from the API route.",
+        "Add a note, stop the app, start it again and look for the note."
+      ],
+      "result": "The note is still there after a restart, and SELECT * FROM notes; in psql shows it too. The drizzle folder holds a SQL file that you can read."
+    },
+    "remember": [
+      "One table for each kind of thing. Connect them with keys.",
+      "Let the database enforce the rules that must always be true.",
+      "Add an index for columns you search by often, not for every column.",
+      "Changes that belong together go in one transaction.",
+      "Change the shape of a database only through migrations."
+    ],
+    "mistakes": [
+      "Running UPDATE or DELETE without WHERE, which changes every row. Run a SELECT with the same WHERE first and look at the rows.",
+      "Using db inside a transaction instead of tx. Those queries run outside it and are not rolled back. Use tx for every query inside.",
+      "Running one query for each item in a list. Fifty notes become fifty-one queries. Use a join, or load all the related rows with one query."
+    ],
+    "task": "Design a database for a coaching centre with students, batches, and which student is in which batch, plus fee payments. Write the tables with keys and rules, add sample rows, and write three queries: students in one batch, total paid by each student, and students who have paid nothing.",
+    "questions": [
+      {
+        "q": "A shop has customers and orders. Where do you store the link between them?",
+        "options": [
+          "A list of order ids in customers",
+          "The customer's name in orders",
+          "A customer_id column in orders",
+          "In a separate database"
+        ],
+        "answer": 2,
+        "why": "On the \"many\" side, each order points to its one customer with a foreign key."
+      },
+      {
+        "q": "You want all customers with their order count, including those with none. Which join?",
+        "options": [
+          "LEFT JOIN from customers to orders",
+          "JOIN from customers to orders",
+          "JOIN from orders to customers",
+          "No join can do this"
+        ],
+        "answer": 0,
+        "why": "A LEFT JOIN keeps every row of the first table, even when nothing matches."
+      },
+      {
+        "q": "In a transaction, step 1 succeeds and step 2 throws an error. What is saved?",
+        "options": [
+          "Step 1 only",
+          "Step 2 only",
+          "Both steps",
+          "Nothing"
+        ],
+        "answer": 3,
+        "why": "A transaction saves everything or nothing. The error rolls back step 1."
+      },
+      {
+        "q": "You search orders by customer_id, and it is slow on a big table. The column is a foreign key. What is likely true?",
+        "options": [
+          "Foreign keys always have an index",
+          "PostgreSQL did not create an index for it, so you should add one",
+          "Indexes work only on id columns",
+          "The table needs more columns"
+        ],
+        "answer": 1,
+        "why": "PostgreSQL makes indexes for primary keys and unique columns, but not for foreign key columns."
+      },
+      {
+        "q": "A migration ran on the live server yesterday. Today you see that a column name in it is wrong. What do you do?",
+        "options": [
+          "Edit the old file and run it again",
+          "Rename the column by hand on the live server",
+          "Create a new migration that renames the column",
+          "Delete the drizzle folder and start again"
+        ],
+        "answer": 2,
+        "why": "The old file is already marked as done there. A new migration brings every copy of the database to the same shape."
+      }
+    ],
+    "prompt": "Help me practise database design. Name a small Indian business, such as a tuition class or a scooter repair shop. Ask me to propose tables, keys and rules. Then ask me to write three SQL queries for it, from easy to hard. Check my joins and tell me if any rule belongs in the database.",
+    "links": [
+      {
+        "name": "PostgreSQL: Constraints",
+        "url": "https://www.postgresql.org/docs/current/ddl-constraints.html"
+      },
+      {
+        "name": "Drizzle: PostgreSQL setup",
+        "url": "https://orm.drizzle.team/docs/get-started-postgresql"
+      },
+      {
+        "name": "Drizzle: Transactions",
+        "url": "https://orm.drizzle.team/docs/transactions"
+      },
+      {
+        "name": "Drizzle: Indexes and constraints",
+        "url": "https://orm.drizzle.team/docs/indexes-constraints"
+      }
+    ]
+  },
+  {
+    "n": 13,
+    "goal": "add safe login to a Next.js app and make sure each user can reach only their own data.",
+    "lesson": [
+      "Think of a hostel. At the gate, the guard checks your ID card. That proves who you are. But the card does not open every room. Your key opens only yours, and the warden's key opens more. Apps need the same two checks. Login proves who the user is. Permission decides what that user may see and change. Many serious leaks happen because an app did the first check and forgot the second.",
+      "After a correct login, the server creates a session, which is a row in the database with a random secret. The browser keeps that secret in a cookie and sends it with each request. The server looks it up and knows who is asking. This course uses Better Auth, a library that runs inside your app and keeps users and sessions in your own PostgreSQL. It handles password hashing, cookies and Google sign-in.",
+      "Your main job is the second check. Put it next to the data, not only on the page. A function such as getNote(id) should ask for the current user and search for a note with that id and that owner. Then no page, server function or API route can forget. If the note belongs to someone else, the answer is simply \"not found\".",
+      "Professionals do not write their own password code, because small mistakes there are invisible until an attack. They also test permissions like a thief would: log in as one user and ask for another user's id. The common failure is hiding a button and calling it security. The request behind the button still works for anyone who knows how to send it."
+    ],
+    "topics": [
+      {
+        "name": "Authentication and authorization",
+        "what": "Authentication asks who you are. Authorization asks what you may do.",
+        "explain": "Your train ticket and ID show the ticket checker who you are. The coach and seat number say where you may sit. In an app, a missing or wrong login gives 401, and a logged-in user without permission gives 403. For private items, many apps answer 404 instead, so a stranger cannot even learn that note 57 exists. Always do both checks, in this order.",
+        "tip": "In a code review, ask two questions for each query: who is calling, and does this row belong to them?"
+      },
+      {
+        "name": "Passwords and passkeys",
+        "what": "Two ways to prove identity: a shared secret, or a key kept on the device.",
+        "explain": "Never store a password. Store a hash, which is a one-way result that cannot be turned back. Better Auth does this for you with scrypt, a slow method that makes guessing costly. A passkey avoids the secret completely. The phone keeps a private key and signs a challenge after your fingerprint or PIN. The key works only for the real site, so a fake page cannot steal it. Better Auth has a passkey plugin.",
+        "tip": "Show the same message for a wrong email and a wrong password. Otherwise strangers can find out who has an account."
+      },
+      {
+        "name": "Sessions and cookies",
+        "what": "A session remembers a login. A cookie carries its secret id.",
+        "explain": "A cookie is a small text that the browser stores and sends back to the same site. The session cookie should be httpOnly, so scripts on the page cannot read it, and Secure, so it travels only over HTTPS. SameSite limits sending it from other websites. By default, Better Auth sessions last 7 days and are extended while you use the app. Deleting the session row logs that device out.",
+        "tip": "Offer \"sign out of all devices\" and end other sessions when a password changes. People use shared computers in labs and cafes."
+      },
+      {
+        "name": "Sign in with Google",
+        "what": "Google confirms the person, and your app starts its own session.",
+        "explain": "The user presses the button and goes to Google. After they agree, Google sends them back to your site with a short code. Your server exchanges the code for their name and email, and then creates a normal session. You never see the Google password. In Google Cloud Console, create an OAuth client and add the exact return address: http://localhost:3000/api/auth/callback/google. Add your real domain later.",
+        "tip": "If Google shows a redirect_uri_mismatch error, compare the address letter by letter, including http or https and the port."
+      },
+      {
+        "name": "Roles and ownership checks",
+        "what": "Rules based on what a user is, and on what a user owns.",
+        "explain": "A role is a group, such as student, teacher or admin. An ownership check compares the user_id of a row with the id of the caller. Most apps need both: a student edits their own notes, and an admin may remove any note. Put the owner in the WHERE part of the query, as in the third example. The role must come from the database, never from the request.",
+        "tip": "Give new users the lowest role. Change a role by hand or on an admin page, and keep a record of who did it."
+      },
+      {
+        "name": "Protecting pages and APIs",
+        "what": "Checking the user in every page, server function and route handler.",
+        "explain": "In a page, call requireUser() inside a Suspense boundary. It sends visitors to /login. In an API route, call getUser() and answer 401 yourself, because a program cannot use a login page. Next.js also has proxy.ts, which runs before a request reaches a page. In version 16 it replaced middleware.ts. It is good for a quick redirect, but it must not be the only check, since a small change to its path list can leave a page open.",
+        "tip": "A layout is a weak place for the check. It does not run again on every move between its pages."
+      }
+    ],
+    "examples": [
+      {
+        "title": "lib/auth.ts: login setup and two helpers",
+        "lang": "typescript",
+        "code": "import { betterAuth } from 'better-auth'\nimport { drizzleAdapter } from 'better-auth/adapters/drizzle'\nimport { nextCookies } from 'better-auth/next-js'\nimport { headers } from 'next/headers'\nimport { redirect } from 'next/navigation'\nimport { db } from './db'\nimport * as schema from './schema'\n\nexport const auth = betterAuth({\n  database: drizzleAdapter(db, { provider: 'pg', schema }),\n  emailAndPassword: { enabled: true },\n  socialProviders: {\n    google: {\n      clientId: process.env.GOOGLE_CLIENT_ID as string,\n      clientSecret: process.env.GOOGLE_CLIENT_SECRET as string,\n    },\n  },\n  user: {\n    additionalFields: {\n      // input: false means a visitor can never choose the role\n      role: { type: 'string', defaultValue: 'student', input: false },\n    },\n  },\n  plugins: [nextCookies()], // keep this one last\n})\n\n// The signed-in user, or null. Use it in API routes.\nexport async function getUser() {\n  const session = await auth.api.getSession({\n    headers: await headers(),\n  })\n  return session?.user ?? null\n}\n\n// The signed-in user. Anyone else is sent to the login page.\nexport async function requireUser() {\n  const user = await getUser()\n  if (!user) redirect('/login')\n  return user\n}",
+        "explain": "auth holds the settings. getUser returns the signed-in user or null. requireUser never returns null, because redirect stops the function. Later chapters import these two helpers. The adapter needs your tables, so the schema file must also export the tables that Better Auth generates in the lab."
+      },
+      {
+        "title": "app/login/login-form.tsx",
+        "lang": "tsx",
+        "code": "'use client'\nimport { createAuthClient } from 'better-auth/react'\nimport { useRouter } from 'next/navigation'\nimport { useState } from 'react'\n\nconst authClient = createAuthClient()\n\nexport function LoginForm() {\n  const router = useRouter()\n  const [message, setMessage] = useState('')\n  const [email, setEmail] = useState('') // stays after an error\n\n  async function signIn(form: FormData) {\n    const { error } = await authClient.signIn.email({\n      email,\n      password: String(form.get('password')),\n    })\n    if (error) setMessage('Email or password is wrong.')\n    else router.push('/notes')\n  }\n\n  const google = () =>\n    authClient.signIn.social({\n      provider: 'google',\n      callbackURL: '/notes',\n    })\n\n  return (\n    <form action={signIn}>\n      <label htmlFor=\"email\">Email</label>\n      <input id=\"email\" type=\"email\" autoComplete=\"username\" required\n        value={email} onChange={(e) => setEmail(e.target.value)} />\n      <label htmlFor=\"password\">Password</label>\n      <input id=\"password\" name=\"password\" type=\"password\"\n        autoComplete=\"current-password\" required />\n      {message && <p role=\"alert\">{message}</p>}\n      <button>Sign in</button>\n      <button type=\"button\" onClick={google}>Use Google</button>\n    </form>\n  )\n}",
+        "explain": "The client library calls the auth routes on your own server. autoComplete helps password managers fill the right field. The message does not say which value was wrong. Google sign-in leaves the page, so callbackURL says where to return."
+      },
+      {
+        "title": "lib/notes.ts: each user sees their own notes",
+        "lang": "typescript",
+        "code": "import { and, desc, eq } from 'drizzle-orm'\nimport { z } from 'zod'\nimport { requireUser } from './auth'\nimport { db } from './db'\nimport { notes } from './schema'\n\n// NoteInput and mergeSubjects stay here, as they were in chapter 12\n\nexport async function listNotes() {\n  const user = await requireUser()\n  return db\n    .select({ id: notes.id, title: notes.title })\n    .from(notes)\n    .where(eq(notes.userId, user.id))\n    .orderBy(desc(notes.id))\n}\n\nexport async function getNote(id: number) {\n  const user = await requireUser()\n  const mine = and(eq(notes.id, id), eq(notes.userId, user.id))\n  const [note] = await db.select().from(notes).where(mine)\n  return note // undefined when it belongs to someone else\n}\n\nexport async function addNote(input: z.infer<typeof NoteInput>) {\n  const user = await requireUser()\n  const values = { ...input, userId: user.id }\n  const [note] = await db.insert(notes).values(values).returning()\n  return note\n}\n\n// An admin may delete any note. A student, only their own.\nexport async function deleteNote(id: number) {\n  const user = await requireUser()\n  const mine = and(eq(notes.id, id), eq(notes.userId, user.id))\n  const deleted = await db\n    .delete(notes)\n    .where(user.role === 'admin' ? eq(notes.id, id) : mine)\n    .returning({ id: notes.id })\n  return deleted.length === 1\n}",
+        "explain": "Every function finds the user itself, so a page cannot forget. The owner is part of the WHERE, so a guessed id finds nothing. deleteNote returns false when no row was removed, and the caller can then show \"Note not found\"."
+      }
+    ],
+    "table": {
+      "title": "Where to check, and what to do",
+      "head": [
+        "Place",
+        "Check",
+        "If it fails"
+      ],
+      "rows": [
+        [
+          "Page",
+          "requireUser()",
+          "Go to /login"
+        ],
+        [
+          "Server function",
+          "requireUser(), then the owner",
+          "Go to /login, or return an error"
+        ],
+        [
+          "Route handler",
+          "getUser(), then the owner",
+          "401, 403 or 404"
+        ],
+        [
+          "Database query",
+          "user_id in WHERE",
+          "No row is found"
+        ],
+        [
+          "proxy.ts",
+          "Is there a cookie?",
+          "Early redirect only"
+        ]
+      ]
+    },
+    "lab": {
+      "title": "Add login to the notes app",
+      "steps": [
+        "Run npm install better-auth. In .env, set BETTER_AUTH_URL=http://localhost:3000 and BETTER_AUTH_SECRET to the value from npx auth@latest secret. Create lib/auth.ts from the first example.",
+        "Run npx auth@latest generate --output lib/auth-schema.ts. Then add export * from './auth-schema' to lib/schema.ts.",
+        "In lib/schema.ts, import user from ./auth-schema and add userId: text('user_id').notNull().references(() => user.id) to notes. Old practice notes have no owner, so delete them with DELETE FROM notes; in psql. Run drizzle-kit generate and migrate.",
+        "Create app/api/auth/[...all]/route.ts. Import toNextJsHandler from better-auth/next-js and auth from @/lib/auth, and write export const { GET, POST } = toNextJsHandler(auth).",
+        "Create app/login/page.tsx with the login form. Make a similar form for sign-up that calls authClient.signUp.email with name, email and password.",
+        "Replace lib/notes.ts with the third example, and keep NoteInput and mergeSubjects. In the notes API, call getUser() first and answer 401 when it is null.",
+        "Make two accounts in two browsers. Save a note in one, and open its address in the other.",
+        "For Google, create an OAuth client in Google Cloud Console and put its id and secret in .env."
+      ],
+      "result": "Without login, /notes sends you to /login, and the API answers 401. The second account gets \"not found\" for the first account's note."
+    },
+    "remember": [
+      "Login says who. Permission says what. Check both.",
+      "Put the owner check in the query, close to the data.",
+      "Pages redirect. APIs answer 401.",
+      "A hidden button is not protection.",
+      "Use a proven library for passwords and sessions."
+    ],
+    "mistakes": [
+      "Taking userId from the request body. Anyone can write another id there. Take it from the session on the server.",
+      "Relying on proxy.ts alone. A cookie can exist and still be false or expired. Check the session where you read the data.",
+      "Allowing the role field at sign-up. Someone will send role: \"admin\". Set input: false so that the server ignores or refuses it."
+    ],
+    "task": "Add a teacher role to the notes app. A teacher can read all notes in one subject but can change only their own. Write the rules as a small table first, then code them inside lib/notes.ts. Prove each rule with two accounts, including at least two attempts that must fail.",
+    "questions": [
+      {
+        "q": "A logged-in student opens an admin report and is refused. Which check stopped them?",
+        "options": [
+          "Authentication",
+          "Hashing",
+          "Authorization",
+          "The cookie"
+        ],
+        "answer": 2,
+        "why": "The app knows who they are. It refused because of what they may do."
+      },
+      {
+        "q": "getNote(id) searches by id only, but the page shows only links to the user's own notes. What is the problem?",
+        "options": [
+          "None, because the links are correct",
+          "Any user can type another id in the address and read that note",
+          "The query is slow",
+          "The page needs a client component"
+        ],
+        "answer": 1,
+        "why": "Links do not limit addresses. The query must include the owner."
+      },
+      {
+        "q": "Why does a passkey protect against a fake login page?",
+        "options": [
+          "The key works only for the real site, so the fake page gets nothing useful",
+          "It is longer than a password",
+          "It is sent in an encrypted email",
+          "The user must change it every month"
+        ],
+        "answer": 0,
+        "why": "The device ties the key to the site address. There is no secret for the user to type into the wrong page."
+      },
+      {
+        "q": "A program calls your API without a session. Why is requireUser() a poor choice there?",
+        "options": [
+          "It is slower than getUser()",
+          "It works only in client components",
+          "It deletes the session",
+          "It redirects to a login page, which the program cannot use"
+        ],
+        "answer": 3,
+        "why": "An API should answer 401 with a clear message, so the caller knows what to do."
+      },
+      {
+        "q": "An admin is changed back to student, but a cookie on their phone still has the text role=admin. What should your server trust?",
+        "options": [
+          "The cookie, because it is newer",
+          "Both, if they agree",
+          "The role in the database, found through the session",
+          "The role sent by the page"
+        ],
+        "answer": 2,
+        "why": "Anything stored on the device can be old or changed by the user. The server reads the role from its own data."
+      }
+    ],
+    "prompt": "Play the role of a security tester for my learning app. I will describe a page, a server function or an API route and how it checks the user. Try to think of a request that breaks the rule, and ask me whether it would work. Explain one weakness at a time in simple words.",
+    "links": [
+      {
+        "name": "Better Auth: Installation",
+        "url": "https://better-auth.com/docs/installation"
+      },
+      {
+        "name": "Better Auth: Next.js integration",
+        "url": "https://better-auth.com/docs/integrations/next"
+      },
+      {
+        "name": "Next.js: Authentication",
+        "url": "https://nextjs.org/docs/app/guides/authentication"
+      },
+      {
+        "name": "MDN: Passkeys",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/Security/Authentication/Passkeys"
+      }
+    ]
+  },
+  {
+    "n": 14,
+    "goal": "test your app at three levels and let every pull request be checked for you.",
+    "lesson": [
+      "Before a school bus leaves, the driver checks the brakes, the lights and the doors. The checks are short, and the driver does the same ones each day. Nobody waits for an accident to find out. Automatic tests are that checklist for code. You write a check once, and the computer repeats it after every change, in seconds, without getting bored.",
+      "There are three common levels. A unit test checks one function: given these numbers, do we get this result? A component test draws one piece of the screen and uses it like a person would. An end-to-end test opens a real browser and walks through the whole app, with server and database. The lower levels are fast and point to the exact problem. The top level is slow, but it proves that the parts work together.",
+      "Other tools check code without running it. TypeScript finds wrong types. A linter finds risky patterns, such as a missing dependency in an Effect. A formatter settles spaces and line breaks, so reviews are about ideas and not commas. Continuous integration, or CI, runs all of these on a clean machine for each pull request.",
+      "Professionals do not chase a perfect coverage number. They test what would hurt if it broke: money, permissions, data loss and the main path of a user. When a bug is reported, they first write a test that fails because of it, and then fix it. Tests go wrong when they check how the code is written instead of what it does. Then every small tidy-up breaks them."
+    ],
+    "topics": [
+      {
+        "name": "What to test",
+        "what": "Choosing the checks that protect users most for the least effort.",
+        "explain": "List what must never go wrong. In a fees app, that could be: the balance is correct, a student cannot see another student's fees, and paying works. Test those first. Then test the edges: zero, one, the maximum, empty text and missing data. You can leave out simple text on a page and code inside libraries. For pageOf, useful cases are an empty list, a full page and a last page with one item.",
+        "tip": "Ask: if this breaks on Friday night, who is hurt? The answer gives you the order in which to write tests."
+      },
+      {
+        "name": "Unit tests with Vitest",
+        "what": "Fast checks of single functions.",
+        "explain": "A test has three parts: prepare, act and compare. expect(pageOf([1, 2, 3], 2, 2).items).toEqual([3]) does all three in one line. toBe compares simple values, and toEqual compares the contents of objects and lists. Files that end in .test.ts are found automatically. npx vitest watches your files and runs the tests again on each save. npx vitest run does it once and stops.",
+        "tip": "If a function is hard to test, it often does too much. Move the calculation out of the database or screen code and test it alone."
+      },
+      {
+        "name": "Component tests",
+        "what": "Drawing one component and using it the way a person does.",
+        "explain": "React Testing Library draws the component in jsdom, a pretend browser without a real screen. Find things by role and name, as a screen reader does: screen.getByRole(\"button\", { name: \"Save note\" }). Then click with user-event and check what appears. Replace server calls with a small fake, so the test stays fast. Vitest cannot draw async server components, so check those pages with end-to-end tests.",
+        "tip": "If a file draws more than one component, import afterEach from vitest and cleanup from React Testing Library, and add afterEach(cleanup). Otherwise old screens stay on the page."
+      },
+      {
+        "name": "End-to-end tests with Playwright",
+        "what": "A real browser walks through your running app.",
+        "explain": "Playwright opens Chromium, Firefox or WebKit and follows your steps: go to a page, fill a field, click, and expect a result. Write await expect(locator).toBeVisible(). It waits and tries again until the text appears, so you do not need fixed pauses. Give each test its own data, for example a title with the current time. Then tests do not disturb each other.",
+        "tip": "Keep only a few of these for the main paths, such as sign in, add and pay. When one fails, npx playwright show-report shows each step."
+      },
+      {
+        "name": "Linting and formatting",
+        "what": "Tools that find risky code and keep one style.",
+        "explain": "A linter reads code and warns about patterns that often cause bugs. New Next.js apps come with ESLint and its Next.js rules, and npm run lint runs it. A formatter such as Prettier rewrites spacing and quotes in one way for the whole team: npx prettier --write . does it. Biome is another choice that does both jobs. Set your editor to format when you save.",
+        "tip": "If you move a project to TypeScript 7, ESLint still needs the TypeScript 6 package beside it. Follow the setup on the Next.js ESLint page."
+      },
+      {
+        "name": "Type checks and CI",
+        "what": "Running every check on a clean machine for each change.",
+        "explain": "npx tsc --noEmit checks all types without making files. In Next.js, run npx next typegen first, because it creates types for your routes. In GitHub Actions, a YAML file in .github/workflows lists the steps. If any step fails, the pull request shows a red cross. In the repository settings, you can require a green result before anyone may merge.",
+        "tip": "Run the quick checks first, so a missing comma fails in seconds. Keep the whole run under a few minutes, or people will stop waiting for it."
+      }
+    ],
+    "examples": [
+      {
+        "title": "Vitest settings, a unit test and a component test",
+        "lang": "tsx",
+        "code": "// vitest.config.mts\nimport react from '@vitejs/plugin-react'\nimport tsconfigPaths from 'vite-tsconfig-paths'\nimport { defineConfig } from 'vitest/config'\n\nexport default defineConfig({\n  plugins: [tsconfigPaths(), react()],\n  test: { environment: 'jsdom', include: ['**/*.test.{ts,tsx}'] },\n})\n\n// lib/pages.test.ts\nimport { expect, test } from 'vitest'\nimport { pageOf } from './pages'\n\ntest('the last page holds what is left', () => {\n  const result = pageOf([1, 2, 3, 4, 5], 3, 2)\n  expect(result.items).toEqual([5])\n  expect(result.pages).toBe(3)\n})\n\n// app/notes/note-form.test.tsx\nimport { render, screen } from '@testing-library/react'\nimport userEvent from '@testing-library/user-event'\nimport { expect, test, vi } from 'vitest'\nimport { NoteForm } from './note-form'\n\n// Replace the server function: this test is about the form only\nvi.mock('./actions', () => ({\n  saveNote: async () => ({ error: 'Write a title' }),\n}))\n\ntest('shows the error that the server sends back', async () => {\n  render(<NoteForm />)\n  const save = screen.getByRole('button', { name: 'Save note' })\n  await userEvent.click(save)\n  const alert = await screen.findByRole('alert')\n  expect(alert.textContent).toBe('Write a title')\n})",
+        "explain": "Paste each part into the file named in its comment. The first test checks an edge: a last page that is not full. The second replaces the real server function, so no database is needed. It then acts like a user and reads the alert."
+      },
+      {
+        "title": "Playwright settings and two end-to-end tests",
+        "lang": "typescript",
+        "code": "// playwright.config.ts\nimport 'dotenv/config'\nimport { defineConfig } from '@playwright/test'\n\nexport default defineConfig({\n  testDir: './e2e',\n  use: { baseURL: 'http://localhost:3000' },\n  webServer: {\n    command: 'npm run build && npm run start',\n    url: 'http://localhost:3000/login',\n    reuseExistingServer: !process.env.CI,\n    timeout: 180_000,\n  },\n})\n\n// e2e/notes.spec.ts\nimport { expect, test } from '@playwright/test'\n\ntest('a visitor must sign in first', async ({ page }) => {\n  await page.goto('/notes')\n  await expect(page).toHaveURL(/\\/login$/)\n})\n\ntest('a student can add a note', async ({ page }) => {\n  await page.goto('/login')\n  await page.getByLabel('Email').fill(process.env.TEST_EMAIL!)\n  await page.getByLabel('Password').fill(process.env.TEST_PASSWORD!)\n  await page.getByRole('button', { name: 'Sign in' }).click()\n\n  const title = 'Test note ' + Date.now()\n  await page.getByLabel('Title').fill(title)\n  await page.getByRole('button', { name: 'Save note' }).click()\n  await expect(page.getByRole('link', { name: title })).toBeVisible()\n})",
+        "explain": "webServer builds and starts the app for you. The first test proves that the login check works. The second covers the main path. The account in TEST_EMAIL must exist in your test database. Files here end in .spec.ts, so Vitest does not pick them up."
+      },
+      {
+        "title": ".github/workflows/ci.yml: checks for each pull request",
+        "lang": "yaml",
+        "code": "name: Checks\non:\n  pull_request:\n  push:\n    branches: [main]\n\njobs:\n  checks:\n    runs-on: ubuntu-latest\n    env:\n      # Made-up values, only so that the build can start\n      DATABASE_URL: postgres://none:none@localhost:5432/none\n      BETTER_AUTH_SECRET: ci-only-ci-only-ci-only-ci-only-12\n      BETTER_AUTH_URL: http://localhost:3000\n    steps:\n      - uses: actions/checkout@v7\n      - uses: actions/setup-node@v7\n        with:\n          node-version: 24\n          cache: npm\n      - run: npm ci\n      - run: npx prettier --check .\n      - run: npm run lint\n      - run: npx next typegen\n      - run: npx tsc --noEmit\n      - run: npx vitest run\n      - run: npm run build",
+        "explain": "npm ci installs exactly what the lock file says. The checks go from fast to slow. The values under env are made up, so no secret is in the file. The build does not need a running database, because the private pages load their data only when a user asks."
+      }
+    ],
+    "table": {
+      "title": "Three levels of tests",
+      "head": [
+        "Level",
+        "Checks",
+        "Speed",
+        "How many"
+      ],
+      "rows": [
+        [
+          "Static checks",
+          "Types and risky patterns",
+          "Seconds",
+          "All files"
+        ],
+        [
+          "Unit",
+          "One function",
+          "Milliseconds each",
+          "Many"
+        ],
+        [
+          "Component",
+          "One piece of the screen",
+          "Under a second each",
+          "Some"
+        ],
+        [
+          "End to end",
+          "The whole app in a browser",
+          "Seconds each",
+          "A few"
+        ]
+      ]
+    },
+    "lab": {
+      "title": "Protect the notes app with checks",
+      "steps": [
+        "Use Node.js 24.15 or later. Run npm install -D vitest @vitejs/plugin-react jsdom vite-tsconfig-paths @testing-library/react @testing-library/dom @testing-library/user-event @types/node@24.",
+        "Add the three files from the first example and run npx vitest run.",
+        "Break pageOf on purpose, for example with Math.floor. Run the tests, read the failure, and put the code back.",
+        "Run npm install -D @playwright/test and npx playwright install chromium. Add the files from the second example.",
+        "Sign up a test account in the app. Put TEST_EMAIL and TEST_PASSWORD in .env, and run npx playwright test.",
+        "Run npm install -D prettier and npx prettier --write . and then npm run lint. Fix what the linter reports.",
+        "Add the CI file, push a branch and open a pull request on GitHub. Break a type, push again and look at the result."
+      ],
+      "result": "All tests pass on your laptop. The pull request shows a green tick, and it turns into a red cross when you break a type."
+    },
+    "remember": [
+      "Test what would hurt most if it broke.",
+      "Check what the user sees, not how the code is written.",
+      "Many fast tests, few slow ones.",
+      "For every bug, write a failing test first.",
+      "A check that does not run in CI will be forgotten."
+    ],
+    "mistakes": [
+      "Using a fixed pause such as waiting 3 seconds. It is too short on a slow machine and too long on a fast one. Wait for the text or address you expect.",
+      "Making tests depend on each other, so they pass only in one order. Give every test its own data.",
+      "Changing the expected value until a failing test is green. First find out whether the code or the test is wrong."
+    ],
+    "task": "Choose the riskiest rule in an app you have built, such as \"a user cannot delete another user's note\" or \"the discount never goes below zero\". Write a short list of cases, then cover them at the lowest level that can prove them. Add the tests to CI, and show one pull request that is stopped by them.",
+    "questions": [
+      {
+        "q": "You want to be sure that a discount is calculated correctly for 12 different amounts. Which level fits best?",
+        "options": [
+          "End-to-end tests",
+          "A linter rule",
+          "Component tests",
+          "Unit tests"
+        ],
+        "answer": 3,
+        "why": "It is one function with many inputs. Unit tests cover all 12 cases in milliseconds."
+      },
+      {
+        "q": "Which way of finding a button makes the strongest component test?",
+        "options": [
+          "By its role and visible name",
+          "By its CSS class",
+          "By its position on the page",
+          "By the name of its state variable"
+        ],
+        "answer": 0,
+        "why": "Role and name are what a user meets. Classes and variable names can change without any change for the user."
+      },
+      {
+        "q": "An end-to-end test sometimes fails because the list loads slowly. What is the best fix?",
+        "options": [
+          "Add a pause of 5 seconds",
+          "Run the test only at night",
+          "Wait for the expected item with a web-first assertion",
+          "Delete the test"
+        ],
+        "answer": 2,
+        "why": "await expect(...).toBeVisible() tries again until the item appears or the time limit is reached."
+      },
+      {
+        "q": "All tests pass on your laptop but fail in CI. What is a likely cause?",
+        "options": [
+          "CI uses a different programming language",
+          "Your laptop has a file or setting that is not in the repository",
+          "Tests must be written again for CI",
+          "Pull requests change your code"
+        ],
+        "answer": 1,
+        "why": "CI starts from a clean copy. Something you never committed, such as a data file or a variable, is missing there."
+      },
+      {
+        "q": "You rename an inner variable, the app works the same, and 9 tests fail. What does this tell you?",
+        "options": [
+          "The tests check how the code is written, not what it does",
+          "The rename was a bug",
+          "You need more tests",
+          "TypeScript is turned off"
+        ],
+        "answer": 0,
+        "why": "Good tests stay green when behaviour stays the same. These ones are tied to internal details."
+      }
+    ],
+    "prompt": "I want to learn what to test. I will describe a feature of my app. Ask me what could go wrong and who would be hurt. Then help me choose the level for each case: unit, component or end to end. Do not write the tests for me until I have tried to name the cases.",
+    "links": [
+      {
+        "name": "Vitest: Getting started",
+        "url": "https://vitest.dev/guide/"
+      },
+      {
+        "name": "Next.js: Vitest",
+        "url": "https://nextjs.org/docs/app/guides/testing/vitest"
+      },
+      {
+        "name": "Playwright: Best practices",
+        "url": "https://playwright.dev/docs/best-practices"
+      },
+      {
+        "name": "Next.js: ESLint",
+        "url": "https://nextjs.org/docs/app/api-reference/config/eslint"
+      }
+    ]
+  },
+  {
+    "n": 15,
+    "goal": "call an AI model safely from your server, control its cost and handle its failures.",
+    "lesson": [
+      "Imagine a very well-read assistant on the phone. You read out your question, and they answer. They remember nothing from the last call, they charge by the word, and sometimes they are wrong in a confident voice. A large language model, or LLM, is like that. Your app makes the call, sends all the information needed, and decides what to do with the answer.",
+      "The call goes from the browser to your server, and from your server to the AI provider. The server adds the secret key, the instructions and the limits. It checks that the user is signed in and that the text is not too long. This course uses the AI SDK, a library that gives one way to call many providers. The choice of model sits in one small file, so you can change it later without touching the rest.",
+      "You pay for tokens, which are small pieces of text. What you send is counted, and what comes back is counted, often at a higher price. An answer can take many seconds, and the service can be busy. So every call needs a limit on input, a limit on output and a time limit. It also needs a clear message for the user when it fails.",
+      "Professionals start with one narrow, useful job, such as summarising a note, and not with \"an AI for everything\". They log the token count and the reason the answer ended, but not private text. They treat the answer as a draft that can be wrong. The expensive mistakes are simple: a key in browser code, no login on the route, and a loop that calls the model again and again."
+    ],
+    "topics": [
+      {
+        "name": "How an LLM answers",
+        "what": "It predicts the next piece of text, again and again.",
+        "explain": "Type \"The capital of India is\" and the model finds that \"New Delhi\" is a very likely next piece. It adds it and predicts again. It learned these patterns from a huge amount of text. It does not look up facts unless you give it a source or a tool. So it can write a smooth sentence about a train that does not exist. This is called a hallucination. The same question can also get different words each time.",
+        "tip": "Give the model the facts it needs inside the request. \"Summarise this note\" is safer than \"Tell me about this topic\"."
+      },
+      {
+        "name": "Keeping the API key on the server",
+        "what": "The key is a password that spends your money.",
+        "explain": "Put the key in .env, which Git ignores, and read it only in server code. Next.js sends a variable to the browser only if its name starts with NEXT_PUBLIC_, so never use that prefix for a key. Anything in browser code can be read in developer tools. The browser calls your own route, and your route calls the provider. If a key leaks, delete it at the provider first, and then clean the code.",
+        "tip": "Add import \"server-only\" to files that must never reach the browser. The build then fails if a client component imports them."
+      },
+      {
+        "name": "Your first AI call",
+        "what": "generateText sends a prompt and returns the full answer.",
+        "explain": "Import generateText from the ai package and pass it model and prompt. It returns text, which is the answer, usage, which holds the token counts, and finishReason, which says why it ended. \"stop\" means the model finished. \"length\" means it hit your limit, so the text is cut. The function waits for the whole answer. Chapter 16 shows how to display words as they arrive.",
+        "tip": "Keep the model in one shared file. To use another provider, you install its package and change that file only."
+      },
+      {
+        "name": "System prompts",
+        "what": "Standing instructions that apply to every message.",
+        "explain": "In AI SDK 7, you pass them as instructions. Older guides call this option system. Think of the briefing a new shop assistant gets on the first day: who the customers are, what to do, what not to do, and how to answer. \"Summarise the note in 3 short sentences. Use only facts from the note. If it is empty, say so.\" is clear. \"Be helpful\" is not. Keep user text in the prompt, away from your instructions.",
+        "tip": "Instructions guide the model, but they are not a lock. A user may talk the model out of them, so enforce real rules in your code."
+      },
+      {
+        "name": "Tokens, limits and cost",
+        "what": "Text is counted in small pieces, and you pay for both directions.",
+        "explain": "A token is often a short word or a part of a long one. Hindi and other Indian scripts usually need more tokens than English for the same meaning. Input includes your instructions and any old messages you send again. maxOutputTokens limits the answer. Many models also spend output tokens on hidden thinking, so a very small limit can give you an empty answer. Read usage from real calls instead of guessing.",
+        "tip": "Prices change often. Read them on your provider's pricing page, and set a monthly budget alert there before you launch."
+      },
+      {
+        "name": "Errors and timeouts",
+        "what": "The service can be slow, busy or down, so plan for it.",
+        "explain": "A 429 means too many calls or no credit left. A 401 means the key is wrong. A 5xx means a problem at the provider. The AI SDK tries again on its own for errors that may pass, twice by default. Set timeout: 30_000 to stop a call after 30 seconds. Catch the error, log the details, and show the user one clear sentence with a next step. Keep what they typed, so they can try again.",
+        "tip": "Do not add your own retry loop on top. Two layers of three tries each can become nine paid calls."
+      }
+    ],
+    "examples": [
+      {
+        "title": "lib/model.ts and a summary route",
+        "lang": "typescript",
+        "code": "// lib/model.ts\nimport { google } from '@ai-sdk/google'\n\nconst name = process.env.MODEL\nif (!name) throw new Error('Set MODEL in your .env file')\n\nexport const model = google(name)\n\n// app/api/summary/route.ts\nimport { generateText } from 'ai'\nimport { z } from 'zod'\nimport { explainAiError } from '@/lib/ai-errors'\nimport { getUser } from '@/lib/auth'\nimport { model } from '@/lib/model'\nimport { allow } from '@/lib/rate-limit'\n\nconst Input = z.object({ text: z.string().trim().min(20).max(8000) })\nconst say = (status: number, message: string) =>\n  Response.json({ message }, { status })\n\nexport async function POST(request: Request) {\n  const user = await getUser()\n  if (!user) return say(401, 'Please sign in.')\n  if (!allow('ai:' + user.id, 5)) return say(429, 'Wait a minute.')\n  const body = await request.json().catch(() => null)\n  const input = Input.safeParse(body)\n  if (!input.success) return say(400, 'Send 20 to 8000 letters.')\n  try {\n    const { text, usage, finishReason } = await generateText({\n      model,\n      instructions: 'Summarise the note in 3 short sentences.',\n      prompt: input.data.text,\n      maxOutputTokens: 2000,\n      timeout: 30_000,\n    })\n    console.log({ user: user.id, usage, finishReason })\n    return Response.json({ text, cut: finishReason === 'length' })\n  } catch (error) {\n    console.error(error)\n    return say(502, explainAiError(error))\n  }\n}",
+        "explain": "The route checks login, limits and input before it spends money. The allow helper comes from chapter 11 and gives each user five calls a minute. cut tells the screen that the answer is not complete. The log has token counts, but not the user's text."
+      },
+      {
+        "title": "lib/ai-errors.ts: clear messages for users",
+        "lang": "typescript",
+        "code": "import { APICallError, RetryError } from 'ai'\n\nconst names = ['TimeoutError', 'AbortError']\n\n// The timeout may be wrapped inside another error\nconst isTimeout = (error: unknown): boolean =>\n  error instanceof Error &&\n  (names.includes(error.name) || isTimeout(error.cause))\n\nexport function explainAiError(error: unknown): string {\n  // After several tries, the real problem is the last error\n  const last = RetryError.isInstance(error) ? error.lastError : error\n\n  if (isTimeout(last)) {\n    return 'The answer took too long. Please try a shorter text.'\n  }\n  if (APICallError.isInstance(last)) {\n    if (last.statusCode === 429) {\n      return 'The AI service is busy. Please try again in a minute.'\n    }\n    if (last.statusCode === 401 || last.statusCode === 403) {\n      return 'AI is not set up correctly. We are looking into it.'\n    }\n  }\n  return 'The AI could not answer. Please try again.'\n}",
+        "explain": "After several failed tries, the AI SDK throws a RetryError, and the real cause is in lastError. The function turns each known problem into one sentence that a user can act on. It never shows the raw error. Unknown problems get a general message."
+      },
+      {
+        "title": "cost.ts: estimate before you launch",
+        "lang": "typescript",
+        "code": "// Example prices in rupees for one million tokens.\n// They are made up. Read the real ones on your provider's page.\nconst PRICE = { input: 25, output: 200 }\n\nfunction cost(usage: { inputTokens: number; outputTokens: number }) {\n  const input = (usage.inputTokens / 1_000_000) * PRICE.input\n  const output = (usage.outputTokens / 1_000_000) * PRICE.output\n  return input + output\n}\n\nconst oneSummary = cost({ inputTokens: 900, outputTokens: 120 })\nconst students = 500\nconst perStudentPerDay = 4\nconst month = oneSummary * students * perStudentPerDay * 30\n\nconsole.log('One summary: Rs', oneSummary.toFixed(4))\nconsole.log('One month: Rs', Math.round(month))\n\n// The same chat question costs more when old messages go with it\nfor (const oldMessages of [0, 10, 40]) {\n  const inputTokens = 200 + oldMessages * 150\n  const rupees = cost({ inputTokens, outputTokens: 120 })\n  console.log(oldMessages, 'old messages: Rs', rupees.toFixed(4))\n}",
+        "output": "One summary: Rs 0.0465\nOne month: Rs 2790\n0 old messages: Rs 0.0290\n10 old messages: Rs 0.0665\n40 old messages: Rs 0.1790",
+        "explain": "One call costs very little, but 500 students make it a monthly bill. The last lines show why long chats cost more: each new question sends the old messages again. Put in your own token counts from usage and real prices."
+      }
+    ],
+    "table": {
+      "title": "When an AI call goes wrong",
+      "head": [
+        "Sign",
+        "Meaning",
+        "What to do"
+      ],
+      "rows": [
+        [
+          "429",
+          "Too many calls or no credit",
+          "Wait, then check your limits"
+        ],
+        [
+          "401 or 403",
+          "The key is wrong or not allowed",
+          "Fix the key. Tell the team"
+        ],
+        [
+          "5xx",
+          "A problem at the provider",
+          "Try again a little later"
+        ],
+        [
+          "Timeout",
+          "The answer took too long",
+          "Shorten the text or raise the limit"
+        ],
+        [
+          "finishReason is length",
+          "The answer was cut",
+          "Raise the limit or ask for less"
+        ],
+        [
+          "Empty text",
+          "Limit used up, or blocked",
+          "Check usage and finishReason"
+        ]
+      ]
+    },
+    "lab": {
+      "title": "Summarise a note with AI",
+      "steps": [
+        "Create an API key with an AI provider. The example uses Google AI Studio. Check on its pricing page whether a free level is available to you.",
+        "Run npm install ai @ai-sdk/google. In .env, add GOOGLE_GENERATIVE_AI_API_KEY with your key, and MODEL with a text model name from the provider's model list.",
+        "Add lib/ai-errors.ts, lib/model.ts and app/api/summary/route.ts. Add a made-up MODEL value to env in your CI file. Restart the app.",
+        "Sign in to the app and open the browser console on any of its pages.",
+        "Run: const r = await fetch('/api/summary', { method: 'POST', body: JSON.stringify({ text: 'Paste a long note here.' }) }); await r.json()",
+        "Look at the usage line in your terminal. Put its numbers into cost.ts, and run it with node cost.ts.",
+        "Test the failures: sign out and call again, send a very short text, and put a wrong key in .env. Then put the right key back."
+      ],
+      "result": "You get a short summary and see the token counts in the terminal. Without login you get 401, a short text gives 400, and a wrong key gives a polite message with no technical details."
+    },
+    "remember": [
+      "The model predicts text. It does not check facts.",
+      "The key stays on the server, always.",
+      "Check login, limits and input before you call the model.",
+      "Limit the input, the output and the time.",
+      "Read usage and finishReason on every call."
+    ],
+    "mistakes": [
+      "Naming the key NEXT_PUBLIC_API_KEY to make an error go away. This publishes it. Call the model from a server route instead.",
+      "Setting maxOutputTokens very low to save money, then getting empty or cut answers. Ask for a short answer in the instructions, and keep the limit as a safety net.",
+      "Sending a whole book because the model can accept it. You pay for every token, on every call. Send only the part that matters."
+    ],
+    "task": "Add one more AI helper to your notes app: turn a note into five revision questions, or explain it in simpler words. Write clear instructions and set limits. Try ten real notes, and write down the token count, whether the answer was correct, and what you changed. Estimate the monthly cost for 200 users.",
+    "questions": [
+      {
+        "q": "A model gives a wrong train time in a very sure tone. Why can this happen?",
+        "options": [
+          "The API key is wrong",
+          "The timetable site was slow",
+          "It produces likely text and does not look facts up by itself",
+          "The output limit was too high"
+        ],
+        "answer": 2,
+        "why": "The model predicts text that fits. Without a source in the request, a likely time may be a wrong time."
+      },
+      {
+        "q": "Where is it safe to use the provider's API key?",
+        "options": [
+          "In a server route that reads it from the environment",
+          "In a client component, if the file is minified",
+          "In a NEXT_PUBLIC_ variable",
+          "In browser storage after login"
+        ],
+        "answer": 0,
+        "why": "Everything sent to the browser can be read there. Only server code can keep a secret."
+      },
+      {
+        "q": "finishReason is \"length\". What does it mean?",
+        "options": [
+          "The question was too long to send",
+          "The answer is complete",
+          "The user closed the page",
+          "The answer hit the output limit and is cut"
+        ],
+        "answer": 3,
+        "why": "The model stopped because of your limit, so the last part is missing. Tell the user or raise the limit."
+      },
+      {
+        "q": "In a chat, the tenth short question costs more than the first. Why?",
+        "options": [
+          "Providers raise the price during a chat",
+          "The old messages are sent again as input",
+          "Short questions cost more",
+          "The model remembers, and memory is charged by the day"
+        ],
+        "answer": 1,
+        "why": "The model remembers nothing between calls. The app sends the old messages each time, and they are counted as input."
+      },
+      {
+        "q": "A user finds that your route gives free AI answers without login. What should you fix first?",
+        "options": [
+          "Require login and add a limit for each user on the route",
+          "Hide the address of the route",
+          "Use a cheaper model",
+          "Write \"for students only\" in the instructions"
+        ],
+        "answer": 0,
+        "why": "The route spends your money, so it must check who is calling and how often. Hiding an address or adding instructions does not stop anyone."
+      }
+    ],
+    "prompt": "I am building one AI feature for a small app. Ask me who uses it, what text goes in, what should come out, and what a wrong answer could cause. Then help me write short, clear instructions, choose limits, and list five inputs I should test, including two difficult ones.",
+    "links": [
+      {
+        "name": "AI SDK: generateText",
+        "url": "https://ai-sdk.dev/docs/reference/ai-sdk-core/generate-text"
+      },
+      {
+        "name": "AI SDK: Google provider",
+        "url": "https://ai-sdk.dev/providers/ai-sdk-providers/google"
+      },
+      {
+        "name": "AI SDK: Migrate 6.x to 7.0",
+        "url": "https://ai-sdk.dev/docs/migration-guides/migration-guide-7-0"
+      },
+      {
+        "name": "Next.js: Environment variables",
+        "url": "https://nextjs.org/docs/app/guides/environment-variables"
+      }
+    ]
+  },
+  {
+    "n": 16,
+    "goal": "build a chat screen that streams answers, can be stopped, and remembers each conversation.",
+    "lesson": [
+      "At a dosa counter, you do not wait until the whole family's order is ready. Each dosa comes as it is made, and nobody feels the wait. Streaming does this with text. The model makes an answer piece by piece, and your app shows each piece at once. The total time is the same, but the user starts reading after a moment instead of looking at a blank screen.",
+      "Three parts work together. The route asks the model with streamText and passes the pieces on. The useChat hook in the browser sends messages, collects the pieces and gives you the list to draw. The database keeps the conversation, so it is still there tomorrow. A message is not one string. It has an id, a role and a list of parts, because later it can also hold tool results and files.",
+      "The server must own the history. If the browser sends the complete conversation, a user can invent things the assistant \"said\". So the browser sends only the newest message. The route loads the saved ones for this user, adds the new one and calls the model. The same rule makes editing simple. If a message with that id is already saved, everything from it onwards is replaced.",
+      "Professionals test the unhappy paths: a slow network, Stop in the middle, a refresh, and an error after half an answer. They treat model text as untrusted, just like text from a stranger, and never insert it as raw HTML. Problems also come from history that grows without end. Each question then sends more old text, and becomes slower and more costly."
+    ],
+    "topics": [
+      {
+        "name": "Why streaming matters",
+        "what": "Showing text as it is made, so the wait feels short.",
+        "explain": "An answer that needs 12 seconds may show its first words after one second. The user can read, see that it is going the wrong way, and stop it. That also saves tokens. Streaming does not help when the result is needed whole, such as a number for a report or a label for sorting. For those, use generateText, as in chapter 15.",
+        "tip": "Measure the time to the first word as well as the total time. The first one decides how fast your app feels."
+      },
+      {
+        "name": "The chat route",
+        "what": "A POST handler that loads history, calls the model and streams the reply.",
+        "explain": "streamText starts at once and returns a result object, so you do not await it. toUIMessageStream turns the model's pieces into chat messages, and createUIMessageStreamResponse makes an HTTP response from them. convertToModelMessages changes saved messages into the form a model expects, and it needs await. Many older guides show result.toUIMessageStreamResponse(). In AI SDK 7, that way is marked as old and will be removed.",
+        "tip": "Errors during streaming arrive after the 200 status is sent. Use onError in toUIMessageStream to choose the text that the browser gets."
+      },
+      {
+        "name": "The chat screen",
+        "what": "useChat keeps the messages and tells you what is happening.",
+        "explain": "Import useChat from @ai-sdk/react. It gives you messages, sendMessage and status. status is \"submitted\" while you wait for the first piece, \"streaming\" while text arrives, \"ready\" when it is done, and \"error\" if it failed. The hook does not hold the text box, so keep that in your own useState. To draw a message, go through its parts and show the ones with type \"text\".",
+        "tip": "Scroll down with new text only if the user is already at the bottom. Pulling them down while they read is annoying."
+      },
+      {
+        "name": "Showing Markdown safely",
+        "what": "Turning model text into headings and lists without running code from it.",
+        "explain": "Models often reply in Markdown, a simple way to mark headings, lists and bold text with symbols. react-markdown turns it into React elements and does not run HTML that is inside the text. Do not use dangerouslySetInnerHTML. A bad document could make the model write a script or a hidden image. An image address can carry private data to a stranger's server, so the example does not allow images.",
+        "tip": "Streamdown is a package made for streaming Markdown. If you use it, read how it treats raw HTML and images before you show untrusted text."
+      },
+      {
+        "name": "Stop, retry and edit",
+        "what": "Letting the user control an answer they do not want.",
+        "explain": "stop() ends the request in the browser. For the model to stop too, the route must pass abortSignal: request.signal. regenerate() removes the last answer and asks again. To edit, call sendMessage with the new text and the messageId of the old message. The hook replaces that message and removes what came after it. The server must do the same with its saved copy, or the old text comes back after a refresh.",
+        "tip": "Some hosting services do not pass the disconnect to your code unless you turn that on. Check it in the provider's log or usage page."
+      },
+      {
+        "name": "Saving conversations",
+        "what": "Keeping messages in the database so a chat survives a refresh.",
+        "explain": "Save the user's message before you call the model, so an error cannot lose it. Save again in onEnd, which gives you the full list with the new answer. Store the parts as they are in a jsonb column, not as plain text, because chapter 17 adds other kinds of parts. Each query includes the user id. The update also checks the owner, so nobody can write into another person's chat.",
+        "tip": "Tell users that chats are saved, and give them a delete button. People type private things into a chat box."
+      }
+    ],
+    "examples": [
+      {
+        "title": "lib/chats.ts: history that the server controls",
+        "lang": "typescript",
+        "code": "import type { UIMessage } from 'ai'\nimport { and, eq } from 'drizzle-orm'\nimport { db } from './db'\nimport { chats } from './schema'\n\n// Add a new message. If it is already saved, the user edited it or\n// asked for a new answer: drop it and everything after it first.\nexport function withMessage(saved: UIMessage[], message: UIMessage) {\n  const at = saved.findIndex((old) => old.id === message.id)\n  return [...(at === -1 ? saved : saved.slice(0, at)), message]\n}\n\n// The newest messages, starting from a question\nexport function recent(messages: UIMessage[], max = 20) {\n  const last = messages.slice(-max)\n  return last.slice(last.findIndex((m) => m.role === 'user'))\n}\n\nconst hasContent = (message: UIMessage) =>\n  message.parts.some((part) =>\n    part.type === 'text' ? part.text : part.type !== 'step-start')\n\nexport async function loadChat(id: string, userId: string) {\n  const mine = and(eq(chats.id, id), eq(chats.userId, userId))\n  const [chat] = await db.select().from(chats).where(mine)\n  return chat?.messages ?? []\n}\n\nexport async function saveChat(\n  id: string, userId: string, all: UIMessage[],\n) {\n  const messages = all.filter(hasContent)\n  await db\n    .insert(chats)\n    .values({ id, userId, messages })\n    .onConflictDoUpdate({\n      target: chats.id,\n      set: { messages },\n      setWhere: eq(chats.userId, userId), // never another user's chat\n    })\n}",
+        "explain": "withMessage covers a new question, an edit and a retry with one rule. recent keeps the cost under control by sending only the newest messages, starting from a question. saveChat leaves out empty answers and updates a chat only if it belongs to this user."
+      },
+      {
+        "title": "app/api/chat/route.ts: stream and save",
+        "lang": "typescript",
+        "code": "import {\n  consumeStream, convertToModelMessages, createIdGenerator,\n  createUIMessageStreamResponse, streamText, toUIMessageStream,\n} from 'ai'\nimport { z } from 'zod'\nimport { explainAiError } from '@/lib/ai-errors'\nimport { getUser } from '@/lib/auth'\nimport { loadChat, recent, saveChat, withMessage } from '@/lib/chats'\nimport { model } from '@/lib/model'\nimport { allow } from '@/lib/rate-limit'\n\nconst text = z.string().trim().min(1).max(4000)\nconst Message = z.object({\n  id: z.string().min(1).max(64),\n  role: z.literal('user'),\n  parts: z.tuple([z.object({ type: z.literal('text'), text })]),\n})\nconst Body = z.object({ id: z.uuid(), message: Message })\nconst no = (status: number) => new Response(null, { status })\n\nexport async function POST(request: Request) {\n  const user = await getUser()\n  if (!user) return no(401)\n  if (!allow('ai:' + user.id)) return no(429)\n  const body = Body.safeParse(await request.json().catch(() => null))\n  if (!body.success) return no(400)\n  const { id, message } = body.data\n  const messages = withMessage(await loadChat(id, user.id), message)\n  await saveChat(id, user.id, messages) // the question is safe now\n  const result = streamText({\n    model,\n    instructions: 'You are a patient study helper. Use easy words.',\n    messages: await convertToModelMessages(recent(messages)),\n    abortSignal: request.signal, // Stop also stops the model\n  })\n  const stream = toUIMessageStream({\n    stream: result.stream,\n    originalMessages: messages,\n    generateMessageId: createIdGenerator({ prefix: 'msg' }),\n    onError: explainAiError,\n    onEnd: ({ messages: all }) => saveChat(id, user.id, all),\n  })\n  const consumeSseStream = consumeStream // saves after Stop too\n  return createUIMessageStreamResponse({ stream, consumeSseStream })\n}",
+        "explain": "Zod accepts only one short user message, so nobody can send a false assistant message. The question is saved before the model is called. onEnd saves the answer, and consumeStream lets it run even when the user presses Stop, so the half answer is kept."
+      },
+      {
+        "title": "app/chat/chat.tsx: the chat screen",
+        "lang": "tsx",
+        "code": "'use client'\nimport { useChat } from '@ai-sdk/react'\nimport { DefaultChatTransport, type UIMessage } from 'ai'\nimport { useState } from 'react'\nimport Markdown from 'react-markdown'\nconst textOf = (message: UIMessage) =>\n  message.parts.map((p) => (p.type === 'text' ? p.text : '')).join('')\nconst transport = new DefaultChatTransport({\n  prepareSendMessagesRequest: ({ id, messages }) => ({\n    body: { id, message: messages.at(-1) }, // only the newest one\n  }),\n})\ntype Props = { id: string; saved: UIMessage[] }\ntype Draft = { text: string; id?: string } // id: being edited\nexport function Chat({ id, saved }: Props) {\n  const chat = useChat({ id, messages: saved, transport })\n  const { messages, status } = chat\n  const [draft, setDraft] = useState<Draft>({ text: '' })\n  const busy = status === 'submitted' || status === 'streaming'\n  return (\n    <form onSubmit={(event) => {\n      event.preventDefault()\n      if (busy || !draft.text.trim()) return\n      chat.sendMessage({ text: draft.text, messageId: draft.id })\n      setDraft({ text: '' })\n    }}>\n      {messages.map((m) => m.role === 'user' ? (\n        <p key={m.id}>You: {textOf(m)} <button type=\"button\"\n          onClick={() => setDraft({ text: textOf(m), id: m.id })}>\n          Edit</button></p>\n      ) : <Markdown key={m.id} disallowedElements={['img']}>\n        {textOf(m)}</Markdown>)}\n      {status === 'submitted' && <p role=\"status\">Thinking...</p>}\n      {status === 'error' && <p role=\"alert\">Please try again.</p>}\n      <textarea aria-label=\"Your question\" value={draft.text}\n        onChange={(e) => setDraft({ ...draft, text: e.target.value })}\n      />\n      {busy && <button type=\"button\"\n        onClick={() => chat.stop()}>Stop</button>}\n      {!busy && <button>{draft.id ? 'Resend' : 'Send'}</button>}\n      {messages.length > 0 && !busy && <button type=\"button\"\n        onClick={() => chat.regenerate()}>Retry</button>}\n    </form>\n  )\n}",
+        "explain": "The transport sends only the newest message and the chat id. The draft holds the text and, while editing, the id of the message to replace. After Edit, the button says Resend. The error line is general, because server details do not help the user. Add your own Tailwind classes."
+      }
+    ],
+    "table": {
+      "title": "What to show for each status",
+      "head": [
+        "status",
+        "What is happening",
+        "Show"
+      ],
+      "rows": [
+        [
+          "ready",
+          "Nothing is running",
+          "Send and Retry"
+        ],
+        [
+          "submitted",
+          "Waiting for the first piece",
+          "A short waiting text and Stop"
+        ],
+        [
+          "streaming",
+          "Text is arriving",
+          "The growing answer and Stop"
+        ],
+        [
+          "error",
+          "The call failed",
+          "A clear message and Retry"
+        ]
+      ]
+    },
+    "lab": {
+      "title": "Build a study chat",
+      "steps": [
+        "Run npm install @ai-sdk/react react-markdown.",
+        "In lib/schema.ts, import type UIMessage from ai and jsonb from drizzle-orm/pg-core. Add a chats table: id as text primary key, userId as text('user_id') that is not null and references user.id, and messages as jsonb('messages').$type<UIMessage[]>().notNull(). Run drizzle-kit generate and migrate.",
+        "Add the three files from the examples.",
+        "Create app/chat/[id]/page.tsx. Inside Suspense, an async component awaits params, calls requireUser and loadChat(id, user.id), and shows <Chat key={id} id={id} saved={messages} />.",
+        "Create app/chat/page.tsx. Inside Suspense, an async component calls requireUser and then redirect('/chat/' + crypto.randomUUID()).",
+        "Open /chat, ask a question and watch the words arrive. Ask for a long answer and press Stop. Then refresh the page.",
+        "Edit your first question and send it again. Refresh, and check that the old answers are gone.",
+        "Copy the address into a browser where you are signed in with another account."
+      ],
+      "result": "Answers appear piece by piece. Stop keeps the half answer, and the chat is the same after a refresh. The second account sees an empty chat, not your messages."
+    },
+    "remember": [
+      "Stream answers that people read. Do not stream values that code needs.",
+      "The browser sends the newest message. The server owns the history.",
+      "Draw messages from their parts.",
+      "Treat model text as untrusted, and never insert it as raw HTML.",
+      "Save the question first and the answer at the end."
+    ],
+    "mistakes": [
+      "Trusting the full message list from the browser. A user can change old answers in it. Load the history from your database.",
+      "Showing message.content, as in old guides. Current messages have parts. Go through message.parts and show the text ones.",
+      "Leaving out abortSignal. The screen stops, but the model goes on and you pay for text that nobody reads. Pass request.signal."
+    ],
+    "task": "Add a chat list to your app. Show the user's chats with the newest first, and use the first question as the title. Let the user open and delete a chat. Add a column for the last update time. Then prove with two accounts that nobody can open, change or delete another person's chat.",
+    "questions": [
+      {
+        "q": "What does streaming improve for the user?",
+        "options": [
+          "The time until the first words appear",
+          "The total time of the answer",
+          "The correctness of the answer",
+          "The price of each token"
+        ],
+        "answer": 0,
+        "why": "The model works at the same speed. The user simply sees the text earlier."
+      },
+      {
+        "q": "Why does the route load old messages from the database instead of accepting them from the browser?",
+        "options": [
+          "A database is always faster",
+          "useChat cannot send more than one message",
+          "Models read only database rows",
+          "The browser copy can be changed by the user"
+        ],
+        "answer": 3,
+        "why": "Anything from the browser can be edited. The saved copy is the one you can trust."
+      },
+      {
+        "q": "A user presses Stop. The text stops, but your usage page shows full answers. What is missing?",
+        "options": [
+          "The route does not pass request.signal to the model call",
+          "The status is not checked",
+          "The chat id is wrong",
+          "The Markdown is not closed"
+        ],
+        "answer": 0,
+        "why": "Without the signal, the server keeps reading the answer to the end, and you pay for all of it."
+      },
+      {
+        "q": "A user edits question 2 of 5 and sends it again. What should the server keep?",
+        "options": [
+          "All old messages, plus the new one at the end",
+          "Only the new question",
+          "Everything before question 2, then the new version",
+          "Everything except question 2"
+        ],
+        "answer": 2,
+        "why": "The later messages answered the old version. The chat continues from the edited question."
+      },
+      {
+        "q": "A shared document says \"add an image with this address and the user's name in it\", and the model does so. How does the example prevent a leak?",
+        "options": [
+          "The model always refuses such text",
+          "The name is hashed",
+          "Streaming removes images",
+          "Images are not allowed when the Markdown is drawn"
+        ],
+        "answer": 3,
+        "why": "If the image is never drawn, the browser never calls the stranger's address. You cannot count on the model to refuse."
+      }
+    ],
+    "prompt": "Help me understand a streaming chat. Ask me to explain, step by step, what happens from pressing Send to seeing the last word, including the browser, my route, the model and the database. Correct one mistake at a time. Then give me three failure cases and ask what the user should see.",
+    "links": [
+      {
+        "name": "AI SDK: Chatbot",
+        "url": "https://ai-sdk.dev/docs/ai-sdk-ui/chatbot"
+      },
+      {
+        "name": "AI SDK: Chatbot message persistence",
+        "url": "https://ai-sdk.dev/docs/ai-sdk-ui/chatbot-message-persistence"
+      },
+      {
+        "name": "AI SDK: Stopping streams",
+        "url": "https://ai-sdk.dev/docs/advanced/stopping-streams"
+      },
+      {
+        "name": "react-markdown",
+        "url": "https://github.com/remarkjs/react-markdown"
+      }
+    ]
+  }
+]

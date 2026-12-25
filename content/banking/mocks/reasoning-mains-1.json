@@ -1,0 +1,416 @@
+{
+  "id": "reasoning-mains-1",
+  "title": "Reasoning Mains Mock 1",
+  "subject": "Reasoning",
+  "level": "Mains",
+  "minutes": 35,
+  "count": 30,
+  "about": "It copies the 2026 PO Mains pattern: long puzzles, number-based input-output, coded directions, data sufficiency, reverse syllogism and critical reasoning, 30 questions in 35 minutes.",
+  "groups": [
+    {
+      "topic": "Square table seating",
+      "passage": "Eight people - Aarav, Bhavna, Chetan, Divya, Eshan, Farah, Gaurav and Hema - sit around a square table. Four of them sit at the corners and face the centre. The other four sit at the middle of the sides and face outside. Each likes a different colour: Red, Blue, Green, Yellow, White, Black, Pink and Orange.\nAarav sits at a corner. Bhavna sits third to the right of Aarav. Chetan sits to the immediate left of Divya. Hema likes Blue and is an immediate neighbour of Aarav. Divya sits second to the right of Farah. Eshan sits at a corner. The one who likes Pink sits second to the left of Gaurav. The one who likes White sits second to the left of Hema. The one who likes Red sits opposite the one who likes Green. The one who likes Yellow faces outside and is an immediate neighbour of the one who likes Red. The one who likes Black sits third to the right of Hema. The one who likes Orange is an immediate neighbour of Aarav.",
+      "questions": [
+        {
+          "q": "Who sits opposite the one who likes White?",
+          "options": [
+            "Hema",
+            "Divya",
+            "Farah",
+            "Chetan",
+            "Aarav"
+          ],
+          "answer": 2,
+          "why": "Going clockwise the seats are Gaurav (Red), Bhavna (White), Eshan (Pink), Hema (Blue), Aarav (Green), Farah (Orange), Chetan (Black) and Divya (Yellow). Bhavna likes White and Farah sits opposite her."
+        },
+        {
+          "q": "Which colour does the person who sits third to the left of Chetan like?",
+          "options": [
+            "White",
+            "Pink",
+            "Red",
+            "Yellow",
+            "Blue"
+          ],
+          "answer": 0,
+          "why": "Chetan sits at a corner and faces the centre, so his left is the clockwise side. Three seats clockwise from Chetan are Divya, Gaurav and then Bhavna, who likes White."
+        },
+        {
+          "q": "Four of the following five are alike in a certain way based on the arrangement. Which one does not belong to the group?",
+          "options": [
+            "Gaurav",
+            "Eshan",
+            "Aarav",
+            "Chetan",
+            "Hema"
+          ],
+          "answer": 4,
+          "why": "Gaurav, Eshan, Aarav and Chetan sit at the corners and face the centre. Hema sits at the middle of a side and faces outside."
+        },
+        {
+          "q": "How many people sit between Gaurav and Hema when counted from the left of Gaurav?",
+          "options": [
+            "One",
+            "Two",
+            "Three",
+            "Four",
+            "None"
+          ],
+          "answer": 1,
+          "why": "Gaurav faces the centre, so his left is the clockwise side. Bhavna and Eshan come before Hema on that side, so two people sit between them."
+        },
+        {
+          "q": "Which of the following statements is true?",
+          "options": [
+            "Eshan likes White",
+            "Gaurav is an immediate neighbour of Aarav",
+            "Bhavna sits second to the left of Divya",
+            "Divya sits opposite Hema",
+            "Farah faces the centre"
+          ],
+          "answer": 3,
+          "why": "Divya and Hema sit at the middle of opposite sides. Eshan likes Pink, Gaurav sits opposite Aarav, Farah sits second to the left of Divya, and Farah faces outside."
+        }
+      ]
+    },
+    {
+      "topic": "Category puzzle",
+      "passage": "Seven people - Anil, Bina, Charu, Dev, Esha, Faiz and Gita - work in three companies: TCS, Infosys and Wipro. At least two and at most three of them work in each company. Each holds a different designation. From the senior-most to the junior-most, the designations are Chairman, Director, General Manager, Manager, Assistant Manager, Officer and Clerk.\nBina works in TCS, but Anil does not. The Chairman works in Infosys. Dev and Gita work in the same company, and Faiz does not work with them. Only two people are senior to Faiz. The Clerk works in Wipro, and Charu is junior to Gita. Anil is senior to Dev but junior to Faiz. Gita is immediately junior to Dev. The Manager and the Chairman work in the same company. Bina is senior to the General Manager but is not the senior-most. Dev works in the same company as the Director.",
+      "questions": [
+        {
+          "q": "Who is the Manager?",
+          "options": [
+            "Dev",
+            "Anil",
+            "Gita",
+            "Faiz",
+            "Bina"
+          ],
+          "answer": 1,
+          "why": "Faiz is the General Manager and Bina is the Director. Anil is junior to Faiz but senior to Dev and Gita, who hold consecutive posts above Charu, so Anil is the Manager, Dev the Assistant Manager, Gita the Officer and Charu the Clerk."
+        },
+        {
+          "q": "Which of the following combinations is correct?",
+          "options": [
+            "Dev - Wipro - Officer",
+            "Esha - Infosys - Director",
+            "Faiz - TCS - General Manager",
+            "Gita - TCS - Officer",
+            "Charu - Wipro - Assistant Manager"
+          ],
+          "answer": 3,
+          "why": "Dev works with the Director, Bina, in TCS, and Gita works with Dev. Gita is immediately junior to the Assistant Manager, so she is the Officer in TCS."
+        },
+        {
+          "q": "How many people are junior to the person who works in the same company as Esha?",
+          "options": [
+            "Three",
+            "Two",
+            "Four",
+            "One",
+            "Five"
+          ],
+          "answer": 0,
+          "why": "Esha is the Chairman in Infosys and the Manager works with her, so Anil is in Infosys. Three people are junior to the Manager: Dev, Gita and Charu."
+        },
+        {
+          "q": "Who work in the same company as the Director?",
+          "options": [
+            "Anil and Esha",
+            "Charu and Faiz",
+            "Only Dev",
+            "Dev and Faiz",
+            "Dev and Gita"
+          ],
+          "answer": 4,
+          "why": "Bina is the Director and works in TCS. Dev works with the Director and Gita works with Dev, so TCS has Bina, Dev and Gita."
+        }
+      ]
+    },
+    {
+      "topic": "Year-based puzzle",
+      "passage": "Seven people - Kavita, Lokesh, Meera, Nitin, Ojas, Pooja and Rohan - were born in seven different years: 1962, 1970, 1977, 1985, 1990, 1998 and 2001. The age of each person is calculated with 2026 as the base year, that is, age = 2026 minus the year of birth.\nMeera is exactly 20 years older than Pooja. Exactly two people were born between Rohan and Lokesh. The age of Ojas is a perfect square, but the age of Lokesh is not. Nitin is older than Meera. The sum of the ages of Kavita and Ojas is a multiple of 11. Rohan is older than Kavita. The age of Lokesh is a multiple of 7.",
+      "questions": [
+        {
+          "q": "Who was born in 1977?",
+          "options": [
+            "Kavita",
+            "Meera",
+            "Rohan",
+            "Nitin",
+            "Lokesh"
+          ],
+          "answer": 2,
+          "why": "The ages are 64, 56, 49, 41, 36, 28 and 25. Only 56 and 36 differ by 20, so Meera is 56 and Pooja is 36, and Nitin is 64. Lokesh is 28, the only multiple of 7 left that is not a square, so Rohan, two places away, is 49 and was born in 1977."
+        },
+        {
+          "q": "What is the age of Lokesh?",
+          "options": [
+            "25 years",
+            "36 years",
+            "41 years",
+            "49 years",
+            "28 years"
+          ],
+          "answer": 4,
+          "why": "After Meera (56), Pooja (36) and Nitin (64) are fixed, the ages left are 49, 41, 28 and 25. Lokesh needs a multiple of 7 that is not a perfect square, which is 28."
+        },
+        {
+          "q": "How many people are younger than Kavita?",
+          "options": [
+            "Two",
+            "Three",
+            "Four",
+            "One",
+            "Five"
+          ],
+          "answer": 1,
+          "why": "Ojas is 25 and Kavita is 41, and their ages add up to 66, a multiple of 11. Pooja (36), Lokesh (28) and Ojas (25) are younger than Kavita."
+        },
+        {
+          "q": "What is the difference between the ages of Rohan and Lokesh?",
+          "options": [
+            "21 years",
+            "13 years",
+            "24 years",
+            "8 years",
+            "28 years"
+          ],
+          "answer": 0,
+          "why": "Rohan was born in 1977 and is 49. Lokesh was born in 1998 and is 28. The difference is 49 - 28 = 21 years."
+        }
+      ]
+    },
+    {
+      "topic": "Number-based input-output",
+      "passage": "A number machine takes an input line of six two-digit numbers and changes it step by step, following fixed rules. An input and its steps are shown below.\nInput: 47 82 36 59 64 25\nStep I: 28 16 18 45 24 10\nStep II: 44 63 34\nStep III: 52 72 41\nStep IV: 20 31\nStep V: 51\nStep V is the final output. Use the same rules on the input given below and answer the questions.\nInput: 39 56 84 27 65 48",
+      "questions": [
+        {
+          "q": "Which number is second from the left in Step III?",
+          "options": [
+            "69",
+            "46",
+            "70",
+            "56",
+            "57"
+          ],
+          "answer": 3,
+          "why": "Step I multiplies the two digits of each number: 27 30 32 14 30 32. Step II adds them in pairs: 57 46 62. Step III adds to each number the sum of its own digits: 69 56 70. The second number is 56."
+        },
+        {
+          "q": "What is the sum of all the numbers in Step II?",
+          "options": [
+            "155",
+            "160",
+            "165",
+            "170",
+            "175"
+          ],
+          "answer": 2,
+          "why": "Step I is 27 30 32 14 30 32. Step II adds the first and second, the third and fourth, and the fifth and sixth numbers: 57 46 62. Their sum is 165."
+        },
+        {
+          "q": "What is the difference between the highest number in Step I and the final output?",
+          "options": [
+            "5",
+            "3",
+            "7",
+            "9",
+            "11"
+          ],
+          "answer": 0,
+          "why": "Step III is 69 56 70. Step IV takes the difference of neighbouring numbers: 13 14. Step V adds them, so the final output is 27. The highest number in Step I is 32, and 32 - 27 = 5."
+        },
+        {
+          "q": "If the two digits of every number in the given input are interchanged, what is the final output?",
+          "options": [
+            "13",
+            "14",
+            "21",
+            "72",
+            "27"
+          ],
+          "answer": 4,
+          "why": "Step I multiplies the two digits of a number, and the product does not change when the digits swap places. So Step I and every later step stay the same, and the final output is still 27."
+        }
+      ]
+    },
+    {
+      "topic": "Coded direction and distance",
+      "passage": "Points are related by the following code, where n is a distance in metres.\nP @ Q (n) means P is n m to the north of Q.\nP # Q (n) means P is n m to the south of Q.\nP $ Q (n) means P is n m to the east of Q.\nP % Q (n) means P is n m to the west of Q.\nGiven: A % B (8), C @ B (6), D $ C (12), E # D (11), F % E (12).",
+      "questions": [
+        {
+          "q": "What is the shortest distance between point B and point E?",
+          "options": [
+            "11 m",
+            "13 m",
+            "15 m",
+            "17 m",
+            "12 m"
+          ],
+          "answer": 1,
+          "why": "Take B as the start. D is 12 m east and 6 m north of B. E is 11 m south of D, so E is 12 m east and 5 m south of B. The distance is the square root of 144 + 25, which is 13 m."
+        },
+        {
+          "q": "In which direction is point A with respect to point E?",
+          "options": [
+            "North-east",
+            "South-west",
+            "South-east",
+            "North-west",
+            "North"
+          ],
+          "answer": 3,
+          "why": "A is 8 m west of B. E is 12 m east and 5 m south of B. So A lies to the west and to the north of E, which is north-west."
+        },
+        {
+          "q": "If G # A (5), how far and in which direction is point G from point F?",
+          "options": [
+            "8 m east",
+            "12 m west",
+            "8 m west",
+            "5 m west",
+            "13 m south-west"
+          ],
+          "answer": 2,
+          "why": "F is 12 m west of E, so F is exactly 5 m south of B. G is 5 m south of A, and A is 8 m west of B. So G and F are on the same level and G is 8 m west of F."
+        }
+      ]
+    },
+    {
+      "topic": "Data sufficiency",
+      "questions": [
+        {
+          "q": "The question is followed by two statements, I and II. Decide whether the data in the statements is sufficient to answer it.\nAsha, Bala, Chirag, Deepa and Ekta have different weights. Who is the heaviest?\nI. Deepa is heavier than both Asha and Bala but lighter than Ekta, and Chirag is not the heaviest.\nII. Ekta is heavier than Chirag, and Chirag is heavier than Deepa.",
+          "options": [
+            "Statement I alone is sufficient, but statement II alone is not",
+            "Statement II alone is sufficient, but statement I alone is not",
+            "Either statement I alone or statement II alone is sufficient",
+            "Statements I and II together are not sufficient",
+            "Both statements I and II together are needed"
+          ],
+          "answer": 0,
+          "why": "From I, Asha, Bala and Deepa are lighter than someone and Chirag is not the heaviest, so Ekta is the heaviest. From II, Asha or Bala could still be heavier than Ekta."
+        },
+        {
+          "q": "The question is followed by two statements, I and II. Decide whether the data in the statements is sufficient to answer it.\nJatin, Kiran, Lata, Mohan and Nisha sit in a row facing north. Who sits exactly in the middle?\nI. Kiran sits second to the left of Mohan, and Jatin sits at one of the ends.\nII. Lata sits to the immediate right of Kiran, and Nisha sits at one of the ends.",
+          "options": [
+            "Statement I alone is sufficient, but statement II alone is not",
+            "Statement II alone is sufficient, but statement I alone is not",
+            "Either statement I alone or statement II alone is sufficient",
+            "Statements I and II together are not sufficient",
+            "Both statements I and II together are needed"
+          ],
+          "answer": 4,
+          "why": "I alone allows several rows, and so does II alone. Together, Kiran, Lata and Mohan sit side by side in that order and must take the three middle seats so that Jatin and Nisha get the two ends. Lata is in the middle."
+        },
+        {
+          "q": "The question is followed by two statements, I and II. Decide whether the data in the statements is sufficient to answer it.\nLectures on Hindi, English, Maths, Science and Economics are held from Monday to Friday of the same week, one on each day. On which day is the Maths lecture held?\nI. Science is held on Wednesday, and exactly one lecture is held between Hindi and Maths.\nII. The English lecture is held on some day before the Economics lecture.",
+          "options": [
+            "Statement I alone is sufficient, but statement II alone is not",
+            "Statement II alone is sufficient, but statement I alone is not",
+            "Either statement I alone or statement II alone is sufficient",
+            "Statements I and II together are not sufficient",
+            "Both statements I and II together are needed"
+          ],
+          "answer": 3,
+          "why": "From both statements, Hindi and Maths take Tuesday and Thursday in either order, with English on Monday and Economics on Friday. Maths can still be on Tuesday or on Thursday."
+        }
+      ]
+    },
+    {
+      "topic": "Reverse syllogism",
+      "questions": [
+        {
+          "q": "Conclusions:\nI. Some loans are not deposits.\nII. All bonds being loans is a possibility.\nFrom which of the following sets of statements do both conclusions follow?",
+          "options": [
+            "All loans are deposits. Some deposits are bonds. No bond is a share.",
+            "Some loans are shares. No share is a deposit. All deposits are bonds.",
+            "Some loans are shares. No share is a deposit. No bond is a loan.",
+            "All shares are loans. Some shares are deposits. All bonds are deposits.",
+            "No loan is a deposit. All bonds are deposits. Some shares are bonds."
+          ],
+          "answer": 1,
+          "why": "In the second set, the loans that are shares cannot be deposits, so I follows, and nothing stops every bond from being a loan, so II follows. In the first and fourth sets every loan may be a deposit, and in the third and fifth sets no bond can be a loan."
+        },
+        {
+          "q": "Conclusions:\nI. Some managers are not trainees.\nII. Some clerks are officers.\nFrom which of the following sets of statements do both conclusions definitely follow?",
+          "options": [
+            "All clerks are managers. No manager is a trainee. Some trainees are officers.",
+            "Some clerks are officers. All officers are trainees. All trainees are managers.",
+            "All officers are clerks. Some officers are managers. No clerk is a trainee.",
+            "Some managers are clerks. Some clerks are officers. Some officers are not trainees.",
+            "No trainee is a manager. All clerks are trainees. No officer is a clerk."
+          ],
+          "answer": 2,
+          "why": "In the third set, all officers are clerks, so some clerks are officers. The managers who are officers are also clerks, and no clerk is a trainee, so some managers are not trainees. Each other set gives only one of the two conclusions."
+        }
+      ]
+    },
+    {
+      "topic": "Critical reasoning",
+      "questions": [
+        {
+          "q": "A public sector bank has decided to close 40 of its rural branches and to serve those villages through business correspondents, who are local agents carrying handheld banking devices. Which of the following is an assumption implicit in this decision?",
+          "options": [
+            "Rural customers do not need loans",
+            "Other banks will also close their rural branches",
+            "The cost of running a rural branch will rise every year",
+            "Business correspondents can provide the services that customers of these branches use most",
+            "Customers in these villages will shift to mobile banking within a year"
+          ],
+          "answer": 3,
+          "why": "The bank is replacing branches with agents, so it must be taking for granted that the agents can do the work customers need most. The decision does not depend on the other options."
+        },
+        {
+          "q": "In a survey of 5,000 account holders of a bank, 70 percent of those below 30 years said they had not visited a branch in the last one year, while 80 percent of those above 60 years said they visit a branch at least once a month. Which of the following can be inferred from this?",
+          "options": [
+            "Branches will not be needed after ten years",
+            "In this survey, visiting a branch was more common among the older account holders than among the younger ones",
+            "Account holders below 30 years are unhappy with the service at branches",
+            "Most account holders of the bank are above 60 years",
+            "Account holders above 60 years do not use digital banking at all"
+          ],
+          "answer": 1,
+          "why": "At most 30 percent of the younger group visited a branch in a year, while 80 percent of the older group visit every month. The other options need facts that the survey does not give."
+        },
+        {
+          "q": "A city transport body argues that making bus travel free for women will raise the number of women in paid work, because the cost of the daily journey stops many women from taking jobs far from home. Which of the following most strengthens this argument?",
+          "options": [
+            "Bus fares in the city have not been revised for five years",
+            "Many buses in the city run with empty seats in the afternoon",
+            "The transport body already runs at a loss",
+            "Most women who use buses today travel for shopping or family visits",
+            "In another city of similar size, the share of women in paid work rose clearly in the two years after bus travel was made free for them"
+          ],
+          "answer": 4,
+          "why": "A similar city where free travel was followed by more women in paid work supports the link the argument depends on. The other options are either beside the point or go against it."
+        },
+        {
+          "q": "A state government claims that its scheme of giving free tablets to Class 10 students has improved learning, because the pass percentage in the Class 10 board examination rose from 78 to 86 in the first year of the scheme. Which of the following most weakens this claim?",
+          "options": [
+            "In the same year the board cut the syllabus by 30 percent and set an easier question paper",
+            "The tablets came loaded with video lessons in the regional language",
+            "Students of Class 9 have also asked for tablets",
+            "The scheme cost the state more than the amount budgeted for it",
+            "Teachers were trained to use the tablets in class"
+          ],
+          "answer": 0,
+          "why": "A smaller syllabus and an easier paper explain the higher pass percentage without the tablets, so the rise no longer proves that the scheme improved learning."
+        },
+        {
+          "q": "In the last three months, many customers of a bank in one district have lost money after sharing one-time passwords (OTPs) with callers who posed as bank staff. Which of the following is the most suitable course of action for the bank?",
+          "options": [
+            "Stop mobile banking and internet banking in the district until the frauds end",
+            "Ask every customer in the district to close the account and open a new one",
+            "Warn customers by SMS, calls in the local language and branch notices that staff never ask for an OTP, and report the callers' numbers to the police cyber cell",
+            "Wait for the police to arrest the callers before taking any step",
+            "Remove the OTP for all transactions so that there is nothing to share"
+          ],
+          "answer": 2,
+          "why": "A good course of action deals with the cause and is practical. Customers shared OTPs because they did not know the rule, so warning them and reporting the callers fits. The other steps are extreme, do nothing, or make accounts less safe."
+        }
+      ]
+    }
+  ]
+}

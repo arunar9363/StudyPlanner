@@ -1,0 +1,1663 @@
+[
+  {
+    "n": 1,
+    "goal": "install Java, write a small program, compile it and run it from the terminal and from an IDE.",
+    "lesson": [
+      "Think of a recipe written in one common language that any kitchen in India can follow. A kitchen in Kochi and a kitchen in Delhi have different stoves, but both have a cook who can read the recipe. Java works like this. You write the program once. A special program called the JVM, the Java Virtual Machine, reads it on Windows, macOS or Linux and does the work on that computer.",
+      "You write source code, which is text that people can read, in a file ending in .java. A tool called the compiler checks it and turns it into bytecode, a compact set of instructions for the JVM, in a file ending in .class. The JVM then runs the bytecode. If you break a rule of the language, such as forgetting a semicolon, the compiler stops and tells you the file, the line and the problem.",
+      "Every program needs a starting point, and in Java it is a method named main. A method is a named group of instructions. Since Java 25 you can write main in a short form, with no extra words around it. Older code uses a longer form with a class and public static void main. Both start a program in the same way, so learn to write the first and read the second.",
+      "Professionals write code in an IDE, an editor that understands Java, but they still know the terminal commands, because servers have no IDE. Most trouble on the first day comes from the setup. The computer may find an old Java version, or the terminal may be open in the wrong folder. Check java --version and your current folder before you change any code."
+    ],
+    "topics": [
+      {
+        "name": "What Java is used for",
+        "what": "Java is a general language, used most for server programs that many people depend on.",
+        "explain": "A server is a computer that answers requests from other computers. When you book a train ticket or pay college fees online, a server program checks the request, saves the data and replies. Java is a common choice for such programs in banks, shops and travel companies. It is also used for Android apps, data tools and desktop programs. In this course you will build towards an order service for a tiffin business.",
+        "tip": "Look at the job pages of a few companies you like. Many Java roles ask for Spring Boot and SQL as well, and both come later in this course."
+      },
+      {
+        "name": "JDK, JRE and JVM",
+        "what": "The JDK builds programs, the JRE runs them, and the JVM inside both executes them.",
+        "explain": "JVM means Java Virtual Machine, the program that runs bytecode. JRE means Java Runtime Environment: the JVM plus the ready-made code that programs use. JDK means Java Development Kit: everything needed to run programs, plus tools such as the compiler, javac. Picture a tiffin kitchen. The JVM is the cook, the JRE is the cook with a stocked kitchen, and the JDK adds the tools for writing new recipes. Developers install the JDK.",
+        "tip": "If java works but javac is not found, you probably have only a JRE, or your PATH points to one. Install a full JDK."
+      },
+      {
+        "name": "Installing Java 25 LTS",
+        "what": "LTS means long-term support: a release that gets fixes for years.",
+        "explain": "Java comes from several vendors as builds of the same open project. This course uses Eclipse Temurin, which is free. Open adoptium.net, choose version 25 and the JDK for your system, and run the installer. On Windows you can also type winget install EclipseAdoptium.Temurin.25.JDK. Then open a new terminal and type java --version. The first line should show a number that starts with 25.",
+        "tip": "On Windows, also switch on the installer option that sets JAVA_HOME, a setting that stores the JDK folder. Tools such as Maven look for it."
+      },
+      {
+        "name": "Your first program",
+        "what": "A program is a file with a main method that Java starts for you.",
+        "explain": "In Java 25 this is a full program: void main() { IO.println(\"Namaste\"); }. The word void means that the method gives nothing back. The curly braces hold its instructions. IO.println prints one line of text, and the text sits inside double quotes. Each instruction ends with a semicolon. Java cares about capital letters, so io.println and Main would not work here.",
+        "tip": "In most existing projects you will see System.out.println in place of IO.println. Both print a line, so do not let the longer name worry you."
+      },
+      {
+        "name": "Compile and run",
+        "what": "javac turns source code into bytecode, and java runs the result.",
+        "explain": "For a file named Hello.java, the command javac Hello.java creates Hello.class. Then java Hello runs it. Notice that you give the class name, without .class. For small programs there is a shortcut: java Hello.java compiles in memory and runs at once, without saving a .class file. If the compiler finds an error, nothing runs. Fix the first error in the list first, because later errors are often caused by it.",
+        "tip": "Use the one-step command while learning. Real projects have hundreds of files, so a build tool such as Maven runs the compiler for you."
+      },
+      {
+        "name": "Using an IDE",
+        "what": "An IDE is an editor that understands your code and can run it.",
+        "explain": "IDE means Integrated Development Environment. It underlines mistakes as you type, suggests names, and runs the program with one click. Two popular choices are IntelliJ IDEA, and Visual Studio Code with the Extension Pack for Java. Open the folder that holds your files, not just one file. Then check that the IDE uses JDK 25, since it may choose another installed version. You should see a Run link or button near main.",
+        "tip": "Learn three shortcuts first: run the program, format the file, and rename a symbol. You will use them every working day."
+      }
+    ],
+    "examples": [
+      {
+        "title": "Hello.java in the Java 25 short form",
+        "lang": "java",
+        "code": "// Hello.java\n// Java 25: no class and no import needed\nvoid main() {\n    IO.println(\"Namaste, Java!\");\n\n    // + joins text with a number\n    IO.println(\"Tiffins today: \" + (12 + 8));\n\n    // print stays on the same line\n    IO.print(\"Status: \");\n    IO.println(\"kitchen open\");\n}",
+        "output": "Namaste, Java!\nTiffins today: 20\nStatus: kitchen open",
+        "explain": "Save this as Hello.java and run java Hello.java. Java starts at main and runs the lines from top to bottom. Lines that start with two slashes are comments, which are notes for people and are ignored by Java. The round brackets make Java add 12 and 8 before joining the answer to the text."
+      },
+      {
+        "title": "HelloClassic.java in the classic form",
+        "lang": "java",
+        "code": "// HelloClassic.java\n// Works in old and new Java versions\npublic class HelloClassic {\n\n    public static void main(String[] args) {\n        System.out.println(\"Namaste, Java!\");\n        System.out.println(\"Tiffins today: \" + (12 + 8));\n\n        // args holds words typed after the program name\n        System.out.println(\"Words received: \" + args.length);\n    }\n}",
+        "output": "Namaste, Java!\nTiffins today: 20\nWords received: 2",
+        "explain": "The output is from java HelloClassic.java Asha Pune. A class is a container for code, explained in chapter 5. Here public lets Java reach the code from outside, static means no object has to be created first, and String[] args is a list of words typed after the program name. Most existing Java programs start this way."
+      },
+      {
+        "title": "Terminal commands for both files",
+        "lang": "bash",
+        "code": "# Which Java will run?\njava --version\njavac --version\n\n# One step: compile in memory and run\njava Hello.java\n\n# Two steps: create a .class file, then run it\njavac HelloClassic.java\njava HelloClassic Asha Pune",
+        "explain": "Run these in the folder that holds the two files. Both version commands should show 25. The one-step form takes the file name with .java. The two-step form creates HelloClassic.class, and the last command takes only the class name. After you change the source, run javac again, or you will still be running the old bytecode."
+      }
+    ],
+    "table": {
+      "title": "Short form and classic form",
+      "head": [
+        "Part",
+        "Java 25 short form",
+        "Classic form"
+      ],
+      "rows": [
+        [
+          "Start method",
+          "void main()",
+          "public static void main(String[] args)"
+        ],
+        [
+          "Class around it",
+          "Not needed",
+          "Needed"
+        ],
+        [
+          "Print a line",
+          "IO.println(\"Hi\")",
+          "System.out.println(\"Hi\")"
+        ],
+        [
+          "Common imports",
+          "Automatic for java.base",
+          "You write them"
+        ],
+        [
+          "Best for",
+          "Learning and small tools",
+          "Projects with many files"
+        ]
+      ]
+    },
+    "lab": {
+      "title": "Your first Java program, two ways",
+      "steps": [
+        "Install the Java 25 JDK from adoptium.net, then open a new terminal and run java --version. Check that it shows 25.",
+        "Create a folder named java-course and open a terminal in that folder.",
+        "Create Hello.java with the short form from the first example, and run java Hello.java.",
+        "Change the text to print your name, your city and one thing you want to build. Run it again.",
+        "Remove one semicolon and run it. Read the line number in the error, then put the semicolon back.",
+        "Create HelloClassic.java, compile it with javac, find the .class file in the folder, and run it.",
+        "Open the folder in an IDE, check that it uses JDK 25, and run both programs from there."
+      ],
+      "result": "Both programs print your text in the terminal and in the IDE, and you have seen one compiler error and fixed it."
+    },
+    "remember": [
+      "You write .java files, javac makes .class files, and the JVM runs them.",
+      "Every program starts in a method named main.",
+      "Use java Hello.java for small programs, and java Hello after javac.",
+      "Java cares about capital letters, and each statement ends with a semicolon."
+    ],
+    "mistakes": [
+      "Typing java Hello.class after compiling. Fix: give only the class name, as in java Hello.",
+      "Seeing \"class, interface, enum, or record expected\" for the short form, because an older Java is running. Fix: check java --version and put JDK 25 first on your PATH.",
+      "Saving the file as Hello.java.txt. Fix: turn on file name extensions in your file manager and rename the file."
+    ],
+    "task": "Write a program named ShopBoard.java that prints a notice board for a kirana shop: the shop name, opening hours, three items with prices, and a thank-you line. Write it first in the short form. Then write a classic version and check that both print the same text.",
+    "questions": [
+      {
+        "q": "What does the javac command do?",
+        "options": [
+          "Runs a program on a server",
+          "Turns source code into bytecode",
+          "Installs the JVM",
+          "Removes errors from your code"
+        ],
+        "answer": 1,
+        "why": "javac is the compiler. It checks the source code and writes bytecode into a .class file."
+      },
+      {
+        "q": "Why can the same .class file run on both Windows and Linux?",
+        "options": [
+          "Bytecode is plain English",
+          "Windows and Linux use the same instructions",
+          "The file holds one copy for each system",
+          "Each system has its own JVM that runs the bytecode"
+        ],
+        "answer": 3,
+        "why": "The bytecode stays the same. The JVM made for each system does the work on that system."
+      },
+      {
+        "q": "You want to write and compile Java programs. What should you install?",
+        "options": [
+          "A JDK",
+          "Only a JRE",
+          "Only an IDE theme",
+          "Only a web browser"
+        ],
+        "answer": 0,
+        "why": "The JDK contains the compiler as well as everything needed to run programs."
+      },
+      {
+        "q": "You ran javac Hello.java, then changed Hello.java, then ran java Hello. The old text still appears. Why?",
+        "options": [
+          "The JVM needs a restart",
+          "Java never allows changes",
+          "java Hello runs the old .class file",
+          "The file needs a new name"
+        ],
+        "answer": 2,
+        "why": "The .class file changes only when you compile again. Run javac Hello.java first."
+      },
+      {
+        "q": "Which statement about void main() and public static void main(String[] args) is true in Java 25?",
+        "options": [
+          "Only the long one can start a program",
+          "Both can start a program",
+          "The short one works only inside an IDE",
+          "The long one has been removed"
+        ],
+        "answer": 1,
+        "why": "Java 25 accepts both forms. The classic form still works and is common in existing code."
+      }
+    ],
+    "prompt": "I am on day one of learning Java 25. Explain what happens between saving Hello.java and seeing text on the screen, using one everyday picture. Then give me three broken versions of a hello program, one at a time, and let me find each error before you show the answer.",
+    "links": [
+      {
+        "name": "Oracle: Compact source files and instance main methods",
+        "url": "https://docs.oracle.com/en/java/javase/25/language/compact-source-files-instance-main-methods.html"
+      },
+      {
+        "name": "OpenJDK: JEP 512",
+        "url": "https://openjdk.org/jeps/512"
+      },
+      {
+        "name": "Adoptium: Install Eclipse Temurin",
+        "url": "https://adoptium.net/installation"
+      },
+      {
+        "name": "Visual Studio Code: Java",
+        "url": "https://code.visualstudio.com/docs/languages/java"
+      }
+    ]
+  },
+  {
+    "n": 2,
+    "goal": "store values in the right types, calculate with them, read input and print neat results.",
+    "lesson": [
+      "A kirana shop keeps rice in a sack, oil in a tin and coins in a box. Each container suits one kind of thing. A variable is a named container for a value, and its type says what kind of value fits. If you try to pour text into a container made for numbers, the compiler refuses. This catches many mistakes before the program ever runs.",
+      "You create a variable with a type, a name and a value, as in int days = 26. Then you use operators, which are symbols such as + and *, to make new values from old ones. When two number types meet, Java usually widens the smaller one to match the larger one. When a change could lose information, Java asks you to write the change yourself.",
+      "Values that come from a person arrive as text, even when the person types digits. You turn that text into a number, calculate, and format the answer for reading. Keep these three steps apart: read, calculate, print. A program written in this order is easy to check, because you can test the calculation without typing anything.",
+      "Professionals are careful with money. The type double stores fractions in binary, so it cannot hold 0.1 exactly, and small errors appear. Payment systems store whole paise in a long, or use a class named BigDecimal, which keeps exact decimals. In this chapter double is fine for learning, but remember the rule before you write a real bill."
+    ],
+    "topics": [
+      {
+        "name": "Primitive types",
+        "what": "Java has eight built-in simple types for numbers, single characters and true or false.",
+        "explain": "Whole numbers use byte, short, int or long. Use int by default. It holds values up to about 2.1 billion. For larger values use long and add L, as in 9876543210L. Decimals use float or double, and double is the normal choice. A char holds one character in single quotes, such as 'A'. A boolean holds true or false. Text uses String, which starts with a capital letter because it is a class and not a primitive.",
+        "tip": "Phone numbers and PIN codes are not quantities. You never add them, and leading zeros matter, so store them as String."
+      },
+      {
+        "name": "Variables and constants",
+        "what": "A variable can change. A constant, marked final, gets one value and keeps it.",
+        "explain": "Write int seats = 40 to create a variable, then seats = 39 to change it. You write the type only once. Add final when the value must not change: final int MAX_SEATS = 40. A later change to it will not compile. Inside a method you may write var city = \"Indore\", and Java works out the type from the value. The type is still fixed, so city can never hold a number later.",
+        "tip": "Name variables in camelCase, such as monthlyFee, and constants in capitals, such as MAX_SEATS. Good names save more time than comments."
+      },
+      {
+        "name": "Type conversion",
+        "what": "Conversion changes a value from one type to another, automatically or by your request.",
+        "explain": "Java converts int to double automatically, because every int fits. This is widening. The other way needs a cast, the target type in brackets: (int) 99.99 gives 99. A cast to int cuts off the decimal part and does not round. Use Math.round when you want rounding. Text is different again: Integer.parseInt(\"250\") gives the number 250, and String.valueOf(250) gives text.",
+        "tip": "Integer.parseInt fails on text such as \"250 \" with a space. Clean outside input with strip() before you parse it."
+      },
+      {
+        "name": "Operators",
+        "what": "Operators are symbols that calculate, compare or join conditions.",
+        "explain": "For arithmetic use +, -, *, / and %. The % operator gives the remainder, so 17 % 5 is 2. When both sides of / are whole numbers, the result is whole too: 7 / 2 is 3. Compare with ==, !=, <, >, <= and >=. Join conditions with && for and, || for or, and ! for not. Shortcuts such as total += 50 and count++ change a variable in place.",
+        "tip": "Use round brackets when you mix operators. The next reader should not need to remember which one Java calculates first."
+      },
+      {
+        "name": "Reading input",
+        "what": "Programs can read a line that the user types in the terminal.",
+        "explain": "In Java 25, IO.readln(\"Your name: \") shows the message, waits for the Enter key, and gives you the line as a String. For a number, parse the text: int age = Integer.parseInt(IO.readln(\"Age: \")). Older code uses a Scanner: create it with new Scanner(System.in), then call nextLine(). Do not mix the two in one program, because both read from the same input.",
+        "tip": "Server programs rarely read from a terminal. They get input from web requests and files, but the idea is the same: outside data is text you must check."
+      },
+      {
+        "name": "Formatting output",
+        "what": "Formatting puts values into a text pattern with fixed decimals and widths.",
+        "explain": "A pattern has placeholders that start with %. Use %s for text, %d for whole numbers and %.2f for a decimal with two places. \"Rs %.2f\".formatted(250.5) gives Rs 250.50. A width lines up columns: %-10s pads text to ten characters on the right, and %6d pads a number on the left. To print a real percent sign, write %%.",
+        "tip": "Older code uses String.format or System.out.printf with the same placeholders. Format only when you show a value. Keep the plain number for calculations."
+      }
+    ],
+    "examples": [
+      {
+        "title": "TiffinBill.java: variables and a constant",
+        "lang": "java",
+        "code": "// TiffinBill.java\nfinal int PRICE_PER_TIFFIN = 90;\n\nvoid main() {\n    String customer = \"Meera\";\n    char slot = 'L';           // L for lunch\n    boolean vegetarian = true;\n    int days = 26;\n    double discountRate = 0.10;\n\n    int fullPrice = PRICE_PER_TIFFIN * days;\n    double discount = fullPrice * discountRate;\n    double total = fullPrice - discount;\n\n    IO.println(customer + \", slot \" + slot);\n    IO.println(\"Vegetarian: \" + vegetarian);\n    IO.println(\"Full price: \" + fullPrice);\n    IO.println(\"To pay: \" + total);\n}",
+        "output": "Meera, slot L\nVegetarian: true\nFull price: 2340\nTo pay: 2106.0",
+        "explain": "The constant sits at the top, so every method in the file can use it. Java multiplies two int values and gets an int. When fullPrice meets the double discountRate, the result becomes a double, so total prints with a decimal point. Try to assign a new value to PRICE_PER_TIFFIN and read the compiler message."
+      },
+      {
+        "title": "Conversions.java: division, casts and money",
+        "lang": "java",
+        "code": "// Conversions.java\nvoid main() {\n    int bill = 7;\n    int friends = 2;\n    IO.println(bill / friends);            // whole part\n    IO.println(bill / (double) friends);   // decimal\n    IO.println(bill % friends);            // remainder\n\n    IO.println((int) 99.99);               // cuts\n    IO.println(Math.round(99.99));         // rounds\n    IO.println(Integer.parseInt(\"250\") + 50);\n\n    // double is not exact, whole paise are\n    IO.println(0.1 + 0.2);\n    long paise = 19950L;\n    IO.println(\"Rs \" + paise / 100 + \" and \"\n            + paise % 100 + \" paise\");\n}",
+        "output": "3\n3.5\n1\n99\n100\n300\n0.30000000000000004\nRs 199 and 50 paise",
+        "explain": "The first line drops the half, because both values are int. Changing one side to double keeps it. The strange answer for 0.1 + 0.2 is normal for binary decimals, and it is the reason to keep money in whole paise. The last lines split 19950 paise into rupees and paise with / and %."
+      },
+      {
+        "title": "MilkBill.java: read, calculate, print",
+        "lang": "java",
+        "code": "// MilkBill.java\nvoid main() {\n    // 1. Read: input is always text\n    String name = IO.readln(\"Customer: \").strip();\n    String text = IO.readln(\"Litres per day: \").strip();\n\n    // 2. Calculate\n    double litres = Double.parseDouble(text);\n    int days = 30;\n    double price = 64.0;\n    double bill = litres * days * price;\n\n    // 3. Print\n    IO.println(\"%-10s %5s %10s\"\n            .formatted(\"Name\", \"Days\", \"Bill\"));\n    IO.println(\"%-10s %5d %10.2f\"\n            .formatted(name, days, bill));\n}",
+        "explain": "Type Ravi and then 1.5. The program prints a heading and one row with the bill 2880.00. The same widths appear in both patterns, so the columns line up. If you type a word where a number is expected, the program stops with NumberFormatException. Chapter 7 shows how to handle that politely."
+      }
+    ],
+    "table": {
+      "title": "Which type for which value",
+      "head": [
+        "Value",
+        "Type",
+        "Example"
+      ],
+      "rows": [
+        [
+          "Count of items",
+          "int",
+          "int seats = 40;"
+        ],
+        [
+          "Very large count, or money in paise",
+          "long",
+          "long paise = 19950L;"
+        ],
+        [
+          "Weight or distance",
+          "double",
+          "double km = 4.5;"
+        ],
+        [
+          "Yes or no",
+          "boolean",
+          "boolean paid = true;"
+        ],
+        [
+          "One character",
+          "char",
+          "char grade = 'A';"
+        ],
+        [
+          "Text, phone number, PIN code",
+          "String",
+          "String pin = \"452001\";"
+        ]
+      ]
+    },
+    "lab": {
+      "title": "Build a trip cost calculator",
+      "steps": [
+        "Create TripCost.java with void main() and run it once to check your setup.",
+        "Read the city name, the distance in kilometres and the number of friends with IO.readln.",
+        "Convert the distance with Double.parseDouble and the number of friends with Integer.parseInt.",
+        "Create final values for fuel used per kilometre, such as 0.06 litres, and the fuel price per litre that you see near your home.",
+        "Calculate the total cost, then the cost for each person. Make sure you do not lose the decimal part.",
+        "Print the result with %.2f for money, and with the city name in the sentence.",
+        "Run it with 1 friend and with 4 friends, and check both answers with a phone calculator."
+      ],
+      "result": "The program asks three questions and prints a total and a share per person with two decimals. Both match your calculator."
+    },
+    "remember": [
+      "Use int for counts, double for measurements, boolean for yes or no, and String for text.",
+      "Whole number divided by whole number gives a whole number.",
+      "A cast to int cuts the decimal part. Math.round rounds.",
+      "Input is text until you parse it.",
+      "Keep money in whole paise or in BigDecimal, never in double."
+    ],
+    "mistakes": [
+      "Writing double half = 1 / 2 and getting 0.0. Both numbers are int, so the division happens first. Fix: write 1.0 / 2.",
+      "Letting an int grow past about 2.1 billion. It wraps round to a negative number with no error. Fix: use long for large totals.",
+      "Writing \"Total: \" + 5 + 3 and getting Total: 53. Fix: put the sum in brackets, as in \"Total: \" + (5 + 3)."
+    ],
+    "task": "Write a program that reads a number of seconds, such as 7384, and prints it as hours, minutes and seconds in the form 02:03:04. Use / and % for the calculation. The placeholder %02d prints a whole number with a leading zero. Test it with 59, 60 and 7384.",
+    "questions": [
+      {
+        "q": "Which type fits a value that is only ever true or false?",
+        "options": [
+          "int",
+          "char",
+          "boolean",
+          "String"
+        ],
+        "answer": 2,
+        "why": "A boolean holds exactly two values: true and false."
+      },
+      {
+        "q": "What does 9 / 2 give when both numbers are int?",
+        "options": [
+          "4",
+          "4.5",
+          "5",
+          "1"
+        ],
+        "answer": 0,
+        "why": "Division of two whole numbers drops the fraction, so the result is 4. The remainder, 1, comes from 9 % 2."
+      },
+      {
+        "q": "What happens when you compile code that gives a final variable a second value?",
+        "options": [
+          "The new value is ignored",
+          "The program runs and prints a warning",
+          "The old value is doubled",
+          "The compiler reports an error"
+        ],
+        "answer": 3,
+        "why": "final allows one assignment only. The compiler stops you before the program runs."
+      },
+      {
+        "q": "A user types 12 and your code runs IO.readln(\"Qty: \") + 1. What do you get?",
+        "options": [
+          "13",
+          "The text 121",
+          "An error at compile time",
+          "12"
+        ],
+        "answer": 1,
+        "why": "readln gives a String, so + joins text. Parse it with Integer.parseInt to get 13."
+      },
+      {
+        "q": "Which is the safest way to store Rs 199.50 in a payment program?",
+        "options": [
+          "As the double 199.50",
+          "As the int 199",
+          "As the long 19950 in paise",
+          "As the float 199.5"
+        ],
+        "answer": 2,
+        "why": "Whole paise are exact. double and float can bring small errors, and an int of rupees loses the 50 paise."
+      }
+    ],
+    "prompt": "Act as my Java 25 tutor for types and operators. Give me ten short expressions, such as 7 / 2 * 2.0, one at a time. I will say the value and the type. Correct me with one or two sentences, and give more questions on whatever I get wrong.",
+    "links": [
+      {
+        "name": "dev.java: Java language basics",
+        "url": "https://dev.java/learn/language/constructs/basics/"
+      },
+      {
+        "name": "dev.java: Numbers",
+        "url": "https://dev.java/learn/language/constructs/numbers-strings/numbers/"
+      },
+      {
+        "name": "Java 25 API: IO",
+        "url": "https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/IO.html"
+      }
+    ]
+  },
+  {
+    "n": 3,
+    "goal": "make a program choose, repeat and reuse steps, and find out why it gives a wrong answer.",
+    "lesson": [
+      "Watch a bus conductor for ten minutes. He asks how old the passenger is and picks a fare. He repeats this for every passenger. He uses the same small routine for each ticket without thinking it out again. These are the three tools of this chapter: a decision chooses a path, a loop repeats work, and a method gives a routine a name so you can use it again.",
+      "A decision needs a condition, an expression that is true or false, such as age < 12. Java runs one block of code when it is true and may run another when it is false. A loop also has a condition. Java checks it, runs the block, and checks again until it becomes false. If nothing in the block ever makes it false, the loop never ends.",
+      "A method takes values in, does one job and may give a value back. When you call it, Java jumps into the method, runs it and returns to the line that called it. With methods, main can read like a short summary: read the marks, find the grade, print the result. The details live in methods that you can test one by one.",
+      "Professionals keep methods short and conditions simple, because most bugs hide at the edges. Is a child of exactly 12 charged half or full? Does the loop run 10 times or 11? When the answer is wrong, do not change lines at random. Pause the program with a debugger, look at the real values, and find the first line where they differ from what you expected."
+    ],
+    "topics": [
+      {
+        "name": "if and else",
+        "what": "if runs a block only when a condition is true. else covers the other case.",
+        "explain": "Write if (marks >= 40) { ... } else { ... }. Add more cases with else if. Java checks them from top to bottom and runs only the first block that matches, so the order matters. If you test marks >= 40 before marks >= 75, a student with 90 gets the lower grade. Use curly braces even for one line, except for a very short return. For a simple choice of value you can write: String result = marks >= 40 ? \"Pass\" : \"Fail\".",
+        "tip": "Handle the bad cases first and leave the method early with return. The main path then stays flat and is easy to read."
+      },
+      {
+        "name": "switch",
+        "what": "switch picks one path by comparing a single value with a list of cases.",
+        "explain": "Use it when you compare one value with fixed choices, such as a day or a menu number. The modern form uses an arrow: case \"SAT\", \"SUN\" -> fare = 60;. Only that branch runs. default handles everything else. Older code uses a colon and needs break at the end of each case. Without break, Java continues into the next case, which is called fall-through and causes many bugs.",
+        "tip": "Prefer the arrow form in new code. Chapter 10 shows switch giving back a value directly, which is even shorter."
+      },
+      {
+        "name": "for and while loops",
+        "what": "for suits a known number of repeats. while suits repeating until something changes.",
+        "explain": "for (int day = 1; day <= 7; day++) runs seven times. It has a start, a condition and a step. while (balance > 0) repeats as long as the condition is true, and may run zero times. do { ... } while (condition) runs the block once before it checks. Inside any loop, break leaves the loop at once and continue skips to the next round.",
+        "tip": "Before you run a while loop, point at the line that will make its condition false. If you cannot find one, you have an endless loop."
+      },
+      {
+        "name": "Methods",
+        "what": "A method is a named block of code that does one job.",
+        "explain": "A method has a return type, a name, brackets and a body: void printLine() { IO.println(\"-----\"); }. Call it with printLine();. In the Java 25 short form you write methods next to main, in any order. Two methods may share a name if their parameters differ, such as fare(int age) and fare(int age, String day). This is called overloading. Name a method with a verb, such as findGrade.",
+        "tip": "If you struggle to name a method without the word \"and\", it does two jobs. Split it."
+      },
+      {
+        "name": "Parameters and return values",
+        "what": "Parameters bring values into a method. return sends one value back to the caller.",
+        "explain": "In int add(int a, int b) { return a + b; } the first int is the type of the answer, and a and b are parameters. The call add(2, 3) becomes the value 5. Use void when nothing comes back. A method receives a copy of each value, so changing a primitive parameter inside the method does not change the variable of the caller. A return line also ends the method at once.",
+        "tip": "Let methods return an answer instead of printing it. A returned value can be printed, saved or tested. A printed one can only be read."
+      },
+      {
+        "name": "Debugging",
+        "what": "Debugging means finding the exact place where the program stops doing what you expect.",
+        "explain": "When a program crashes, read the message. It names the problem, and the lines under it, called the stack trace, show the file and line. When it runs but gives a wrong answer, set a breakpoint: click beside a line number in your IDE and start in debug mode. The program pauses there. Look at the variables, then use Step Over to run one line at a time.",
+        "tip": "Write down what you expect before each step. The first line where the real value differs from your note is where the bug shows itself."
+      }
+    ],
+    "examples": [
+      {
+        "title": "BusFare.java: if and switch",
+        "lang": "java",
+        "code": "// BusFare.java\nvoid main() {\n    int age = 10;\n    String day = \"SUN\";\n    int fare;\n\n    switch (day) {\n        case \"SAT\", \"SUN\" -> fare = 60;\n        case \"MON\" -> fare = 40;\n        default -> fare = 50;\n    }\n\n    if (age < 5) {\n        fare = 0;\n    } else if (age < 12 || age >= 60) {\n        fare = fare / 2;\n    }\n\n    IO.println(\"Fare: Rs \" + fare);\n}",
+        "output": "Fare: Rs 30",
+        "explain": "The switch first sets the full fare for the day. The if chain then adjusts it by age. Java checks age < 5 first, so a small child never reaches the half-fare rule. Change age to 4, 12 and 60 and predict each answer before you run it. These edge values are where fare rules usually go wrong."
+      },
+      {
+        "title": "SavingsLoop.java: for, while, break and continue",
+        "lang": "java",
+        "code": "// SavingsLoop.java\nvoid main() {\n    int total = 0;\n    for (int day = 1; day <= 7; day++) {\n        if (day == 4) {\n            continue;          // shop closed\n        }\n        total += 100;\n    }\n    IO.println(\"Saved in a week: Rs \" + total);\n\n    int weeks = 0;\n    int savings = 0;\n    while (savings < 2000) {\n        savings += total;\n        weeks++;\n        if (weeks == 52) {\n            break;             // safety limit\n        }\n    }\n    IO.println(\"Weeks needed: \" + weeks);\n}",
+        "output": "Saved in a week: Rs 600\nWeeks needed: 4",
+        "explain": "The for loop runs for days 1 to 7, but continue skips day 4, so six days add Rs 100 each. The while loop does not know the number of weeks in advance. It repeats until savings reach the goal. The break is a safety limit, so the loop ends even if total is zero."
+      },
+      {
+        "title": "Grades.java: methods with parameters and return",
+        "lang": "java",
+        "code": "// Grades.java\nString findGrade(int marks) {\n    if (marks < 0 || marks > 100) {\n        return \"Invalid\";\n    }\n    if (marks >= 75) return \"A\";\n    if (marks >= 60) return \"B\";\n    if (marks >= 40) return \"C\";\n    return \"Fail\";\n}\n\nvoid addBonus(int marks) {\n    marks = marks + 5;     // changes only the copy\n}\n\nvoid main() {\n    int marks = 74;\n    addBonus(marks);\n    IO.println(marks + \" -> \" + findGrade(marks));\n    IO.println(\"75 -> \" + findGrade(75));\n    IO.println(\"101 -> \" + findGrade(101));\n}",
+        "output": "74 -> B\n75 -> A\n101 -> Invalid",
+        "explain": "findGrade returns as soon as it knows the answer, so no else is needed. It checks bad input first. addBonus looks useful but does nothing for the caller, because it changes only its own copy of marks. To fix it, return marks + 5 and write marks = addBonus(marks) in main."
+      }
+    ],
+    "table": {
+      "title": "Which tool to choose",
+      "head": [
+        "You want to",
+        "Use",
+        "Example"
+      ],
+      "rows": [
+        [
+          "Test a range",
+          "if and else",
+          "marks >= 75"
+        ],
+        [
+          "Match one value with fixed choices",
+          "switch",
+          "day is \"SUN\""
+        ],
+        [
+          "Repeat a known number of times",
+          "for",
+          "7 days"
+        ],
+        [
+          "Repeat until something changes",
+          "while",
+          "until the goal is saved"
+        ],
+        [
+          "Run once, then maybe repeat",
+          "do while",
+          "show a menu"
+        ],
+        [
+          "Use the same steps again",
+          "method",
+          "findGrade(marks)"
+        ]
+      ]
+    },
+    "lab": {
+      "title": "A menu for a canteen counter",
+      "steps": [
+        "Create Canteen.java. Write a method int priceOf(int choice) that returns a price for choices 1, 2 and 3, and 0 for anything else.",
+        "In main, print the menu and read a choice with IO.readln and Integer.parseInt.",
+        "Put this in a while loop that keeps asking until the user enters 0.",
+        "Add each price to a running total. If priceOf returns 0 for a choice, print a message and use continue.",
+        "After the loop, print the total. Take off 10 percent when the total is Rs 500 or more.",
+        "Set a breakpoint on the line that adds to the total, start debug mode, and watch the total change after each choice.",
+        "Test the edges: enter 0 at once, enter 9, and reach a total of exactly 500."
+      ],
+      "result": "The menu repeats until you enter 0. Wrong choices do not change the total, and the discount starts at exactly Rs 500."
+    },
+    "remember": [
+      "In an if chain, only the first true condition runs, so order matters.",
+      "Every loop needs something that makes its condition false.",
+      "A method should do one job and return its answer.",
+      "A primitive parameter is a copy, so changing it does not affect the caller.",
+      "Look at real values in the debugger before you change code."
+    ],
+    "mistakes": [
+      "Putting a semicolon after the condition, as in if (age < 12);. The if then controls nothing and the block always runs. Fix: remove the semicolon.",
+      "Using <= where < is needed, so the loop runs once too often. Fix: test the loop by hand with a small number such as 3.",
+      "Leaving break out of an old-style switch, so the next case runs too. Fix: use the arrow form, or end each case with break."
+    ],
+    "task": "Write a number guessing game. The program holds a secret number from 1 to 50 and gives the player six tries. After each guess it prints Higher, Lower or Correct. Put the comparison in a method String hint(int secret, int guess). To pick the secret, use new Random().nextInt(1, 51).",
+    "questions": [
+      {
+        "q": "How many times does this loop run: for (int i = 0; i < 5; i++)?",
+        "options": [
+          "4",
+          "6",
+          "5",
+          "It never ends"
+        ],
+        "answer": 2,
+        "why": "The values of i are 0, 1, 2, 3 and 4, which makes five rounds."
+      },
+      {
+        "q": "What does the keyword void before a method name mean?",
+        "options": [
+          "The method takes no parameters",
+          "The method returns no value",
+          "The method cannot be called",
+          "The method is empty"
+        ],
+        "answer": 1,
+        "why": "void is the return type of a method that sends nothing back. It may still have parameters."
+      },
+      {
+        "q": "A chain first checks marks >= 40 for \"C\", then marks >= 75 for \"A\" with else if. What does a student with 90 get?",
+        "options": [
+          "\"C\"",
+          "\"A\"",
+          "Both grades",
+          "A compile error"
+        ],
+        "answer": 0,
+        "why": "90 is at least 40, so the first branch runs and the rest are skipped. Put the highest limit first."
+      },
+      {
+        "q": "int price = 50; is followed by raise(price);, where void raise(int p) { p = p + 10; }. What is price now?",
+        "options": [
+          "60",
+          "10",
+          "0",
+          "50"
+        ],
+        "answer": 3,
+        "why": "The method received a copy of the value. Only the copy became 60."
+      },
+      {
+        "q": "A program ends normally but prints a wrong total. What is the best next step?",
+        "options": [
+          "Rewrite the whole program",
+          "Change < to <= and see what happens",
+          "Pause at a breakpoint and compare real values with expected ones",
+          "Reinstall the JDK"
+        ],
+        "answer": 2,
+        "why": "Looking at real values shows the first place where they go wrong. Guessing can hide the bug or add another."
+      }
+    ],
+    "prompt": "I am practising decisions, loops and methods in Java 25. Give me one small problem at a time from daily life, such as an electricity bill with slabs. Ask me to describe my steps in words before I write code. Then review my code and ask me about one edge case that I missed.",
+    "links": [
+      {
+        "name": "dev.java: Java language basics",
+        "url": "https://dev.java/learn/language/constructs/basics/"
+      },
+      {
+        "name": "dev.java: Branching with switch statements",
+        "url": "https://dev.java/learn/language/constructs/basics/switch-statement/"
+      },
+      {
+        "name": "Visual Studio Code: Debug code",
+        "url": "https://code.visualstudio.com/docs/debugtest/debugging"
+      }
+    ]
+  },
+  {
+    "n": 4,
+    "goal": "store many values in arrays, work with text safely and build longer text without waste.",
+    "lesson": [
+      "A train coach has a fixed number of berths, and each berth has a number. To find a passenger you go straight to berth 23. You do not walk through the whole coach. An array is like this coach. It holds many values of one type, in order, under one name. Each place has a number called an index, and you can jump to any index directly.",
+      "Java counts from 0, so the first value is at index 0 and the last is at index length minus 1. You usually visit all values with a loop. If you ask for an index that does not exist, Java stops the program with an error instead of giving you a random value. An array never grows. When you need a growing list, you use the collections from chapter 8.",
+      "Text is a String, a row of characters that also starts at index 0. A String is immutable, which means it can never change after it is created. Methods such as toUpperCase give you a new String and leave the old one as it was. This makes text safe to share between parts of a program, because nobody can change it behind your back.",
+      "Most real programs handle a lot of text: names, addresses, messages and codes. Professionals clean outside text early by removing extra spaces and choosing one letter case. They compare text with equals, never with ==. They also use the right tool to build it: + for a short line, StringBuilder inside a loop, and a text block for a message of several lines."
+    ],
+    "topics": [
+      {
+        "name": "Arrays",
+        "what": "An array holds a fixed number of values of the same type.",
+        "explain": "Write int[] marks = {72, 85, 64}; to create one with values, or new int[30] for thirty zeros. marks[0] is the first value and marks.length is the count. Change one with marks[1] = 90. To visit all values, write for (int m : marks), which reads as \"for each m in marks\". The class Arrays has helpers: Arrays.sort(marks) sorts the array, and Arrays.toString(marks) makes it printable.",
+        "tip": "Use the for-each loop when you only need the values. Use the index loop when you also need the position."
+      },
+      {
+        "name": "Two-dimensional arrays",
+        "what": "A two-dimensional array is an array of arrays, used for rows and columns.",
+        "explain": "Think of seats in a bus. int[][] seats = new int[10][4]; makes 10 rows with 4 places each. seats[2][3] is row index 2, column index 3. Remember: row first, then column. seats.length gives the number of rows, and seats[0].length gives the places in the first row. To visit every place, put one loop inside another. The outer loop goes over rows and the inner loop over columns.",
+        "tip": "Name the loop variables row and col, not i and j. It prevents the common bug of swapping the two."
+      },
+      {
+        "name": "Strings are immutable",
+        "what": "A String never changes. Every change gives you a new String.",
+        "explain": "If city holds \"pune\", then city.toUpperCase(); on its own line does nothing useful. It makes a new String, \"PUNE\", and throws it away. Save the result: city = city.toUpperCase();. The variable now points to the new text. Because of this design, compare text with city.equals(\"PUNE\"). The == operator asks if both variables point to the same object, not if the letters match.",
+        "tip": "Write \"PUNE\".equals(city) when city could be null, which means no object at all. This order gives false and does not crash."
+      },
+      {
+        "name": "Useful String methods",
+        "what": "Strings come with ready methods to measure, search, cut and clean text.",
+        "explain": "length() counts characters. charAt(0) gives the first one. strip() removes spaces at both ends, and isBlank() tells you if nothing is left. contains(\"UPI\") searches, and indexOf gives the position, or -1 if it is not found. substring(0, 4) takes characters from index 0 up to but not including 4. split(\",\") cuts text into an array, and String.join(\", \", parts) puts it back together.",
+        "tip": "equalsIgnoreCase compares text without caring about capitals. It is handy for codes and city names that people type by hand."
+      },
+      {
+        "name": "StringBuilder",
+        "what": "StringBuilder is text that you can change and grow in place.",
+        "explain": "Joining with + inside a loop makes a new String in every round and copies all the old text again. For thousands of rounds this is slow. A StringBuilder keeps one growing store. Create it with new StringBuilder(), add with append, and finish with toString(). It also has insert, reverse and setLength. Calls can be chained: sb.append(name).append(\" - \").append(price).",
+        "tip": "For one short line, + is fine and easier to read. Use StringBuilder when a loop builds the text."
+      },
+      {
+        "name": "Text blocks",
+        "what": "A text block is a String over several lines, inside three double quotes.",
+        "explain": "Start with three double quotes and a new line, write the text as it should look, and end with three double quotes. You do not need \\n for line breaks, and you can use normal double quotes inside. Java removes the common spaces on the left, so the text can be indented with your code. Add formatted(...) at the end to fill placeholders such as %s.",
+        "tip": "Text blocks are good for messages, SQL queries and JSON samples in code. The position of the closing quotes also counts for the indent."
+      }
+    ],
+    "examples": [
+      {
+        "title": "Marks.java: an array with loops and helpers",
+        "lang": "java",
+        "code": "// Marks.java\nvoid main() {\n    int[] marks = {72, 85, 64, 91, 58};\n\n    int sum = 0;\n    int best = marks[0];\n    for (int m : marks) {\n        sum += m;\n        if (m > best) {\n            best = m;\n        }\n    }\n    double average = (double) sum / marks.length;\n    IO.println(\"Best: \" + best);\n    IO.println(\"Average: \" + average);\n\n    Arrays.sort(marks);\n    IO.println(Arrays.toString(marks));\n    IO.println(\"Lowest: \" + marks[0]);\n    IO.println(\"Last: \" + marks[marks.length - 1]);\n}",
+        "output": "Best: 91\nAverage: 74.0\n[58, 64, 72, 85, 91]\nLowest: 58\nLast: 91",
+        "explain": "best starts with the first mark, not with 0, so the idea also works for negative numbers. The cast to double keeps the decimal part of the average. Arrays.sort changes the array itself, so the lowest mark moves to index 0. In a classic class you would add import java.util.Arrays at the top."
+      },
+      {
+        "title": "BusSeats.java: rows and columns",
+        "lang": "java",
+        "code": "// BusSeats.java\nvoid main() {\n    boolean[][] booked = new boolean[4][3];\n    booked[0][0] = true;\n    booked[0][1] = true;\n    booked[2][2] = true;\n\n    int free = 0;\n    for (int row = 0; row < booked.length; row++) {\n        String line = \"Row \" + (row + 1) + \": \";\n        for (int col = 0; col < booked[row].length; col++) {\n            if (booked[row][col]) {\n                line += \"X \";\n            } else {\n                line += \"_ \";\n                free++;\n            }\n        }\n        IO.println(line.strip());\n    }\n    IO.println(\"Free seats: \" + free);\n}",
+        "output": "Row 1: X X _\nRow 2: _ _ _\nRow 3: _ _ X\nRow 4: _ _ _\nFree seats: 9",
+        "explain": "A new boolean array starts with false everywhere, so all seats are free until you book them. The outer loop picks a row and the inner loop visits each seat in it. People count rows from 1, so the program prints row + 1 but still uses row as the index. The += on text is fine for such a short line."
+      },
+      {
+        "title": "OrderText.java: clean, build and format text",
+        "lang": "java",
+        "code": "// OrderText.java\nvoid main() {\n    String input = \"  Idli, dosa , VADA \";\n    String[] items = input.strip().split(\",\");\n\n    StringBuilder list = new StringBuilder();\n    for (int i = 0; i < items.length; i++) {\n        String item = items[i].strip().toLowerCase();\n        list.append(i + 1).append(\". \").append(item);\n        if (i < items.length - 1) {\n            list.append(\"\\n\");\n        }\n    }\n\n    String message = \"\"\"\n            Hello %s,\n            Your order:\n            %s\n            Reply \"YES\" to confirm.\"\"\";\n    IO.println(message.formatted(\"Farhan\", list));\n    IO.println(\"Same text? \" + \"dosa\".equals(\n            items[1].strip()));\n}",
+        "output": "Hello Farhan,\nYour order:\n1. idli\n2. dosa\n3. vada\nReply \"YES\" to confirm.\nSame text? true",
+        "explain": "The input is messy, so each part is stripped and changed to small letters before use. StringBuilder grows inside the loop and adds a line break between items. The text block keeps the shape of the message and allows normal quotes inside it. The last line compares the letters with equals."
+      }
+    ],
+    "table": {
+      "title": "Useful String methods",
+      "head": [
+        "Call",
+        "Result"
+      ],
+      "rows": [
+        [
+          "\"tiffin\".length()",
+          "6"
+        ],
+        [
+          "\"tiffin\".charAt(0)",
+          "the character t"
+        ],
+        [
+          "\"tiffin\".substring(0, 3)",
+          "\"tif\""
+        ],
+        [
+          "\"tiffin\".indexOf(\"x\")",
+          "-1"
+        ],
+        [
+          "\" hi \".strip()",
+          "\"hi\""
+        ],
+        [
+          "\"a,b,c\".split(\",\")",
+          "an array of 3 Strings"
+        ],
+        [
+          "\"Rs 50\".replace(\"Rs\", \"INR\")",
+          "\"INR 50\""
+        ],
+        [
+          "\"  \".isBlank()",
+          "true"
+        ]
+      ]
+    },
+    "lab": {
+      "title": "Clean a list of contacts",
+      "steps": [
+        "Create Contacts.java with an array of five Strings such as \" asha , 9800000001 , Pune \". Add odd spaces and mixed capitals on purpose.",
+        "Loop over the array. Split each line at the comma and strip each part.",
+        "Write a method String nameCase(String text) that makes the first letter a capital and the rest small. Use substring, toUpperCase and toLowerCase.",
+        "Write a method boolean validPhone(String phone) that returns true only when the length is 10.",
+        "Build one report with a StringBuilder. Add one neat line for each valid contact, with formatted and fixed column widths.",
+        "Count the invalid contacts, and print the report inside a text block that has a title and the count.",
+        "Add one contact with a phone number of 9 digits, and check that it is counted but not listed."
+      ],
+      "result": "You see a neat table with clean names, and the contact with the short phone number appears only in the count of invalid contacts."
+    },
+    "remember": [
+      "The first index is 0 and the last is length - 1.",
+      "The size of an array is fixed when you create it.",
+      "String methods return a new String, so save the result.",
+      "Compare text with equals, not with ==.",
+      "Use StringBuilder when a loop builds text."
+    ],
+    "mistakes": [
+      "Looping with i <= marks.length and getting ArrayIndexOutOfBoundsException. Fix: use i < marks.length, or a for-each loop.",
+      "Printing an array directly and seeing something like [I@1b6d3586. Fix: use Arrays.toString(marks).",
+      "Calling name.strip(); and expecting name to change. Fix: write name = name.strip();."
+    ],
+    "task": "Write a program that checks if a word or sentence is a palindrome, which means it reads the same from both ends. Ignore spaces and capital letters. Test it with \"Nitin\", \"naman\", \"never odd or even\" and \"tiffin\". Do it once with a loop over the characters, and once with the reverse method of StringBuilder.",
+    "questions": [
+      {
+        "q": "What is the index of the last value in int[] a = new int[8]?",
+        "options": [
+          "8",
+          "7",
+          "0",
+          "1"
+        ],
+        "answer": 1,
+        "why": "Counting starts at 0, so eight values use the indexes 0 to 7."
+      },
+      {
+        "q": "String s = \"chai\"; s.toUpperCase(); IO.println(s); What is printed?",
+        "options": [
+          "The text in small letters: chai",
+          "The text in capitals: CHAI",
+          "An empty line",
+          "Nothing, because it does not compile"
+        ],
+        "answer": 0,
+        "why": "toUpperCase returned a new String that was not saved. The original text did not change."
+      },
+      {
+        "q": "Which check correctly tests if the variable city holds the text Kochi?",
+        "options": [
+          "city = \"Kochi\"",
+          "city == \"Kochi\"",
+          "city.length(\"Kochi\")",
+          "\"Kochi\".equals(city)"
+        ],
+        "answer": 3,
+        "why": "equals compares the characters. The == operator compares object identity and can be false for equal text."
+      },
+      {
+        "q": "For int[][] seats = new int[10][4], what does seats.length give?",
+        "options": [
+          "40",
+          "4",
+          "10",
+          "14"
+        ],
+        "answer": 2,
+        "why": "The outer array holds the rows, and there are 10. seats[0].length gives 4."
+      },
+      {
+        "q": "A loop builds a report from 50,000 lines. Why is StringBuilder better than + here?",
+        "options": [
+          "It checks the spelling",
+          "It avoids copying the whole text in every round",
+          "It makes the text immutable",
+          "It sorts the lines"
+        ],
+        "answer": 1,
+        "why": "With +, each round makes a new String and copies everything so far. A StringBuilder adds to one growing store."
+      }
+    ],
+    "prompt": "Teach me to work with text and arrays in Java 25 by practice. Give me a messy piece of text from daily life, such as an SMS about a payment, and ask me to pull out one fact using String methods. Check my code for wrong indexes and for text compared with ==.",
+    "links": [
+      {
+        "name": "dev.java: Creating arrays",
+        "url": "https://dev.java/learn/language/constructs/basics/arrays/"
+      },
+      {
+        "name": "dev.java: String builders",
+        "url": "https://dev.java/learn/language/constructs/numbers-strings/string-builders/"
+      },
+      {
+        "name": "Java 25 API: String",
+        "url": "https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/String.html"
+      }
+    ]
+  },
+  {
+    "n": 5,
+    "goal": "design your own classes, protect their data and organise them in packages.",
+    "lesson": [
+      "A bank prints one blank form for opening an account. The form says what every account has: a holder, a number and a balance. Each filled form is one real account. In Java the blank form is a class and each filled form is an object. The class describes the data and the actions once, and you can create as many objects from it as you need.",
+      "So far your data and your methods were separate. A class keeps them together. An account object holds its balance and also has a deposit method that changes the balance. You create an object with the word new, which runs a constructor, a special block that sets the first values. Then you call methods on the object with a dot, as in account.deposit(500).",
+      "From this chapter on, the examples use the classic form with a named class and public static void main, because real projects look like this. For a short lesson we put several classes in one file, with the class that holds main first. At work, each main class has its own file with the same name, so the class Account lives in Account.java.",
+      "The most important habit is encapsulation, which means the object guards its own data. Make fields private and let methods check every change. A balance can then never become negative by accident, because no other code can touch it directly. Beginners often add a method to set every field, which removes the protection. Offer actions that make sense, such as deposit and withdraw."
+    ],
+    "topics": [
+      {
+        "name": "Classes and objects",
+        "what": "A class is a plan. An object is one thing built from that plan.",
+        "explain": "Write class Parcel { } to describe parcels, and new Parcel() to create one. A variable such as Parcel p does not hold the object itself. It holds a reference, like a slip with the shelf number where the object is kept. If you write Parcel q = p, you copy the slip, so both names lead to the same parcel. A variable with no object holds null, and calling a method on null stops the program with NullPointerException.",
+        "tip": "Name a class with a noun in the singular, such as Order or Customer. Name its methods with verbs, such as cancel or addItem."
+      },
+      {
+        "name": "Fields and methods",
+        "what": "Fields store the data of an object. Methods are the actions it can do.",
+        "explain": "In a class Parcel, double weight; is a field, and double cost() { return weight * 40; } is a method that uses it. Each object has its own copy of the fields, so two parcels can have different weights. The method reads the fields of the object you call it on: small.cost() uses the weight of small. Fields that you do not set start as 0, false or null.",
+        "tip": "Put a calculation next to its data. If a method in another class keeps asking a parcel for its weight, it probably belongs in Parcel."
+      },
+      {
+        "name": "Constructors",
+        "what": "A constructor runs when an object is created and gives it valid first values.",
+        "explain": "It has the same name as the class and no return type: Parcel(double weight) { this.weight = weight; }. The word this means the current object, so this.weight is the field and weight is the parameter. If you write no constructor, Java gives you an empty one with no parameters. Once you write your own, that free one is gone. A class can have several constructors with different parameters.",
+        "tip": "Reject bad values in the constructor. An object that can never start in a broken state saves checks everywhere else."
+      },
+      {
+        "name": "Encapsulation",
+        "what": "Encapsulation keeps data private and lets other code use it only through methods.",
+        "explain": "Think of a shop counter. You ask the shopkeeper for sugar, and you do not walk behind the counter. Mark fields private, so only code in the same class can reach them. Offer public methods for what others need. A method that returns a field, such as getBalance(), is called a getter. Add a setter only when outside code really must change the value, and check the new value inside it.",
+        "tip": "Mark a field final when it should not change after creation, such as an account number. Fewer changing values mean fewer surprises."
+      },
+      {
+        "name": "static members",
+        "what": "A static member belongs to the class itself and not to any one object.",
+        "explain": "A normal field exists once for each object. A static field exists once for the whole class, like a notice board shared by all accounts. You use it through the class name: Account.MIN_BALANCE. Static methods, such as Math.round, need no object. This is why the classic main is static: Java can call it before any object exists. A static method has no this, so it cannot use normal fields directly.",
+        "tip": "Use static final for constants and static for small helper methods. Avoid static fields that change, because every part of the program shares them."
+      },
+      {
+        "name": "Packages",
+        "what": "A package is a named folder of related classes that prevents name clashes.",
+        "explain": "The first line of a file, package com.kirana.stock;, says where the class belongs. The file must sit in a matching folder, com/kirana/stock. To use a class from another package, write import com.kirana.stock.Item;. Classes in java.lang, such as String and Math, need no import. A class or method without the word public can be used only inside its own package.",
+        "tip": "Companies start package names with their web address in reverse, such as com.tiffin.orders. Use small letters only."
+      }
+    ],
+    "examples": [
+      {
+        "title": "ParcelApp.java: a class and two objects",
+        "lang": "java",
+        "code": "// ParcelApp.java\npublic class ParcelApp {\n    public static void main(String[] args) {\n        Parcel books = new Parcel(\"Jaipur\", 2.5);\n        Parcel sweets = new Parcel(\"Surat\", 1.0);\n        System.out.println(books.label());\n        System.out.println(sweets.label());\n\n        Parcel same = books;      // same object\n        same.weight = 3.0;\n        System.out.println(books.label());\n    }\n}\n\nclass Parcel {\n    String city;\n    double weight;\n\n    Parcel(String city, double weight) {\n        this.city = city;\n        this.weight = weight;\n    }\n\n    String label() {\n        return city + \": Rs \" + weight * 40;\n    }\n}",
+        "output": "Jaipur: Rs 100.0\nSurat: Rs 40.0\nJaipur: Rs 120.0",
+        "explain": "Both objects come from the same class but hold different values. The variable same does not make a second parcel. It points to the same object as books, so a change through one name is seen through the other. The fields are open here, so any code can change the weight. The next example closes that door."
+      },
+      {
+        "title": "BankApp.java: private data and a static counter",
+        "lang": "java",
+        "code": "// BankApp.java\npublic class BankApp {\n    public static void main(String[] args) {\n        Account a = new Account(\"Kavya\");\n        Account b = new Account(\"Imran\");\n        a.deposit(500);\n        System.out.println(\"Paid: \" + a.withdraw(900));\n        System.out.println(\"Paid: \" + a.withdraw(200));\n        System.out.println(a.getBalance());\n        System.out.println(b.getBalance());\n        System.out.println(\"Accounts: \" + Account.count());\n    }\n}\n\nclass Account {\n    private static int count = 0;   // shared by all\n    private final String holder;\n    private long balance;           // one per object\n\n    Account(String holder) {\n        this.holder = holder;\n        count++;\n    }\n\n    void deposit(long amount) {\n        if (amount > 0) balance += amount;\n    }\n\n    boolean withdraw(long amount) {\n        if (amount <= 0 || amount > balance) return false;\n        balance -= amount;\n        return true;\n    }\n\n    long getBalance() { return balance; }\n\n    static int count() { return count; }\n}",
+        "output": "Paid: false\nPaid: true\n300\n0\nAccounts: 2",
+        "explain": "No code outside Account can write a.balance = -5, because the field is private. Every change goes through a method that checks it. The withdrawal of 900 is refused and the balance stays correct. Each account has its own balance, but both share one count, so it is 2. Add a holder name to the output as practice."
+      },
+      {
+        "title": "com/kirana/stock/StockApp.java: a class in a package",
+        "lang": "java",
+        "code": "// File: com/kirana/stock/StockApp.java\npackage com.kirana.stock;\n\nimport java.time.LocalDate;\n\npublic class StockApp {\n    static final int LOW_LIMIT = 10;\n\n    static boolean isLow(int quantity) {\n        return quantity < LOW_LIMIT;\n    }\n\n    public static void main(String[] args) {\n        LocalDate day = LocalDate.of(2026, 1, 15);\n        System.out.println(\"Stock check on \" + day);\n        System.out.println(\"Rice low? \" + isLow(25));\n        System.out.println(\"Salt low? \" + isLow(4));\n    }\n}",
+        "output": "Stock check on 2026-01-15\nRice low? false\nSalt low? true",
+        "explain": "The package line matches the folders com, kirana and stock. LocalDate lives in the package java.time, so it needs an import. From the folder that contains com, run javac com/kirana/stock/StockApp.java and then java com.kirana.stock.StockApp. The last command uses the full class name with dots. isLow is static, so main can call it without an object."
+      }
+    ],
+    "table": {
+      "title": "Who can use a member",
+      "head": [
+        "Word before the member",
+        "Who can use it"
+      ],
+      "rows": [
+        [
+          "private",
+          "Only the same class"
+        ],
+        [
+          "no word",
+          "Classes in the same package"
+        ],
+        [
+          "protected",
+          "The same package, and subclasses (chapter 6)"
+        ],
+        [
+          "public",
+          "All classes"
+        ]
+      ]
+    },
+    "lab": {
+      "title": "Model a library book",
+      "steps": [
+        "Create LibraryApp.java with a class LibraryApp that has main, and below it a class Book.",
+        "Give Book the private fields title, author and copies. Mark title and author as final.",
+        "Write a constructor that sets all three. If copies is below 0, use 0.",
+        "Add boolean lend(), which lowers copies by 1 and returns true, or returns false when no copy is left. Add void giveBack() to raise it.",
+        "Add a static counter for how many Book objects were created, and a static method to read it.",
+        "In main, create two books, lend one of them until it is refused, and print the results.",
+        "Move Book to its own file, Book.java, in the same folder. Run javac LibraryApp.java Book.java and then java LibraryApp."
+      ],
+      "result": "The last lend() returns false, copies never goes below 0, the counter shows 2, and the program still works with two files."
+    },
+    "remember": [
+      "A class is the plan and an object is one thing made from it.",
+      "An object variable holds a reference, so two variables can point to one object.",
+      "Make fields private and check values in constructors and methods.",
+      "static means one for the whole class, not one for each object."
+    ],
+    "mistakes": [
+      "Writing title = title; in a constructor. The parameter is copied to itself and the field stays null. Fix: write this.title = title;.",
+      "Adding a return type to a constructor, as in void Book(). Java then treats it as a normal method and never runs it on new. Fix: remove void.",
+      "Getting \"non-static method cannot be referenced from a static context\" in main. Fix: create an object and call the method on it."
+    ],
+    "task": "Design a class MetroCard with a private balance in rupees. It needs recharge, which accepts only amounts from 100 to 2000, and tapOut(int fare), which refuses the trip when the balance is too low. Count the successful trips of each card. Show in main that a refused trip changes neither the balance nor the count.",
+    "questions": [
+      {
+        "q": "What is the relation between a class and an object?",
+        "options": [
+          "They are two names for the same thing",
+          "An object is a plan and a class is built from it",
+          "A class is a plan and objects are built from it",
+          "A class can have only one object"
+        ],
+        "answer": 2,
+        "why": "You write the class once and create any number of objects from it with new."
+      },
+      {
+        "q": "Parcel a = new Parcel(\"Agra\", 1.0); Parcel b = a; How many parcels exist?",
+        "options": [
+          "None",
+          "Two",
+          "It depends on the weight",
+          "One"
+        ],
+        "answer": 3,
+        "why": "new ran once. b holds a copy of the reference, so both names lead to the same object."
+      },
+      {
+        "q": "Why should balance be private in an Account class?",
+        "options": [
+          "So that only checked methods can change it",
+          "So that the program uses less memory",
+          "So that it can never change",
+          "So that it is shared by all accounts"
+        ],
+        "answer": 0,
+        "why": "Private data can be reached only from inside the class, so every change passes through your checks."
+      },
+      {
+        "q": "A class has one constructor: Book(String title). What happens with new Book()?",
+        "options": [
+          "Java creates a book with an empty title",
+          "It does not compile",
+          "It returns null",
+          "It asks the user for a title"
+        ],
+        "answer": 1,
+        "why": "The free constructor with no parameters exists only when you write no constructor yourself."
+      },
+      {
+        "q": "A static field visits is increased by 1 in the constructor. You create three objects. What is visits, starting from 0?",
+        "options": [
+          "3, because all objects share one field",
+          "1 in each object",
+          "0, because static fields cannot change",
+          "It does not compile"
+        ],
+        "answer": 0,
+        "why": "A static field exists once for the class. Each constructor call adds to the same field."
+      }
+    ],
+    "prompt": "Help me practise class design in Java. Give me a thing from daily life, such as a gas cylinder booking, and ask me which data it holds, which actions it offers and which rules it must protect. Challenge any public field or setter that I propose. Ask me to write the class only after that.",
+    "links": [
+      {
+        "name": "dev.java: Objects, classes, interfaces, packages and inheritance",
+        "url": "https://dev.java/learn/language/oop/classes/"
+      },
+      {
+        "name": "dev.java: Classes and objects",
+        "url": "https://dev.java/learn/language/oop/classes-objects/"
+      },
+      {
+        "name": "dev.java: Packages",
+        "url": "https://dev.java/learn/language/oop/packages/"
+      }
+    ]
+  },
+  {
+    "n": 6,
+    "goal": "share behaviour between classes, write code against interfaces and choose a design that is easy to change.",
+    "lesson": [
+      "At a shop counter you can pay with UPI, a card or cash. The shopkeeper does not care how each one works inside. He needs one promise: this method can collect the amount. If a new payment app comes next year, the counter stays the same. This chapter is about writing code in that way, so that a new kind of thing fits in without changing the old code.",
+      "Java gives you two main tools. Inheritance lets one class start from another and add or change something, as an express train is a train with fewer stops. An interface is a list of methods that a class promises to have, without saying how they work. When your code uses the general type, Java looks at the real object at run time and calls its own version of the method.",
+      "Suppose you send reminders by SMS and email. Without these tools you write a long chain of if statements that asks for the kind every time. With an interface Reminder, each kind has its own class with a send method, and the loop just calls send. To add a new kind, you write one new class and leave the tested code alone.",
+      "Professionals use interfaces a lot and inheritance only a little. A deep family of classes is hard to change, because a small edit at the top affects every class below. Often it is better to give an object the parts it needs, which is called composition. Do not create an interface for everything either. Add one when there are two real versions, or when a test needs a simple stand-in."
+    ],
+    "topics": [
+      {
+        "name": "Inheritance",
+        "what": "A subclass gets the fields and methods of another class and can add more.",
+        "explain": "Write class ExpressTrain extends Train. Train is the superclass, or parent, and ExpressTrain is the subclass, or child. The child can use the methods of the parent that are not private. Its constructor calls the parent constructor with super(...). A class can extend only one class. Every class without extends has Object as its parent, which is where toString and equals come from.",
+        "tip": "Use the \"is a\" test. An express train is a train, so extends is right. A train has an engine, so the engine should be a field."
+      },
+      {
+        "name": "Method overriding",
+        "what": "A subclass can replace a method of its parent with its own version.",
+        "explain": "If Train has double fare(int km), ExpressTrain can write the same method again with a different calculation. The name and parameters must match. Put @Override above it. The compiler then checks that you really replace a method, and reports an error if you misspelled the name. Inside, super.fare(km) calls the version of the parent, so you can add to it instead of copying it.",
+        "tip": "Override toString in your data classes. Logs then show \"Order 41, Rs 250\" in place of a class name and strange characters."
+      },
+      {
+        "name": "Polymorphism",
+        "what": "One general type can stand for many kinds of objects, each acting its own way.",
+        "explain": "The word means \"many forms\". You can write Train t = new ExpressTrain();. The variable has the general type, but the object is an express train. When you call t.fare(100), Java uses the version in the real object. So a loop over Train[] can handle all kinds of trains without asking which kind each one is. Through t you can call only the methods that Train declares.",
+        "tip": "When you see a long if chain that asks for the kind of an object, ask if each kind could have its own class and method."
+      },
+      {
+        "name": "Abstract classes",
+        "what": "An abstract class is an unfinished parent that you cannot create objects from.",
+        "explain": "Some parents are only an idea. There is no plain \"delivery\", only a bike delivery or a van delivery. Write abstract class Delivery with shared fields and finished methods, plus abstract double cost(); without a body. Each subclass must write cost, or be abstract itself. new Delivery() does not compile. This lets you share common code and force every child to fill in the missing part.",
+        "tip": "Choose an abstract class when the children share real code and data. If they share only method names, use an interface."
+      },
+      {
+        "name": "Interfaces",
+        "what": "An interface is a promise: a list of methods that a class agrees to provide.",
+        "explain": "Write interface Payment { boolean pay(int amount); }. A class joins with class UpiPayment implements Payment and writes the method as public. A class can implement many interfaces, though it can extend only one class. An interface may also have default methods, which come with a body, so old classes keep working when you add a method. Other code can now accept any Payment.",
+        "tip": "Use the interface as the type of parameters and fields, for example Payment and not UpiPayment. You can then swap the real class in one place."
+      },
+      {
+        "name": "Composition over inheritance",
+        "what": "Build an object from smaller parts, instead of placing it in a class family.",
+        "explain": "Composition means that a class has other objects as fields. A Checkout does not extend UpiPayment. It has a Payment and asks it to collect money. You pass the part in through the constructor, so you can use UPI today, cash tomorrow and a fake one in a test. Inheritance fixes the choice when you write the class. Composition lets you choose when you create the object.",
+        "tip": "Spring Boot, from chapter 16, works in exactly this way. It creates the parts and passes them to your constructors."
+      }
+    ],
+    "examples": [
+      {
+        "title": "TrainApp.java: inheritance and overriding",
+        "lang": "java",
+        "code": "// TrainApp.java\npublic class TrainApp {\n    public static void main(String[] args) {\n        Train[] trains = {\n            new Train(\"Passenger\"),\n            new ExpressTrain(\"Malwa Express\", 30)\n        };\n        for (Train t : trains) {\n            System.out.println(t + \": Rs \" + t.fare(100));\n        }\n    }\n}\n\nclass Train {\n    private final String name;\n\n    Train(String name) { this.name = name; }\n\n    int fare(int km) { return km / 2; }\n\n    @Override\n    public String toString() { return name; }\n}\n\nclass ExpressTrain extends Train {\n    private final int extra;\n\n    ExpressTrain(String name, int extra) {\n        super(name);\n        this.extra = extra;\n    }\n\n    @Override\n    int fare(int km) {\n        return super.fare(km) + extra;\n    }\n}",
+        "output": "Passenger: Rs 50\nMalwa Express: Rs 80",
+        "explain": "The array has the type Train, but one of its objects is an ExpressTrain. The loop makes the same call each time, and Java picks the version that belongs to the real object. ExpressTrain reuses the basic fare with super.fare and adds its extra charge. Printing t uses the toString method that Train overrides."
+      },
+      {
+        "title": "DeliveryApp.java: an abstract class",
+        "lang": "java",
+        "code": "// DeliveryApp.java\npublic class DeliveryApp {\n    public static void main(String[] args) {\n        Delivery[] all = {\n            new BikeDelivery(4), new VanDelivery(4)\n        };\n        for (Delivery d : all) {\n            System.out.println(d.bill());\n        }\n    }\n}\n\nabstract class Delivery {\n    protected final int km;\n\n    Delivery(int km) { this.km = km; }\n\n    abstract int cost();          // each child decides\n\n    String bill() {               // shared by all\n        return km + \" km costs Rs \" + cost();\n    }\n}\n\nclass BikeDelivery extends Delivery {\n    BikeDelivery(int km) { super(km); }\n    @Override int cost() { return 20 + km * 5; }\n}\n\nclass VanDelivery extends Delivery {\n    VanDelivery(int km) { super(km); }\n    @Override int cost() { return 100 + km * 12; }\n}",
+        "output": "4 km costs Rs 40\n4 km costs Rs 148",
+        "explain": "Delivery holds the shared field and the finished method bill, but leaves cost open. The method bill calls cost without knowing which child it is in. Java finds the right one from the real object. If you add a TrainDelivery class and forget to write cost, the compiler stops you."
+      },
+      {
+        "title": "CheckoutApp.java: an interface and composition",
+        "lang": "java",
+        "code": "// CheckoutApp.java\npublic class CheckoutApp {\n    public static void main(String[] args) {\n        new Checkout(new UpiPayment(\"asha@bank\")).buy(450);\n        new Checkout(new CashPayment()).buy(80);\n    }\n}\n\ninterface Payment {\n    boolean pay(int amount);\n}\n\nclass UpiPayment implements Payment {\n    private final String id;\n    UpiPayment(String id) { this.id = id; }\n\n    @Override public boolean pay(int amount) {\n        System.out.println(\"UPI request to \" + id);\n        return true;\n    }\n}\n\nclass CashPayment implements Payment {\n    @Override public boolean pay(int amount) {\n        return amount >= 100;     // no small change\n    }\n}\n\nclass Checkout {\n    private final Payment payment;    // has a part\n    Checkout(Payment payment) { this.payment = payment; }\n\n    void buy(int amount) {\n        String result = payment.pay(amount) ? \"paid\" : \"failed\";\n        System.out.println(\"Rs \" + amount + \" \" + result);\n    }\n}",
+        "output": "UPI request to asha@bank\nRs 450 paid\nRs 80 failed",
+        "explain": "Checkout knows only the promise made by Payment. It never mentions UPI or cash, so both work without a change in Checkout. The part comes in through the constructor. For a test you could pass a small class that always returns false, and check what the shop does when a payment fails."
+      }
+    ],
+    "table": {
+      "title": "Interface, abstract class or composition",
+      "head": [
+        "Need",
+        "Choose",
+        "Example"
+      ],
+      "rows": [
+        [
+          "A promise that many kinds can keep",
+          "Interface",
+          "Payment"
+        ],
+        [
+          "Shared code with one missing part",
+          "Abstract class",
+          "Delivery"
+        ],
+        [
+          "A small change to a class you control",
+          "Inheritance",
+          "ExpressTrain"
+        ],
+        [
+          "A part that can be swapped",
+          "Composition",
+          "Checkout has a Payment"
+        ],
+        [
+          "One class can have several of them",
+          "Interfaces",
+          "Payment and Refundable"
+        ]
+      ]
+    },
+    "lab": {
+      "title": "Send reminders in different ways",
+      "steps": [
+        "Create ReminderApp.java with main, and an interface Reminder that has void send(String name, String text).",
+        "Write SmsReminder and EmailReminder. For now, each one prints a line that shows how it would send the message.",
+        "Write a class FeeDesk with a private final Reminder field that is set in the constructor.",
+        "Give FeeDesk a method remindAll(String[] names) that sends a fee message to each name.",
+        "In main, create one FeeDesk with SMS and one with email, and call remindAll on both.",
+        "Add a third class, WhatsAppReminder. Check that you did not change a single line in FeeDesk.",
+        "Misspell send in one class while @Override is present, read the compiler errors, and fix it."
+      ],
+      "result": "The same FeeDesk code sends reminders in three ways, and the new way needed only one new class and one line in main."
+    },
+    "remember": [
+      "Use extends only when the child really is a kind of the parent.",
+      "Always write @Override, so the compiler checks you.",
+      "Java calls the method of the real object, not of the variable type.",
+      "Write code against interfaces and pass the parts in through constructors."
+    ],
+    "mistakes": [
+      "Using inheritance only to borrow a method, such as Shop extends Printer. Fix: give Shop a Printer field.",
+      "Writing an interface method in a class without public, which gives an error about weaker access. Fix: add public to the method.",
+      "Forgetting super(...) when the parent has no empty constructor. Fix: call super with the values that the parent needs."
+    ],
+    "task": "Build a price calculator for a mobile shop. Create an interface Discount with int apply(int price). Write three versions: no discount, a percent discount and a flat amount off that never goes below 0. A class Bill should have a Discount and a price. Show in main that you can add a festival offer without editing Bill.",
+    "questions": [
+      {
+        "q": "Which word does a class use to keep the promise of an interface?",
+        "options": [
+          "implements",
+          "extends",
+          "import",
+          "super"
+        ],
+        "answer": 0,
+        "why": "A class implements an interface. It extends another class."
+      },
+      {
+        "q": "What does @Override do for you?",
+        "options": [
+          "It makes the method faster",
+          "It hides the method from other classes",
+          "It makes the compiler check that you really replace a method",
+          "It calls the version of the parent first"
+        ],
+        "answer": 2,
+        "why": "If the name or parameters do not match a parent method, the compiler reports an error and you find the typing mistake at once."
+      },
+      {
+        "q": "Train t = new ExpressTrain(\"Malwa\", 30); Both classes have fare. Which version does t.fare(100) run?",
+        "options": [
+          "The one in Train, because t has the type Train",
+          "The one in ExpressTrain, because the object is one",
+          "Both, one after the other",
+          "Neither, because it does not compile"
+        ],
+        "answer": 1,
+        "why": "For overridden methods, Java looks at the real object at run time, not at the type of the variable."
+      },
+      {
+        "q": "What happens if you write new Delivery(4) when Delivery is abstract?",
+        "options": [
+          "You get an object with empty methods",
+          "It creates a BikeDelivery",
+          "It returns null",
+          "The compiler reports an error"
+        ],
+        "answer": 3,
+        "why": "An abstract class is unfinished, so Java does not allow objects of it. Create a finished subclass."
+      },
+      {
+        "q": "A Checkout must work with UPI, cash and later a wallet. Which design changes least when the wallet arrives?",
+        "options": [
+          "Checkout extends UpiPayment",
+          "Checkout has a Payment field that is given to its constructor",
+          "Checkout has an if chain with one block for each kind",
+          "A copy of Checkout for each kind"
+        ],
+        "answer": 1,
+        "why": "With an interface and composition, the wallet is one new class. Checkout stays as it is."
+      }
+    ],
+    "prompt": "Be my design partner for Java. Describe a small system, such as a food court with different kinds of stalls. Ask me where I would use an interface, an abstract class or a field, and why. Then change one requirement and ask me which of my classes must change.",
+    "links": [
+      {
+        "name": "dev.java: Inheritance",
+        "url": "https://dev.java/learn/language/oop/inheritance/"
+      },
+      {
+        "name": "dev.java: Abstract methods and classes",
+        "url": "https://dev.java/learn/language/oop/inheritance/abstract-classes/"
+      },
+      {
+        "name": "dev.java: Interfaces",
+        "url": "https://dev.java/learn/language/oop/interfaces/"
+      }
+    ]
+  },
+  {
+    "n": 7,
+    "goal": "handle errors without crashing, create your own exceptions and read and write text files safely.",
+    "lesson": [
+      "You book a cab and the driver cannot find your street. A good driver does not stop in the road and say nothing. He calls you, says what is wrong, and you decide what to do. An exception is that call. When a method cannot do its job, it throws an exception, an object that says what went wrong. Some method above it can catch the exception and decide.",
+      "When an exception is thrown, normal work stops at that line. Java leaves the method and looks in the method that called it, then in the one above, until it finds code that catches this kind of problem. If nobody does, the program ends and prints a stack trace. This report shows the message and the list of method calls that led to the problem.",
+      "Files are where most beginners meet exceptions, because so much can go wrong. The file may be missing, the disk may be full, or you may not have permission. Java makes you think about these cases before the program will compile. It also gives you a form of try that closes a file for you, even when something fails in the middle of the work.",
+      "Professionals catch an exception only where they can do something useful, such as ask again, use another value or show a clear message. Elsewhere they let it travel up. The worst thing you can write is an empty catch block. The error disappears, the program continues with wrong data, and somebody loses a day looking for the cause. Keep the original exception, because its stack trace is your best clue."
+    ],
+    "topics": [
+      {
+        "name": "What an exception is",
+        "what": "An exception is an object that reports a problem and stops the normal flow.",
+        "explain": "Integer.parseInt(\"ten\") cannot give you a number, so it throws a NumberFormatException. The lines after it do not run. All problems belong to one family with Throwable at the top. Under it are Error, for serious trouble such as no memory left, and Exception, for problems a program may handle. Read a stack trace from the top: first the kind and message, then the newest call, and look for the first line from your own code.",
+        "tip": "Copy the first line of the stack trace and the first line from your own file into a bug report. It is often enough to find the cause."
+      },
+      {
+        "name": "try, catch and finally",
+        "what": "try holds risky code, catch handles a problem, and finally runs either way.",
+        "explain": "Put the risky lines in try { ... }. Follow it with catch (NumberFormatException e) { ... }, which runs only for that kind of problem. The variable e holds the details, such as e.getMessage(). You can write several catch blocks, with the most specific kind first, or join kinds with the | sign. A finally block runs whether there was a problem or not, so it is a place for cleaning up.",
+        "tip": "Keep the try block small. If it holds forty lines, you cannot tell which one failed."
+      },
+      {
+        "name": "Checked and unchecked exceptions",
+        "what": "The compiler makes you deal with checked exceptions. Unchecked ones are not enforced.",
+        "explain": "A checked exception, such as IOException, is an outside problem that can happen even in correct code. You must catch it or add throws IOException to the method, which passes the duty to the caller. Unchecked exceptions belong to the RuntimeException family, such as NullPointerException and IllegalArgumentException. They usually show a bug or a wrong value. Fix the cause of these instead of catching them.",
+        "tip": "Check values at the start of a method and throw IllegalArgumentException with a clear message. The mistake then shows up close to its source."
+      },
+      {
+        "name": "try-with-resources",
+        "what": "This form of try closes files and connections for you, even after an error.",
+        "explain": "A resource is something you must close after use, such as an open file. Create it in brackets after try: try (BufferedReader in = Files.newBufferedReader(path)) { ... }. When the block ends, for any reason, Java calls close(). With two resources, the last one opened is closed first. It works with every class that implements the interface AutoCloseable, and you can write such a class yourself.",
+        "tip": "You will use this with database connections in chapter 15. A connection that is not closed can slowly bring a whole server to a stop."
+      },
+      {
+        "name": "Your own exceptions",
+        "what": "You can create an exception class that names a problem in your business.",
+        "explain": "Write class SeatNotFreeException extends RuntimeException for an unchecked one, or extend Exception for a checked one. Pass a message to super(message). Then use throw new SeatNotFreeException(\"Seat 12 is taken\"). A named exception lets the caller catch exactly this case and handle it differently from other errors. You can add fields, such as the seat number. When you wrap another exception, pass it along as the cause.",
+        "tip": "Create your own only when some code will treat that case differently. For a plain wrong value, IllegalArgumentException is enough."
+      },
+      {
+        "name": "Reading and writing files",
+        "what": "The Files and Path classes read and write text files in a few lines.",
+        "explain": "Path.of(\"notes.txt\") names a file. Files.writeString(path, text) writes a text, and Files.readString(path) reads it all back. Files.readAllLines(path) gives you a list of lines. For a very large file, read one line at a time with Files.newBufferedReader. To add to the end of a file, pass StandardOpenOption.APPEND. A short name such as \"notes.txt\" is searched for in the folder where the program was started.",
+        "tip": "If a file is not found, print path.toAbsolutePath(). Often the program was started in a different folder from the one you expected."
+      }
+    ],
+    "examples": [
+      {
+        "title": "SafeInput.java: try, catch and finally",
+        "lang": "java",
+        "code": "// SafeInput.java\npublic class SafeInput {\n\n    static int parseQuantity(String text) {\n        try {\n            int quantity = Integer.parseInt(text.strip());\n            if (quantity < 1) {\n                throw new IllegalArgumentException(\n                        \"must be 1 or more\");\n            }\n            return quantity;\n        } catch (NumberFormatException e) {\n            System.out.println(\"Not a number: \" + text);\n            return 1;                 // a sensible default\n        } finally {\n            System.out.println(\"Checked: \" + text);\n        }\n    }\n\n    public static void main(String[] args) {\n        System.out.println(parseQuantity(\"3\"));\n        System.out.println(parseQuantity(\"two\"));\n        try {\n            parseQuantity(\"0\");\n        } catch (IllegalArgumentException e) {\n            System.out.println(\"Refused: \" + e.getMessage());\n        }\n    }\n}",
+        "output": "Checked: 3\n3\nNot a number: two\nChecked: two\n1\nChecked: 0\nRefused: must be 1 or more",
+        "explain": "For \"two\", parseInt throws, so Java jumps to the catch block and returns 1. For \"0\", the method throws its own exception. That catch block does not match it, so it travels up to main. The finally line prints in all three cases, even when the method returns or throws."
+      },
+      {
+        "title": "WalletApp.java: your own checked exception",
+        "lang": "java",
+        "code": "// WalletApp.java\npublic class WalletApp {\n    public static void main(String[] args) {\n        Wallet wallet = new Wallet(300);\n        try {\n            wallet.pay(120);\n            wallet.pay(250);\n            System.out.println(\"All paid\");\n        } catch (LowBalanceException e) {\n            System.out.println(e.getMessage());\n            System.out.println(\"Add Rs \" + e.missing());\n        }\n    }\n}\n\nclass LowBalanceException extends Exception {\n    private final int missing;\n\n    LowBalanceException(int missing) {\n        super(\"Balance is too low\");\n        this.missing = missing;\n    }\n\n    int missing() { return missing; }\n}\n\nclass Wallet {\n    private int balance;\n\n    Wallet(int balance) { this.balance = balance; }\n\n    void pay(int amount) throws LowBalanceException {\n        if (amount > balance) {\n            throw new LowBalanceException(amount - balance);\n        }\n        balance -= amount;\n    }\n}",
+        "output": "Balance is too low\nAdd Rs 70",
+        "explain": "The first payment works and leaves Rs 180. The second needs Rs 250, so pay throws and the line that prints All paid never runs. LowBalanceException extends Exception, so it is checked, and main will not compile without the catch. The extra field tells the caller exactly how much money is missing."
+      },
+      {
+        "title": "OrderFile.java: write a file and read it back",
+        "lang": "java",
+        "code": "// OrderFile.java\nimport java.io.BufferedReader;\nimport java.io.IOException;\nimport java.nio.file.Files;\nimport java.nio.file.Path;\n\npublic class OrderFile {\n    public static void main(String[] args) {\n        Path path = Path.of(\"orders.csv\");\n        try {\n            Files.writeString(path, \"\"\"\n                    idli,40\n                    dosa,abc\n                    vada,35\n                    \"\"\");\n            System.out.println(\"Total: \" + total(path));\n        } catch (IOException e) {\n            System.out.println(\"File problem: \" + e);\n        }\n    }\n\n    static int total(Path path) throws IOException {\n        int total = 0;\n        try (BufferedReader in = Files.newBufferedReader(path)) {\n            String line;\n            while ((line = in.readLine()) != null) {\n                String price = line.split(\",\")[1];\n                try {\n                    total += Integer.parseInt(price);\n                } catch (NumberFormatException e) {\n                    System.out.println(\"Skipped: \" + line);\n                }\n            }\n        }\n        return total;\n    }\n}",
+        "output": "Skipped: dosa,abc\nTotal: 75",
+        "explain": "The method total passes file problems up with throws, and main decides what to tell the user. The reader is closed by try-with-resources. readLine gives null at the end of the file, which ends the loop. One bad line is reported and skipped, so it does not spoil the whole file. In a real system, also save the skipped lines somewhere."
+      }
+    ],
+    "table": {
+      "title": "Common exceptions and what they tell you",
+      "head": [
+        "Exception",
+        "Kind",
+        "Usual cause"
+      ],
+      "rows": [
+        [
+          "NullPointerException",
+          "Unchecked",
+          "You used a variable that holds null"
+        ],
+        [
+          "ArrayIndexOutOfBoundsException",
+          "Unchecked",
+          "The index is outside the array"
+        ],
+        [
+          "NumberFormatException",
+          "Unchecked",
+          "The text is not a valid number"
+        ],
+        [
+          "IllegalArgumentException",
+          "Unchecked",
+          "A method got a value it refuses"
+        ],
+        [
+          "IOException",
+          "Checked",
+          "Reading or writing failed"
+        ],
+        [
+          "NoSuchFileException",
+          "Checked",
+          "The file or folder is not there"
+        ]
+      ]
+    },
+    "lab": {
+      "title": "A daily expense file",
+      "steps": [
+        "Create ExpenseApp.java. In a method void add(Path path, String item, int amount), append one line such as tea,20 to expenses.csv with Files.writeString. End the text with \\n.",
+        "Pass StandardOpenOption.CREATE and StandardOpenOption.APPEND, so the file is created when missing and extended when present.",
+        "Throw IllegalArgumentException when the amount is below 1 or the item is blank.",
+        "Write int total(Path path) throws IOException that reads the file with try-with-resources and adds the amounts.",
+        "In main, add three expenses, print the total, and catch IOException with a clear message.",
+        "Open the file in an editor, change one amount to a word, and run again. Skip the bad line and print it as a warning.",
+        "Call total with the name of a file that does not exist, and read the exception that you get."
+      ],
+      "result": "The file grows with each run, the total matches a sum by hand, bad lines give a warning, and a missing file gives a clear message instead of a crash."
+    },
+    "remember": [
+      "An exception stops the normal flow and travels up until someone catches it.",
+      "Catch only what you can handle, and catch the most specific kind.",
+      "Never leave a catch block empty.",
+      "Open files in try-with-resources, so they are always closed.",
+      "Checked exceptions must be caught or declared with throws."
+    ],
+    "mistakes": [
+      "Writing catch (Exception e) { } to make the compiler quiet. Fix: catch the exact kind, and handle it or add throws to the method.",
+      "Throwing a new exception and losing the old one. Fix: pass the old one as the cause, as in new RuntimeException(\"Cannot load menu\", e).",
+      "Writing return inside finally, which hides the real result or exception. Fix: use finally only for cleaning up."
+    ],
+    "task": "Write a program that reads a file of student records, one per line, in the form name,marks. Create an exception BadRecordException that holds the line number. Print the average of the valid records and a list of the bad lines with their numbers. Test it with an empty file, a missing file, and a file where marks is empty.",
+    "questions": [
+      {
+        "q": "What happens to the remaining lines of a try block after one line throws an exception?",
+        "options": [
+          "They run after the catch block",
+          "They are skipped",
+          "They run twice",
+          "They run before the catch block"
+        ],
+        "answer": 1,
+        "why": "Java leaves the try block at the line that failed and does not return to it."
+      },
+      {
+        "q": "When does a finally block run?",
+        "options": [
+          "Only when there was an exception",
+          "Only when there was no exception",
+          "Whether or not there was an exception",
+          "Only if catch is missing"
+        ],
+        "answer": 2,
+        "why": "finally runs in both cases, which makes it suitable for cleaning up."
+      },
+      {
+        "q": "A method calls Files.readString, and the compiler complains about IOException. What can you do about it?",
+        "options": [
+          "Catch it, or declare it with throws",
+          "Delete the file, or rename it",
+          "Use finally, or use static",
+          "Restart the IDE, or ignore it"
+        ],
+        "answer": 0,
+        "why": "IOException is checked. Either handle it in this method or tell callers that they must."
+      },
+      {
+        "q": "Why is try-with-resources better than calling close() at the end of the try block?",
+        "options": [
+          "It reads files faster",
+          "It creates missing files",
+          "It turns checked exceptions into unchecked ones",
+          "It closes the file even when a line in between throws"
+        ],
+        "answer": 3,
+        "why": "If a line throws, a close() at the end of the block is skipped. try-with-resources always closes."
+      },
+      {
+        "q": "A nightly job has catch (Exception e) { } around its file reading. The report shows a total of 0 and no error. What is the best fix?",
+        "options": [
+          "Run the job twice",
+          "Start total at 1",
+          "Remove the empty catch, so that the failure is reported",
+          "Add a second empty catch block"
+        ],
+        "answer": 2,
+        "why": "The empty catch hides the real problem. A clear failure is better than a wrong report that looks correct."
+      }
+    ],
+    "prompt": "Act as a senior Java developer who teaches error handling. Show me one short method at a time that reads a file or parses input. Ask me what could fail, which exception it gives, and where it should be caught. Point out any place where I hide an error or lose its cause.",
+    "links": [
+      {
+        "name": "dev.java: Exceptions",
+        "url": "https://dev.java/learn/language/annotations-exceptions/exceptions/"
+      },
+      {
+        "name": "dev.java: Catching and handling exceptions",
+        "url": "https://dev.java/learn/language/annotations-exceptions/exceptions/catching-handling/"
+      },
+      {
+        "name": "Java 25 API: Files",
+        "url": "https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/nio/file/Files.html"
+      }
+    ]
+  },
+  {
+    "n": 8,
+    "goal": "choose the right collection for a job, use generics and make your own objects work as keys.",
+    "lesson": [
+      "Look at how a kirana shop stores things. The day's orders are on a list in the order they came. The membership register has each person only once. The price chart takes you from an item name straight to its price. Customers wait in a queue. Java has a ready-made class for each of these: List, Set, Map and Queue. Together they are called the collections framework.",
+      "Unlike an array, a collection grows as you add things. You say what it holds inside angle brackets, as in List<String>. This is called generics. The compiler then refuses to let a number into a list of names. On the left you write the general type, such as List, and on the right the real class, such as new ArrayList<>(). You can change the real class later without touching other code.",
+      "Choose by the question you ask most often. Do you need the order, or an item at a position? Use a List. Do you ask \"have I seen this before?\" Use a Set. Do you look things up by a name or a number? Use a Map. Do you handle things in the order they came? Use a Queue. The right choice makes the code shorter and often much faster.",
+      "Two things go wrong at work. The first is searching a long list again and again when a map would find the item at once. The second is putting your own objects in a HashSet or HashMap without telling Java when two of them are equal. The set then keeps duplicates and the map cannot find your key. The last topic of this chapter fixes this."
+    ],
+    "topics": [
+      {
+        "name": "Generics",
+        "what": "Generics let a class or method work with a type that you choose later.",
+        "explain": "A steel dabba can hold rice or sweets, and a label tells you which. In List<String>, String is the label. The compiler checks every add, and get gives you a String without a cast. You can write your own: class Box<T> { T item; }, where T stands for the type chosen later, as in Box<String>. Primitives cannot be used as the label, so write List<Integer>. Java converts between int and Integer for you.",
+        "tip": "Never write a plain List without angle brackets. The compiler can then no longer protect you, and the error appears later while the program runs."
+      },
+      {
+        "name": "List",
+        "what": "A List keeps items in order, allows duplicates and gives access by index.",
+        "explain": "Create one with List<String> names = new ArrayList<>();. Use add, get(0), set(0, \"Asha\"), remove, size and contains. ArrayList is the right choice almost always. It is fast at reading by index and at adding to the end. List.of(\"a\", \"b\") makes a list that cannot be changed, and calling add on it throws UnsupportedOperationException. To sort a list of names, call Collections.sort(names).",
+        "tip": "On a List<Integer>, remove(5) removes the item at index 5, not the number 5. Use remove(Integer.valueOf(5)) for the number."
+      },
+      {
+        "name": "Set",
+        "what": "A Set holds each value only once.",
+        "explain": "Set<String> seen = new HashSet<>();. The method add returns true when the value is new and false when it is already there, so you can find duplicates in one line. contains is fast even with very many items. A HashSet promises no order. Use LinkedHashSet to keep the order in which you added things, and TreeSet to keep them sorted. A set has no index, so there is no get(0).",
+        "tip": "To remove duplicates from a list and keep its order, write new ArrayList<>(new LinkedHashSet<>(list))."
+      },
+      {
+        "name": "Map",
+        "what": "A Map connects each key to one value, like a price chart.",
+        "explain": "Map<String, Integer> price = new HashMap<>();. Save with put(\"rice\", 60), and read with get(\"rice\"). Each key exists once, so a second put replaces the old value. If the key is missing, get returns null. Use getOrDefault(\"salt\", 0) to avoid that. Loop over the pairs with for (Map.Entry<String, Integer> e : price.entrySet()). HashMap has no fixed order, LinkedHashMap keeps the order of adding, and TreeMap sorts by key.",
+        "tip": "Counting is the classic use: count.put(word, count.getOrDefault(word, 0) + 1). You will use it in many reports."
+      },
+      {
+        "name": "Queue and Deque",
+        "what": "A Queue serves the first arrival first. A Deque works at both ends.",
+        "explain": "Queue<String> line = new ArrayDeque<>();. Add at the back with offer, look at the front with peek, and take from the front with poll. When the queue is empty, poll and peek return null. Deque is said like \"deck\". It can also act as a stack, where the last thing in comes out first: push puts an item on top and pop takes it off. The undo action in an editor works this way.",
+        "tip": "Use ArrayDeque for stacks too. The old Stack class still exists, but the Java documentation recommends Deque in its place."
+      },
+      {
+        "name": "equals and hashCode",
+        "what": "These two methods tell Java when two objects count as the same.",
+        "explain": "By default, two objects are equal only if they are the same object. For a phone contact, you may want two objects with the same number to be equal. Override equals to compare the fields, and hashCode to give a number made from the same fields. HashMap and HashSet use hashCode to pick a shelf, and equals to find the item on it. Equal objects must therefore have equal hash codes.",
+        "tip": "Let the IDE generate both methods together. In chapter 10 you will meet records, which give you both without extra code."
+      }
+    ],
+    "examples": [
+      {
+        "title": "ShopDay.java: List, Set and Map together",
+        "lang": "java",
+        "code": "// ShopDay.java\nimport java.util.*;\n\npublic class ShopDay {\n    public static void main(String[] args) {\n        List<String> sold = new ArrayList<>();\n        sold.add(\"milk\");\n        sold.add(\"bread\");\n        sold.add(\"milk\");\n        sold.add(\"eggs\");\n        sold.add(\"milk\");\n        System.out.println(\"Sales: \" + sold.size());\n\n        Set<String> items = new TreeSet<>(sold);\n        System.out.println(\"Items: \" + items);\n\n        Map<String, Integer> count = new TreeMap<>();\n        for (String item : sold) {\n            count.put(item, count.getOrDefault(item, 0) + 1);\n        }\n        for (Map.Entry<String, Integer> e : count.entrySet()) {\n            System.out.println(\n                    e.getKey() + \" x \" + e.getValue());\n        }\n        System.out.println(\"Jam: \" + count.get(\"jam\"));\n    }\n}",
+        "output": "Sales: 5\nItems: [bread, eggs, milk]\nbread x 1\neggs x 1\nmilk x 3\nJam: null",
+        "explain": "The list keeps all five sales in order. The set drops the repeated milk. The map counts each item: getOrDefault gives 0 the first time, and put saves the new count. TreeSet and TreeMap sort by name, so the output has a fixed order. A missing key gives null, not 0. The import with a star brings in the public classes of java.util."
+      },
+      {
+        "title": "TokenCounter.java: a generic class with a queue",
+        "lang": "java",
+        "code": "// TokenCounter.java\nimport java.util.ArrayDeque;\nimport java.util.Deque;\nimport java.util.Queue;\n\npublic class TokenCounter {\n    public static void main(String[] args) {\n        Counter<String> clinic = new Counter<>();\n        clinic.join(\"Token 1\");\n        clinic.join(\"Token 2\");\n        System.out.println(clinic.next());\n        System.out.println(clinic.next());\n        System.out.println(clinic.next());\n\n        Deque<String> undo = new ArrayDeque<>();\n        undo.push(\"typed A\");\n        undo.push(\"typed B\");\n        System.out.println(\"Undo: \" + undo.pop());\n    }\n}\n\nclass Counter<T> {\n    private final Queue<T> waiting = new ArrayDeque<>();\n\n    void join(T person) {\n        waiting.offer(person);\n    }\n\n    T next() {\n        return waiting.poll();     // null when empty\n    }\n}",
+        "output": "Token 1\nToken 2\nnull\nUndo: typed B",
+        "explain": "Counter<T> does not care what is waiting. Here T is String, but Counter<Integer> would work with the same code. The queue serves Token 1 first, because it came first. The third call finds nobody and gives null. The Deque works the other way round: the last action pushed is the first to be undone."
+      },
+      {
+        "title": "ContactBook.java: equals and hashCode",
+        "lang": "java",
+        "code": "// ContactBook.java\nimport java.util.*;\n\npublic class ContactBook {\n    public static void main(String[] args) {\n        Set<Contact> book = new HashSet<>();\n        System.out.println(\n                book.add(new Contact(\"Neha\", \"98001\")));\n        System.out.println(\n                book.add(new Contact(\"Neha S\", \"98001\")));\n        System.out.println(\"Saved: \" + book.size());\n    }\n}\n\nclass Contact {\n    private final String name;\n    private final String phone;\n\n    Contact(String name, String phone) {\n        this.name = name;\n        this.phone = phone;\n    }\n\n    @Override\n    public boolean equals(Object other) {\n        if (this == other) return true;\n        if (!(other instanceof Contact)) return false;\n        Contact c = (Contact) other;\n        return phone.equals(c.phone);\n    }\n\n    @Override\n    public int hashCode() {\n        return Objects.hash(phone);\n    }\n}",
+        "output": "true\nfalse\nSaved: 1",
+        "explain": "We decided that the phone number identifies a contact, so both methods use only phone. instanceof asks if the object is a Contact, and the cast then lets us read its phone. The second add returns false because the set already has an equal contact. Delete both methods and run it again: the set will hold two contacts."
+      }
+    ],
+    "table": {
+      "title": "Choosing a collection",
+      "head": [
+        "Need",
+        "Type",
+        "Usual class"
+      ],
+      "rows": [
+        [
+          "Items in order, with an index",
+          "List",
+          "ArrayList"
+        ],
+        [
+          "No duplicates",
+          "Set",
+          "HashSet"
+        ],
+        [
+          "No duplicates, sorted",
+          "Set",
+          "TreeSet"
+        ],
+        [
+          "Find a value by its key",
+          "Map",
+          "HashMap"
+        ],
+        [
+          "Keys in the order you added them",
+          "Map",
+          "LinkedHashMap"
+        ],
+        [
+          "First in, first out",
+          "Queue",
+          "ArrayDeque"
+        ],
+        [
+          "Last in, first out",
+          "Deque",
+          "ArrayDeque"
+        ],
+        [
+          "Smallest item first",
+          "Queue",
+          "PriorityQueue"
+        ]
+      ]
+    },
+    "lab": {
+      "title": "Count the words in a feedback file",
+      "steps": [
+        "Create feedback.txt with about ten short lines about a canteen. Repeat some words.",
+        "Create WordCount.java and read the lines with Files.readAllLines. The result is a List<String>.",
+        "Change each line to small letters and split it with split(\"\\\\W+\"), which cuts at anything that is not a letter, a digit or an underscore. Skip empty parts.",
+        "Keep a Set<String> of words to ignore, such as the, is and a.",
+        "Count all other words in a Map<String, Integer> with getOrDefault.",
+        "Go through the entries and find the word with the highest count.",
+        "Change HashMap to TreeMap in one place, and see how the order of the output changes."
+      ],
+      "result": "The program prints each word with its count and names the most used word. With TreeMap the words appear in alphabetical order."
+    },
+    "remember": [
+      "List for order, Set for unique values, Map for lookup, Queue for waiting.",
+      "Write the general type on the left and the real class on the right.",
+      "map.get returns null when the key is missing.",
+      "HashSet and HashMap promise no order.",
+      "Override equals and hashCode together, from the same fields."
+    ],
+    "mistakes": [
+      "Removing items from a list inside a for-each loop, which usually throws ConcurrentModificationException. Fix: collect the items to remove in a second list, then call removeAll.",
+      "Comparing two Integer objects with ==. It can look right for small numbers and fail for large ones. Fix: use equals.",
+      "Changing a field used by hashCode while the object is in a HashSet or is a map key. The object can no longer be found. Fix: make those fields final."
+    ],
+    "task": "Build a small phone book. Save each name with a list of phone numbers in a Map<String, List<String>>. Support adding a number, finding all numbers of a name, and listing all names in alphabetical order. The same number must not appear twice for one person. Decide what happens when a name is not found, and show it in main.",
+    "questions": [
+      {
+        "q": "You need to find the price of an item by its name, many times. Which type fits best?",
+        "options": [
+          "List",
+          "Queue",
+          "Set",
+          "Map"
+        ],
+        "answer": 3,
+        "why": "A Map goes from a key, the name, straight to a value, the price."
+      },
+      {
+        "q": "What does add return when a HashSet already contains the value?",
+        "options": [
+          "false",
+          "true",
+          "null",
+          "It throws an exception"
+        ],
+        "answer": 0,
+        "why": "The set stays the same and add reports it by returning false."
+      },
+      {
+        "q": "What is the main benefit of List<String> over a plain List?",
+        "options": [
+          "It sorts the text",
+          "It cannot hold more than 100 items",
+          "The compiler refuses items of a wrong type",
+          "It saves the list to a file"
+        ],
+        "answer": 2,
+        "why": "Generics move type mistakes from run time to compile time, and you need no casts."
+      },
+      {
+        "q": "Map<String, Integer> stock has no key \"salt\". What does int n = stock.get(\"salt\"); do?",
+        "options": [
+          "It sets n to 0",
+          "It throws NullPointerException",
+          "It adds \"salt\" with the value 0",
+          "It does not compile"
+        ],
+        "answer": 1,
+        "why": "get returns null, and null cannot be turned into an int. Use getOrDefault(\"salt\", 0)."
+      },
+      {
+        "q": "A class overrides equals but not hashCode. What can go wrong in a HashSet?",
+        "options": [
+          "The set becomes sorted",
+          "The program no longer compiles",
+          "Two equal objects can both be stored",
+          "All objects are treated as equal"
+        ],
+        "answer": 2,
+        "why": "Equal objects may get different hash codes, so the set looks in different places and does not notice the duplicate."
+      }
+    ],
+    "prompt": "Train me to choose Java collections. Describe one situation at a time, such as a waiting list for train tickets or a register of roll numbers. I will name the type and class and explain why. Then ask what my choice does with duplicates, order and missing values. Correct me briefly.",
+    "links": [
+      {
+        "name": "Java 25: Collections framework overview",
+        "url": "https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/doc-files/coll-overview.html"
+      },
+      {
+        "name": "dev.java: Introducing generics",
+        "url": "https://dev.java/learn/language/fp/generics/intro/"
+      },
+      {
+        "name": "Java 25 API: Map",
+        "url": "https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/util/Map.html"
+      },
+      {
+        "name": "Java 25 API: Object, with equals and hashCode",
+        "url": "https://docs.oracle.com/en/java/javase/25/docs/api/java.base/java/lang/Object.html"
+      }
+    ]
+  }
+]

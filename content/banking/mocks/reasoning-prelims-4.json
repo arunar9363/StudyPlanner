@@ -1,0 +1,481 @@
+{
+  "id": "reasoning-prelims-4",
+  "title": "Reasoning Prelims Mock 4",
+  "subject": "Reasoning",
+  "level": "Prelims",
+  "minutes": 20,
+  "count": 35,
+  "about": "Copies the harder shifts of recent Prelims papers: fourteen people in two rows, a day and city puzzle and a row of unknown length, then a coding set with conditions and a set of three-digit numbers.",
+  "groups": [
+    {
+      "topic": "Parallel row seating arrangement",
+      "passage": "Fourteen people sit in two parallel rows of seven seats each. In Row 1, Arjun, Bela, Chirag, Devika, Ekta, Faisal and Gopal sit facing north. In Row 2, Reema, Sahil, Tanvi, Uday, Varun, Wasim and Yamini sit facing south. Each person in Row 1 faces exactly one person in Row 2. Devika sits at one of the extreme ends of her row. Exactly three people sit between Devika and Arjun. Gopal sits to the immediate right of Chirag. Faisal is an immediate neighbour of both Arjun and Ekta. Arjun faces the person who sits second to the right of Wasim. Sahil sits third to the right of Reema. The number of people to the left of Bela is the same as the number of people to the right of Yamini. Varun sits at an extreme end of his row and does not face Ekta. Chirag faces Tanvi.",
+      "questions": [
+        {
+          "q": "Who faces Faisal?",
+          "options": [
+            "Uday",
+            "Wasim",
+            "Yamini",
+            "Reema",
+            "Sahil"
+          ],
+          "answer": 3,
+          "why": "From west to east, Row 1 is Devika, Chirag, Gopal, Bela, Arjun, Faisal, Ekta and Row 2 is Varun, Tanvi, Sahil, Yamini, Uday, Reema, Wasim. Faisal and Reema are both sixth from the west end, so they face each other."
+        },
+        {
+          "q": "Who sits fourth to the left of the person who faces Gopal?",
+          "options": [
+            "Uday",
+            "Varun",
+            "Wasim",
+            "Reema",
+            "Ekta"
+          ],
+          "answer": 2,
+          "why": "From west to east, Row 1 is Devika, Chirag, Gopal, Bela, Arjun, Faisal, Ekta and Row 2 is Varun, Tanvi, Sahil, Yamini, Uday, Reema, Wasim. Sahil faces Gopal. Row 2 faces south, so left is towards the east. Four seats to the east of Sahil is Wasim."
+        },
+        {
+          "q": "How many people sit between Chirag and the person who faces Reema?",
+          "options": [
+            "Three",
+            "Two",
+            "One",
+            "Four",
+            "Five"
+          ],
+          "answer": 0,
+          "why": "From west to east, Row 1 is Devika, Chirag, Gopal, Bela, Arjun, Faisal, Ekta and Row 2 is Varun, Tanvi, Sahil, Yamini, Uday, Reema, Wasim. Reema faces Faisal. Gopal, Bela and Arjun sit between Chirag and Faisal, so three people."
+        },
+        {
+          "q": "Four of the following five are alike in a certain way based on the arrangement and so form a group. Which one does not belong to the group?",
+          "options": [
+            "Devika and Varun",
+            "Gopal and Sahil",
+            "Arjun and Reema",
+            "Bela and Yamini",
+            "Ekta and Wasim"
+          ],
+          "answer": 2,
+          "why": "From west to east, Row 1 is Devika, Chirag, Gopal, Bela, Arjun, Faisal, Ekta and Row 2 is Varun, Tanvi, Sahil, Yamini, Uday, Reema, Wasim. In the other four pairs the two people face each other. Arjun faces Uday, not Reema."
+        },
+        {
+          "q": "Which of the following statements is true?",
+          "options": [
+            "Yamini sits exactly in the middle of her row",
+            "Reema sits at an extreme end of her row",
+            "Ekta sits second to the left of Arjun",
+            "Sahil sits to the immediate right of Varun",
+            "Uday faces Faisal"
+          ],
+          "answer": 0,
+          "why": "From west to east, Row 1 is Devika, Chirag, Gopal, Bela, Arjun, Faisal, Ekta and Row 2 is Varun, Tanvi, Sahil, Yamini, Uday, Reema, Wasim. Yamini is fourth from both ends. Uday faces Arjun, Reema is second from the east end, Ekta is on the right of Arjun, and nobody sits on the right of Varun."
+        }
+      ]
+    },
+    {
+      "topic": "Day based puzzle",
+      "passage": "Seven people, Harini, Imran, Jaya, Kunal, Lavanya, Manish and Neel, travel for training on seven different days of the same week, from Monday to Sunday. Only one person travels on each day. Each of them goes to a different city: Bhopal, Indore, Kochi, Nagpur, Patna, Surat and Udaipur. Exactly three people travel between Harini and Lavanya. Harini travels on one of the days before Manish. As many people travel before the one who goes to Kochi as after the one who goes to Udaipur. Harini travels immediately after the one who goes to Surat. Manish goes to Udaipur. Exactly two people travel between Manish and the one who goes to Patna. Jaya travels immediately after the one who goes to Kochi. Lavanya travels immediately before the one who goes to Nagpur. Lavanya does not go to Indore. Neel travels before Imran, and exactly three people travel between them.",
+      "questions": [
+        {
+          "q": "Who goes to Indore?",
+          "options": [
+            "Neel",
+            "Kunal",
+            "Jaya",
+            "Imran",
+            "Harini"
+          ],
+          "answer": 2,
+          "why": "The order is Monday Kunal (Surat), Tuesday Harini (Patna), Wednesday Neel (Kochi), Thursday Jaya (Indore), Friday Manish (Udaipur), Saturday Lavanya (Bhopal), Sunday Imran (Nagpur). Nagpur is just after Lavanya, so only Bhopal and Indore are left for Thursday and Saturday. Lavanya does not go to Indore, so Jaya does."
+        },
+        {
+          "q": "To which city does Lavanya go?",
+          "options": [
+            "Surat",
+            "Nagpur",
+            "Indore",
+            "Bhopal",
+            "Patna"
+          ],
+          "answer": 3,
+          "why": "The order is Monday Kunal (Surat), Tuesday Harini (Patna), Wednesday Neel (Kochi), Thursday Jaya (Indore), Friday Manish (Udaipur), Saturday Lavanya (Bhopal), Sunday Imran (Nagpur). Lavanya travels on Saturday, the day before the one who goes to Nagpur. She does not go to Indore, so she goes to Bhopal."
+        },
+        {
+          "q": "How many people travel between Kunal and the one who goes to Bhopal?",
+          "options": [
+            "One",
+            "Four",
+            "Three",
+            "Two",
+            "Five"
+          ],
+          "answer": 1,
+          "why": "The order is Monday Kunal (Surat), Tuesday Harini (Patna), Wednesday Neel (Kochi), Thursday Jaya (Indore), Friday Manish (Udaipur), Saturday Lavanya (Bhopal), Sunday Imran (Nagpur). Harini, Neel, Jaya and Manish travel between Monday and Saturday, so four people."
+        },
+        {
+          "q": "On which day does the one who goes to Kochi travel?",
+          "options": [
+            "Tuesday",
+            "Thursday",
+            "Wednesday",
+            "Friday",
+            "Monday"
+          ],
+          "answer": 2,
+          "why": "The order is Monday Kunal (Surat), Tuesday Harini (Patna), Wednesday Neel (Kochi), Thursday Jaya (Indore), Friday Manish (Udaipur), Saturday Lavanya (Bhopal), Sunday Imran (Nagpur). Two people travel before the one who goes to Kochi and two after the one who goes to Udaipur, so Kochi is on Wednesday."
+        },
+        {
+          "q": "Which of the following combinations of person, day and city is correct?",
+          "options": [
+            "Harini - Tuesday - Patna",
+            "Neel - Wednesday - Surat",
+            "Imran - Saturday - Bhopal",
+            "Jaya - Thursday - Kochi",
+            "Kunal - Monday - Nagpur"
+          ],
+          "answer": 0,
+          "why": "The order is Monday Kunal (Surat), Tuesday Harini (Patna), Wednesday Neel (Kochi), Thursday Jaya (Indore), Friday Manish (Udaipur), Saturday Lavanya (Bhopal), Sunday Imran (Nagpur). Harini travels on Tuesday to Patna. Every other combination has a wrong day or a wrong city."
+        }
+      ]
+    },
+    {
+      "topic": "Uncertain number of people",
+      "passage": "A certain number of people sit in a straight row, all facing north. Rakesh, Sonal, Tejas, Urvashi, Vinod, Wahida and Yogesh are seven of them. Yogesh sits fourth to the right of Rakesh. Tejas sits fifth to the right of Sonal. As many people sit between Sonal and Tejas as between Tejas and Vinod. Wahida sits second to the left of Tejas. Exactly seven people sit between Wahida and Rakesh. Urvashi sits exactly in the middle of Wahida and Rakesh. Only two people sit to the left of Sonal. The number of people to the right of Yogesh is one more than the number of people to the left of Sonal.",
+      "questions": [
+        {
+          "q": "How many people sit in the row?",
+          "options": [
+            "20",
+            "21",
+            "22",
+            "18",
+            "24"
+          ],
+          "answer": 1,
+          "why": "Counting from the left end, Sonal is 3rd, Wahida 6th, Tejas 8th, Urvashi 10th, Vinod 13th, Rakesh 14th and Yogesh 18th, in a row of 21 people. Two people sit to the left of Sonal, so three people sit to the right of Yogesh. That makes 18 + 3 = 21."
+        },
+        {
+          "q": "How many people sit between Wahida and Vinod?",
+          "options": [
+            "Five",
+            "Three",
+            "Seven",
+            "Four",
+            "Six"
+          ],
+          "answer": 4,
+          "why": "Counting from the left end, Sonal is 3rd, Wahida 6th, Tejas 8th, Urvashi 10th, Vinod 13th, Rakesh 14th and Yogesh 18th, in a row of 21 people. There are 13 - 6 - 1 = 6 people between them."
+        },
+        {
+          "q": "What is the position of Urvashi from the right end of the row?",
+          "options": [
+            "10th",
+            "11th",
+            "13th",
+            "12th",
+            "14th"
+          ],
+          "answer": 3,
+          "why": "Counting from the left end, Sonal is 3rd, Wahida 6th, Tejas 8th, Urvashi 10th, Vinod 13th, Rakesh 14th and Yogesh 18th, in a row of 21 people. From the right end Urvashi is 21 - 10 + 1 = 12th."
+        },
+        {
+          "q": "What is the position of Vinod with respect to Urvashi?",
+          "options": [
+            "Third to the left",
+            "Third to the right",
+            "Second to the right",
+            "Fourth to the right",
+            "Second to the left"
+          ],
+          "answer": 1,
+          "why": "Counting from the left end, Sonal is 3rd, Wahida 6th, Tejas 8th, Urvashi 10th, Vinod 13th, Rakesh 14th and Yogesh 18th, in a row of 21 people. Vinod is 13 - 10 = 3 places to the right of Urvashi. If Vinod sat on the other side of Tejas, he would be on the seat of Sonal, so he must be 13th."
+        },
+        {
+          "q": "If Ganesh sits fourth to the right of Tejas, how many people sit between Ganesh and Yogesh?",
+          "options": [
+            "Two",
+            "Three",
+            "Five",
+            "Six",
+            "Four"
+          ],
+          "answer": 2,
+          "why": "Counting from the left end, Sonal is 3rd, Wahida 6th, Tejas 8th, Urvashi 10th, Vinod 13th, Rakesh 14th and Yogesh 18th, in a row of 21 people. Ganesh is 8 + 4 = 12th from the left. There are 18 - 12 - 1 = 5 people between him and Yogesh."
+        }
+      ]
+    },
+    {
+      "topic": "Inequality",
+      "questions": [
+        {
+          "q": "Statements: R ≥ S > T; U ≤ T; V < S; W = R. Conclusions: I. V > U. II. W > V.",
+          "options": [
+            "Only conclusion I follows",
+            "Only conclusion II follows",
+            "Either conclusion I or conclusion II follows",
+            "Neither conclusion I nor conclusion II follows",
+            "Both conclusions I and II follow"
+          ],
+          "answer": 1,
+          "why": "V and U are both below S, so their relation is not fixed and I does not follow. W = R ≥ S > V gives W > V, so II follows."
+        },
+        {
+          "q": "Statements: B < C = D ≤ E; F > E; G ≥ C. Conclusions: I. F > B. II. G > E.",
+          "options": [
+            "Only conclusion I follows",
+            "Only conclusion II follows",
+            "Either conclusion I or conclusion II follows",
+            "Neither conclusion I nor conclusion II follows",
+            "Both conclusions I and II follow"
+          ],
+          "answer": 0,
+          "why": "F > E ≥ D = C > B gives F > B, so I follows. G and E are both only known to be at least C, so II does not follow."
+        },
+        {
+          "q": "In which of the following expressions is N < R definitely true?",
+          "options": [
+            "R ≤ Q < P = O ≥ N",
+            "N < O ≤ P > Q = R",
+            "N ≤ O = P ≤ Q ≤ R",
+            "N ≤ O < P = Q ≤ R",
+            "N = O ≥ P < Q ≤ R"
+          ],
+          "answer": 3,
+          "why": "In N ≤ O < P = Q ≤ R every sign points the same way and one of them is strict, so N < R. One other chain allows N = R, and the rest turn around in the middle."
+        },
+        {
+          "q": "In this question, 'A @ B' means A is greater than B, 'A # B' means A is greater than or equal to B, 'A % B' means A is equal to B and 'A & B' means A is less than B. Statements: H # J, J % K, K @ L, M & L. Conclusions: I. H @ M. II. J % H.",
+          "options": [
+            "Only conclusion I follows",
+            "Only conclusion II follows",
+            "Either conclusion I or conclusion II follows",
+            "Neither conclusion I nor conclusion II follows",
+            "Both conclusions I and II follow"
+          ],
+          "answer": 0,
+          "why": "The statements mean H ≥ J = K > L > M. This gives H > M, so I follows. H ≥ J does not make H equal to J for sure, so II does not follow."
+        }
+      ]
+    },
+    {
+      "topic": "Syllogism",
+      "questions": [
+        {
+          "q": "Statements: Only a few singers are actors. No actor is a dancer. All painters are dancers. Conclusions: I. All singers being dancers is a possibility. II. Some singers are not painters.",
+          "options": [
+            "Only conclusion I follows",
+            "Only conclusion II follows",
+            "Either conclusion I or conclusion II follows",
+            "Neither conclusion I nor conclusion II follows",
+            "Both conclusions I and II follow"
+          ],
+          "answer": 1,
+          "why": "Some singers are actors, and no actor is a dancer, so those singers can never be dancers and I is false. All painters are dancers, so those singers are not painters either, and II follows."
+        },
+        {
+          "q": "Statements: Some doctors are writers. All writers are teachers. Only a few teachers are pilots. Conclusions: I. Some doctors are pilots. II. No writer is a pilot.",
+          "options": [
+            "Only conclusion I follows",
+            "Only conclusion II follows",
+            "Either conclusion I or conclusion II follows",
+            "Neither conclusion I nor conclusion II follows",
+            "Both conclusions I and II follow"
+          ],
+          "answer": 3,
+          "why": "The teachers that are pilots may or may not be writers or doctors, so neither conclusion is sure. The two conclusions have different terms, so they do not make an either-or pair."
+        },
+        {
+          "q": "Statements: All roses are flowers. No flower is a tree. Some trees are shrubs. Which of the following conclusions definitely follows?",
+          "options": [
+            "Some shrubs are not roses",
+            "No shrub is a rose",
+            "Some shrubs are flowers",
+            "All trees are shrubs",
+            "Some roses are shrubs"
+          ],
+          "answer": 0,
+          "why": "The shrubs that are trees cannot be flowers, so they cannot be roses. This proves that some shrubs are not roses. The other shrubs may or may not be flowers or roses, so nothing else is sure."
+        },
+        {
+          "q": "Statements: Only a few cups are plates. All plates are spoons. Some spoons are bowls. Conclusions: I. All cups being spoons is a possibility. II. Some bowls being plates is a possibility.",
+          "options": [
+            "Only conclusion I follows",
+            "Only conclusion II follows",
+            "Either conclusion I or conclusion II follows",
+            "Neither conclusion I nor conclusion II follows",
+            "Both conclusions I and II follow"
+          ],
+          "answer": 4,
+          "why": "The cups that are not plates may still be spoons, so all cups can be spoons and I follows. Nothing stops a bowl from being a plate, so II follows."
+        }
+      ]
+    },
+    {
+      "topic": "Coding-decoding",
+      "passage": "Each letter has a code: P is 4, E is @, K is 9, U is #, M is 2, A is %, D is 7, I is &, S is 5 and O is *. Write the codes in the same order as the letters. Then check the first and the last letter of the group. Condition 1: if the first letter is a vowel and the last letter is a consonant, interchange their codes. Condition 2: if the first letter is a consonant and the last letter is a vowel, code both of them as $. Condition 3: if the first and the last letters are both vowels, code both of them with the code of the last letter. If no condition fits, make no change.",
+      "questions": [
+        {
+          "q": "What is the code for 'UPKID'?",
+          "options": [
+            "# 4 9 & 7",
+            "7 4 9 & #",
+            "$ 4 9 & $",
+            "7 4 9 & 7",
+            "# 4 9 & #"
+          ],
+          "answer": 1,
+          "why": "U is a vowel and D is a consonant, so condition 1 applies. The direct code is # 4 9 & 7. Interchange the first and last codes to get 7 4 9 & #."
+        },
+        {
+          "q": "What is the code for 'SKUPE'?",
+          "options": [
+            "5 9 # 4 @",
+            "@ 9 # 4 5",
+            "5 9 # 4 5",
+            "@ 9 # 4 @",
+            "$ 9 # 4 $"
+          ],
+          "answer": 4,
+          "why": "S is a consonant and E is a vowel, so condition 2 applies. S and E both become $, and K, U and P stay 9, # and 4."
+        },
+        {
+          "q": "What is the code for 'IMPSO'?",
+          "options": [
+            "& 2 4 5 *",
+            "* 2 4 5 &",
+            "$ 2 4 5 $",
+            "* 2 4 5 *",
+            "& 2 4 5 &"
+          ],
+          "answer": 3,
+          "why": "I and O are both vowels, so condition 3 applies. Both take the code of O, which is *, and M, P and S stay 2, 4 and 5."
+        },
+        {
+          "q": "What is the code for 'MEDUS'?",
+          "options": [
+            "2 @ 7 # 5",
+            "5 @ 7 # 2",
+            "$ @ 7 # $",
+            "5 @ 7 # 5",
+            "2 @ 7 # 2"
+          ],
+          "answer": 0,
+          "why": "M and S are both consonants, so no condition fits. The code is the direct one: M is 2, E is @, D is 7, U is # and S is 5."
+        }
+      ]
+    },
+    {
+      "topic": "Alphanumeric series",
+      "passage": "Study these five three-digit numbers and answer the questions.\n583 742 926 361 475",
+      "questions": [
+        {
+          "q": "If the digits within each number are arranged in ascending order from left to right, which original number gives the second highest new number?",
+          "options": [
+            "475",
+            "742",
+            "926",
+            "361",
+            "583"
+          ],
+          "answer": 4,
+          "why": "The new numbers are 358, 247, 269, 136 and 457. The highest is 457, and the second highest is 358, which comes from 583."
+        },
+        {
+          "q": "If the first and the third digits of each number are interchanged, what is the difference between the highest and the lowest new numbers?",
+          "options": [
+            "411",
+            "382",
+            "466",
+            "456",
+            "476"
+          ],
+          "answer": 2,
+          "why": "The new numbers are 385, 247, 629, 163 and 574. The highest is 629 and the lowest is 163, so the difference is 466."
+        },
+        {
+          "q": "If 1 is added to the second digit of each number, how many of the new numbers are divisible by 3?",
+          "options": [
+            "None",
+            "Four",
+            "Two",
+            "Three",
+            "One"
+          ],
+          "answer": 4,
+          "why": "The new numbers are 593, 752, 936, 371 and 485. Their digit sums are 17, 14, 18, 11 and 17. Only 18 is divisible by 3, so only 936 fits."
+        }
+      ]
+    },
+    {
+      "topic": "Direction and distance",
+      "questions": [
+        {
+          "q": "Point K is 8 m to the east of point J. Point L is 15 m to the north of point K. Point M is 28 m to the west of point L. How far and in which direction is point M from point J?",
+          "options": [
+            "25 m, north-east",
+            "20 m, north-west",
+            "35 m, north-west",
+            "25 m, north-west",
+            "25 m, south-west"
+          ],
+          "answer": 3,
+          "why": "Point M is 28 - 8 = 20 m west and 15 m north of J. The distance is the square root of 400 + 225, which is 25 m, and the direction is north-west."
+        },
+        {
+          "q": "Farida is facing north-east. She turns 135 degrees clockwise, then 90 degrees anticlockwise, and then 45 degrees clockwise. Which direction is she facing now?",
+          "options": [
+            "South",
+            "South-west",
+            "East",
+            "North-west",
+            "South-east"
+          ],
+          "answer": 4,
+          "why": "From north-east, 135 degrees clockwise is south. Then 90 degrees anticlockwise is east, and 45 degrees clockwise is south-east."
+        },
+        {
+          "q": "Aditi starts from a park gate, walks 10 m north, turns right and walks 24 m. Bhaskar starts from the same gate, walks 6 m west, turns left and walks 30 m. What is the shortest distance between them now?",
+          "options": [
+            "40 m",
+            "50 m",
+            "30 m",
+            "45 m",
+            "58 m"
+          ],
+          "answer": 1,
+          "why": "Aditi is 24 m east and 10 m north of the gate. Bhaskar is 6 m west and 30 m south of it. The gaps are 30 m and 40 m, so the distance is the square root of 900 + 1600, which is 50 m."
+        }
+      ]
+    },
+    {
+      "topic": "Blood relations",
+      "questions": [
+        {
+          "q": "'A % B' means A is the father of B. 'A # B' means A is the sister of B. 'A & B' means A is the son of B. In 'K % L # M & N', how is K related to N?",
+          "options": [
+            "Father",
+            "Brother",
+            "Father-in-law",
+            "Son",
+            "Husband"
+          ],
+          "answer": 4,
+          "why": "K is the father of L, and L is the sister of M, so K is also the father of M. M is the son of N, so N is the mother of M. K is the husband of N."
+        },
+        {
+          "q": "Introducing a woman, Rohit said, 'She is the wife of the only grandson of the mother of my father.' How is the woman related to Rohit?",
+          "options": [
+            "Mother",
+            "Sister",
+            "Wife",
+            "Aunt",
+            "Sister-in-law"
+          ],
+          "answer": 2,
+          "why": "Rohit is himself a grandson of his father's mother. She has only one grandson, so that grandson is Rohit. The woman is his wife."
+        }
+      ]
+    }
+  ]
+}

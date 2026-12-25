@@ -1,0 +1,516 @@
+{
+  "id": "awareness-2",
+  "title": "Banking Awareness Mock 2",
+  "subject": "Banking awareness",
+  "level": "Mains",
+  "minutes": 20,
+  "count": 40,
+  "about": "A harder set of forty Mains-style banking awareness questions with close options and case-based questions, eight from each part of the syllabus.",
+  "groups": [
+    {
+      "topic": "Banking fundamentals",
+      "questions": [
+        {
+          "q": "Mr Nair lives and works in Dubai. He owns a flat in Kochi and wants an account in which the monthly rent from it can be deposited in rupees. Which account fits?",
+          "options": [
+            "NRE account",
+            "FCNR (B) account",
+            "EEFC account",
+            "NRO account",
+            "Basic Savings Bank Deposit Account"
+          ],
+          "answer": 3,
+          "why": "Income earned in India by a non-resident, such as rent, goes into a Non-Resident Ordinary account. NRE and FCNR (B) accounts are for money earned abroad."
+        },
+        {
+          "q": "A savings account has had no transaction and no claim for 10 years. To which fund must the bank transfer the balance?",
+          "options": [
+            "Investor Education and Protection Fund",
+            "Depositor Education and Awareness Fund",
+            "Consolidated Fund of India",
+            "Deposit Insurance Fund",
+            "Contingency Fund of India"
+          ],
+          "answer": 1,
+          "why": "Deposits unclaimed for 10 years go to the DEA Fund kept by the RBI. The Investor Education and Protection Fund is for unclaimed dividends and shares of companies."
+        },
+        {
+          "q": "The State Bank of India was created in 1955 on the recommendation of which committee?",
+          "options": [
+            "All India Rural Credit Survey Committee",
+            "Hilton Young Commission",
+            "Narasimham Committee I",
+            "Central Banking Enquiry Committee",
+            "Banking Commission of 1972"
+          ],
+          "answer": 0,
+          "why": "The All India Rural Credit Survey Committee, led by A. D. Gorwala, advised a strong state-backed bank for rural credit. The Hilton Young Commission led to the RBI."
+        },
+        {
+          "q": "A bank is called a scheduled bank when its name is included in",
+          "options": [
+            "the First Schedule of the RBI Act, 1934",
+            "the Second Schedule of the Banking Regulation Act, 1949",
+            "the Fifth Schedule of the Banking Regulation Act, 1949",
+            "the Second Schedule of the SBI Act, 1955",
+            "the Second Schedule of the RBI Act, 1934"
+          ],
+          "answer": 4,
+          "why": "The Second Schedule of the RBI Act, 1934 lists scheduled banks. Read the schedule number and the Act together, because the options differ by one word."
+        },
+        {
+          "q": "Which statement about payments banks and small finance banks is correct?",
+          "options": [
+            "A payments bank can take fixed deposits but not savings deposits",
+            "Both get their banking licence under the Payment and Settlement Systems Act, 2007",
+            "A small finance bank can take all types of deposits and lend, while a payments bank takes only demand deposits and cannot lend",
+            "A payments bank can issue credit cards but not debit cards",
+            "A small finance bank cannot accept deposits from the public"
+          ],
+          "answer": 2,
+          "why": "A small finance bank is a full bank with a small-borrower focus. A payments bank takes only savings and current deposits up to a cap and cannot give loans. Both are licensed under the Banking Regulation Act, 1949."
+        },
+        {
+          "q": "Whose signature appears on a one-rupee note?",
+          "options": [
+            "The Governor of the RBI",
+            "The Finance Minister",
+            "The Deputy Governor in charge of currency",
+            "The President of India",
+            "The Finance Secretary"
+          ],
+          "answer": 4,
+          "why": "The one-rupee note is issued by the Government of India and signed by the Finance Secretary. All higher notes are issued by the RBI and signed by the Governor."
+        },
+        {
+          "q": "Which institution is correctly matched with its head office?",
+          "options": [
+            "NABARD - New Delhi",
+            "EXIM Bank - Kolkata",
+            "SIDBI - Lucknow",
+            "National Housing Bank - Mumbai",
+            "NPCI - Bengaluru"
+          ],
+          "answer": 2,
+          "why": "SIDBI is in Lucknow. NABARD, EXIM Bank and NPCI are in Mumbai, and the National Housing Bank is in New Delhi."
+        },
+        {
+          "q": "A father and his son open a fixed deposit. Only the father can operate it while he is alive, and the son gets the money only after the father dies. Which mode of operation is this?",
+          "options": [
+            "Former or Survivor",
+            "Either or Survivor",
+            "Anyone or Survivor",
+            "Latter or Survivor",
+            "Jointly"
+          ],
+          "answer": 0,
+          "why": "In Former or Survivor only the first holder operates the account and the second holder gets it on the death of the first. In Either or Survivor both can operate it."
+        }
+      ]
+    },
+    {
+      "topic": "Monetary policy and banking regulation",
+      "questions": [
+        {
+          "q": "A bank needs overnight funds from the RBI but has no government securities above its SLR requirement. Under which facility can it borrow by using securities from within its SLR holding?",
+          "options": [
+            "Repo under the Liquidity Adjustment Facility",
+            "Marginal Standing Facility",
+            "Standing Deposit Facility",
+            "Open Market Operations",
+            "Market Stabilisation Scheme"
+          ],
+          "answer": 1,
+          "why": "MSF lets a bank dip into its SLR securities up to a set limit, at a rate above the repo rate. Repo needs securities in excess of SLR. SDF is for parking money, not borrowing."
+        },
+        {
+          "q": "In the present Liquidity Adjustment Facility corridor, which rate forms the floor?",
+          "options": [
+            "Fixed reverse repo rate",
+            "Repo rate",
+            "Bank rate",
+            "Standing Deposit Facility rate",
+            "Marginal Standing Facility rate"
+          ],
+          "answer": 3,
+          "why": "Since April 2022 the SDF rate is the floor, the MSF rate is the ceiling and the repo rate lies in between. The fixed reverse repo rate was the floor before that."
+        },
+        {
+          "q": "Which of these is a qualitative (selective) tool of credit control?",
+          "options": [
+            "Margin requirements on loans against certain goods",
+            "Cash Reserve Ratio",
+            "Statutory Liquidity Ratio",
+            "Open Market Operations",
+            "Repo rate"
+          ],
+          "answer": 0,
+          "why": "Qualitative tools direct credit to or away from particular uses: margin requirements, credit rationing, moral suasion. CRR, SLR, OMO and repo change the total amount of credit."
+        },
+        {
+          "q": "A loan account became a non-performing asset 15 months ago and has stayed so. The security is still good. How should the bank classify it now?",
+          "options": [
+            "Substandard asset",
+            "Loss asset",
+            "Doubtful asset",
+            "Special Mention Account 2",
+            "Standard asset"
+          ],
+          "answer": 2,
+          "why": "An asset is substandard for the first 12 months as an NPA. After it has stayed substandard for 12 months it becomes doubtful. Loss assets are those found uncollectible."
+        },
+        {
+          "q": "The instalment on a term loan has been overdue for 45 days. The account should be reported as",
+          "options": [
+            "SMA-0",
+            "SMA-2",
+            "Substandard asset",
+            "SMA-1",
+            "Doubtful asset"
+          ],
+          "answer": 3,
+          "why": "SMA-0 is overdue up to 30 days, SMA-1 is 31 to 60 days and SMA-2 is 61 to 90 days. Beyond 90 days the account is an NPA."
+        },
+        {
+          "q": "Under Basel III, the Liquidity Coverage Ratio asks a bank to hold high quality liquid assets to cover its net cash outflows in a stress period of",
+          "options": [
+            "7 days",
+            "30 days",
+            "14 days",
+            "90 days",
+            "1 year"
+          ],
+          "answer": 1,
+          "why": "LCR covers a 30-day stress period. The Net Stable Funding Ratio looks at a one-year horizon, which is the usual wrong pick."
+        },
+        {
+          "q": "A bank wants to enforce its security under the SARFAESI Act, 2002 without going to court. Which of these securities is outside the scope of the Act?",
+          "options": [
+            "A factory building mortgaged by a company",
+            "A residential flat mortgaged for a home loan",
+            "Machinery hypothecated by a firm",
+            "A shop mortgaged for a business loan",
+            "Agricultural land mortgaged by a farmer"
+          ],
+          "answer": 4,
+          "why": "The SARFAESI Act does not apply to a security interest in agricultural land. For the other secured assets the bank can take possession after a 60-day notice."
+        },
+        {
+          "q": "Inflation falls from 7 per cent to 4 per cent over a year. Prices are still rising, but more slowly. This is called",
+          "options": [
+            "deflation",
+            "disinflation",
+            "stagflation",
+            "reflation",
+            "depreciation"
+          ],
+          "answer": 1,
+          "why": "Disinflation is a fall in the rate of inflation while prices still rise. Deflation needs the price level itself to fall, so inflation would be below zero."
+        }
+      ]
+    },
+    {
+      "topic": "Indian economy and financial markets",
+      "questions": [
+        {
+          "q": "An Indian nurse working in Kuwait sends money home to her family every month. In the balance of payments this is recorded under",
+          "options": [
+            "the capital account, as external borrowing",
+            "the capital account, as foreign direct investment",
+            "the current account, as merchandise exports",
+            "foreign exchange reserves, as valuation gain",
+            "the current account, as transfers"
+          ],
+          "answer": 4,
+          "why": "Remittances are one-way transfers and are part of invisibles in the current account. Nothing has to be paid back, so they are not capital account items."
+        },
+        {
+          "q": "The rupee moves from 80 to 85 per US dollar because of demand and supply in the market, with no announcement by the authorities. This is",
+          "options": [
+            "devaluation of the rupee",
+            "appreciation of the rupee",
+            "revaluation of the rupee",
+            "depreciation of the rupee",
+            "demonetisation of the rupee"
+          ],
+          "answer": 3,
+          "why": "More rupees per dollar means the rupee is weaker. When the market does it, it is depreciation. Devaluation is an official cut in a fixed exchange rate."
+        },
+        {
+          "q": "Which aggregate is called the national income of a country?",
+          "options": [
+            "Gross Domestic Product at market prices",
+            "Net Domestic Product at factor cost",
+            "Net National Product at factor cost",
+            "Gross National Product at market prices",
+            "Gross Value Added at basic prices"
+          ],
+          "answer": 2,
+          "why": "National income is NNP at factor cost: national, net of depreciation, and without net indirect taxes."
+        },
+        {
+          "q": "In a year, nominal GDP is Rs 220 lakh crore and real GDP is Rs 200 lakh crore. What is the GDP deflator?",
+          "options": [
+            "110",
+            "90.9",
+            "20",
+            "120",
+            "105"
+          ],
+          "answer": 0,
+          "why": "GDP deflator = nominal GDP / real GDP x 100 = 220 / 200 x 100 = 110. Dividing the other way gives the trap value 90.9."
+        },
+        {
+          "q": "Revenue deficit minus grants given for the creation of capital assets gives the",
+          "options": [
+            "primary deficit",
+            "fiscal deficit",
+            "effective revenue deficit",
+            "monetised deficit",
+            "budget deficit"
+          ],
+          "answer": 2,
+          "why": "Effective revenue deficit removes grants that states use to build capital assets from the revenue deficit. Primary deficit is fiscal deficit minus interest payments."
+        },
+        {
+          "q": "A bank borrows funds from another bank for 10 days in the inter-bank market. This borrowing is classified as",
+          "options": [
+            "call money",
+            "term money",
+            "a certificate of deposit",
+            "notice money",
+            "a repo"
+          ],
+          "answer": 3,
+          "why": "Call money is for 1 day, notice money for 2 to 14 days and term money for 15 days to 1 year. Ten days falls under notice money."
+        },
+        {
+          "q": "A listed company offers new shares to its existing shareholders, in proportion to their holdings, at a price below the market price. This is a",
+          "options": [
+            "bonus issue",
+            "rights issue",
+            "follow-on public offer",
+            "offer for sale",
+            "preferential allotment"
+          ],
+          "answer": 1,
+          "why": "A rights issue is offered to existing shareholders for a price. A bonus issue is free. A follow-on public offer is made to the general public."
+        },
+        {
+          "q": "A firm in Pune imports machines from Germany under a Letter of Credit. Who issues the Letter of Credit?",
+          "options": [
+            "The importer's bank in India, in favour of the German exporter",
+            "The exporter's bank in Germany, in favour of the Pune firm",
+            "The Reserve Bank of India, in favour of the German exporter",
+            "EXIM Bank, in favour of the Pune firm",
+            "SWIFT, in favour of both banks"
+          ],
+          "answer": 0,
+          "why": "The buyer (applicant) asks its own bank to issue the LC in favour of the seller (beneficiary). The exporter's bank usually acts as the advising bank. SWIFT only carries the message."
+        }
+      ]
+    },
+    {
+      "topic": "Banking laws and digital banking",
+      "questions": [
+        {
+          "q": "A cheque has two parallel lines across its face with the name of a bank written between the lines. What type of crossing is this?",
+          "options": [
+            "General crossing",
+            "Account payee crossing",
+            "Not negotiable crossing",
+            "Double crossing",
+            "Special crossing"
+          ],
+          "answer": 4,
+          "why": "The name of a bank between the lines makes it a special crossing, payable only through that bank. Two lines alone, with or without the words \"and Co\", is a general crossing."
+        },
+        {
+          "q": "Which instrument under the Negotiable Instruments Act, 1881 contains an unconditional undertaking by its maker to pay a certain sum?",
+          "options": [
+            "Bill of exchange",
+            "Cheque",
+            "Demand draft",
+            "Promissory note",
+            "Bank guarantee"
+          ],
+          "answer": 3,
+          "why": "A promissory note is a promise to pay and has two parties, maker and payee. A bill of exchange and a cheque contain an order to pay, not a promise."
+        },
+        {
+          "q": "Ravi signs on the back of a cheque and writes \"Pay to Anil only\". What type of endorsement is this?",
+          "options": [
+            "Restrictive endorsement",
+            "Blank endorsement",
+            "Special endorsement",
+            "Conditional endorsement",
+            "Sans recourse endorsement"
+          ],
+          "answer": 0,
+          "why": "The word \"only\" stops further negotiation, so it is restrictive. \"Pay to Anil or order\" would be a special (full) endorsement, and a bare signature is a blank endorsement."
+        },
+        {
+          "q": "A cheque is returned for insufficient funds and the payee sends a written demand notice to the drawer. Within how many days of receiving the notice must the drawer pay to avoid a case under Section 138?",
+          "options": [
+            "7 days",
+            "30 days",
+            "45 days",
+            "90 days",
+            "15 days"
+          ],
+          "answer": 4,
+          "why": "The payee must send the notice within 30 days of learning of the dishonour. The drawer then has 15 days to pay. The trap is swapping the two periods."
+        },
+        {
+          "q": "A company wants to start a prepaid wallet business in India. Under which Act does the RBI give it authorisation to run a payment system?",
+          "options": [
+            "Banking Regulation Act, 1949",
+            "Reserve Bank of India Act, 1934",
+            "Payment and Settlement Systems Act, 2007",
+            "Information Technology Act, 2000",
+            "Foreign Exchange Management Act, 1999"
+          ],
+          "answer": 2,
+          "why": "Payment system operators such as wallet issuers and card networks are authorised under the PSS Act, 2007. A bank licence comes under the Banking Regulation Act, 1949."
+        },
+        {
+          "q": "Meena takes a loan against her life insurance policy and transfers her rights in the policy to the bank. This type of charge is called",
+          "options": [
+            "pledge",
+            "assignment",
+            "hypothecation",
+            "mortgage",
+            "set-off"
+          ],
+          "answer": 1,
+          "why": "Assignment transfers a right or an actionable claim, such as an insurance policy or book debts, to the lender. Pledge and hypothecation are for movable goods, and mortgage is for immovable property."
+        },
+        {
+          "q": "A trader gets a running working capital limit against hypothecation of his stock and book debts. He can draw and repay any number of times within the drawing power. This facility is a",
+          "options": [
+            "term loan",
+            "demand loan",
+            "bill discounting facility",
+            "bank guarantee",
+            "cash credit"
+          ],
+          "answer": 4,
+          "why": "Cash credit is a running account against stock and receivables. A term loan and a demand loan are given once and repaid, and a guarantee is not a fund-based facility."
+        },
+        {
+          "q": "An Account Aggregator, which moves financial data of a customer between institutions with her consent, is registered with the RBI as",
+          "options": [
+            "a payments bank",
+            "a non-banking financial company",
+            "a payment system operator",
+            "a credit information company",
+            "a small finance bank"
+          ],
+          "answer": 1,
+          "why": "An Account Aggregator is an NBFC-AA. It only passes on data with consent. It cannot read, store or use the data, and it does not lend."
+        }
+      ]
+    },
+    {
+      "topic": "Government policies and economic development",
+      "questions": [
+        {
+          "q": "The GST Council is formed under which Article of the Constitution?",
+          "options": [
+            "Article 279A",
+            "Article 246A",
+            "Article 269A",
+            "Article 270",
+            "Article 280"
+          ],
+          "answer": 0,
+          "why": "Article 279A sets up the GST Council. Article 246A gives the power to make GST laws, Article 269A is on inter-state GST and Article 280 is on the Finance Commission."
+        },
+        {
+          "q": "Sunita wants low-cost cover that pays only on death or disability caused by an accident, with the premium auto-debited from her bank account once a year. Which scheme fits?",
+          "options": [
+            "Pradhan Mantri Jeevan Jyoti Bima Yojana",
+            "Atal Pension Yojana",
+            "Pradhan Mantri Jan Dhan Yojana",
+            "Pradhan Mantri Suraksha Bima Yojana",
+            "Pradhan Mantri Fasal Bima Yojana"
+          ],
+          "answer": 3,
+          "why": "PMSBY is accident cover. PMJJBY is life cover that pays on death from any cause. Memory aid: Suraksha for accident, Jeevan for life."
+        },
+        {
+          "q": "A hawker who sells fruit on a footpath needs a small collateral-free working capital loan from a scheme made only for street vendors. Which scheme is it?",
+          "options": [
+            "PM Vishwakarma",
+            "PM-KISAN",
+            "PM SVANidhi",
+            "Startup India",
+            "Kisan Credit Card"
+          ],
+          "answer": 2,
+          "why": "PM SVANidhi gives working capital loans to street vendors. PM Vishwakarma is for traditional artisans and craftspeople."
+        },
+        {
+          "q": "An insurance company passes on a part of a very large risk it has covered to another insurer and pays it a share of the premium. This is called",
+          "options": [
+            "reinsurance",
+            "coinsurance",
+            "bancassurance",
+            "double insurance",
+            "subrogation"
+          ],
+          "answer": 0,
+          "why": "Reinsurance is insurance for insurers. In coinsurance several insurers share the risk directly with the customer under one policy."
+        },
+        {
+          "q": "Which arm of the World Bank Group lends to and invests in private sector companies in developing countries?",
+          "options": [
+            "International Bank for Reconstruction and Development",
+            "International Development Association",
+            "International Finance Corporation",
+            "Multilateral Investment Guarantee Agency",
+            "International Centre for Settlement of Investment Disputes"
+          ],
+          "answer": 2,
+          "why": "IFC is the private sector arm. IBRD and IDA lend to governments, MIGA gives guarantees against political risk and ICSID settles disputes."
+        },
+        {
+          "q": "The Financial Action Task Force, which sets global standards against money laundering, has its secretariat in",
+          "options": [
+            "Basel",
+            "Geneva",
+            "Washington DC",
+            "Brussels",
+            "Paris"
+          ],
+          "answer": 4,
+          "why": "FATF was formed in 1989 and its secretariat is in Paris. Basel is home to the Bank for International Settlements."
+        },
+        {
+          "q": "Which department of the Ministry of Finance handles the sale of the Central Government stake in public sector undertakings?",
+          "options": [
+            "Department of Public Enterprises",
+            "Department of Investment and Public Asset Management",
+            "Department of Economic Affairs",
+            "Department of Financial Services",
+            "Department of Expenditure"
+          ],
+          "answer": 1,
+          "why": "DIPAM handles disinvestment. The Department of Public Enterprises deals with policy for PSUs, and the Department of Financial Services deals with banks and insurers."
+        },
+        {
+          "q": "The Human Development Index, which combines health, education and standard of living, is published by",
+          "options": [
+            "the World Bank",
+            "the International Monetary Fund",
+            "the World Economic Forum",
+            "the United Nations Development Programme",
+            "NITI Aayog"
+          ],
+          "answer": 3,
+          "why": "UNDP publishes the HDI in its Human Development Report. NITI Aayog publishes the SDG India Index, which is the close trap."
+        }
+      ]
+    }
+  ]
+}

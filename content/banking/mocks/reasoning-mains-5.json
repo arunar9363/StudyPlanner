@@ -1,0 +1,416 @@
+{
+  "id": "reasoning-mains-5",
+  "title": "Reasoning Mains Mock 5",
+  "subject": "Reasoning",
+  "level": "Mains",
+  "minutes": 35,
+  "count": 30,
+  "about": "It copies recent PO Mains and officer grade papers: boxes on shelves, a cities and products puzzle, birth years, a number machine with odd and even rules, coded walks, data sufficiency, reverse syllogism and critical reasoning, 30 questions in 35 minutes.",
+  "groups": [
+    {
+      "topic": "Box and shelf puzzle",
+      "passage": "Eight boxes - A, B, C, D, E, F, G and H - are kept in a cupboard with four shelves. The lowest shelf is numbered 1 and the highest is numbered 4. Each shelf holds two boxes, one on the left side and one on the right side. Each box has a different item: Files, Coins, Stamps, Ledgers, Seals, Cheque books, Forms and Keys.\nNote: 'Immediately above' and 'immediately below' mean the next shelf on the same side.\nBox B is kept on the shelf just below that of box A, but on the other side. The box with Stamps is kept immediately above box A. Box F is kept on the same side as box B, with only one box between them. The box with Keys is kept immediately above box H. The box with Forms is kept immediately above the box with Ledgers, and on a lower shelf than the box with Coins. Box E is kept immediately above the box with Cheque books. Box C is kept above box G on the same side. The box with Files is kept on a higher shelf than the box with Seals, but on the other side. Box A is kept on the left side of an odd-numbered shelf. Box G and box D are kept on the same shelf.",
+      "questions": [
+        {
+          "q": "Which box has Seals?",
+          "options": [
+            "Box D",
+            "Box A",
+            "Box E",
+            "Box H",
+            "Box B"
+          ],
+          "answer": 2,
+          "why": "From shelf 4 to shelf 1, the left side has C (Stamps), A (Coins), E (Seals) and G (Cheque books). The right side has F (Keys), H (Files), B (Forms) and D (Ledgers). So Seals are in box E."
+        },
+        {
+          "q": "What is kept in the box immediately below the box that shares a shelf with box A?",
+          "options": [
+            "Ledgers",
+            "Forms",
+            "Files",
+            "Keys",
+            "Seals"
+          ],
+          "answer": 1,
+          "why": "Box A is on the left side of shelf 3, and box H shares that shelf. Immediately below box H, on the right side of shelf 2, is box B, which has Forms."
+        },
+        {
+          "q": "Which box is kept on the lowest shelf, on the side where box F is not kept?",
+          "options": [
+            "Box B",
+            "Box E",
+            "Box C",
+            "Box G",
+            "Box D"
+          ],
+          "answer": 3,
+          "why": "Box F is on the right side of shelf 4. Box G, with Cheque books, is on the left side of shelf 1."
+        },
+        {
+          "q": "If the order of the four boxes on the right side is reversed from top to bottom, which box will share a shelf with box C?",
+          "options": [
+            "Box B",
+            "Box F",
+            "Box D",
+            "Box G",
+            "Box H"
+          ],
+          "answer": 2,
+          "why": "Box C is on the left side of shelf 4. The right side from top to bottom is F, H, B and D. After it is reversed, box D comes to shelf 4 and shares it with box C."
+        },
+        {
+          "q": "Which of the following combinations is correct?",
+          "options": [
+            "Shelf 3 - left side - Box A - Files",
+            "Shelf 2 - left side - Box B - Seals",
+            "Shelf 4 - left side - Box C - Coins",
+            "Shelf 1 - right side - Box D - Forms",
+            "Shelf 4 - right side - Box F - Keys"
+          ],
+          "answer": 4,
+          "why": "Keys are immediately above box H, which is on the right side of shelf 3, so the Keys are in box F on the right side of shelf 4. Box A has Coins, box D has Ledgers, box B is on the right side, and box C has Stamps."
+        }
+      ]
+    },
+    {
+      "topic": "Category puzzle",
+      "passage": "Eight dealers - Lalit, Manju, Naveen, Osman, Priya, Rekha, Suraj and Tina - work in three cities: Indore, Nagpur and Patna. At least two and at most three of them work in each city. Each sells a different product: Fans, Irons, Kettles, Lamps, Mixers, Ovens, Radios and Toasters.\nNote: When a clue says that a dealer works with the one who sells a product, they are two different people.\nRekha works only with the one who sells Mixers. Osman, Suraj and the one who sells Lamps all work in Nagpur. Lalit and the one who sells Ovens work in the same city, but Osman does not work with them. Osman sells neither Radios nor Toasters. Priya sells neither Kettles nor Ovens. Tina works in Indore with the one who sells Fans and the one who sells Kettles. Manju and Osman work in the same city. Naveen works neither in Indore nor with the one who sells Radios.",
+      "questions": [
+        {
+          "q": "Which product does Rekha sell?",
+          "options": [
+            "Irons",
+            "Mixers",
+            "Toasters",
+            "Radios",
+            "Ovens"
+          ],
+          "answer": 2,
+          "why": "Osman and Suraj work in Nagpur with Manju, who sells Lamps. Lalit, Priya and Tina work in Indore and sell Kettles, Fans and Ovens. Rekha works in Patna with Naveen, who sells Mixers. Radios are sold in Nagpur, and Osman sells neither Radios nor Toasters, so Rekha sells Toasters."
+        },
+        {
+          "q": "Who work in the same city as the one who sells Radios?",
+          "options": [
+            "Lalit and Tina",
+            "Manju and Suraj",
+            "Osman and Suraj",
+            "Only Naveen",
+            "Manju and Osman"
+          ],
+          "answer": 4,
+          "why": "Osman does not sell Radios and Manju sells Lamps, so Suraj sells Radios in Nagpur. Manju and Osman work there with him."
+        },
+        {
+          "q": "Which of the following combinations is correct?",
+          "options": [
+            "Lalit - Indore - Ovens",
+            "Priya - Indore - Fans",
+            "Tina - Indore - Kettles",
+            "Naveen - Patna - Toasters",
+            "Osman - Nagpur - Lamps"
+          ],
+          "answer": 1,
+          "why": "Priya works in Indore and sells neither Kettles nor Ovens, so she sells Fans. Lalit sells Kettles, Tina sells Ovens, Osman sells Irons and Naveen sells Mixers."
+        },
+        {
+          "q": "Four of the following five are alike in a certain way based on the arrangement. Which one does not belong to the group?",
+          "options": [
+            "Naveen - Toasters",
+            "Manju - Radios",
+            "Suraj - Irons",
+            "Priya - Lamps",
+            "Lalit - Ovens"
+          ],
+          "answer": 3,
+          "why": "In the other four, the product is sold by someone else in the same city as the dealer named. Priya works in Indore, but Lamps are sold in Nagpur."
+        }
+      ]
+    },
+    {
+      "topic": "Year-based puzzle",
+      "passage": "Eight people - Alok, Bela, Chirag, Dipti, Ekta, Firoz, Girish and Heena - were born in eight different years: 1953, 1960, 1971, 1978, 1987, 1990, 1997 and 2008. The age of each person is calculated with 2026 as the base year, that is, age = 2026 minus the year of birth.\nThe ages of Chirag and Girish are both prime numbers. As many people are older than Alok as are younger than Dipti. The sum of the ages of Dipti and Ekta is a multiple of 5. Firoz was born in a leap year. Girish is younger than Dipti. The sum of the ages of Bela and Dipti is a multiple of 19.",
+      "questions": [
+        {
+          "q": "Who was born in 1990?",
+          "options": [
+            "Bela",
+            "Girish",
+            "Alok",
+            "Ekta",
+            "Dipti"
+          ],
+          "answer": 3,
+          "why": "The ages are 73, 66, 55, 48, 39, 36, 29 and 18. The order from the oldest is Chirag, Firoz, Heena, Alok, Dipti, Ekta, Girish and Bela. Ekta is 36, so she was born in 1990."
+        },
+        {
+          "q": "What is the age of Heena?",
+          "options": [
+            "55 years",
+            "39 years",
+            "48 years",
+            "73 years",
+            "66 years"
+          ],
+          "answer": 0,
+          "why": "The only two prime ages are 73 and 29, and they belong to Chirag and Girish. Firoz was born in a leap year, and the other clues place Heena third from the oldest, in 1971. Her age is 2026 - 1971 = 55 years."
+        },
+        {
+          "q": "How many people are younger than Alok?",
+          "options": [
+            "Two",
+            "Six",
+            "Four",
+            "Five",
+            "Three"
+          ],
+          "answer": 2,
+          "why": "Alok was born in 1978. Dipti (1987), Ekta (1990), Girish (1997) and Bela (2008) were born after him."
+        },
+        {
+          "q": "Which of the following statements is not true?",
+          "options": [
+            "Chirag is the oldest of the eight",
+            "Firoz is exactly 11 years older than Heena",
+            "Ekta is twice as old as Bela",
+            "Exactly two people are older than Heena",
+            "Dipti is exactly 11 years older than Bela"
+          ],
+          "answer": 4,
+          "why": "Dipti is 39 and Bela is 18, so the gap is 21 years. Ekta is 36, Firoz is 66 and Heena is 55, and only Chirag and Firoz are older than Heena, so the other statements are true."
+        }
+      ]
+    },
+    {
+      "topic": "Input-output",
+      "passage": "A number machine takes an input line of six three-digit numbers and changes it step by step, following fixed rules. One of the steps treats odd and even numbers differently. An input and its steps are shown below.\nInput: 438 275 916 652 387 543\nStep I: 834 572 619 256 783 345\nStep II: 256 345 572 619 783 834\nStep III: 40 32 49 15 80 36\nStep IV: 20 16 54 20 40 18\nStep V: 38 56 74\nStep V is the final output. Use the same rules on the input given below and answer the questions.\nInput: 754 236 869 417 592 348",
+      "questions": [
+        {
+          "q": "Which number is fourth from the left in Step II?",
+          "options": [
+            "843",
+            "295",
+            "968",
+            "714",
+            "632"
+          ],
+          "answer": 3,
+          "why": "Step I reverses the digits of each number: 457 632 968 714 295 843. Step II arranges them in ascending order: 295 457 632 714 843 968. The fourth number is 714."
+        },
+        {
+          "q": "What is the sum of all the odd numbers in Step III?",
+          "options": [
+            "129",
+            "299",
+            "126",
+            "118",
+            "170"
+          ],
+          "answer": 0,
+          "why": "Step II is 295 457 632 714 843 968. Step III adds the first and last digits and multiplies the sum by the middle digit: 63 55 24 11 44 102. The odd numbers are 63, 55 and 11, and their sum is 129."
+        },
+        {
+          "q": "What is the difference between the highest number in Step V and the highest number in Step IV?",
+          "options": [
+            "37",
+            "57",
+            "46",
+            "59",
+            "51"
+          ],
+          "answer": 4,
+          "why": "Step III is 63 55 24 11 44 102. Step IV adds 5 to an odd number and halves an even number: 68 60 12 16 22 51. Step V adds the first and last, the second and fifth, and the third and fourth numbers: 119 82 28. So the difference is 119 - 68 = 51."
+        },
+        {
+          "q": "If 1 is added to every number of Step III before the rule for Step IV is applied, what will be the highest number in Step IV?",
+          "options": [
+            "56",
+            "108",
+            "103",
+            "69",
+            "113"
+          ],
+          "answer": 1,
+          "why": "Step III is 63 55 24 11 44 102. Adding 1 gives 64 56 25 12 45 103. Now the odd numbers are 25, 45 and 103, and 5 is added to them, so Step IV is 32 28 30 6 50 108."
+        }
+      ]
+    },
+    {
+      "topic": "Coded direction and distance",
+      "passage": "A walk is written as a list of numbers. Each number is one move, and the number gives the distance in metres.\nA multiple of 5 means: do not turn, walk straight ahead.\nAny other even number means: turn right, then walk.\nAny other odd number means: turn left, then walk.\nKunal starts from point X facing north. His walk is 10, 8, 9, 12, 4, and he stops at point Y.\nMeera also starts from point X facing north. Her walk is 7, 5, 9, and she stops at point Z.",
+      "questions": [
+        {
+          "q": "What is the shortest distance between point Y and point Z?",
+          "options": [
+            "32 m",
+            "35 m",
+            "25 m",
+            "40 m",
+            "56 m"
+          ],
+          "answer": 3,
+          "why": "Kunal goes 10 m north, 8 m east, 9 m north, 12 m east and 4 m south, so Y is 20 m east and 15 m north of X. Meera goes 7 m and 5 m west and then 9 m south, so Z is 12 m west and 9 m south of X. The points are 32 m and 24 m apart along the two directions, which gives 40 m."
+        },
+        {
+          "q": "From point Z, Meera goes on with the moves 12 and 16. In which direction is she from point X now?",
+          "options": [
+            "South-west",
+            "North-east",
+            "North",
+            "North-west",
+            "West"
+          ],
+          "answer": 3,
+          "why": "Meera reaches Z, 12 m west and 9 m south of X, facing south. For 12 she turns right and walks 12 m west. For 16 she turns right and walks 16 m north. She is now 24 m west and 7 m north of X, which is north-west."
+        },
+        {
+          "q": "Meera stands at point Z in the direction in which she was facing when she stopped. Which walk brings her back to point X?",
+          "options": [
+            "9, 12",
+            "7, 5, 9",
+            "12, 9",
+            "5, 7, 9",
+            "9, 5, 7"
+          ],
+          "answer": 1,
+          "why": "Z is 12 m west and 9 m south of X, and she faces south. For 7 she turns left and walks 7 m east, for 5 she goes 5 m more to the east, and for 9 she turns left and walks 9 m north. That is exactly 12 m east and 9 m north."
+        }
+      ]
+    },
+    {
+      "topic": "Data sufficiency",
+      "questions": [
+        {
+          "q": "The question is followed by two statements, I and II. Decide whether the data in the statements is sufficient to answer it.\nSix boxes - J, K, L, M, N and O - are kept one above another. How many boxes are kept above box K?\nI. Three boxes are kept between K and M. Box L is immediately below box K, and box N is immediately above box M. Box J is somewhere above box K.\nII. Box N is immediately above box M, and box O is immediately above box N. Box K is somewhere above box L.",
+          "options": [
+            "Either statement I alone or statement II alone is sufficient",
+            "Statement I alone is sufficient, but statement II alone is not",
+            "Statement II alone is sufficient, but statement I alone is not",
+            "Statements I and II together are not sufficient",
+            "Both statements I and II together are needed"
+          ],
+          "answer": 1,
+          "why": "In I, K and M are four places apart. L is below K and N is above M, so K is above M, and K is first or second from the top. Box J is above K, so K is second and one box is above it. II leaves several places open for K."
+        },
+        {
+          "q": "The question is followed by two statements, I and II. Decide whether the data in the statements is sufficient to answer it.\nIn which direction is point P from point S?\nI. Point Q is 6 m to the north of point P, and point R is 8 m to the east of point Q.\nII. Point S is to the south of point R and to the west of point T.",
+          "options": [
+            "Either statement I alone or statement II alone is sufficient",
+            "Both statements I and II together are needed",
+            "Statement II alone is sufficient, but statement I alone is not",
+            "Statement I alone is sufficient, but statement II alone is not",
+            "Statements I and II together are not sufficient"
+          ],
+          "answer": 4,
+          "why": "Together, S is somewhere on the line going south from R, so S is 8 m to the east of the line PQ. The distance from R to S is not given, so S may be level with P, above that level or below it. P can be to the west, the south-west or the north-west of S."
+        },
+        {
+          "q": "The question is followed by two statements, I and II. Decide whether the data in the statements is sufficient to answer it.\nKaran, Leela, Mahesh, Neha, Om and Pankaj each have an interview on a different day from Monday to Saturday of the same week. Whose interview is on Thursday?\nI. Exactly two interviews are held between those of Karan and Leela. Mahesh's interview is on the day immediately after Leela's.\nII. Om's interview is on the day immediately after Karan's. Neha's interview is on Monday.",
+          "options": [
+            "Statement I alone is sufficient, but statement II alone is not",
+            "Both statements I and II together are needed",
+            "Either statement I alone or statement II alone is sufficient",
+            "Statement II alone is sufficient, but statement I alone is not",
+            "Statements I and II together are not sufficient"
+          ],
+          "answer": 1,
+          "why": "Together, two orders are possible from Monday: Neha, Karan, Om, Pankaj, Leela, Mahesh, or Neha, Leela, Mahesh, Pankaj, Karan, Om. Pankaj is on Thursday in both, so the question is answered even though the full order is not fixed. Neither statement is enough without the other."
+        }
+      ]
+    },
+    {
+      "topic": "Reverse syllogism",
+      "questions": [
+        {
+          "q": "Two conclusions are followed by three sets of statements.\nHere, 'only a few A are B' means that some A are B and some A are not B.\nConclusions:\nI. Some keys can never be coins.\nII. Some rings being coins is a possibility.\nStatements:\nSet 1. All keys are rings. No ring is a coin. Some coins are locks.\nSet 2. Some keys are rings. No ring is a lock. All coins are locks.\nSet 3. Only a few keys are coins. All coins are locks. Some locks are rings.\nFrom which set or sets do both conclusions follow?",
+          "options": [
+            "Only Set 3",
+            "Both Set 1 and Set 3",
+            "Only Set 2",
+            "Both Set 2 and Set 3",
+            "Only Set 1"
+          ],
+          "answer": 0,
+          "why": "In Set 3, only a few keys are coins, so some keys are surely not coins, and the locks that are rings may also be coins. In Set 1 no ring is a coin. In Set 2 all coins are locks and no ring is a lock, so no ring can be a coin. So II fails in Set 1 and Set 2."
+        },
+        {
+          "q": "Conclusions:\nI. All poets are artists.\nII. Some artists are not dancers.\nFrom which of the following sets of statements do both conclusions definitely follow?",
+          "options": [
+            "All poets are singers. All singers are artists. No singer is a dancer.",
+            "All poets are artists. Some artists are dancers. No dancer is a singer.",
+            "All artists are poets. No poet is a dancer. Some singers are artists.",
+            "Some poets are artists. No artist is a dancer. All singers are artists.",
+            "All singers are artists. All poets are singers. All dancers are singers."
+          ],
+          "answer": 0,
+          "why": "When all poets are singers and all singers are artists, all poets are artists. If no singer is a dancer, the artists who are singers are not dancers, so both conclusions follow. When some artists are dancers, or all dancers are singers, every artist may be a dancer, so II fails. When only some poets are artists, or all artists are poets, a poet may be outside the artists, so I fails."
+        }
+      ]
+    },
+    {
+      "topic": "Critical reasoning",
+      "questions": [
+        {
+          "q": "Statement I: In the second week of July, many farmers of a district had to sow their paddy nurseries a second time because the first seedlings had rotted under water.\nStatement II: In the first week of July, the main road between the district town and the railway station was closed for four days because it was under water.\nWhich of the following best describes the relation between the two statements?",
+          "options": [
+            "Statement I is the cause and Statement II is its effect",
+            "Statement II is the cause and Statement I is its effect",
+            "Both statements are effects of one common cause",
+            "Both statements are independent causes",
+            "Both statements are effects of independent causes"
+          ],
+          "answer": 2,
+          "why": "Water stood both in the fields and on the road at about the same time, and very heavy rain in the district explains both. A closed road does not rot seedlings, and rotted seedlings do not flood a road."
+        },
+        {
+          "q": "Statement: The metro rail company of a city has decided to run its last train at midnight instead of 10.30 pm, so that restaurant and hospital workers on late shifts can go home by metro and do not have to pay for costly cabs.\nAssumptions:\nI. Some restaurant and hospital workers finish their shifts after the time at which the last train leaves now.\nII. Cab fares in the city will rise in the coming months.\nWhich of the assumptions is/are implicit in the statement?",
+          "options": [
+            "Only I is implicit",
+            "Either I or II is implicit",
+            "Both I and II are implicit",
+            "Only II is implicit",
+            "Neither I nor II is implicit"
+          ],
+          "answer": 0,
+          "why": "If no worker finished too late for the present last train, a later train would not help them, so I is taken for granted. The statement says that cabs are costly now. It does not need fares to rise, so II is not implicit."
+        },
+        {
+          "q": "A state runs free evening classes in 120 colleges for working people who left school before Class 12. A student may take the Class 12 examination in two subjects at a time instead of all subjects together. In the first year 9,000 people joined, and more than half of them were women.\nWhich of the following directly contradicts the information given above?",
+          "options": [
+            "Men formed the majority of the people who joined in the first year",
+            "Every subject of Class 12 is taught in all the 120 colleges",
+            "A student can clear the Class 12 examination in stages",
+            "Some of the people who joined are more than 40 years old",
+            "Many students find it hard to attend classes after work"
+          ],
+          "answer": 0,
+          "why": "More than half of those who joined were women, so men cannot be the majority. That a student can clear the examination in stages agrees with the passage. The facts about age, difficulty and subjects are not given, but they do not go against it."
+        },
+        {
+          "q": "A payments company says that its sound box, which speaks out the amount when money reaches the shopkeeper's account, has stopped customers from cheating shops with fake payment screenshots. As proof, it says that complaints of such cheating fell by 60 percent in six months in the shops that use the box. Which of the following, if true, most weakens the company's claim?",
+          "options": [
+            "Some of the shops that use the box are in villages with a weak phone signal",
+            "A rival company has started selling a similar box at a lower price",
+            "In the same six months, police arrested a gang that used fake screenshots, and complaints fell by about 60 percent in shops without the box too",
+            "The company charges shopkeepers a monthly rent for the box",
+            "Some shopkeepers keep the volume of the box low at night"
+          ],
+          "answer": 2,
+          "why": "If complaints fell equally in shops without the box, something else, such as the arrests, explains the fall. The rent, the rival's price and the volume at night do not explain a fall of 60 percent, and a weak signal in some villages does not explain it either."
+        },
+        {
+          "q": "At a district hospital, outpatients wait for up to three hours in the morning, while the doctors have almost no patients after 1 pm. A survey shows that most patients come before 9 am because they believe that the tokens for the day run out early, although tokens are given until 3 pm. Which of the following is the most suitable course of action for the hospital?",
+          "options": [
+            "Ask the government to build a second hospital in the district",
+            "Close the outpatient department at 1 pm, as few patients come after that",
+            "Charge a high fee from every patient who comes before 11 am",
+            "Stop giving tokens after 9 am so that the morning crowd becomes smaller",
+            "Give tokens with a fixed time slot through the day, and tell people through notices, health workers and the phone helpline that tokens are given until 3 pm"
+          ],
+          "answer": 4,
+          "why": "The crowd comes from a wrong belief about tokens. Correct information and fixed time slots remove that cause and use the free hours of the doctors. The other steps cut the service, punish patients, or cost a lot without touching the cause."
+        }
+      ]
+    }
+  ]
+}

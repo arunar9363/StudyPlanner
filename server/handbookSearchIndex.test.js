@@ -14,7 +14,7 @@ const index = prepareHandbookSearch(chapters)
 test('every published handbook contributes its chapter titles, topics and questions', () => {
   for (const book of HANDBOOKS) {
     const entries = chapters.filter(({ bookId }) => bookId === book.id)
-    assert.deepEqual(entries.map(({ chapterId }) => chapterId), Array.from({ length: 20 }, (_, i) => 's' + (i + 1)))
+    assert.deepEqual(entries.map(({ chapterId }) => chapterId), Array.from({ length: book.chapters ?? 20 }, (_, i) => 's' + (i + 1)))
     assert.ok(entries.every(({ chapterTitle, topics, questions }) => chapterTitle && topics.length && questions.length), book.title)
   }
 })

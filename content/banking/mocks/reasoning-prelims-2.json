@@ -1,0 +1,480 @@
+{
+  "id": "reasoning-prelims-2",
+  "title": "Reasoning Prelims Mock 2",
+  "subject": "Reasoning",
+  "level": "Prelims",
+  "minutes": 20,
+  "count": 35,
+  "about": "Copies the 2026 Prelims paper of 35 questions in 20 minutes: four puzzle sets first, then inequality, only a few syllogism, coding, direction, blood relations and word questions.",
+  "groups": [
+    {
+      "topic": "Parallel row seating arrangement",
+      "passage": "Ten people sit in two parallel rows of five seats each. In Row 1, Amit, Bhanu, Chetan, Dev and Esha sit facing south. In Row 2, Pooja, Qasim, Ravi, Sneha and Tarun sit facing north. Each person in Row 1 faces exactly one person in Row 2. Ravi sits at one of the extreme ends of his row. The one who faces Ravi sits second to the left of Esha. Only one person sits between Ravi and Tarun. Amit faces the one who sits to the immediate left of Tarun. Dev sits third to the right of Chetan. Sneha is not an immediate neighbour of Tarun. Pooja is not an immediate neighbour of Ravi.",
+      "questions": [
+        {
+          "q": "Who faces Chetan?",
+          "options": [
+            "Sneha",
+            "Pooja",
+            "Qasim",
+            "Tarun",
+            "Ravi"
+          ],
+          "answer": 2,
+          "why": "From west to east, Row 1 is Dev, Amit, Esha, Chetan, Bhanu and Row 2 is Sneha, Pooja, Tarun, Qasim, Ravi. Chetan and Qasim are both fourth from the west end, so they face each other."
+        },
+        {
+          "q": "Who sits to the immediate right of Esha?",
+          "options": [
+            "Amit",
+            "Chetan",
+            "Dev",
+            "Bhanu",
+            "None of these"
+          ],
+          "answer": 0,
+          "why": "Row 1 faces south, so the right of a person is towards the west. Esha is in the middle seat and Amit is the next seat to her west."
+        },
+        {
+          "q": "Which of the following statements is true?",
+          "options": [
+            "Dev faces Pooja",
+            "Qasim sits at an extreme end",
+            "Esha faces Sneha",
+            "Bhanu faces Ravi",
+            "Amit sits at an extreme end"
+          ],
+          "answer": 3,
+          "why": "Bhanu and Ravi both sit at the east end of their rows, so they face each other. Dev faces Sneha, Esha faces Tarun, and Qasim and Amit sit in inner seats."
+        },
+        {
+          "q": "Four of the following five are alike in a certain way based on the arrangement and so form a group. Which one does not belong to the group?",
+          "options": [
+            "Dev",
+            "Tarun",
+            "Bhanu",
+            "Sneha",
+            "Ravi"
+          ],
+          "answer": 1,
+          "why": "Dev, Bhanu, Sneha and Ravi sit at the extreme ends of their rows. Tarun sits in the middle of Row 2."
+        },
+        {
+          "q": "Who sits second to the left of the one who faces Sneha?",
+          "options": [
+            "Amit",
+            "Chetan",
+            "Bhanu",
+            "Dev",
+            "Esha"
+          ],
+          "answer": 4,
+          "why": "Dev faces Sneha at the west end. Row 1 faces south, so left is towards the east. Second to the left of Dev is the middle seat, where Esha sits."
+        }
+      ]
+    },
+    {
+      "topic": "Month based puzzle",
+      "passage": "Seven people, Farhan, Gauri, Harsh, Isha, Jatin, Kavya and Lokesh, were born in seven different months of the same year: January, March, April, June, August, October and December. Count only these seven months when a clue says before, after, immediately or between. Gauri was born in a month that has 30 days. Exactly two people were born between Gauri and Isha. Farhan was born immediately before Isha. Jatin was born after Isha. Lokesh was born after Harsh but before Farhan. Kavya was born in a month that has 31 days. The number of people born before Harsh is one less than the number of people born after Farhan.",
+      "questions": [
+        {
+          "q": "Who was born in June?",
+          "options": [
+            "Harsh",
+            "Lokesh",
+            "Gauri",
+            "Farhan",
+            "Kavya"
+          ],
+          "answer": 1,
+          "why": "The order is January Kavya, March Harsh, April Gauri, June Lokesh, August Farhan, October Isha, December Jatin. So Lokesh was born in June."
+        },
+        {
+          "q": "How many people were born between Harsh and Isha?",
+          "options": [
+            "None",
+            "One",
+            "Two",
+            "Three",
+            "Four"
+          ],
+          "answer": 3,
+          "why": "Harsh was born in March and Isha in October. Gauri (April), Lokesh (June) and Farhan (August) were born between them, so three people."
+        },
+        {
+          "q": "In which month was Kavya born?",
+          "options": [
+            "January",
+            "March",
+            "August",
+            "October",
+            "December"
+          ],
+          "answer": 0,
+          "why": "Gauri, Lokesh, Farhan, Isha and Jatin take April, June, August, October and December. Two people are born after Farhan, so one is born before Harsh, which puts Harsh in March. Only January is left for Kavya."
+        },
+        {
+          "q": "Which of the following pairs has both people born in months that have 30 days?",
+          "options": [
+            "Gauri and Harsh",
+            "Lokesh and Farhan",
+            "Kavya and Gauri",
+            "Isha and Lokesh",
+            "Gauri and Lokesh"
+          ],
+          "answer": 4,
+          "why": "Only April and June in the list have 30 days. Gauri was born in April and Lokesh in June."
+        },
+        {
+          "q": "Which of the following statements is true?",
+          "options": [
+            "Kavya was born immediately before Gauri",
+            "Isha was born in December",
+            "Only two people were born between Kavya and Lokesh",
+            "Three people were born before Gauri",
+            "Lokesh was born in April"
+          ],
+          "answer": 2,
+          "why": "Kavya was born in January and Lokesh in June. Harsh (March) and Gauri (April) were born between them, so exactly two people. Every other statement breaks the final order."
+        }
+      ]
+    },
+    {
+      "topic": "Box stacking puzzle",
+      "passage": "Eight boxes, P, Q, R, S, T, U, V and W, are kept one above another in a single stack. The lowest box is at position 1 and the top box is at position 8. Three boxes are kept between box R and box V, and box V is above box R. Box P is kept immediately above box U. Only one box is kept between box U and box W. Box Q is kept immediately below box W. The number of boxes above box S is the same as the number of boxes below box Q. Box T is kept somewhere below box P.",
+      "questions": [
+        {
+          "q": "Which box is kept at the bottom of the stack?",
+          "options": [
+            "T",
+            "Q",
+            "W",
+            "R",
+            "S"
+          ],
+          "answer": 0,
+          "why": "From bottom to top the stack is T, Q, W, R, U, P, S, V. So box T is at position 1."
+        },
+        {
+          "q": "How many boxes are kept between box Q and box S?",
+          "options": [
+            "Two",
+            "Three",
+            "Four",
+            "Five",
+            "Six"
+          ],
+          "answer": 2,
+          "why": "Box Q is at position 2 and box S is at position 7. Boxes W, R, U and P are between them, so four boxes."
+        },
+        {
+          "q": "Which box is kept immediately below box S?",
+          "options": [
+            "V",
+            "U",
+            "R",
+            "W",
+            "P"
+          ],
+          "answer": 4,
+          "why": "Box S is at position 7 and box P is at position 6, so P is immediately below S."
+        },
+        {
+          "q": "Which box is kept exactly between box W and box U?",
+          "options": [
+            "Q",
+            "R",
+            "P",
+            "T",
+            "S"
+          ],
+          "answer": 1,
+          "why": "Box W is at position 3 and box U is at position 5. Box R at position 4 is the one between them."
+        },
+        {
+          "q": "Which of the following statements is true?",
+          "options": [
+            "Box V is kept immediately below box S",
+            "Only one box is kept between box T and box R",
+            "Box W is kept above box U",
+            "Box U is kept at position 5",
+            "Box Q is kept at the bottom"
+          ],
+          "answer": 3,
+          "why": "The stack from the bottom is T, Q, W, R, U, P, S, V, so box U is at position 5. Box V is above S, two boxes lie between T and R, W is below U, and T is at the bottom."
+        }
+      ]
+    },
+    {
+      "topic": "Comparison and ranking",
+      "passage": "Six friends, Mohan, Neha, Omkar, Payal, Rajat and Simran, are of different heights. Neha is taller than Simran but shorter than Rajat. Mohan is taller than only two friends. Simran is taller than Mohan. Payal is not the shortest. The second tallest friend is 172 cm tall and the second shortest friend is 158 cm tall.",
+      "questions": [
+        {
+          "q": "Who is the shortest among the six friends?",
+          "options": [
+            "Payal",
+            "Mohan",
+            "Simran",
+            "Omkar",
+            "Neha"
+          ],
+          "answer": 3,
+          "why": "Mohan is fourth from the top, and Rajat, Neha and Simran are above him in that order. Payal and Omkar are the last two, and Payal is not the shortest, so Omkar is."
+        },
+        {
+          "q": "How many friends are taller than Simran?",
+          "options": [
+            "One",
+            "Two",
+            "Three",
+            "Four",
+            "None"
+          ],
+          "answer": 1,
+          "why": "The order from the tallest is Rajat, Neha, Simran, Mohan, Payal, Omkar. Only Rajat and Neha are taller than Simran."
+        },
+        {
+          "q": "Which of the following can be the height of Mohan?",
+          "options": [
+            "163 cm",
+            "156 cm",
+            "158 cm",
+            "172 cm",
+            "175 cm"
+          ],
+          "answer": 0,
+          "why": "Mohan is shorter than Neha (172 cm) and taller than Payal (158 cm). Only 163 cm lies between 158 cm and 172 cm."
+        }
+      ]
+    },
+    {
+      "topic": "Inequality",
+      "questions": [
+        {
+          "q": "Statements: P > Q ≥ R = S; T ≤ R; U > P. Conclusions: I. U > T. II. S ≥ T.",
+          "options": [
+            "Only conclusion I follows",
+            "Only conclusion II follows",
+            "Either conclusion I or conclusion II follows",
+            "Neither conclusion I nor conclusion II follows",
+            "Both conclusions I and II follow"
+          ],
+          "answer": 4,
+          "why": "U > P > Q ≥ R ≥ T gives U > T, so I follows. S = R and R ≥ T give S ≥ T, so II follows."
+        },
+        {
+          "q": "Statements: M ≥ N = O; P ≤ O; Q > M. Conclusions: I. M > P. II. M = P.",
+          "options": [
+            "Only conclusion I follows",
+            "Only conclusion II follows",
+            "Either conclusion I or conclusion II follows",
+            "Neither conclusion I nor conclusion II follows",
+            "Both conclusions I and II follow"
+          ],
+          "answer": 2,
+          "why": "M ≥ N = O ≥ P gives M ≥ P. So M is either greater than P or equal to P, but you cannot say which. Either I or II follows."
+        },
+        {
+          "q": "In which of the following expressions is B > E definitely true?",
+          "options": [
+            "B > C ≤ D = E",
+            "B ≥ C > D = E",
+            "B = C ≥ D ≥ E",
+            "E < D ≤ C > B",
+            "B ≥ C = D ≥ E"
+          ],
+          "answer": 1,
+          "why": "In B ≥ C > D = E the chain from B to E has one strict sign and no sign turns around, so B > E. The other chains either turn around or allow B = E."
+        },
+        {
+          "q": "Statements: G > H = I ≤ J; K < H. Conclusions: I. J > K. II. G > J.",
+          "options": [
+            "Only conclusion I follows",
+            "Only conclusion II follows",
+            "Either conclusion I or conclusion II follows",
+            "Neither conclusion I nor conclusion II follows",
+            "Both conclusions I and II follow"
+          ],
+          "answer": 0,
+          "why": "J ≥ I = H > K gives J > K, so I follows. G and J are both on the larger side of H, so they cannot be compared and II does not follow."
+        }
+      ]
+    },
+    {
+      "topic": "Syllogism",
+      "questions": [
+        {
+          "q": "Statements: Only a few pens are books. All books are bags. No bag is a chair. Conclusions: I. Some pens are not chairs. II. All pens being books is a possibility.",
+          "options": [
+            "Only conclusion I follows",
+            "Only conclusion II follows",
+            "Either conclusion I or conclusion II follows",
+            "Neither conclusion I nor conclusion II follows",
+            "Both conclusions I and II follow"
+          ],
+          "answer": 0,
+          "why": "Some pens are books, these are bags, and no bag is a chair, so some pens are not chairs. Only a few also means some pens are not books, so all pens can never be books."
+        },
+        {
+          "q": "Statements: Only a few rivers are lakes. Only a few lakes are ponds. No pond is a sea. Conclusions: I. Some lakes are not seas. II. All rivers being ponds is a possibility.",
+          "options": [
+            "Only conclusion I follows",
+            "Only conclusion II follows",
+            "Either conclusion I or conclusion II follows",
+            "Neither conclusion I nor conclusion II follows",
+            "Both conclusions I and II follow"
+          ],
+          "answer": 4,
+          "why": "The lakes that are ponds cannot be seas, so I follows. Nothing stops every river from being a pond, since the limit is only between rivers and lakes, so II follows."
+        },
+        {
+          "q": "Statements: Only a few doors are windows. No window is a wall. All walls are roofs. Conclusions: I. Some doors are walls. II. No door is a wall.",
+          "options": [
+            "Only conclusion I follows",
+            "Only conclusion II follows",
+            "Either conclusion I or conclusion II follows",
+            "Neither conclusion I nor conclusion II follows",
+            "Both conclusions I and II follow"
+          ],
+          "answer": 2,
+          "why": "The doors that are not windows may or may not be walls, so neither is sure alone. But I and II have the same terms and one must be true, so either I or II follows."
+        },
+        {
+          "q": "Statements: Only a few keys are locks. All locks are chains. Only a few chains are ropes. Conclusions: I. Some keys are ropes. II. No lock is a rope.",
+          "options": [
+            "Only conclusion I follows",
+            "Only conclusion II follows",
+            "Either conclusion I or conclusion II follows",
+            "Neither conclusion I nor conclusion II follows",
+            "Both conclusions I and II follow"
+          ],
+          "answer": 3,
+          "why": "The chains that are ropes may or may not be locks or keys, so neither conclusion is sure. The two conclusions have different terms, so they do not make an either-or pair."
+        }
+      ]
+    },
+    {
+      "topic": "Coding and decoding",
+      "questions": [
+        {
+          "q": "In a certain code, 'MARKET' is written as 'NCSMFV'. How is 'POLICY' written in that code?",
+          "options": [
+            "QPMJDZ",
+            "RPNJEZ",
+            "QQMKDB",
+            "QQMKDA",
+            "QQNKDA"
+          ],
+          "answer": 3,
+          "why": "The letters move forward by 1, 2, 1, 2, 1, 2 places. P+1 is Q, O+2 is Q, L+1 is M, I+2 is K, C+1 is D and Y+2 goes round to A."
+        },
+        {
+          "q": "In a certain code, 'GOLD' is written as '20-12-15-23' and 'BANK' is written as '25-26-13-16'. How is 'CHEQUE' written in that code?",
+          "options": [
+            "24-19-22-10-6-22",
+            "3-8-5-17-21-5",
+            "24-19-22-9-6-22",
+            "23-18-21-10-6-21",
+            "24-19-22-10-5-22"
+          ],
+          "answer": 0,
+          "why": "Each letter is replaced by its position counted from Z, which is 27 minus its usual position. C is 24, H is 19, E is 22, Q is 10, U is 6 and E is 22."
+        },
+        {
+          "q": "In a certain code, 'TIGER' is written as 'S9F5Q' and 'CLOUD' is written as 'BK1521C'. How is 'PLANET' written in that code?",
+          "options": [
+            "QM1O5U",
+            "OK1M5S",
+            "OK1M5U",
+            "PK1M5S",
+            "OK1N5S"
+          ],
+          "answer": 1,
+          "why": "Each consonant becomes the letter just before it and each vowel becomes its position number. P is O, L is K, A is 1, N is M, E is 5 and T is S."
+        },
+        {
+          "q": "In a certain code, 'STRONG' is written as 'FMNQSR'. How is 'PLANTS' written in that code?",
+          "options": [
+            "OKZMSR",
+            "TUOBMQ",
+            "RSNZKO",
+            "RSMBKO",
+            "RSMZKO"
+          ],
+          "answer": 4,
+          "why": "Write the word backwards and move each letter one place back. PLANTS backwards is STNALP, which becomes R, S, M, Z, K, O."
+        }
+      ]
+    },
+    {
+      "topic": "Direction and distance",
+      "questions": [
+        {
+          "q": "Rohan starts from point A and walks 12 m north. He turns right and walks 9 m. He turns right again and walks 20 m. Then he turns right once more, walks 3 m and stops. How far and in which direction is he from point A?",
+          "options": [
+            "8 m, south",
+            "10 m, south-west",
+            "14 m, south-east",
+            "10 m, north-east",
+            "10 m, south-east"
+          ],
+          "answer": 4,
+          "why": "He ends 9 - 3 = 6 m east and 20 - 12 = 8 m south of A. The distance is the square root of 36 + 64, which is 10 m, and the direction is south-east."
+        },
+        {
+          "q": "Point K is 8 m to the west of point L. Point M is 6 m to the south of point K. Point N is 15 m to the east of point M. Point O is 6 m to the north of point N. In which direction is point M with respect to point O?",
+          "options": [
+            "North-east",
+            "South-east",
+            "South-west",
+            "North-west",
+            "West"
+          ],
+          "answer": 2,
+          "why": "Point O is 15 m east of M and 6 m north of M. So seen from O, point M lies to the west and to the south, which is south-west."
+        },
+        {
+          "q": "Point P is 10 m to the north of point Q. Point R is 24 m to the east of point P. Point S is 20 m to the south of point R. What is the shortest distance between point Q and point S?",
+          "options": [
+            "22 m",
+            "24 m",
+            "26 m",
+            "30 m",
+            "34 m"
+          ],
+          "answer": 2,
+          "why": "S is 24 m east of Q and 20 - 10 = 10 m south of Q. The square root of 576 + 100 is 26 m."
+        }
+      ]
+    },
+    {
+      "topic": "Word and pair formation",
+      "questions": [
+        {
+          "q": "How many pairs of letters in the word 'PAYMENTS' have as many letters between them in the word as there are between them in the English alphabet, counting both forward and backward?",
+          "options": [
+            "None",
+            "One",
+            "Two",
+            "Three",
+            "More than three"
+          ],
+          "answer": 2,
+          "why": "P and M have two letters between them in the word (A, Y) and two in the alphabet (N, O). T and S are next to each other in both. No other pair fits, so there are two pairs."
+        },
+        {
+          "q": "Only one meaningful English word can be made from the first, fourth, fifth and seventh letters of the word 'BREAKING', using each letter once. Which is the third letter of that word?",
+          "options": [
+            "B",
+            "K",
+            "A",
+            "G",
+            "N"
+          ],
+          "answer": 4,
+          "why": "The letters are B, A, K and N. They make the word BANK, and its third letter is N."
+        }
+      ]
+    }
+  ]
+}

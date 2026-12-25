@@ -1,0 +1,3444 @@
+[
+  {
+    "n": 1,
+    "goal": "match every state and Union Territory with its capital, formation day and official language, and keep your own up-to-date list of chief ministers and governors.",
+    "lesson": [
+      "India has 28 states and 8 Union Territories. Bank exams ask their capitals, formation days and languages, usually because the state was in the news: a new scheme, a summit, an election or a statehood day. The question looks like current affairs, but the mark comes from the static fact behind it. A wrong answer costs a quarter of the mark, so you must know the fact, not guess it.",
+      "Learn the states in blocks, not in alphabetical order. Take one region at a time: north, north-east, east, centre, west, south, then the Union Territories. For each state write four things on one line: capital, formation day, main official language and one neighbour. Then group the states that share a formation day, such as 1 November or 21 January. Revise by covering one column and saying it aloud.",
+      "Mains asks pairs and statements. You may get four state and capital pairs and be asked which one is wrong, or three statements on a state in the news. The examiner uses the biggest city as bait: Guwahati for Assam, Ahmedabad for Gujarat, Kochi for Kerala. Chief ministers and governors change after elections and transfers, so read their names from a fresh monthly list just before the exam."
+    ],
+    "topics": [
+      {
+        "name": "Capitals",
+        "what": "The city where the state government sits. It is not always the biggest city.",
+        "explain": "Assam's capital is Dispur, not Guwahati. Gujarat's is Gandhinagar, not Ahmedabad. Some states use two cities: Maharashtra holds a winter session in Nagpur, Himachal Pradesh in Dharamshala, and Uttarakhand has Gairsain as its summer capital. Jammu and Kashmir uses Srinagar in summer and Jammu in winter. Chandigarh, a Union Territory, is the capital of both Punjab and Haryana.",
+        "tip": "The bait is always the largest city. For Andhra Pradesh the capital plan has changed more than once, so confirm it on ap.gov.in before the exam."
+      },
+      {
+        "name": "Chief Ministers",
+        "what": "The elected head of a state government, appointed by the Governor.",
+        "explain": "The chief minister leads the party or alliance that has a majority in the state assembly. The Governor appoints the chief minister under Article 164. The term follows the assembly, normally five years. Delhi, Puducherry and Jammu and Kashmir are Union Territories with an assembly, so they also have chief ministers. Names change after every election, so this course does not list them.",
+        "tip": "Keep a one-page list from pib.gov.in or the state portals and correct it after every state election result. Most questions come from states that voted in the last six months."
+      },
+      {
+        "name": "Governors and Lieutenant Governors",
+        "what": "The President's appointee at the head of a state or a Union Territory.",
+        "explain": "Each state has a Governor, appointed by the President under Article 155. A Governor must be an Indian citizen and at least 35 years old. One person can be Governor of two or more states. Delhi, Puducherry, Jammu and Kashmir, Ladakh and the Andaman and Nicobar Islands have a Lieutenant Governor. Chandigarh, Lakshadweep, and Dadra and Nagar Haveli and Daman and Diu have an Administrator.",
+        "tip": "Governors are often moved in a group by one order from Rashtrapati Bhavan. When that happens, copy the whole list from pib.gov.in the same day."
+      },
+      {
+        "name": "Formation days",
+        "what": "The date on which a state or Union Territory came into being.",
+        "explain": "Many states share one date. Karnataka, Kerala and Madhya Pradesh were formed on 1 November 1956, Haryana on 1 November 1966 and Chhattisgarh on 1 November 2000. Maharashtra and Gujarat share 1 May 1960. Manipur, Meghalaya and Tripura share 21 January 1972. Telangana, formed on 2 June 2014, is the newest state. Jammu and Kashmir and Ladakh became Union Territories on 31 October 2019.",
+        "tip": "The three states of the year 2000 came in November in this order: Chhattisgarh on 1, Uttarakhand on 9, Jharkhand on 15. Remember C-U-J with 1-9-15."
+      },
+      {
+        "name": "Official languages",
+        "what": "The language a state uses for its government work.",
+        "explain": "Article 345 lets each state choose its official language. Hindi is the official language of many northern states. Nagaland and Arunachal Pradesh use English. Goa uses Konkani, Odisha uses Odia, Kerala uses Malayalam and Karnataka uses Kannada. The Eighth Schedule of the Constitution lists 22 languages. In October 2024 five more languages got classical status, which took the number of classical languages to 11.",
+        "tip": "Do not mix the two lists. Scheduled languages are 22 and come from the Constitution. Classical languages are 11 and are declared by the Union government."
+      }
+    ],
+    "example": {
+      "intro": "This shows how shared formation days let you remove three options in a few seconds.",
+      "text": "Q. Which of these states was NOT formed on 1 November?\n(a) Karnataka  (b) Kerala  (c) Haryana  (d) Jharkhand\n\nStep 1. Recall the 1 November group.\n1956: Karnataka, Kerala, Madhya Pradesh.\n1966: Haryana. 2000: Chhattisgarh.\nStep 2. Strike (a), (b) and (c). All three are in the group.\nStep 3. Check (d). Jharkhand was formed on\n15 November 2000, the last of the three states of 2000.\n\nAnswer: (d) Jharkhand.\nTrap: Haryana's year is 1966, not 1956, but its day is\nstill 1 November. The question asks about the day only."
+    },
+    "table": {
+      "title": "Capitals and formation days asked most often",
+      "head": [
+        "State or UT",
+        "Capital",
+        "Formation day"
+      ],
+      "rows": [
+        [
+          "Maharashtra",
+          "Mumbai",
+          "1 May 1960"
+        ],
+        [
+          "Gujarat",
+          "Gandhinagar",
+          "1 May 1960"
+        ],
+        [
+          "Karnataka",
+          "Bengaluru",
+          "1 November 1956"
+        ],
+        [
+          "Kerala",
+          "Thiruvananthapuram",
+          "1 November 1956"
+        ],
+        [
+          "Madhya Pradesh",
+          "Bhopal",
+          "1 November 1956"
+        ],
+        [
+          "Haryana",
+          "Chandigarh",
+          "1 November 1966"
+        ],
+        [
+          "Chhattisgarh",
+          "Raipur",
+          "1 November 2000"
+        ],
+        [
+          "Uttarakhand",
+          "Dehradun",
+          "9 November 2000"
+        ],
+        [
+          "Jharkhand",
+          "Ranchi",
+          "15 November 2000"
+        ],
+        [
+          "Telangana",
+          "Hyderabad",
+          "2 June 2014"
+        ],
+        [
+          "Goa",
+          "Panaji",
+          "30 May 1987"
+        ],
+        [
+          "Sikkim",
+          "Gangtok",
+          "16 May 1975"
+        ],
+        [
+          "Nagaland",
+          "Kohima",
+          "1 December 1963"
+        ],
+        [
+          "Arunachal Pradesh",
+          "Itanagar",
+          "20 February 1987"
+        ],
+        [
+          "Mizoram",
+          "Aizawl",
+          "20 February 1987"
+        ],
+        [
+          "Himachal Pradesh",
+          "Shimla",
+          "25 January 1971"
+        ],
+        [
+          "Manipur",
+          "Imphal",
+          "21 January 1972"
+        ],
+        [
+          "Meghalaya",
+          "Shillong",
+          "21 January 1972"
+        ],
+        [
+          "Tripura",
+          "Agartala",
+          "21 January 1972"
+        ],
+        [
+          "Jammu and Kashmir (UT)",
+          "Srinagar and Jammu",
+          "31 October 2019"
+        ]
+      ]
+    },
+    "shortcuts": [
+      "1 November is the busiest formation day: Karnataka, Kerala, Madhya Pradesh, Haryana, Punjab and Chhattisgarh all mark it.",
+      "21 January 1972 gave three north-eastern states together: Manipur, Meghalaya and Tripura. 20 February 1987 gave two: Arunachal Pradesh and Mizoram.",
+      "Lieutenant Governor: Delhi, Puducherry, Jammu and Kashmir, Ladakh, Andaman and Nicobar. The other three Union Territories have an Administrator.",
+      "When an option names the largest city of a state, check it twice. Dispur, Gandhinagar and Thiruvananthapuram are the usual right answers."
+    ],
+    "mistakes": [
+      "Marking the biggest city as the capital, such as Guwahati for Assam or Ahmedabad for Gujarat.",
+      "Learning chief ministers and governors from an old book or an old PDF. Always use a list made in the last month.",
+      "Saying India has 29 states. Since 31 October 2019 there are 28 states and, after the 2020 merger of two territories, 8 Union Territories."
+    ],
+    "task": "On one sheet, draw a table of all 28 states and 8 Union Territories with capital, formation day and main official language. Fill it from memory, then correct it from india.gov.in. Circle every row you got wrong and rewrite only those rows the next morning.",
+    "questions": [
+      {
+        "q": "What is the capital of Assam?",
+        "options": [
+          "Guwahati",
+          "Dispur",
+          "Shillong",
+          "Itanagar"
+        ],
+        "answer": 1,
+        "why": "Dispur is the capital of Assam. Guwahati is the largest city, which is why it is used as the trap."
+      },
+      {
+        "q": "Which state was formed on 2 June 2014?",
+        "options": [
+          "Jharkhand",
+          "Uttarakhand",
+          "Chhattisgarh",
+          "Telangana"
+        ],
+        "answer": 3,
+        "why": "Telangana was carved out of Andhra Pradesh on 2 June 2014. The other three were all formed in November 2000."
+      },
+      {
+        "q": "Which pair of states shares the formation day 1 May 1960?",
+        "options": [
+          "Maharashtra and Gujarat",
+          "Karnataka and Kerala",
+          "Manipur and Tripura",
+          "Punjab and Haryana"
+        ],
+        "answer": 0,
+        "why": "The old Bombay State was split into Maharashtra and Gujarat on 1 May 1960."
+      },
+      {
+        "q": "Which of these Union Territories has its own legislative assembly?",
+        "options": [
+          "Ladakh",
+          "Chandigarh",
+          "Puducherry",
+          "Lakshadweep"
+        ],
+        "answer": 2,
+        "why": "Only Delhi, Puducherry and Jammu and Kashmir have assemblies. Ladakh, Chandigarh and Lakshadweep do not."
+      },
+      {
+        "q": "Consider these statements. 1. The Governor of a state is appointed by the President. 2. A Governor must be at least 35 years old. 3. One person cannot be Governor of two states at the same time. Which are correct?",
+        "options": [
+          "1 only",
+          "1 and 2 only",
+          "2 and 3 only",
+          "1, 2 and 3"
+        ],
+        "answer": 1,
+        "why": "Statements 1 and 2 are correct. Statement 3 is wrong because the same person can be appointed Governor of two or more states."
+      }
+    ],
+    "prompt": "Quiz me on Indian states and Union Territories. Ask ten mixed questions on capitals, formation days and official languages, one at a time. Wait for my answer, tell me if I fell for a biggest-city trap, and at the end list the states I should revise."
+  },
+  {
+    "n": 2,
+    "goal": "give the capital, currency, continent and main language of any country that appears in the news, and tell its head of state from its head of government.",
+    "lesson": [
+      "Questions on countries almost always start from a news item. The Prime Minister visits a country, India signs a trade deal, or a summit is held in some city. The paper then asks the capital or the currency of that country. So this chapter is static only in name. You learn a base list once and add the countries that enter the news every month.",
+      "Start with India's neighbours, then the G20 and BRICS members, then the countries of the last six months of news. For each one make a four-part line: capital, currency, continent, language. Read the line aloud as one phrase, such as Bhutan, Thimphu, Ngultrum, Asia, Dzongkha. Group currencies that share a name, such as dinar, rupee, dollar and peso, so you can see which countries use each.",
+      "Mains mixes two facts in one question. It may name a currency and ask the capital of that country, or give three pairs and ask how many are right. The usual trap is a famous city that is not the capital: Sydney, Istanbul, Zurich, Toronto. Skip a question if you can remove fewer than two options. Names of presidents and prime ministers must come from a current list."
+    ],
+    "topics": [
+      {
+        "name": "Capitals",
+        "what": "The seat of a country's government, often not its largest or best known city.",
+        "explain": "Australia's capital is Canberra, not Sydney. Canada's is Ottawa, Turkey's is Ankara, Switzerland's is Bern and Brazil's is Brasilia. South Africa has three capitals: Pretoria for the executive, Cape Town for the legislature and Bloemfontein for the judiciary. Sri Lanka's legislative capital is Sri Jayawardenepura Kotte, while Colombo is the commercial centre. Myanmar's capital is Naypyidaw, not Yangon.",
+        "tip": "Some capitals are being shifted or renamed. Kazakhstan's capital is Astana again since 2022. For Indonesia's planned move from Jakarta, check the latest position in the news."
+      },
+      {
+        "name": "Currencies",
+        "what": "The official money of a country, asked together with its capital.",
+        "explain": "India's neighbours come first: Bhutan uses the Ngultrum, Bangladesh the Taka, Maldives the Rufiyaa, Myanmar the Kyat, Afghanistan the Afghani. Nepal, Sri Lanka and Pakistan all use a rupee of their own. Then learn Japan's Yen, China's Renminbi, South Korea's Won, Thailand's Baht, Vietnam's Dong and Russia's Rouble. Many European countries share one currency, the euro.",
+        "tip": "The list of countries using the euro grows from time to time. Check the current members on the European Central Bank site, ecb.europa.eu, before the exam."
+      },
+      {
+        "name": "Continents",
+        "what": "The seven large land masses into which countries are grouped.",
+        "explain": "The seven continents are Asia, Africa, North America, South America, Antarctica, Europe and Australia. Asia is the largest and Africa has the most countries. A few countries lie on two continents. Russia and Turkey are in both Europe and Asia. Egypt is in Africa, but its Sinai region is in Asia. Mexico is in North America, not South America.",
+        "tip": "When a country is in the news, look at it once on a map and name two neighbours. The map picture stays in memory longer than a list."
+      },
+      {
+        "name": "National languages",
+        "what": "The main official language used by a country's government.",
+        "explain": "Language questions follow history. Brazil speaks Portuguese, while most of the rest of South America speaks Spanish. Bhutan's language is Dzongkha, Maldives uses Dhivehi, Bangladesh uses Bengali and Nepal uses Nepali. Sri Lanka has two official languages, Sinhala and Tamil. Afghanistan uses Pashto and Dari, Iran uses Persian and Israel uses Hebrew. Switzerland has four national languages.",
+        "tip": "Brazil is the one large South American country that does not use Spanish. That single fact answers most language questions on that continent."
+      },
+      {
+        "name": "Presidents and prime ministers",
+        "what": "The head of state and the head of government of a country.",
+        "explain": "The head of state is the formal top post. The head of government runs the ministries. In India the President is head of state and the Prime Minister is head of government. In the United States the President is both. In the United Kingdom and Japan a monarch is head of state and a prime minister governs. Germany's head of government is called the Chancellor.",
+        "tip": "Names change with every election, so none are given here. Keep a list of the leaders of neighbours and G20 members, checked on mea.gov.in or the country's own government site each month."
+      }
+    ],
+    "example": {
+      "intro": "This shows how to answer a summit-city question by placing each option's capital.",
+      "text": "Q. A regional summit was held in Astana. Astana is the\ncapital of which country?\n(a) Uzbekistan  (b) Kyrgyzstan\n(c) Kazakhstan  (d) Tajikistan\n\nStep 1. All four are Central Asian countries, so the\ncontinent does not help. Recall each capital.\nStep 2. Uzbekistan - Tashkent. Strike (a).\nStep 3. Kyrgyzstan - Bishkek. Strike (b).\nStep 4. Tajikistan - Dushanbe. Strike (d).\nStep 5. Kazakhstan - Astana. It matches.\n\nAnswer: (c) Kazakhstan.\nMethod: if you know three capitals, the fourth option\nis right even when you are not sure of it."
+    },
+    "table": {
+      "title": "Capitals and currencies to know first",
+      "head": [
+        "Country",
+        "Capital",
+        "Currency"
+      ],
+      "rows": [
+        [
+          "Bhutan",
+          "Thimphu",
+          "Ngultrum"
+        ],
+        [
+          "Nepal",
+          "Kathmandu",
+          "Nepalese rupee"
+        ],
+        [
+          "Bangladesh",
+          "Dhaka",
+          "Taka"
+        ],
+        [
+          "Sri Lanka",
+          "Sri Jayawardenepura Kotte",
+          "Sri Lankan rupee"
+        ],
+        [
+          "Maldives",
+          "Male",
+          "Rufiyaa"
+        ],
+        [
+          "Myanmar",
+          "Naypyidaw",
+          "Kyat"
+        ],
+        [
+          "Afghanistan",
+          "Kabul",
+          "Afghani"
+        ],
+        [
+          "Japan",
+          "Tokyo",
+          "Yen"
+        ],
+        [
+          "China",
+          "Beijing",
+          "Renminbi (yuan)"
+        ],
+        [
+          "South Korea",
+          "Seoul",
+          "Won"
+        ],
+        [
+          "Thailand",
+          "Bangkok",
+          "Baht"
+        ],
+        [
+          "Malaysia",
+          "Kuala Lumpur",
+          "Ringgit"
+        ],
+        [
+          "Vietnam",
+          "Hanoi",
+          "Dong"
+        ],
+        [
+          "Russia",
+          "Moscow",
+          "Rouble"
+        ],
+        [
+          "Saudi Arabia",
+          "Riyadh",
+          "Riyal"
+        ],
+        [
+          "United Arab Emirates",
+          "Abu Dhabi",
+          "Dirham"
+        ],
+        [
+          "South Africa",
+          "Pretoria (executive)",
+          "Rand"
+        ],
+        [
+          "Brazil",
+          "Brasilia",
+          "Real"
+        ],
+        [
+          "Australia",
+          "Canberra",
+          "Australian dollar"
+        ],
+        [
+          "Turkey",
+          "Ankara",
+          "Lira"
+        ]
+      ]
+    },
+    "shortcuts": [
+      "Neighbours first: Thimphu-Ngultrum, Dhaka-Taka, Male-Rufiyaa, Naypyidaw-Kyat, Kabul-Afghani.",
+      "Famous city is rarely the capital: Canberra not Sydney, Ottawa not Toronto, Ankara not Istanbul, Bern not Zurich, Brasilia not Rio.",
+      "South Africa has three capitals. Remember P-C-B: Pretoria executive, Cape Town legislative, Bloemfontein judicial.",
+      "After every foreign visit or summit in the news, write the host country's capital and currency in your notebook the same day."
+    ],
+    "mistakes": [
+      "Writing Colombo as the full answer for Sri Lanka when the option Sri Jayawardenepura Kotte is also given.",
+      "Assuming every European country uses the euro. The United Kingdom uses the pound sterling and Switzerland the Swiss franc.",
+      "Mixing up head of state and head of government, for example calling the British monarch the head of government."
+    ],
+    "task": "Take the news of the last three months and list every country India signed an agreement with or that hosted a summit. For each, write capital, currency, continent and language from memory. Check on mea.gov.in and correct your sheet in a different colour.",
+    "questions": [
+      {
+        "q": "What is the capital of Australia?",
+        "options": [
+          "Sydney",
+          "Melbourne",
+          "Canberra",
+          "Perth"
+        ],
+        "answer": 2,
+        "why": "Canberra is the capital. Sydney and Melbourne are larger cities and are placed as traps."
+      },
+      {
+        "q": "The Ngultrum is the currency of which country?",
+        "options": [
+          "Bhutan",
+          "Nepal",
+          "Myanmar",
+          "Maldives"
+        ],
+        "answer": 0,
+        "why": "Bhutan uses the Ngultrum. Nepal uses the Nepalese rupee, Myanmar the Kyat and Maldives the Rufiyaa."
+      },
+      {
+        "q": "Portuguese is the official language of which of these countries?",
+        "options": [
+          "Argentina",
+          "Mexico",
+          "Chile",
+          "Brazil"
+        ],
+        "answer": 3,
+        "why": "Brazil speaks Portuguese. Argentina, Mexico and Chile are Spanish-speaking countries."
+      },
+      {
+        "q": "Which country is wrongly matched with its capital?",
+        "options": [
+          "Canada - Ottawa",
+          "Turkey - Istanbul",
+          "Switzerland - Bern",
+          "New Zealand - Wellington"
+        ],
+        "answer": 1,
+        "why": "Turkey's capital is Ankara. Istanbul is its largest city. The other three pairs are correct."
+      },
+      {
+        "q": "Consider these pairs. 1. Kyat - Myanmar. 2. Dong - Vietnam. 3. Baht - Malaysia. Which pairs are correctly matched?",
+        "options": [
+          "1 only",
+          "1 and 2 only",
+          "2 and 3 only",
+          "1, 2 and 3"
+        ],
+        "answer": 1,
+        "why": "Kyat and Dong are matched correctly. The Baht belongs to Thailand, while Malaysia uses the Ringgit."
+      }
+    ],
+    "prompt": "Act as my static GK examiner. Name a country that could be in the news and ask me its capital, currency and continent. Wait for my answer, correct me, and after ten countries show me which pairs I keep mixing up."
+  },
+  {
+    "n": 3,
+    "goal": "name the state and the flagship animal of every major national park and pick the wrong pair in a match-the-following question.",
+    "lesson": [
+      "A national park is an area that the law protects strictly for wildlife. Bank exams ask which state a park is in and which animal it is known for. The trigger is usually news: a park gets a new tiger reserve tag, animals are moved there, or a UNESCO meeting discusses it. One mark depends on a single link, park to state or park to species.",
+      "Build three-part chains: park, state, species. Kaziranga, Assam, one-horned rhinoceros. Gir, Gujarat, Asiatic lion. Learn state by state, because examiners build wrong options from parks of the neighbouring state. Mark each park on a blank map of India. For parks with a rare animal, picture the animal standing on the state. A picture of a deer on a floating lake keeps Keibul Lamjao and Manipur together.",
+      "Mains gives four pairs or three statements and tests the less famous fact: the river inside the park, the old name, or the UNESCO tag. It also swaps parks between close states, such as Kanha and Tadoba. Read every statement as a separate true or false question. The total number of national parks changes when new ones are notified, so learn records such as largest and first instead."
+    ],
+    "topics": [
+      {
+        "name": "State and location",
+        "what": "The state or Union Territory in which a national park lies.",
+        "explain": "Madhya Pradesh has Kanha, Bandhavgarh, Panna and Kuno. Assam has Kaziranga and Manas. Uttarakhand has Jim Corbett and Valley of Flowers. Kerala has Silent Valley and Eravikulam. Some names mislead: Keibul Lamjao is in Manipur, Dachigam is near Srinagar in Jammu and Kashmir, and Hemis is in Ladakh. Pench spreads over both Madhya Pradesh and Maharashtra.",
+        "tip": "Examiners swap parks between neighbours. Tadoba is in Maharashtra, not Madhya Pradesh. Bandipur is in Karnataka, while Mudumalai next to it is in Tamil Nadu."
+      },
+      {
+        "name": "Famous species",
+        "what": "The animal or bird a park is best known for.",
+        "explain": "Gir is the only home of the Asiatic lion. Kaziranga is known for the one-horned rhinoceros. Kanha protects the barasingha, a swamp deer. Dachigam has the hangul, also called the Kashmir stag. Keibul Lamjao has the sangai, the dancing deer. Hemis is known for the snow leopard, Silent Valley for the lion-tailed macaque and Eravikulam for the Nilgiri tahr.",
+        "tip": "Three deer cause most errors: hangul in Dachigam, sangai in Keibul Lamjao, barasingha in Kanha. Learn them as one set."
+      },
+      {
+        "name": "Establishment",
+        "what": "When and under which law a park was created.",
+        "explain": "National parks are declared under the Wild Life (Protection) Act, 1972. Jim Corbett is the oldest. It was set up in 1936 as Hailey National Park. Project Tiger was launched from Corbett in 1973. Kaziranga, Manas and Keoladeo joined the UNESCO World Heritage list in 1985, Sundarbans in 1987, Great Himalayan National Park in 2014 and Khangchendzonga in 2016.",
+        "tip": "If a question says first national park, 1936 or Hailey, the answer is Jim Corbett in Uttarakhand."
+      },
+      {
+        "name": "Important facts",
+        "what": "Records and special features that examiners turn into one-line questions.",
+        "explain": "Hemis in Ladakh is the largest national park in India. Keibul Lamjao is the only floating national park in the world. It floats on Loktak lake. Madhya Pradesh has more national parks than any other state. Kuno received cheetahs from Namibia in September 2022. Khangchendzonga is India's first mixed World Heritage site, listed for both nature and culture.",
+        "tip": "The total count of national parks changes with new notifications. Check the current number on the Wildlife Institute of India site, wii.gov.in, in the month before your exam."
+      }
+    ],
+    "example": {
+      "intro": "This shows how to use the state and the species of each park to reach the answer.",
+      "text": "Q. Cheetahs brought from Namibia in September 2022 were\nreleased in which national park?\n(a) Kanha  (b) Kuno  (c) Gir  (d) Ranthambore\n\nStep 1. Gir is in Gujarat and is tied to the Asiatic\nlion. Strike (c).\nStep 2. Ranthambore is in Rajasthan and is a tiger\npark. Strike (d).\nStep 3. Two Madhya Pradesh parks remain. Kanha is the\nbarasingha and tiger park.\nStep 4. Kuno is the park chosen for the cheetah\nproject.\n\nAnswer: (b) Kuno.\nTrap: both (a) and (b) are in Madhya Pradesh, so\nknowing only the state is not enough."
+    },
+    "table": {
+      "title": "National parks to remember",
+      "head": [
+        "Park",
+        "State or UT",
+        "Known for"
+      ],
+      "rows": [
+        [
+          "Jim Corbett",
+          "Uttarakhand",
+          "India's first national park, 1936"
+        ],
+        [
+          "Kaziranga",
+          "Assam",
+          "One-horned rhinoceros"
+        ],
+        [
+          "Manas",
+          "Assam",
+          "UNESCO site on the Bhutan border"
+        ],
+        [
+          "Gir",
+          "Gujarat",
+          "Asiatic lion"
+        ],
+        [
+          "Keoladeo (Bharatpur)",
+          "Rajasthan",
+          "Migratory birds"
+        ],
+        [
+          "Ranthambore",
+          "Rajasthan",
+          "Tigers, old fort inside"
+        ],
+        [
+          "Sundarbans",
+          "West Bengal",
+          "Mangroves, Royal Bengal tiger"
+        ],
+        [
+          "Kanha",
+          "Madhya Pradesh",
+          "Barasingha (swamp deer)"
+        ],
+        [
+          "Kuno",
+          "Madhya Pradesh",
+          "Cheetahs from Africa, 2022"
+        ],
+        [
+          "Hemis",
+          "Ladakh",
+          "Snow leopard, largest park"
+        ],
+        [
+          "Dachigam",
+          "Jammu and Kashmir",
+          "Hangul (Kashmir stag)"
+        ],
+        [
+          "Keibul Lamjao",
+          "Manipur",
+          "Sangai deer, floating park"
+        ],
+        [
+          "Great Himalayan",
+          "Himachal Pradesh",
+          "UNESCO site since 2014"
+        ],
+        [
+          "Valley of Flowers",
+          "Uttarakhand",
+          "Alpine flowers, UNESCO site"
+        ],
+        [
+          "Khangchendzonga",
+          "Sikkim",
+          "First mixed UNESCO site of India"
+        ],
+        [
+          "Silent Valley",
+          "Kerala",
+          "Lion-tailed macaque"
+        ],
+        [
+          "Eravikulam",
+          "Kerala",
+          "Nilgiri tahr"
+        ],
+        [
+          "Bandipur",
+          "Karnataka",
+          "Tigers and elephants"
+        ],
+        [
+          "Bhitarkanika",
+          "Odisha",
+          "Saltwater crocodile, mangroves"
+        ],
+        [
+          "Desert National Park",
+          "Rajasthan",
+          "Great Indian Bustard"
+        ]
+      ]
+    },
+    "shortcuts": [
+      "Lion means Gir, rhino means Kaziranga, snow leopard means Hemis, cheetah means Kuno.",
+      "Three deer, three parks: hangul - Dachigam, sangai - Keibul Lamjao, barasingha - Kanha.",
+      "UNESCO class of 1985: Kaziranga, Manas and Keoladeo. All three were listed in the same year.",
+      "Learn parks state by state. A wrong option is nearly always a park from the next-door state."
+    ],
+    "mistakes": [
+      "Placing Keibul Lamjao in Assam or Mizoram. It floats on Loktak lake in Manipur.",
+      "Quoting the total number of national parks or tiger numbers from an old book. These figures are revised.",
+      "Calling Kaziranga the largest national park because it is the most famous. The largest is Hemis."
+    ],
+    "task": "On a blank map of India mark 20 national parks from the table with a dot and write the flagship animal beside each. Next day, give yourself only the animal names and write the park and the state for each.",
+    "questions": [
+      {
+        "q": "Kaziranga National Park is best known for which animal?",
+        "options": [
+          "Asiatic lion",
+          "One-horned rhinoceros",
+          "Snow leopard",
+          "Hangul"
+        ],
+        "answer": 1,
+        "why": "Kaziranga in Assam holds the largest population of the one-horned rhinoceros."
+      },
+      {
+        "q": "Keibul Lamjao, the floating national park, is in which state?",
+        "options": [
+          "Assam",
+          "Mizoram",
+          "Meghalaya",
+          "Manipur"
+        ],
+        "answer": 3,
+        "why": "Keibul Lamjao floats on Loktak lake in Manipur and is the home of the sangai deer."
+      },
+      {
+        "q": "Which national park, set up in 1936, is the oldest in India?",
+        "options": [
+          "Jim Corbett",
+          "Kanha",
+          "Gir",
+          "Kaziranga"
+        ],
+        "answer": 0,
+        "why": "Jim Corbett National Park in Uttarakhand was set up in 1936 as Hailey National Park."
+      },
+      {
+        "q": "Dachigam National Park protects which endangered animal?",
+        "options": [
+          "Sangai",
+          "Nilgiri tahr",
+          "Hangul",
+          "Barasingha"
+        ],
+        "answer": 2,
+        "why": "Dachigam near Srinagar protects the hangul or Kashmir stag. Sangai is in Keibul Lamjao, Nilgiri tahr in Eravikulam and barasingha in Kanha."
+      },
+      {
+        "q": "Consider these statements. 1. Hemis, the largest national park of India, is in Ladakh. 2. Keoladeo National Park in Rajasthan is a UNESCO World Heritage site. 3. Silent Valley National Park is in Tamil Nadu. Which are correct?",
+        "options": [
+          "1 and 2 only",
+          "2 and 3 only",
+          "1 and 3 only",
+          "1, 2 and 3"
+        ],
+        "answer": 0,
+        "why": "Statements 1 and 2 are correct. Silent Valley is in Kerala, so statement 3 is wrong."
+      }
+    ],
+    "prompt": "Give me a match-the-following on Indian national parks with four parks on the left and states or animals on the right. Wait for my matching, then tell me which pairs I got wrong and one memory hook for each."
+  },
+  {
+    "n": 4,
+    "goal": "tell a tiger reserve, an elephant reserve, a biosphere reserve and a sanctuary apart, and place the most asked ones in the right state.",
+    "lesson": [
+      "India protects wildlife under several labels: national park, wildlife sanctuary, tiger reserve, elephant reserve and biosphere reserve. One forest can carry more than one label. Exams ask which state a reserve is in, or which label is the odd one out. News drives the question: a new tiger reserve is notified, a tiger count is released, or UNESCO adds an Indian biosphere reserve to its network.",
+      "First learn what each label means and which law or scheme stands behind it. Then learn the reserves state by state, with one line each. For tiger reserves, go round the map: north, centre, east, north-east, south. For biosphere reserves, learn the first, the largest and the ones UNESCO has recognised. Keep counts in pencil only, because the government adds new reserves almost every year.",
+      "Mains tests the label, not only the place. A statement may say that a biosphere reserve is declared under the Wild Life (Protection) Act, which is false. Another may place Dampa in Manipur instead of Mizoram. Treat each statement on its own. If a question asks the latest reserve or the newest count and you have not revised it that month, it is safer to skip."
+    ],
+    "topics": [
+      {
+        "name": "Tiger reserves",
+        "what": "Forests managed under Project Tiger to protect tigers and their prey.",
+        "explain": "Project Tiger began in 1973. The National Tiger Conservation Authority, a statutory body, now runs it. Each reserve has a core zone and a buffer zone. Nagarjunsagar-Srisailam in Andhra Pradesh is the largest tiger reserve. Others asked often are Sariska in Rajasthan, Panna in Madhya Pradesh, Valmiki in Bihar, Buxa in West Bengal, Dampa in Mizoram and Pakke in Arunachal Pradesh.",
+        "tip": "The number of tiger reserves and the tiger count are revised. Check both on ntca.gov.in before the exam. International Tiger Day is 29 July."
+      },
+      {
+        "name": "Elephant reserves",
+        "what": "Landscapes managed under Project Elephant to protect elephants and their routes.",
+        "explain": "Project Elephant began in 1992. It protects elephants, their habitat and the corridors they use to move between forests. An elephant reserve is an administrative label and can include farms and villages. The elephant is India's National Heritage Animal. Well known reserves include Mysuru in Karnataka, Nilgiri in Tamil Nadu, Periyar in Kerala, Shivalik in Uttarakhand and Garo Hills in Meghalaya.",
+        "tip": "Pair the launch years: Project Tiger 1973, Project Elephant 1992. World Elephant Day is 12 August. Check the current number of elephant reserves on moef.gov.in."
+      },
+      {
+        "name": "Biosphere reserves",
+        "what": "Large areas that protect nature and also the people who live there.",
+        "explain": "A biosphere reserve has three zones: core, buffer and transition. India has 18. The first was Nilgiri in 1986, spread over Tamil Nadu, Kerala and Karnataka. The largest is the Great Rann of Kutch in Gujarat. UNESCO lists some of them in its World Network under the Man and the Biosphere programme. Biosphere reserves are not created under the Wild Life (Protection) Act.",
+        "tip": "The number of Indian reserves in the UNESCO network grows over time. Check the current list on the UNESCO site, unesco.org, before the exam."
+      },
+      {
+        "name": "Protected areas",
+        "what": "The four legal categories of protected land under the 1972 Act.",
+        "explain": "The Wild Life (Protection) Act, 1972 gives four kinds of protected area: national parks, wildlife sanctuaries, conservation reserves and community reserves. A national park has the strictest rules. A sanctuary allows some rights, such as limited grazing. Famous sanctuaries include the Wild Ass Sanctuary in Gujarat, Ranganathittu in Karnataka, Vedanthangal in Tamil Nadu and the National Chambal Sanctuary, known for the gharial.",
+        "tip": "If a question asks which is not a protected area category under the Act, look for biosphere reserve among the options."
+      }
+    ],
+    "example": {
+      "intro": "This shows how to find the wrong pair by checking the easy pairs first.",
+      "text": "Q. Which tiger reserve is wrongly matched with its\nstate?\n(a) Valmiki - Bihar\n(b) Buxa - West Bengal\n(c) Dampa - Manipur\n(d) Pakke - Arunachal Pradesh\n\nStep 1. Valmiki is in Bihar, on the Nepal border.\nPair (a) is right.\nStep 2. Buxa lies in north Bengal near Bhutan.\nPair (b) is right.\nStep 3. Pakke is in Arunachal Pradesh. Pair (d) is\nright.\nStep 4. Dampa is in Mizoram, not Manipur.\n\nAnswer: (c).\nTrap: the examiner swaps one north-eastern state for\nanother, because most readers blur them."
+    },
+    "table": {
+      "title": "Reserves and sanctuaries to remember",
+      "head": [
+        "Name",
+        "Type",
+        "State"
+      ],
+      "rows": [
+        [
+          "Nagarjunsagar-Srisailam",
+          "Tiger reserve (largest)",
+          "Andhra Pradesh"
+        ],
+        [
+          "Sariska",
+          "Tiger reserve",
+          "Rajasthan"
+        ],
+        [
+          "Panna",
+          "Tiger reserve",
+          "Madhya Pradesh"
+        ],
+        [
+          "Tadoba-Andhari",
+          "Tiger reserve",
+          "Maharashtra"
+        ],
+        [
+          "Valmiki",
+          "Tiger reserve",
+          "Bihar"
+        ],
+        [
+          "Buxa",
+          "Tiger reserve",
+          "West Bengal"
+        ],
+        [
+          "Simlipal",
+          "Tiger and biosphere reserve",
+          "Odisha"
+        ],
+        [
+          "Palamau",
+          "Tiger reserve",
+          "Jharkhand"
+        ],
+        [
+          "Pakke",
+          "Tiger reserve",
+          "Arunachal Pradesh"
+        ],
+        [
+          "Dampa",
+          "Tiger reserve",
+          "Mizoram"
+        ],
+        [
+          "Kalakkad-Mundanthurai",
+          "Tiger reserve",
+          "Tamil Nadu"
+        ],
+        [
+          "Nilgiri",
+          "Biosphere reserve (first, 1986)",
+          "Tamil Nadu, Kerala, Karnataka"
+        ],
+        [
+          "Nokrek",
+          "Biosphere reserve",
+          "Meghalaya"
+        ],
+        [
+          "Gulf of Mannar",
+          "Biosphere reserve",
+          "Tamil Nadu"
+        ],
+        [
+          "Pachmarhi",
+          "Biosphere reserve",
+          "Madhya Pradesh"
+        ],
+        [
+          "Nanda Devi",
+          "Biosphere reserve",
+          "Uttarakhand"
+        ],
+        [
+          "Great Rann of Kutch",
+          "Biosphere reserve (largest)",
+          "Gujarat"
+        ],
+        [
+          "Wild Ass Sanctuary",
+          "Wildlife sanctuary",
+          "Gujarat"
+        ],
+        [
+          "Ranganathittu",
+          "Bird sanctuary",
+          "Karnataka"
+        ],
+        [
+          "Vedanthangal",
+          "Bird sanctuary",
+          "Tamil Nadu"
+        ]
+      ]
+    },
+    "shortcuts": [
+      "Project Tiger 1973, Project Elephant 1992, first biosphere reserve 1986. Three years cover most date questions.",
+      "Biosphere reserve is the label that does not come from the Wild Life (Protection) Act, 1972.",
+      "First and largest: Nilgiri is the first biosphere reserve, Great Rann of Kutch the largest, Nagarjunsagar-Srisailam the largest tiger reserve.",
+      "For the newest reserve of any kind, trust only what you read on pib.gov.in in the last few months."
+    ],
+    "mistakes": [
+      "Treating tiger reserve and national park as the same thing. A tiger reserve can include a park, a sanctuary and buffer land.",
+      "Writing an old count of tiger reserves or elephant reserves. New ones are notified often.",
+      "Placing Dampa in Manipur or Nokrek in Mizoram. Dampa is in Mizoram and Nokrek is in Meghalaya."
+    ],
+    "task": "Make four columns on a page: tiger reserves, elephant reserves, biosphere reserves, sanctuaries. Write ten names with states under tiger reserves and five under each of the others from memory. Check them on ntca.gov.in and moef.gov.in and fix the errors.",
+    "questions": [
+      {
+        "q": "In which year was Project Tiger launched?",
+        "options": [
+          "1972",
+          "1973",
+          "1992",
+          "2006"
+        ],
+        "answer": 1,
+        "why": "Project Tiger was launched in 1973. The Wild Life (Protection) Act came in 1972 and Project Elephant in 1992."
+      },
+      {
+        "q": "Which was the first biosphere reserve of India?",
+        "options": [
+          "Nanda Devi",
+          "Sundarbans",
+          "Nokrek",
+          "Nilgiri"
+        ],
+        "answer": 3,
+        "why": "The Nilgiri Biosphere Reserve was set up in 1986 and was the first in India."
+      },
+      {
+        "q": "The Wild Ass Sanctuary is in which state?",
+        "options": [
+          "Gujarat",
+          "Rajasthan",
+          "Haryana",
+          "Madhya Pradesh"
+        ],
+        "answer": 0,
+        "why": "The Wild Ass Sanctuary lies in the Little Rann of Kutch in Gujarat."
+      },
+      {
+        "q": "Which is the largest tiger reserve in India?",
+        "options": [
+          "Jim Corbett",
+          "Sundarbans",
+          "Nagarjunsagar-Srisailam",
+          "Kanha"
+        ],
+        "answer": 2,
+        "why": "Nagarjunsagar-Srisailam in Andhra Pradesh is the largest tiger reserve by area."
+      },
+      {
+        "q": "Which of these is NOT a category of protected area under the Wild Life (Protection) Act, 1972?",
+        "options": [
+          "National park",
+          "Biosphere reserve",
+          "Conservation reserve",
+          "Community reserve"
+        ],
+        "answer": 1,
+        "why": "The Act provides for national parks, sanctuaries, conservation reserves and community reserves. Biosphere reserves are set up under a separate programme."
+      }
+    ],
+    "prompt": "Ask me eight questions on tiger reserves, elephant reserves and biosphere reserves of India, mixing state questions with statement questions. Wait for each answer, then explain which label or state I confused."
+  },
+  {
+    "n": 5,
+    "goal": "name the river and the state of every major Indian dam and link each dam to its reservoir and its main purpose.",
+    "lesson": [
+      "A dam is a wall built across a river to hold back water. Bank exams ask the river and the state of a dam, and sometimes the name of the lake behind it. Dams enter the paper through news: a new hydro project is opened, two states argue over water, or a dam safety report comes out. The fact asked is old and fixed, so it is an easy mark.",
+      "Learn dams river by river, moving downstream. On the Krishna you meet Almatti, then Srisailam, then Nagarjuna Sagar. On the Chambal you meet Gandhi Sagar, Rana Pratap Sagar and Jawahar Sagar. For each dam make one line: dam, river, state, reservoir. Draw the river as a line on paper and mark each dam as a bar across it. This also teaches you which state comes first.",
+      "Mains mixes rivers and states. You may be asked which dam is not on a given river, or to judge three statements about dams on one river. The reservoir name is the usual trap, because it often carries a person's name that has no link to the place, such as Gobind Sagar. For records like the tallest or the longest dam, learn only the long-standing ones given here."
+    ],
+    "topics": [
+      {
+        "name": "River and state",
+        "what": "The river a dam blocks and the state where the wall stands.",
+        "explain": "Tehri dam is on the Bhagirathi in Uttarakhand and is the tallest dam in India. Bhakra is on the Sutlej in Himachal Pradesh. Hirakud is on the Mahanadi in Odisha and is the longest dam in India. Sardar Sarovar is on the Narmada in Gujarat. Mettur and Krishnarajasagar are both on the Kaveri, the first in Tamil Nadu and the second in Karnataka.",
+        "tip": "Bhakra and Nangal are two dams. Bhakra is in Himachal Pradesh and Nangal is downstream in Punjab. Examiners use Punjab as the wrong option for Bhakra."
+      },
+      {
+        "name": "Reservoirs",
+        "what": "The artificial lake that collects behind a dam.",
+        "explain": "A reservoir stores the river's water for the dry months. Its name often differs from the dam's name. Bhakra dam forms Gobind Sagar. Pong dam on the Beas forms Maharana Pratap Sagar. Rihand dam in Uttar Pradesh forms Govind Ballabh Pant Sagar. Mettur dam forms the Stanley reservoir. On the Narmada, the Indira Sagar dam in Madhya Pradesh holds a very large reservoir.",
+        "tip": "Do not mix Maharana Pratap Sagar, behind Pong dam in Himachal Pradesh, with Rana Pratap Sagar, a dam on the Chambal in Rajasthan."
+      },
+      {
+        "name": "Purpose of dams",
+        "what": "Why a dam is built: irrigation, power, flood control or drinking water.",
+        "explain": "A dam that serves more than one purpose is called a multipurpose project. Hirakud controls floods on the Mahanadi and irrigates farms. The Damodar Valley Corporation, set up in 1948, was India's first multipurpose river valley project and tamed the flood-prone Damodar. A barrage is different from a dam: it has gates and only diverts water. The Farakka Barrage on the Ganga feeds the Hooghly.",
+        "tip": "Jawaharlal Nehru called large dams the temples of modern India. The Dam Safety Act was passed in 2021. Both lines appear as one-mark questions."
+      },
+      {
+        "name": "Major hydroelectric projects",
+        "what": "Dams whose main job is to make electricity from falling water.",
+        "explain": "Hydroelectric power uses falling water to turn a turbine. The Koyna project is in Maharashtra, Nathpa Jhakri is on the Sutlej in Himachal Pradesh, and Salal and Baglihar are on the Chenab in Jammu and Kashmir. Idukki in Kerala is an arch dam on the Periyar. India's first hydro station came up at Sidrapong near Darjeeling in 1897. NHPC, the central hydro company, has its head office in Faridabad.",
+        "tip": "Capacity figures and the title of largest hydro plant change when new projects are commissioned. Check them on the Ministry of Power site, powermin.gov.in."
+      }
+    ],
+    "example": {
+      "intro": "This shows how learning dams river by river answers a which-is-not question.",
+      "text": "Q. Which of these dams is NOT built on the Chambal?\n(a) Gandhi Sagar  (b) Jawahar Sagar\n(c) Rana Pratap Sagar  (d) Indira Sagar\n\nStep 1. Recall the Chambal chain, going downstream:\nGandhi Sagar (MP), Rana Pratap Sagar (Rajasthan),\nJawahar Sagar (Rajasthan), then the Kota Barrage.\nStep 2. Strike (a), (b) and (c). All are in the chain.\nStep 3. Check (d). Indira Sagar is on the Narmada in\nMadhya Pradesh.\n\nAnswer: (d) Indira Sagar.\nTrap: all four names end in Sagar and two are in\nMadhya Pradesh. Only the river separates them."
+    },
+    "table": {
+      "title": "Dams and their rivers",
+      "head": [
+        "Dam",
+        "River",
+        "State"
+      ],
+      "rows": [
+        [
+          "Tehri",
+          "Bhagirathi",
+          "Uttarakhand"
+        ],
+        [
+          "Bhakra",
+          "Sutlej",
+          "Himachal Pradesh"
+        ],
+        [
+          "Pong",
+          "Beas",
+          "Himachal Pradesh"
+        ],
+        [
+          "Hirakud",
+          "Mahanadi",
+          "Odisha"
+        ],
+        [
+          "Sardar Sarovar",
+          "Narmada",
+          "Gujarat"
+        ],
+        [
+          "Indira Sagar",
+          "Narmada",
+          "Madhya Pradesh"
+        ],
+        [
+          "Nagarjuna Sagar",
+          "Krishna",
+          "Telangana and Andhra Pradesh"
+        ],
+        [
+          "Srisailam",
+          "Krishna",
+          "Andhra Pradesh and Telangana"
+        ],
+        [
+          "Almatti",
+          "Krishna",
+          "Karnataka"
+        ],
+        [
+          "Tungabhadra",
+          "Tungabhadra",
+          "Karnataka"
+        ],
+        [
+          "Krishnarajasagar",
+          "Kaveri",
+          "Karnataka"
+        ],
+        [
+          "Mettur",
+          "Kaveri",
+          "Tamil Nadu"
+        ],
+        [
+          "Idukki",
+          "Periyar",
+          "Kerala"
+        ],
+        [
+          "Koyna",
+          "Koyna",
+          "Maharashtra"
+        ],
+        [
+          "Rihand",
+          "Rihand",
+          "Uttar Pradesh"
+        ],
+        [
+          "Gandhi Sagar",
+          "Chambal",
+          "Madhya Pradesh"
+        ],
+        [
+          "Rana Pratap Sagar",
+          "Chambal",
+          "Rajasthan"
+        ],
+        [
+          "Ukai",
+          "Tapi",
+          "Gujarat"
+        ],
+        [
+          "Maithon",
+          "Barakar",
+          "Jharkhand"
+        ],
+        [
+          "Farakka Barrage",
+          "Ganga",
+          "West Bengal"
+        ]
+      ]
+    },
+    "shortcuts": [
+      "Tallest is Tehri, longest is Hirakud. T for tall and Tehri.",
+      "Krishna from top to bottom: Almatti, Srisailam, Nagarjuna Sagar. Remember A-S-N.",
+      "Kaveri has two famous dams: Krishnarajasagar in Karnataka comes first, Mettur in Tamil Nadu comes after.",
+      "Reservoir pairs: Bhakra - Gobind Sagar, Pong - Maharana Pratap Sagar, Rihand - Govind Ballabh Pant Sagar, Mettur - Stanley."
+    ],
+    "mistakes": [
+      "Placing Bhakra dam in Punjab. The dam is in Himachal Pradesh. Nangal dam is in Punjab.",
+      "Mixing Sardar Sarovar with Indira Sagar. Both are on the Narmada, but the first is in Gujarat and the second in Madhya Pradesh.",
+      "Treating a barrage as a storage dam. Farakka is a barrage that diverts water into the Hooghly."
+    ],
+    "task": "Draw five rivers as lines on a page: Krishna, Kaveri, Narmada, Chambal and Sutlej. Mark every dam you know on each line in downstream order with its state. Check your drawing against the table and redraw the river you got most wrong.",
+    "questions": [
+      {
+        "q": "Hirakud dam is built across which river?",
+        "options": [
+          "Godavari",
+          "Krishna",
+          "Mahanadi",
+          "Narmada"
+        ],
+        "answer": 2,
+        "why": "Hirakud dam is on the Mahanadi near Sambalpur in Odisha."
+      },
+      {
+        "q": "Tehri dam, the tallest dam in India, stands on which river?",
+        "options": [
+          "Bhagirathi",
+          "Alaknanda",
+          "Yamuna",
+          "Sutlej"
+        ],
+        "answer": 0,
+        "why": "Tehri dam is built on the Bhagirathi in Uttarakhand."
+      },
+      {
+        "q": "Gobind Sagar is the reservoir of which dam?",
+        "options": [
+          "Pong",
+          "Rihand",
+          "Tehri",
+          "Bhakra"
+        ],
+        "answer": 3,
+        "why": "Bhakra dam on the Sutlej forms Gobind Sagar. Pong forms Maharana Pratap Sagar and Rihand forms Govind Ballabh Pant Sagar."
+      },
+      {
+        "q": "Which of these dams is NOT on the Krishna river?",
+        "options": [
+          "Nagarjuna Sagar",
+          "Mettur",
+          "Srisailam",
+          "Almatti"
+        ],
+        "answer": 1,
+        "why": "Mettur dam is on the Kaveri in Tamil Nadu. The other three are on the Krishna."
+      },
+      {
+        "q": "Consider these statements. 1. Sardar Sarovar dam is on the Narmada in Gujarat. 2. Idukki dam is on the Periyar in Kerala. 3. Rana Pratap Sagar dam is on the Chambal in Madhya Pradesh. Which are correct?",
+        "options": [
+          "1 only",
+          "2 and 3 only",
+          "1 and 2 only",
+          "1, 2 and 3"
+        ],
+        "answer": 2,
+        "why": "Statements 1 and 2 are correct. Rana Pratap Sagar is on the Chambal but in Rajasthan, so statement 3 is wrong."
+      }
+    ],
+    "prompt": "Name an Indian river and ask me to list its dams in downstream order with their states. Wait for my list, correct the order, and then ask me the reservoir name of one of those dams."
+  },
+  {
+    "n": 6,
+    "goal": "sort Indian lakes into freshwater, saltwater and artificial, place each in its state, and answer the standard Ramsar questions.",
+    "lesson": [
+      "Lakes enter bank exams mainly through wetlands. Each time India adds new Ramsar sites, the paper asks where a lake is, what kind of water it holds, or a basic fact about the Ramsar Convention. A Ramsar site is a wetland of international importance. The lake facts are fixed. Only the count of sites moves, and that count is exactly what you must not learn from an old source.",
+      "Sort every lake into one of three boxes: freshwater, saltwater or brackish, and artificial. Brackish means a mix of fresh and sea water. Then add the state. Chilika, Odisha, brackish. Sambhar, Rajasthan, salt. Wular, Jammu and Kashmir, fresh. Learn the record that goes with each lake, since most questions are record questions: largest freshwater lake, largest inland salt lake, largest coastal lagoon, longest lake.",
+      "Mains tests lakes that sit on a border and lakes with two records. Pulicat lies across Andhra Pradesh and Tamil Nadu. Pangong Tso lies across Ladakh and China. Statements may mix up Wular and Loktak, or Chilika and Pulicat. For Ramsar questions, learn the stable base: the 1971 convention, 2 February, the first two Indian sites and the Montreux Record. Check the current total separately."
+    ],
+    "topics": [
+      {
+        "name": "Freshwater lakes",
+        "what": "Lakes whose water is not salty, fed by rivers, rain or glaciers.",
+        "explain": "Wular in Jammu and Kashmir is the largest freshwater lake in India, and the Jhelum flows through it. Dal lake is in Srinagar. Loktak in Manipur is the largest freshwater lake of the north-east and is known for phumdis, floating mats of plants. Kolleru in Andhra Pradesh lies between the Krishna and Godavari deltas. Sasthamkotta is the largest freshwater lake of Kerala.",
+        "tip": "Wular is the largest freshwater lake of India. Loktak is the largest only in the north-east. Examiners swap these two."
+      },
+      {
+        "name": "Saltwater lakes",
+        "what": "Lakes with salty or brackish water, inland or beside the sea.",
+        "explain": "Sambhar in Rajasthan is the largest inland saltwater lake in India and a source of salt. Chilika in Odisha is the largest brackish water lagoon in India. Pulicat is a lagoon on the border of Andhra Pradesh and Tamil Nadu. The island of Sriharikota separates it from the Bay of Bengal. Pangong Tso in Ladakh is a high salt lake that stretches into China.",
+        "tip": "Inland and salty means Sambhar. Coastal and brackish means Chilika first, Pulicat second."
+      },
+      {
+        "name": "Artificial lakes",
+        "what": "Lakes made by people, usually by building a dam.",
+        "explain": "Most artificial lakes are reservoirs. Gobind Sagar lies behind Bhakra dam in Himachal Pradesh. Govind Ballabh Pant Sagar lies behind Rihand dam in Uttar Pradesh. City lakes are also asked: Hussain Sagar in Hyderabad, Sukhna in Chandigarh, Pichola in Udaipur and the Upper Lake of Bhopal. Dhebar lake, also called Jaisamand, is an old artificial lake in Rajasthan.",
+        "tip": "If a lake's name ends in Sagar and it sits behind a dam, treat it as artificial. Bhopal is called the city of lakes, and so is Udaipur."
+      },
+      {
+        "name": "Location of lakes",
+        "what": "The state or Union Territory where a lake lies.",
+        "explain": "Lonar lake is in Maharashtra and was formed when a meteor hit the ground. Vembanad in Kerala is the longest lake in India. Tso Moriri and Pangong Tso are in Ladakh. Nainital and Bhimtal are in Uttarakhand. Renuka is in Himachal Pradesh. Chilika is in Odisha, not West Bengal, and Kolleru is in Andhra Pradesh, not Kerala.",
+        "tip": "Tso means lake in Ladakh. Any name with Tso points to Ladakh or the high Himalaya."
+      },
+      {
+        "name": "Ramsar sites",
+        "what": "Wetlands listed as internationally important under the Ramsar Convention.",
+        "explain": "The convention was signed on 2 February 1971 in the city of Ramsar in Iran. World Wetlands Day is 2 February. India joined in 1982. Its first two sites, Chilika lake and Keoladeo National Park, were listed in 1981. The Montreux Record is a register of Ramsar sites under threat. Keoladeo and Loktak are the two Indian sites on it.",
+        "tip": "India's total number of Ramsar sites rises almost every year. Check the current count and the newest sites on ramsar.org or pib.gov.in before the exam."
+      }
+    ],
+    "example": {
+      "intro": "This shows how the three-box sorting removes options in a location question.",
+      "text": "Q. Which lagoon lies on the border of Andhra Pradesh\nand Tamil Nadu and is separated from the Bay of Bengal\nby Sriharikota island?\n(a) Kolleru  (b) Pulicat  (c) Chilika  (d) Vembanad\n\nStep 1. The word lagoon means brackish water beside\nthe sea. Kolleru is a freshwater lake. Strike (a).\nStep 2. Chilika is a lagoon, but it is in Odisha.\nStrike (c).\nStep 3. Vembanad is on the west coast, in Kerala.\nStrike (d).\nStep 4. Pulicat lies across the two states named.\n\nAnswer: (b) Pulicat.\nTrap: Kolleru is also in Andhra Pradesh, so the state\nalone cannot settle it. The water type does."
+    },
+    "table": {
+      "title": "Lakes to remember",
+      "head": [
+        "Lake",
+        "State or UT",
+        "Type and note"
+      ],
+      "rows": [
+        [
+          "Wular",
+          "Jammu and Kashmir",
+          "Largest freshwater lake of India"
+        ],
+        [
+          "Dal",
+          "Jammu and Kashmir",
+          "Freshwater, in Srinagar"
+        ],
+        [
+          "Loktak",
+          "Manipur",
+          "Freshwater, floating phumdis"
+        ],
+        [
+          "Chilika",
+          "Odisha",
+          "Largest brackish lagoon"
+        ],
+        [
+          "Sambhar",
+          "Rajasthan",
+          "Largest inland salt lake"
+        ],
+        [
+          "Pulicat",
+          "Andhra Pradesh and Tamil Nadu",
+          "Brackish lagoon"
+        ],
+        [
+          "Kolleru",
+          "Andhra Pradesh",
+          "Freshwater, between two deltas"
+        ],
+        [
+          "Vembanad",
+          "Kerala",
+          "Longest lake of India"
+        ],
+        [
+          "Sasthamkotta",
+          "Kerala",
+          "Largest freshwater lake of Kerala"
+        ],
+        [
+          "Lonar",
+          "Maharashtra",
+          "Formed by a meteor impact"
+        ],
+        [
+          "Pangong Tso",
+          "Ladakh",
+          "Salt lake shared with China"
+        ],
+        [
+          "Tso Moriri",
+          "Ladakh",
+          "High altitude lake"
+        ],
+        [
+          "Gobind Sagar",
+          "Himachal Pradesh",
+          "Artificial, behind Bhakra dam"
+        ],
+        [
+          "Govind Ballabh Pant Sagar",
+          "Uttar Pradesh",
+          "Artificial, behind Rihand dam"
+        ],
+        [
+          "Hussain Sagar",
+          "Telangana",
+          "Artificial, in Hyderabad"
+        ],
+        [
+          "Upper Lake",
+          "Madhya Pradesh",
+          "Artificial, in Bhopal"
+        ],
+        [
+          "Sukhna",
+          "Chandigarh",
+          "Artificial"
+        ],
+        [
+          "Pichola",
+          "Rajasthan",
+          "Artificial, in Udaipur"
+        ],
+        [
+          "Nainital",
+          "Uttarakhand",
+          "Freshwater hill lake"
+        ],
+        [
+          "Renuka",
+          "Himachal Pradesh",
+          "Small Ramsar wetland"
+        ]
+      ]
+    },
+    "shortcuts": [
+      "Ramsar basics: 1971, Ramsar city in Iran, 2 February is World Wetlands Day.",
+      "India's first Ramsar sites: Chilika and Keoladeo, both in 1981. The same Keoladeo is on the Montreux Record with Loktak.",
+      "Records: Wular - largest freshwater, Sambhar - largest inland salt, Chilika - largest lagoon, Vembanad - longest.",
+      "Border lakes: Pulicat between Andhra Pradesh and Tamil Nadu, Pangong Tso between Ladakh and China."
+    ],
+    "mistakes": [
+      "Calling Chilika a freshwater lake. It is a brackish lagoon open to the Bay of Bengal.",
+      "Giving an old number of Ramsar sites. New sites are added often.",
+      "Placing the city of Ramsar in Iraq or Switzerland. It is in Iran."
+    ],
+    "task": "Draw three boxes named freshwater, saltwater or brackish, and artificial. Put all 20 lakes from the table in the right box with their state, without looking. Then open ramsar.org and write today's count of Indian Ramsar sites and the three newest sites.",
+    "questions": [
+      {
+        "q": "Which is the largest inland saltwater lake in India?",
+        "options": [
+          "Sambhar",
+          "Chilika",
+          "Wular",
+          "Lonar"
+        ],
+        "answer": 0,
+        "why": "Sambhar lake in Rajasthan is the largest inland saltwater lake. Chilika is a coastal lagoon and Wular is freshwater."
+      },
+      {
+        "q": "Loktak lake, known for its floating phumdis, is in which state?",
+        "options": [
+          "Assam",
+          "Mizoram",
+          "Manipur",
+          "Tripura"
+        ],
+        "answer": 2,
+        "why": "Loktak lake is in Manipur. Keibul Lamjao National Park floats on it."
+      },
+      {
+        "q": "The Ramsar Convention on wetlands takes its name from a city in which country?",
+        "options": [
+          "Iraq",
+          "Iran",
+          "Switzerland",
+          "Egypt"
+        ],
+        "answer": 1,
+        "why": "The convention was signed in 1971 at Ramsar, a city in Iran."
+      },
+      {
+        "q": "Lonar lake, formed by a meteor impact, is in which state?",
+        "options": [
+          "Madhya Pradesh",
+          "Gujarat",
+          "Rajasthan",
+          "Maharashtra"
+        ],
+        "answer": 3,
+        "why": "Lonar lake is in the Buldhana district of Maharashtra."
+      },
+      {
+        "q": "Consider these statements. 1. Chilika lake and Keoladeo National Park were the first Ramsar sites of India. 2. The Jhelum flows through Wular lake. 3. Pulicat lake lies on the border of Kerala and Tamil Nadu. Which are correct?",
+        "options": [
+          "1 and 2 only",
+          "2 and 3 only",
+          "1 and 3 only",
+          "1, 2 and 3"
+        ],
+        "answer": 0,
+        "why": "Statements 1 and 2 are correct. Pulicat lies on the border of Andhra Pradesh and Tamil Nadu, so statement 3 is wrong."
+      }
+    ],
+    "prompt": "Give me the names of ten Indian lakes one by one. For each, I will say the state and whether it is freshwater, saltwater or artificial. Correct me after each answer and finish with three questions on the Ramsar Convention."
+  },
+  {
+    "n": 7,
+    "goal": "place the main Himalayan and Western Ghat passes in their state and range and say which two places each pass connects.",
+    "lesson": [
+      "A mountain pass is a low gap in a mountain range that a road or a track can cross. Bank exams ask the state of a pass, its range, or the two regions it joins. Passes come into the news with border roads and tunnels, such as the Atal Tunnel under Rohtang or the Sela Tunnel in Arunachal Pradesh, and with pilgrim routes and border trade.",
+      "Walk along the Himalaya from west to east and learn two or three passes in each stop: Ladakh and Jammu and Kashmir, Himachal Pradesh, Uttarakhand, Sikkim, Arunachal Pradesh. Then add the passes of the Western Ghats. For each pass write state and what it connects. Note that La means pass in Tibetan, so Nathu La already means Nathu pass. Draw the chain once on a map.",
+      "Mains asks pairs and tunnels. A question may give four pass and state pairs, or ask which pass a new tunnel bypasses. The common swaps are between Sikkim and Arunachal Pradesh, and between Himachal Pradesh and Uttarakhand. Many passes lead to Tibet, so the answer usually depends on the Indian state, not on the far side. Records such as the highest motorable road change as new roads open."
+    ],
+    "topics": [
+      {
+        "name": "Location of passes",
+        "what": "The state or Union Territory in which a pass lies.",
+        "explain": "Ladakh has Khardung La, Chang La and the Karakoram Pass. Zoji La links Kashmir with Ladakh and Banihal lies in Jammu and Kashmir. Himachal Pradesh has Rohtang, Bara Lacha La and Shipki La. Uttarakhand has Lipulekh, Mana and Niti. Sikkim has Nathu La and Jelep La. Arunachal Pradesh has Bomdi La, Se La, Diphu and Pangsau.",
+        "tip": "Learn the pairs by state: Nathu La and Jelep La are Sikkim, Bomdi La and Se La are Arunachal Pradesh. Examiners swap these two states most."
+      },
+      {
+        "name": "Mountain range",
+        "what": "The range that a pass cuts through.",
+        "explain": "Banihal and Rohtang both cross the Pir Panjal range. Zoji La and Bara Lacha La cross the Zaskar range. Khardung La crosses the Ladakh range and the Karakoram Pass crosses the Karakoram. Nathu La and Jelep La are in the eastern Himalaya. In the south, Thal Ghat, Bhor Ghat and Pal Ghat are gaps in the Western Ghats.",
+        "tip": "Pir Panjal has the two tunnel passes: Banihal with the Jawahar Tunnel and Rohtang with the Atal Tunnel."
+      },
+      {
+        "name": "Connecting regions",
+        "what": "The two valleys, towns or countries joined by a pass.",
+        "explain": "Zoji La joins Srinagar with Kargil and Leh. Banihal joins Jammu with Srinagar. Rohtang joins Kullu with Lahaul and Spiti. Khardung La joins Leh with the Nubra valley. Nathu La joins Sikkim with Tibet. Lipulekh in Uttarakhand lies on the route to Kailash Mansarovar. Shipki La is where the Sutlej enters India. Pal Ghat joins Palakkad in Kerala with Coimbatore in Tamil Nadu.",
+        "tip": "Thal Ghat carries the Mumbai to Nashik route and Bhor Ghat the Mumbai to Pune route. Remember Bhor for Pune by the shared letter o in Bhor and Poona."
+      }
+    ],
+    "example": {
+      "intro": "This shows how the west-to-east chain of passes answers a tunnel question from the news.",
+      "text": "Q. The Sela Tunnel, opened in 2024, gives an\nall-weather road to Tawang. The Se La pass is in which\nstate or Union Territory?\n(a) Sikkim  (b) Arunachal Pradesh\n(c) Himachal Pradesh  (d) Ladakh\n\nStep 1. Tawang is a town in Arunachal Pradesh.\nStep 2. Check the others by their own passes.\nSikkim: Nathu La, Jelep La. Strike (a).\nHimachal Pradesh: Rohtang, Shipki La. Strike (c).\nLadakh: Khardung La, Chang La. Strike (d).\nStep 3. Arunachal Pradesh: Bomdi La and Se La.\n\nAnswer: (b) Arunachal Pradesh.\nMethod: if the pass is new to you, use the town in\nthe question to fix the state."
+    },
+    "table": {
+      "title": "Passes and what they connect",
+      "head": [
+        "Pass",
+        "State or UT",
+        "Connects or known for"
+      ],
+      "rows": [
+        [
+          "Zoji La",
+          "Ladakh and J&K",
+          "Srinagar with Kargil and Leh"
+        ],
+        [
+          "Banihal",
+          "Jammu and Kashmir",
+          "Jammu with Srinagar"
+        ],
+        [
+          "Khardung La",
+          "Ladakh",
+          "Leh with Nubra valley"
+        ],
+        [
+          "Chang La",
+          "Ladakh",
+          "Leh with Pangong lake"
+        ],
+        [
+          "Karakoram Pass",
+          "Ladakh",
+          "Ladakh with Xinjiang in China"
+        ],
+        [
+          "Rohtang",
+          "Himachal Pradesh",
+          "Kullu with Lahaul and Spiti"
+        ],
+        [
+          "Bara Lacha La",
+          "Himachal Pradesh",
+          "On the Manali to Leh road"
+        ],
+        [
+          "Shipki La",
+          "Himachal Pradesh",
+          "Sutlej enters India here"
+        ],
+        [
+          "Lipulekh",
+          "Uttarakhand",
+          "Route to Kailash Mansarovar"
+        ],
+        [
+          "Mana",
+          "Uttarakhand",
+          "Uttarakhand with Tibet"
+        ],
+        [
+          "Niti",
+          "Uttarakhand",
+          "Uttarakhand with Tibet"
+        ],
+        [
+          "Nathu La",
+          "Sikkim",
+          "Sikkim with Tibet"
+        ],
+        [
+          "Jelep La",
+          "Sikkim",
+          "Sikkim with Tibet"
+        ],
+        [
+          "Bomdi La",
+          "Arunachal Pradesh",
+          "Arunachal Pradesh with Tibet"
+        ],
+        [
+          "Se La",
+          "Arunachal Pradesh",
+          "Road to Tawang"
+        ],
+        [
+          "Diphu",
+          "Arunachal Pradesh",
+          "Near India, China, Myanmar meeting point"
+        ],
+        [
+          "Pangsau",
+          "Arunachal Pradesh",
+          "Arunachal Pradesh with Myanmar"
+        ],
+        [
+          "Thal Ghat",
+          "Maharashtra",
+          "Mumbai with Nashik"
+        ],
+        [
+          "Bhor Ghat",
+          "Maharashtra",
+          "Mumbai with Pune"
+        ],
+        [
+          "Pal Ghat",
+          "Kerala",
+          "Palakkad with Coimbatore"
+        ]
+      ]
+    },
+    "shortcuts": [
+      "West to east: Zoji La and Banihal, Rohtang and Shipki La, Lipulekh and Mana, Nathu La and Jelep La, Bomdi La and Se La.",
+      "Tunnels: Jawahar Tunnel - Banihal, Atal Tunnel - Rohtang, Sela Tunnel - Se La.",
+      "La means pass. A name ending in La is almost always in Ladakh, Himachal Pradesh, Sikkim or Arunachal Pradesh.",
+      "Two passes face Myanmar from Arunachal Pradesh: Diphu and Pangsau."
+    ],
+    "mistakes": [
+      "Placing Nathu La in Arunachal Pradesh. It is in Sikkim.",
+      "Placing Lipulekh in Himachal Pradesh. It is in the Pithoragarh district of Uttarakhand.",
+      "Repeating an old record for the highest motorable road. The Border Roads Organisation keeps opening higher roads, so check the latest on pib.gov.in."
+    ],
+    "task": "Sketch the Himalaya as a curved line from Ladakh to Arunachal Pradesh. Mark fifteen passes on it in the right order with a cross and write the state under each. Then add the three Western Ghat passes with the cities they join.",
+    "questions": [
+      {
+        "q": "Nathu La pass is in which state?",
+        "options": [
+          "Arunachal Pradesh",
+          "Himachal Pradesh",
+          "Uttarakhand",
+          "Sikkim"
+        ],
+        "answer": 3,
+        "why": "Nathu La is in Sikkim and connects it with Tibet."
+      },
+      {
+        "q": "The Banihal pass connects which two places?",
+        "options": [
+          "Leh and Nubra valley",
+          "Jammu and Srinagar",
+          "Kullu and Lahaul",
+          "Srinagar and Kargil"
+        ],
+        "answer": 1,
+        "why": "Banihal in the Pir Panjal range joins Jammu with Srinagar. The Jawahar Tunnel runs under it."
+      },
+      {
+        "q": "The Atal Tunnel in Himachal Pradesh was built to bypass which pass?",
+        "options": [
+          "Rohtang",
+          "Shipki La",
+          "Bara Lacha La",
+          "Zoji La"
+        ],
+        "answer": 0,
+        "why": "The Atal Tunnel runs under the Rohtang pass and keeps Lahaul and Spiti connected in winter."
+      },
+      {
+        "q": "Lipulekh pass, on the route to Kailash Mansarovar, is in which state?",
+        "options": [
+          "Himachal Pradesh",
+          "Sikkim",
+          "Uttarakhand",
+          "Arunachal Pradesh"
+        ],
+        "answer": 2,
+        "why": "Lipulekh is in Uttarakhand, in the Pithoragarh district."
+      },
+      {
+        "q": "Which pass is wrongly matched with its state or Union Territory?",
+        "options": [
+          "Shipki La - Himachal Pradesh",
+          "Bomdi La - Arunachal Pradesh",
+          "Jelep La - Sikkim",
+          "Khardung La - Uttarakhand"
+        ],
+        "answer": 3,
+        "why": "Khardung La is in Ladakh and joins Leh with the Nubra valley. The other three pairs are correct."
+      }
+    ],
+    "prompt": "Test me on Indian mountain passes. Give me a pass and ask for its state and what it connects, moving from Ladakh to Arunachal Pradesh and then to the Western Ghats. Wait for my answer each time and correct any state I swap."
+  },
+  {
+    "n": 8,
+    "goal": "state the origin, the main tributaries and the mouth of every major Indian river and name the cities and projects on its banks.",
+    "lesson": [
+      "Rivers are the most asked part of Indian geography in bank exams. The paper asks where a river starts, which rivers join it, which city stands on it, or which project is built on it. News items lead to these questions: a river-linking project, a river festival, a flood, or a water dispute between states. One river can produce four different one-mark questions.",
+      "Make a river card for each big river with five lines: origin, direction and mouth, left and right tributaries, dams, cities. Start with the Ganga, Indus and Brahmaputra, then the peninsular rivers. Split the peninsular rivers into two sets. Most flow east into the Bay of Bengal. Only a few large ones, the Narmada, Tapi, Sabarmati and Mahi, flow west into the Arabian Sea.",
+      "Mains asks tributaries by bank and the names a river takes in different places. The Brahmaputra is the Tsangpo in Tibet, the Dihang in Arunachal Pradesh and the Jamuna in Bangladesh. Statements also swap cities between rivers, such as Lucknow on the Gomti and Ayodhya on the Saryu. Check each statement against your river card. Never mark a tributary from a vague memory."
+    ],
+    "topics": [
+      {
+        "name": "Origin",
+        "what": "The glacier, lake or hill where a river begins.",
+        "explain": "The Ganga begins as the Bhagirathi at the Gangotri glacier and takes the name Ganga at Devprayag, where the Alaknanda joins. The Yamuna starts at the Yamunotri glacier. The Indus and the Brahmaputra both rise near Mansarovar lake in Tibet. The Narmada and the Son start at Amarkantak. The Godavari starts near Nashik, the Krishna at Mahabaleshwar and the Kaveri at Talakaveri in Karnataka.",
+        "tip": "Amarkantak in Madhya Pradesh sends two rivers in opposite directions: the Narmada to the west and the Son to the north-east."
+      },
+      {
+        "name": "Tributaries",
+        "what": "Smaller rivers that join a main river.",
+        "explain": "The Yamuna and the Son join the Ganga from the right bank. The Ramganga, Gomti, Ghaghara, Gandak and Kosi join from the left. The Chambal, Betwa and Ken flow into the Yamuna. The Indus has five famous tributaries: Jhelum, Chenab, Ravi, Beas and Sutlej. The Tungabhadra and Bhima join the Krishna. The Kabini, Hemavati and Bhavani join the Kaveri.",
+        "tip": "Face the direction the river flows to find its left and right bank. For the Ganga, rivers coming from the Himalaya are on the left and the Son from the south is on the right."
+      },
+      {
+        "name": "Drainage system",
+        "what": "The pattern in which rivers of a region carry water to the sea.",
+        "explain": "India has two groups. Himalayan rivers are fed by snow and rain, so they flow all year. Peninsular rivers depend on rain and shrink in summer. East-flowing rivers such as the Godavari, Krishna, Kaveri and Mahanadi form deltas on the Bay of Bengal. The Narmada and Tapi flow west through rift valleys and form estuaries. The Luni ends inside the Rann of Kutch.",
+        "tip": "The Godavari is the longest peninsular river and is called Dakshin Ganga. The Luni never reaches the sea, which is called inland drainage."
+      },
+      {
+        "name": "River projects",
+        "what": "Dams, canals and linking schemes built on rivers.",
+        "explain": "The Damodar Valley Corporation of 1948 was the first multipurpose river valley project. The Bhakra Nangal project is on the Sutlej, Hirakud on the Mahanadi and Sardar Sarovar on the Narmada. Namami Gange, launched in 2014, is the programme to clean the Ganga. The Ken-Betwa project in Madhya Pradesh and Uttar Pradesh is the first project under the national plan to link rivers.",
+        "tip": "The Indus Waters Treaty of 1960 between India and Pakistan was arranged with the World Bank. Its working has been in the news, so check its current status before the exam."
+      },
+      {
+        "name": "Riverside cities",
+        "what": "Cities that stand on the bank of a river.",
+        "explain": "Delhi, Mathura and Agra are on the Yamuna. Haridwar, Kanpur, Varanasi and Patna are on the Ganga. Lucknow is on the Gomti and Ayodhya on the Saryu. Kolkata is on the Hooghly, Guwahati on the Brahmaputra, Ahmedabad on the Sabarmati and Surat on the Tapi. Hyderabad is on the Musi, Vijayawada on the Krishna, Cuttack on the Mahanadi and Srinagar on the Jhelum.",
+        "tip": "Prayagraj stands where the Ganga and the Yamuna meet. Kolkata is on the Hooghly, a branch of the Ganga, so Ganga is the trap option."
+      }
+    ],
+    "example": {
+      "intro": "This shows how a river card turns a river-linking news item into a sure mark.",
+      "text": "Q. The Ken-Betwa link project has been in the news.\nThe Ken and the Betwa are tributaries of which river?\n(a) Ganga  (b) Yamuna  (c) Narmada  (d) Son\n\nStep 1. Both rivers rise in Madhya Pradesh and flow\nnorth. The Narmada flows west. Strike (c).\nStep 2. The Son joins the Ganga near Patna and takes\nno large river from Bundelkhand. Strike (d).\nStep 3. Recall the Yamuna card. Right-bank\ntributaries: Chambal, Sind, Betwa, Ken.\nStep 4. They reach the Ganga only through the Yamuna.\n\nAnswer: (b) Yamuna.\nTrap: Ganga looks safe because all this water ends in\nit, but the question asks whose tributaries they are."
+    },
+    "table": {
+      "title": "Rivers, origins and mouths",
+      "head": [
+        "River",
+        "Origin",
+        "Ends in or joins"
+      ],
+      "rows": [
+        [
+          "Ganga",
+          "Gangotri glacier, Uttarakhand",
+          "Bay of Bengal"
+        ],
+        [
+          "Yamuna",
+          "Yamunotri glacier, Uttarakhand",
+          "Ganga at Prayagraj"
+        ],
+        [
+          "Brahmaputra",
+          "Near Mansarovar lake, Tibet",
+          "Bay of Bengal"
+        ],
+        [
+          "Indus",
+          "Near Mansarovar lake, Tibet",
+          "Arabian Sea"
+        ],
+        [
+          "Jhelum",
+          "Verinag, Kashmir",
+          "Chenab"
+        ],
+        [
+          "Narmada",
+          "Amarkantak, Madhya Pradesh",
+          "Arabian Sea"
+        ],
+        [
+          "Tapi",
+          "Multai, Madhya Pradesh",
+          "Arabian Sea"
+        ],
+        [
+          "Godavari",
+          "Trimbakeshwar near Nashik",
+          "Bay of Bengal"
+        ],
+        [
+          "Krishna",
+          "Mahabaleshwar, Maharashtra",
+          "Bay of Bengal"
+        ],
+        [
+          "Kaveri",
+          "Talakaveri, Karnataka",
+          "Bay of Bengal"
+        ],
+        [
+          "Mahanadi",
+          "Sihawa, Chhattisgarh",
+          "Bay of Bengal"
+        ],
+        [
+          "Chambal",
+          "Near Mhow, Madhya Pradesh",
+          "Yamuna"
+        ],
+        [
+          "Betwa",
+          "Vindhya range, Madhya Pradesh",
+          "Yamuna"
+        ],
+        [
+          "Son",
+          "Amarkantak, Madhya Pradesh",
+          "Ganga near Patna"
+        ],
+        [
+          "Damodar",
+          "Chota Nagpur plateau",
+          "Hooghly"
+        ],
+        [
+          "Sabarmati",
+          "Aravalli hills, Rajasthan",
+          "Gulf of Khambhat"
+        ],
+        [
+          "Luni",
+          "Aravalli hills near Ajmer",
+          "Rann of Kutch"
+        ],
+        [
+          "Gomti",
+          "Near Pilibhit, Uttar Pradesh",
+          "Ganga"
+        ]
+      ]
+    },
+    "shortcuts": [
+      "West-flowing big rivers are few: Narmada, Tapi, Sabarmati, Mahi. Treat every other large peninsular river as east-flowing.",
+      "Five rivers of the Indus from north to south: Jhelum, Chenab, Ravi, Beas, Sutlej.",
+      "Sorrow rivers: the Kosi is the sorrow of Bihar and the Damodar was the sorrow of Bengal.",
+      "Brahmaputra names: Tsangpo in Tibet, Dihang in Arunachal Pradesh, Brahmaputra in Assam, Jamuna in Bangladesh."
+    ],
+    "mistakes": [
+      "Calling the Son a left-bank tributary of the Ganga. It joins from the right, from the south.",
+      "Placing Lucknow on the Ganga. Lucknow is on the Gomti. Kanpur is on the Ganga.",
+      "Saying the Narmada forms a delta. The Narmada and the Tapi form estuaries."
+    ],
+    "task": "Make river cards for the Ganga, Yamuna, Indus, Brahmaputra, Godavari, Krishna, Kaveri and Narmada. On each card write the origin, mouth, three tributaries, two dams and two cities from memory. Check with an atlas and rewrite the weakest card.",
+    "questions": [
+      {
+        "q": "The Narmada river rises at which place?",
+        "options": [
+          "Multai",
+          "Amarkantak",
+          "Mahabaleshwar",
+          "Trimbakeshwar"
+        ],
+        "answer": 1,
+        "why": "The Narmada rises at Amarkantak in Madhya Pradesh. Multai is the source of the Tapi, Mahabaleshwar of the Krishna and Trimbakeshwar of the Godavari."
+      },
+      {
+        "q": "Which city stands on the bank of the Gomti?",
+        "options": [
+          "Lucknow",
+          "Kanpur",
+          "Patna",
+          "Agra"
+        ],
+        "answer": 0,
+        "why": "Lucknow is on the Gomti. Kanpur and Patna are on the Ganga and Agra is on the Yamuna."
+      },
+      {
+        "q": "Which of these is NOT a tributary of the Indus?",
+        "options": [
+          "Jhelum",
+          "Chenab",
+          "Gandak",
+          "Ravi"
+        ],
+        "answer": 2,
+        "why": "The Gandak is a left-bank tributary of the Ganga. The Jhelum, Chenab and Ravi belong to the Indus system."
+      },
+      {
+        "q": "Which of these rivers flows west and falls into the Arabian Sea?",
+        "options": [
+          "Godavari",
+          "Mahanadi",
+          "Krishna",
+          "Tapi"
+        ],
+        "answer": 3,
+        "why": "The Tapi flows west into the Arabian Sea near Surat. The other three flow east into the Bay of Bengal."
+      },
+      {
+        "q": "Consider these statements. 1. The Brahmaputra is called the Tsangpo in Tibet. 2. The Godavari is the longest river of peninsular India. 3. The Son is a left-bank tributary of the Ganga. Which are correct?",
+        "options": [
+          "1 only",
+          "1 and 2 only",
+          "2 and 3 only",
+          "1, 2 and 3"
+        ],
+        "answer": 1,
+        "why": "Statements 1 and 2 are correct. The Son joins the Ganga from the right bank, so statement 3 is wrong."
+      }
+    ],
+    "prompt": "Pick an Indian river and ask me five quick questions on it: origin, mouth, one left-bank and one right-bank tributary, a dam and a city. Wait for all my answers, then show me a corrected river card."
+  },
+  {
+    "n": 9,
+    "goal": "name the main mountain ranges, hills and plateaus of India with their highest peaks and give the highest peak of each continent.",
+    "lesson": [
+      "Mountain questions are record questions. The paper asks the highest peak of a range, a state or a continent, or the state in which a group of hills lies. They appear when a climber sets a record, when a hill region is in the news, or simply as filler static questions in Mains. Each fact is a fixed pair, peak and range, so it is quick to learn and quick to score.",
+      "Learn India from north to south. The Himalaya has three parallel ranges: the Greater Himalaya or Himadri, the Lesser Himalaya or Himachal, and the outer Shiwalik. North of them lies the Karakoram. Then come the Aravalli, Vindhya and Satpura in the centre, and the Western and Eastern Ghats in the south. For each range write its highest peak and state. Add the hills of the north-east as one block.",
+      "Mains tests careful wording. Highest peak in India, highest peak fully inside India and highest peak of south India have three different answers. Statements also move a peak into the wrong state, such as Nanda Devi into Himachal Pradesh. Read the qualifying words first. For world peaks, tie each one to its continent and country, because the options are usually four peaks from four continents."
+    ],
+    "topics": [
+      {
+        "name": "Mountain ranges",
+        "what": "Long chains of mountains, such as the Himalaya or the Aravalli.",
+        "explain": "The Himalaya is a young fold mountain range. The Aravalli in Rajasthan is one of the oldest fold mountain ranges in the world. The Vindhya and Satpura ranges run across central India with the Narmada between them. The Western Ghats, also called the Sahyadri, run along the west coast. The Eastern Ghats are lower and broken. The two Ghats meet at the Nilgiri hills.",
+        "tip": "Young and high is the Himalaya, old and worn down is the Aravalli. The Narmada flows between the Vindhya on the north and the Satpura on the south."
+      },
+      {
+        "name": "Highest peaks",
+        "what": "The tallest point of a range, a state, a country or a continent.",
+        "explain": "Mount Everest, 8,848.86 metres, is the highest peak in the world and lies on the Nepal and China border. K2 in the Karakoram is the second highest. Kanchenjunga, on the Sikkim and Nepal border, is the third highest. Nanda Devi in Uttarakhand is the highest peak fully inside India. Anamudi in Kerala is the highest peak of south India.",
+        "tip": "Read the wording. Fully inside India points to Nanda Devi. South India points to Anamudi. Third highest in the world points to Kanchenjunga."
+      },
+      {
+        "name": "Hills",
+        "what": "Lower ranges, often named after the people who live there.",
+        "explain": "The Garo, Khasi and Jaintia hills are in Meghalaya. The Naga hills are in Nagaland and the Mizo hills, also called the Lushai hills, are in Mizoram. The Rajmahal hills are in Jharkhand. In the south, the Nilgiri, Palani and Shevaroy hills are in Tamil Nadu, and the Cardamom hills lie in Kerala and Tamil Nadu. Mount Abu is the only hill station of Rajasthan.",
+        "tip": "Meghalaya from west to east reads Garo, Khasi, Jaintia. Remember G-K-J: GK first, then J."
+      },
+      {
+        "name": "Plateaus",
+        "what": "Raised flat lands, often rich in minerals.",
+        "explain": "A plateau is a high area with a fairly flat top. The Deccan plateau covers most of peninsular India and is made of old lava. The Chota Nagpur plateau, mainly in Jharkhand, is India's richest mineral region. The Malwa plateau is in Madhya Pradesh. The Shillong plateau is in Meghalaya. The Tibetan plateau, north of the Himalaya, is the highest and largest plateau in the world.",
+        "tip": "Chota Nagpur means minerals and Jharkhand. Deccan means lava and black soil. These two links answer most plateau questions."
+      }
+    ],
+    "example": {
+      "intro": "This shows how the qualifying words in a peak question decide the answer.",
+      "text": "Q. Which is the highest peak that lies fully inside\nIndia?\n(a) K2  (b) Kanchenjunga\n(c) Nanda Devi  (d) Anamudi\n\nStep 1. Mark the key words: fully inside India.\nStep 2. K2 is in the Karakoram, in an area not under\nIndia's control. Strike (a).\nStep 3. Kanchenjunga is taller, but it stands on the\nborder of Sikkim and Nepal. Strike (b).\nStep 4. Anamudi is only the highest of south India,\nat 2,695 metres. Strike (d).\nStep 5. Nanda Devi, 7,816 metres, is in Uttarakhand.\n\nAnswer: (c) Nanda Devi.\nTrap: without the word fully, the usual answer would\nbe Kanchenjunga."
+    },
+    "table": {
+      "title": "Peaks to remember",
+      "head": [
+        "Peak",
+        "Location",
+        "Record"
+      ],
+      "rows": [
+        [
+          "Mount Everest",
+          "Nepal and China border",
+          "Highest in the world, 8,848.86 m"
+        ],
+        [
+          "K2 (Godwin Austen)",
+          "Karakoram range",
+          "Second highest in the world"
+        ],
+        [
+          "Kanchenjunga",
+          "Sikkim and Nepal border",
+          "Third highest in the world"
+        ],
+        [
+          "Nanda Devi",
+          "Uttarakhand",
+          "Highest fully inside India"
+        ],
+        [
+          "Guru Shikhar",
+          "Mount Abu, Rajasthan",
+          "Highest of the Aravalli"
+        ],
+        [
+          "Dhupgarh",
+          "Pachmarhi, Madhya Pradesh",
+          "Highest of the Satpura"
+        ],
+        [
+          "Anamudi",
+          "Kerala",
+          "Highest of south India"
+        ],
+        [
+          "Doddabetta",
+          "Tamil Nadu",
+          "Highest of the Nilgiri hills"
+        ],
+        [
+          "Kalsubai",
+          "Maharashtra",
+          "Highest in Maharashtra"
+        ],
+        [
+          "Saddle Peak",
+          "North Andaman",
+          "Highest in Andaman and Nicobar"
+        ],
+        [
+          "Aconcagua",
+          "Argentina",
+          "Highest in South America"
+        ],
+        [
+          "Kilimanjaro",
+          "Tanzania",
+          "Highest in Africa"
+        ],
+        [
+          "Denali",
+          "Alaska, United States",
+          "Highest in North America"
+        ],
+        [
+          "Elbrus",
+          "Russia",
+          "Highest in Europe"
+        ],
+        [
+          "Kosciuszko",
+          "Australia",
+          "Highest on mainland Australia"
+        ],
+        [
+          "Vinson",
+          "Antarctica",
+          "Highest in Antarctica"
+        ],
+        [
+          "Mont Blanc",
+          "France and Italy border",
+          "Highest of the Alps"
+        ]
+      ]
+    },
+    "shortcuts": [
+      "World top three: Everest, K2, Kanchenjunga, in that order.",
+      "Range to peak: Aravalli - Guru Shikhar, Satpura - Dhupgarh, Nilgiri - Doddabetta, Western Ghats - Anamudi.",
+      "Three Himalayan belts from north to south: Himadri, Himachal, Shiwalik.",
+      "Continent peaks: Asia - Everest, South America - Aconcagua, Africa - Kilimanjaro, Europe - Elbrus."
+    ],
+    "mistakes": [
+      "Answering Kanchenjunga when the question says fully inside India, or Nanda Devi when it does not.",
+      "Placing Kilimanjaro in Kenya. It is in Tanzania, close to the Kenyan border.",
+      "Calling the Himalaya the oldest mountains of India. The Aravalli is far older."
+    ],
+    "task": "Draw a rough outline of India and shade the Himalaya, Aravalli, Vindhya, Satpura, Western Ghats and Eastern Ghats. Mark the highest peak of each with its state. Below the map, list the highest peak of each of the seven continents with its country.",
+    "questions": [
+      {
+        "q": "Which is the highest peak of south India?",
+        "options": [
+          "Doddabetta",
+          "Kalsubai",
+          "Anamudi",
+          "Guru Shikhar"
+        ],
+        "answer": 2,
+        "why": "Anamudi in Kerala, at 2,695 metres, is the highest peak of south India. Doddabetta is the highest of the Nilgiri hills only."
+      },
+      {
+        "q": "Guru Shikhar is the highest peak of which range?",
+        "options": [
+          "Vindhya",
+          "Satpura",
+          "Western Ghats",
+          "Aravalli"
+        ],
+        "answer": 3,
+        "why": "Guru Shikhar at Mount Abu in Rajasthan is the highest point of the Aravalli range."
+      },
+      {
+        "q": "Mount Kilimanjaro, the highest peak of Africa, is in which country?",
+        "options": [
+          "Kenya",
+          "Tanzania",
+          "Ethiopia",
+          "Uganda"
+        ],
+        "answer": 1,
+        "why": "Kilimanjaro is in Tanzania. Kenya is the common trap because the mountain is near its border."
+      },
+      {
+        "q": "The Garo, Khasi and Jaintia hills are in which state?",
+        "options": [
+          "Meghalaya",
+          "Nagaland",
+          "Mizoram",
+          "Manipur"
+        ],
+        "answer": 0,
+        "why": "All three hill ranges are in Meghalaya, from west to east in that order."
+      },
+      {
+        "q": "Consider these statements. 1. Kanchenjunga is the third highest peak in the world. 2. Nanda Devi is in Himachal Pradesh. 3. The Aravalli is among the oldest fold mountains in the world. Which are correct?",
+        "options": [
+          "1 only",
+          "1 and 2 only",
+          "1 and 3 only",
+          "1, 2 and 3"
+        ],
+        "answer": 2,
+        "why": "Statements 1 and 3 are correct. Nanda Devi is in Uttarakhand, so statement 2 is wrong."
+      }
+    ],
+    "prompt": "Ask me ten questions on mountain ranges, peaks, hills and plateaus of India and the world. Change the wording between highest in India, fully inside India and highest in south India. Wait for my answers and point out every time I ignored a qualifying word."
+  },
+  {
+    "n": 10,
+    "goal": "name the two countries separated by each famous boundary line and recall who drew it and when.",
+    "lesson": [
+      "A boundary line is a named border between two countries, or a named line of defence. Bank exams ask which two countries a line separates. The questions rise when a border is in the news: talks with a neighbour, a clash, a new fence or a new bridge. The list is short and fixed, so every aspirant should score full marks here.",
+      "Split the lines into three groups. First, India's own lines: the Radcliffe Line, the McMahon Line, the Line of Control and the Line of Actual Control. Second, lines named after a degree of latitude, called parallels. Third, lines named after people or rivers in Europe and Asia. For each line write the two countries, the person and the year. Say the pair aloud until the line name brings both countries to mind.",
+      "Mains asks the detail behind the line: the year, the agreement or the state it runs along. The McMahon Line belongs to the Shimla Convention of 1914, while the Line of Control belongs to the Simla Agreement of 1972. Same town, different events. Statements also swap the Durand and Radcliffe lines. Lengths of India's borders are stable and can be asked as longest and shortest."
+    ],
+    "topics": [
+      {
+        "name": "Radcliffe Line",
+        "what": "The 1947 partition line between India and Pakistan, and India and Bangladesh.",
+        "explain": "Sir Cyril Radcliffe headed the boundary commissions that divided Punjab and Bengal in 1947. The line was made public on 17 August 1947, two days after independence. It now forms the border between India and Pakistan in the west and between India and Bangladesh in the east, because Bangladesh was East Pakistan until 1971.",
+        "tip": "Radcliffe covers both sides of India. If an option says India and Bangladesh, it is also correct for the Radcliffe Line."
+      },
+      {
+        "name": "McMahon Line",
+        "what": "The boundary between India and China in the eastern sector.",
+        "explain": "The McMahon Line runs along the crest of the Himalaya between Arunachal Pradesh and Tibet. It was drawn at the Shimla Convention of 1914 and is named after Sir Henry McMahon, the British negotiator. India treats it as the legal border. China does not accept it. In practice the two armies are separated by the Line of Actual Control.",
+        "tip": "McMahon goes with Arunachal Pradesh and 1914. Do not use it for the Ladakh side, where the term in use is the Line of Actual Control."
+      },
+      {
+        "name": "Durand Line",
+        "what": "The boundary between Pakistan and Afghanistan.",
+        "explain": "The Durand Line was fixed in 1893 between British India and Afghanistan. It is named after Sir Mortimer Durand. After 1947 it became the border between Pakistan and Afghanistan. India's short border with Afghanistan, 106 kilometres long, is also part of this line. It lies in the part of Kashmir that Pakistan occupies.",
+        "tip": "Three lines, three years: Durand 1893, McMahon 1914, Radcliffe 1947. The years rise in alphabetical order of the names."
+      },
+      {
+        "name": "Other important boundaries",
+        "what": "Famous lines elsewhere in the world and India's other working lines.",
+        "explain": "The Line of Control between India and Pakistan in Jammu and Kashmir got its name after the Simla Agreement of 1972. The 38th Parallel separates North and South Korea. The 49th Parallel separates the United States and Canada. The 17th Parallel divided North and South Vietnam before they united. The Maginot Line was a French defence line facing Germany. The Oder-Neisse Line separates Germany and Poland.",
+        "tip": "Parallels by number: 17 Vietnam, 38 Korea, 49 United States and Canada. The number grows as you move from the tropics towards the north."
+      }
+    ],
+    "example": {
+      "intro": "This shows how the three-line set for South Asia removes wrong options quickly.",
+      "text": "Q. Talks on the eastern sector of the India-China\nborder were in the news. Which line marks this sector\nalong Arunachal Pradesh?\n(a) Radcliffe Line  (b) Durand Line\n(c) McMahon Line  (d) Line of Control\n\nStep 1. Radcliffe is the 1947 partition line with\nPakistan and Bangladesh. Strike (a).\nStep 2. Durand is between Pakistan and Afghanistan.\nStrike (b).\nStep 3. The Line of Control is with Pakistan in\nJammu and Kashmir. Strike (d).\nStep 4. McMahon, 1914, runs between Arunachal Pradesh\nand Tibet.\n\nAnswer: (c) McMahon Line.\nTrap: Line of Control looks like Line of Actual\nControl. Only the second one is with China."
+    },
+    "table": {
+      "title": "Boundary lines and the countries they separate",
+      "head": [
+        "Line",
+        "Between",
+        "Note"
+      ],
+      "rows": [
+        [
+          "Radcliffe Line",
+          "India and Pakistan, India and Bangladesh",
+          "1947, Sir Cyril Radcliffe"
+        ],
+        [
+          "McMahon Line",
+          "India and China",
+          "1914, Shimla Convention"
+        ],
+        [
+          "Durand Line",
+          "Pakistan and Afghanistan",
+          "1893, Sir Mortimer Durand"
+        ],
+        [
+          "Line of Control",
+          "India and Pakistan",
+          "Named after the 1972 Simla Agreement"
+        ],
+        [
+          "Line of Actual Control",
+          "India and China",
+          "Working line, not a settled border"
+        ],
+        [
+          "38th Parallel",
+          "North Korea and South Korea",
+          "Line of latitude"
+        ],
+        [
+          "49th Parallel",
+          "United States and Canada",
+          "Line of latitude"
+        ],
+        [
+          "17th Parallel",
+          "North and South Vietnam",
+          "Before the two united"
+        ],
+        [
+          "Maginot Line",
+          "France and Germany",
+          "French defence line"
+        ],
+        [
+          "Siegfried Line",
+          "Germany and France",
+          "German defence line"
+        ],
+        [
+          "Oder-Neisse Line",
+          "Germany and Poland",
+          "Set after the Second World War"
+        ],
+        [
+          "Mannerheim Line",
+          "Finland and Russia",
+          "Finnish defence line"
+        ],
+        [
+          "Curzon Line",
+          "Poland and Russia",
+          "Proposed after the First World War"
+        ],
+        [
+          "Blue Line",
+          "Israel and Lebanon",
+          "Marked by the United Nations"
+        ],
+        [
+          "Palk Strait",
+          "India and Sri Lanka",
+          "Sea boundary, not a land line"
+        ]
+      ]
+    },
+    "shortcuts": [
+      "D-M-R with 1893, 1914, 1947: Durand, McMahon, Radcliffe.",
+      "India has land borders with seven countries. The longest is with Bangladesh and the shortest is with Afghanistan.",
+      "Maginot is French, Siegfried is German. They faced each other across the same border.",
+      "Control means Pakistan, Actual Control means China."
+    ],
+    "mistakes": [
+      "Using the Durand Line for India and Pakistan. That border is the Radcliffe Line.",
+      "Mixing the Shimla Convention of 1914, which gave the McMahon Line, with the Simla Agreement of 1972, which named the Line of Control.",
+      "Saying India's longest border is with China or Pakistan. It is with Bangladesh."
+    ],
+    "task": "Write the names of fifteen boundary lines down the left side of a page. Without notes, fill in the two countries and one detail for each. Then list India's seven land neighbours in order of border length, longest first, and check with the Ministry of Home Affairs site, mha.gov.in.",
+    "questions": [
+      {
+        "q": "The Radcliffe Line is the boundary between which two countries?",
+        "options": [
+          "India and Pakistan",
+          "India and China",
+          "Pakistan and Afghanistan",
+          "India and Nepal"
+        ],
+        "answer": 0,
+        "why": "The Radcliffe Line of 1947 divides India and Pakistan, and in the east India and Bangladesh."
+      },
+      {
+        "q": "The 49th Parallel forms part of the boundary between which two countries?",
+        "options": [
+          "North Korea and South Korea",
+          "Germany and Poland",
+          "France and Germany",
+          "United States and Canada"
+        ],
+        "answer": 3,
+        "why": "The 49th Parallel runs between the United States and Canada. The 38th Parallel is the Korean line."
+      },
+      {
+        "q": "Which line separates North Korea and South Korea?",
+        "options": [
+          "17th Parallel",
+          "49th Parallel",
+          "38th Parallel",
+          "Durand Line"
+        ],
+        "answer": 2,
+        "why": "The 38th Parallel divides the Korean peninsula. The 17th Parallel divided Vietnam."
+      },
+      {
+        "q": "The McMahon Line was drawn at the Shimla Convention held in which year?",
+        "options": [
+          "1893",
+          "1914",
+          "1947",
+          "1972"
+        ],
+        "answer": 1,
+        "why": "The Shimla Convention took place in 1914. 1893 is the Durand Line, 1947 the Radcliffe Line and 1972 the Simla Agreement."
+      },
+      {
+        "q": "Consider these statements. 1. The Line of Control got its name after the Simla Agreement of 1972. 2. India shares its longest land border with Bangladesh. 3. The Durand Line separates India and China. Which are correct?",
+        "options": [
+          "1 only",
+          "2 and 3 only",
+          "1, 2 and 3",
+          "1 and 2 only"
+        ],
+        "answer": 3,
+        "why": "Statements 1 and 2 are correct. The Durand Line separates Pakistan and Afghanistan, so statement 3 is wrong."
+      }
+    ],
+    "prompt": "Quiz me on international boundary lines. Name a line and ask me the two countries and the year or person behind it. Wait for my answer, correct me, and repeat any line I get wrong after three other questions."
+  },
+  {
+    "n": 11,
+    "goal": "match Indian soils, crops, minerals and forests with their regions and explain how the monsoon shapes the crop seasons.",
+    "lesson": [
+      "Indian geography questions in bank exams stay close to the economy. Soil decides the crop, the monsoon decides the season, and minerals decide where industry grows. The paper asks which soil suits cotton, which crop is rabi, or which state a mine is in. They follow news such as a monsoon forecast, a crop price announcement, a new mineral find or a forest report.",
+      "Learn in chains. Soil, region, crop: black soil, Deccan, cotton. Season, months, crops: kharif, sown with the monsoon, rice and cotton. Mineral, place, state: coal, Jharia, Jharkhand. Write each chain on one line and group ten lines on a page. For the climate part, learn the two monsoons, the direction each comes from and the months, then add the local winds and storms by name.",
+      "Mains asks statements that cross two topics, for example a soil with the wrong crop or a mine with the wrong mineral. It also asks top producing states. Those ranks can change from year to year, so learn only the long-standing leaders and confirm the rest from the latest government data. If two options are both famous for the same mineral, look for the exact mine name."
+    ],
+    "topics": [
+      {
+        "name": "Soil",
+        "what": "The top layer of the earth in which crops grow.",
+        "explain": "Alluvial soil is the most widespread soil in India and covers the northern plains. New alluvium is called khadar and old alluvium is called bhangar. Black soil, also called regur, holds moisture and suits cotton. It covers the Deccan lava region. Red soil gets its colour from iron. Laterite soil forms where heavy rain washes away nutrients and suits tea, coffee and cashew.",
+        "tip": "Black soil and cotton go together so strongly that the soil is also called black cotton soil."
+      },
+      {
+        "name": "Climate",
+        "what": "The long-term pattern of weather, in India ruled by the monsoon.",
+        "explain": "India has a tropical monsoon climate. The south-west monsoon reaches Kerala around 1 June and brings most of the country's rain. The north-east monsoon brings winter rain to the Tamil Nadu coast. Western disturbances bring winter rain to the north-west, which helps wheat. Mawsynram in Meghalaya is the wettest place in India. The loo is a hot dry summer wind of the northern plains.",
+        "tip": "The India Meteorological Department gives the monsoon forecast. Its figures for each year are current affairs, so read them on mausam.imd.gov.in."
+      },
+      {
+        "name": "Minerals",
+        "what": "Useful materials mined from the earth, such as coal and iron ore.",
+        "explain": "Most of India's minerals lie in the Chota Nagpur plateau and nearby states. Jharia in Jharkhand and Raniganj in West Bengal are coalfields. Bailadila in Chhattisgarh has iron ore. Khetri in Rajasthan has copper, Koderma in Jharkhand has mica and Panna in Madhya Pradesh has diamonds. Digboi in Assam is India's oldest oil field. Jaduguda in Jharkhand is a uranium mine.",
+        "tip": "Learn the mine name with the mineral. Questions give the mine, such as Khetri or Bailadila, not just the state."
+      },
+      {
+        "name": "Crops",
+        "what": "Plants grown on farms, grouped by the season of sowing.",
+        "explain": "India has three crop seasons. Kharif crops are sown when the monsoon arrives and harvested in autumn: rice, maize, cotton, soybean and groundnut. Rabi crops are sown in winter and harvested in spring: wheat, gram, mustard and barley. Zaid crops grow in the short summer gap: watermelon, cucumber and fodder. Tea is linked with Assam, coffee with Karnataka and jute with West Bengal.",
+        "tip": "State ranks in crop output shift between years. Check the latest on agriwelfare.gov.in instead of trusting an old list."
+      },
+      {
+        "name": "Forests",
+        "what": "Tree-covered land, classed by rainfall into evergreen, deciduous, thorn and mangrove.",
+        "explain": "Tropical evergreen forests grow in very wet areas such as the Western Ghats, the north-east and the Andaman Islands. Tropical deciduous forests, also called monsoon forests, are the most widespread and have sal and teak. Thorn forests grow in dry Rajasthan. Mangroves grow in salty coastal mud. The Sundarbans is the largest mangrove forest. The Forest Survey of India in Dehradun publishes the India State of Forest Report.",
+        "tip": "Forest cover figures and state ranks change with every report. Read the newest numbers on fsi.nic.in. The national policy aims at one third of the land under forest."
+      },
+      {
+        "name": "Natural resources",
+        "what": "Things from nature that people use, renewable or non-renewable.",
+        "explain": "A renewable resource is replaced by nature in a short time, such as sunlight, wind, water and forests. A non-renewable resource takes millions of years to form, such as coal, petroleum and natural gas. India's farm revolutions are named by colour: the Green Revolution raised foodgrain output, the White Revolution raised milk, the Blue Revolution fish and the Yellow Revolution oilseeds.",
+        "tip": "Colour code: green for grain, white for milk, blue for fish, yellow for oilseeds. Match the colour to the product itself."
+      }
+    ],
+    "example": {
+      "intro": "This shows how the season chain sorts crops in a kharif and rabi question.",
+      "text": "Q. Which of these is a kharif crop?\n(a) Wheat  (b) Mustard  (c) Gram  (d) Soybean\n\nStep 1. Kharif crops are sown when the monsoon comes,\nin June and July, and need warm wet weather.\nStep 2. Wheat is the main winter crop. It is rabi.\nStrike (a).\nStep 3. Mustard flowers in the cold months. Rabi.\nStrike (b).\nStep 4. Gram is a winter pulse. Rabi. Strike (c).\nStep 5. Soybean is sown with the first rains, mainly\nin Madhya Pradesh and Maharashtra.\n\nAnswer: (d) Soybean.\nMethod: ask one thing of each crop - is it sown with\nthe rain or in the cold?"
+    },
+    "table": {
+      "title": "Soils, seasons and mineral places",
+      "head": [
+        "Item",
+        "Key fact",
+        "Region or example"
+      ],
+      "rows": [
+        [
+          "Alluvial soil",
+          "Most widespread soil",
+          "Northern plains"
+        ],
+        [
+          "Black soil (regur)",
+          "Best for cotton",
+          "Deccan: Maharashtra, Gujarat"
+        ],
+        [
+          "Red soil",
+          "Red from iron",
+          "Tamil Nadu, Karnataka, Odisha"
+        ],
+        [
+          "Laterite soil",
+          "Leached by heavy rain",
+          "Kerala, Karnataka hills"
+        ],
+        [
+          "Kharif season",
+          "Sown with the monsoon",
+          "Rice, maize, cotton"
+        ],
+        [
+          "Rabi season",
+          "Sown in winter",
+          "Wheat, gram, mustard"
+        ],
+        [
+          "Zaid season",
+          "Short summer season",
+          "Watermelon, cucumber"
+        ],
+        [
+          "Jharia",
+          "Coal",
+          "Jharkhand"
+        ],
+        [
+          "Raniganj",
+          "Coal",
+          "West Bengal"
+        ],
+        [
+          "Bailadila",
+          "Iron ore",
+          "Chhattisgarh"
+        ],
+        [
+          "Khetri",
+          "Copper",
+          "Rajasthan"
+        ],
+        [
+          "Koderma",
+          "Mica",
+          "Jharkhand"
+        ],
+        [
+          "Panna",
+          "Diamond",
+          "Madhya Pradesh"
+        ],
+        [
+          "Digboi",
+          "Oldest oil field",
+          "Assam"
+        ],
+        [
+          "Mumbai High",
+          "Offshore oil",
+          "Arabian Sea"
+        ],
+        [
+          "Jaduguda",
+          "Uranium",
+          "Jharkhand"
+        ],
+        [
+          "Neyveli",
+          "Lignite",
+          "Tamil Nadu"
+        ],
+        [
+          "Kolar",
+          "Old gold field",
+          "Karnataka"
+        ],
+        [
+          "Mawsynram",
+          "Wettest place in India",
+          "Meghalaya"
+        ],
+        [
+          "Sundarbans",
+          "Largest mangrove forest",
+          "West Bengal"
+        ]
+      ]
+    },
+    "shortcuts": [
+      "Kharif comes with rain, rabi comes with cold, zaid fills the summer gap.",
+      "Khadar is new alluvium close to the river. Bhangar is old alluvium on higher ground.",
+      "South-west monsoon for most of India, north-east monsoon for the Tamil Nadu coast.",
+      "Mineral belt: Jharkhand, Odisha, Chhattisgarh and West Bengal share the Chota Nagpur region."
+    ],
+    "mistakes": [
+      "Calling wheat a kharif crop because it is the best known grain. Wheat is rabi and rice is kharif.",
+      "Matching Khetri with mica or Koderma with copper. Khetri is copper and Koderma is mica.",
+      "Quoting top producer states or forest cover figures from an old book without checking the latest report."
+    ],
+    "task": "Make three lists on one page: ten kharif crops, ten rabi crops and ten mine names with mineral and state. Then draw a small table of four soils with region and best crop. Check the crop seasons on agriwelfare.gov.in and correct any crop you placed in the wrong season.",
+    "questions": [
+      {
+        "q": "Which soil is best suited for growing cotton?",
+        "options": [
+          "Alluvial soil",
+          "Black soil",
+          "Laterite soil",
+          "Red soil"
+        ],
+        "answer": 1,
+        "why": "Black soil, or regur, holds moisture well and is known as black cotton soil."
+      },
+      {
+        "q": "Which of these is a rabi crop?",
+        "options": [
+          "Rice",
+          "Cotton",
+          "Wheat",
+          "Maize"
+        ],
+        "answer": 2,
+        "why": "Wheat is sown in winter and harvested in spring, so it is rabi. Rice, cotton and maize are kharif crops."
+      },
+      {
+        "q": "Jharia in Jharkhand is known for which mineral?",
+        "options": [
+          "Coal",
+          "Copper",
+          "Mica",
+          "Bauxite"
+        ],
+        "answer": 0,
+        "why": "Jharia is one of India's most important coalfields."
+      },
+      {
+        "q": "The Tamil Nadu coast gets most of its winter rain from which source?",
+        "options": [
+          "South-west monsoon",
+          "Western disturbances",
+          "Loo",
+          "North-east monsoon"
+        ],
+        "answer": 3,
+        "why": "The north-east monsoon picks up moisture over the Bay of Bengal and brings rain to the Tamil Nadu coast from October to December."
+      },
+      {
+        "q": "Consider these statements. 1. Khadar is new alluvial soil. 2. Digboi oil field is in Assam. 3. Khetri is known for mica. Which are correct?",
+        "options": [
+          "1 only",
+          "2 and 3 only",
+          "1 and 2 only",
+          "1, 2 and 3"
+        ],
+        "answer": 2,
+        "why": "Statements 1 and 2 are correct. Khetri in Rajasthan is known for copper, so statement 3 is wrong."
+      }
+    ],
+    "prompt": "Give me a mixed drill on Indian geography: two soil questions, two on monsoon and climate, three on mines and minerals and three on kharif and rabi crops. Wait for my answers, then explain each one I got wrong with its chain."
+  },
+  {
+    "n": 12,
+    "goal": "name the continents, oceans, major deserts and islands of the world and say which waters each important strait or canal joins.",
+    "lesson": [
+      "World geography in bank exams is mostly about trade routes and records. The paper asks which strait joins two seas, which canal links two oceans, or which desert or island is the largest. Shipping news triggers these questions: a blocked canal, attacks near a strait, or a new trade corridor. Since Indian trade moves by sea, examiners like straits and canals the most.",
+      "Learn every strait and canal as a three-part line: name, the two lands on its sides, the two waters it joins. Strait of Hormuz, Iran and Oman, Persian Gulf and Gulf of Oman. Trace each one with your finger on a world map. For continents, oceans, deserts and islands, learn the top three by size and the continent or country of each. A map is the best memory tool here.",
+      "Mains gives statements that swap the two waters or the two lands, or asks you to arrange oceans or continents by size. Chokepoint questions are common: the narrow straits through which oil and cargo must pass. Learn which chokepoint guards which sea. When a statement names three places, check each against your three-part line. One wrong part makes the whole statement wrong."
+    ],
+    "topics": [
+      {
+        "name": "Continents",
+        "what": "The seven great land masses of the earth.",
+        "explain": "In order of size the continents are Asia, Africa, North America, South America, Antarctica, Europe and Australia. Asia is also the most populated. Africa has the most countries. Antarctica has no permanent residents and is covered by ice. The equator passes through South America, Africa and Asia. Europe and Asia form one land mass, called Eurasia, divided by the Ural mountains.",
+        "tip": "Size order, largest first: Asia, Africa, North America, South America, Antarctica, Europe, Australia. Europe is the second smallest, not the smallest."
+      },
+      {
+        "name": "Oceans",
+        "what": "The five large bodies of salt water that cover most of the earth.",
+        "explain": "The five oceans by size are the Pacific, Atlantic, Indian, Southern and Arctic. The Pacific is the largest and the deepest. Its Mariana Trench holds the deepest point on earth, the Challenger Deep. The Atlantic is shaped like the letter S. The Indian Ocean is the only ocean named after a country. The Arctic is the smallest and the shallowest.",
+        "tip": "Remember the order by the word PAISA: Pacific, Atlantic, Indian, Southern, Arctic."
+      },
+      {
+        "name": "Deserts",
+        "what": "Very dry regions, hot or cold, with little rain.",
+        "explain": "The Sahara in northern Africa is the largest hot desert in the world. Antarctica is the largest desert of all, because a desert is defined by low rainfall, not by heat. The Gobi is a cold desert in Mongolia and China. The Atacama in Chile is the driest. The Kalahari is in southern Africa, the Namib in Namibia and the Thar in India and Pakistan.",
+        "tip": "If the question says largest desert, look for Antarctica. If it says largest hot desert, mark Sahara."
+      },
+      {
+        "name": "Islands",
+        "what": "Land surrounded by water on all sides.",
+        "explain": "Greenland is the largest island in the world and is part of the Kingdom of Denmark. New Guinea is second, Borneo third and Madagascar fourth. Borneo is shared by Indonesia, Malaysia and Brunei. Australia is counted as a continent, not an island. Indonesia is the largest archipelago, which means a group of islands. Majuli in the Brahmaputra in Assam is the largest river island in the world.",
+        "tip": "Honshu is the largest island of Japan and Sumatra and Java are in Indonesia. Options often mix these with Borneo."
+      },
+      {
+        "name": "Straits",
+        "what": "Narrow strips of water that join two larger seas.",
+        "explain": "The Palk Strait lies between India and Sri Lanka. The Strait of Malacca lies between the Malay Peninsula and Sumatra. The Strait of Hormuz joins the Persian Gulf with the Gulf of Oman. Bab-el-Mandeb joins the Red Sea with the Gulf of Aden. The Strait of Gibraltar joins the Atlantic with the Mediterranean. The Bering Strait separates Russia from Alaska.",
+        "tip": "In Indian waters, the Ten Degree Channel separates the Andaman Islands from the Nicobar Islands, and the Nine Degree Channel separates Minicoy from the rest of Lakshadweep."
+      },
+      {
+        "name": "Canals",
+        "what": "Man-made waterways that let ships cut across land.",
+        "explain": "The Suez Canal in Egypt joins the Mediterranean Sea with the Red Sea and opened in 1869. It saves ships the long trip around Africa. The Panama Canal joins the Atlantic and the Pacific and opened in 1914. The Kiel Canal in Germany joins the North Sea with the Baltic Sea. The Indira Gandhi Canal in Rajasthan is an irrigation canal, not a shipping route.",
+        "tip": "Suez is sea to sea at one level, Mediterranean to Red. Panama is ocean to ocean with locks, Atlantic to Pacific."
+      }
+    ],
+    "example": {
+      "intro": "This shows how the three-part line for each strait answers a shipping-news question.",
+      "text": "Q. Cargo ships were attacked near the narrow strait\nthat joins the Red Sea with the Gulf of Aden. Which\nstrait is this?\n(a) Strait of Hormuz  (b) Strait of Malacca\n(c) Strait of Gibraltar  (d) Bab-el-Mandeb\n\nStep 1. Hormuz joins the Persian Gulf with the Gulf\nof Oman. Wrong sea. Strike (a).\nStep 2. Malacca is in South-East Asia, between the\nMalay Peninsula and Sumatra. Strike (b).\nStep 3. Gibraltar joins the Atlantic with the\nMediterranean. Strike (c).\nStep 4. Bab-el-Mandeb lies between Yemen and Djibouti,\nat the southern end of the Red Sea.\n\nAnswer: (d) Bab-el-Mandeb.\nMethod: the Red Sea has Suez at its northern end and\nBab-el-Mandeb at its southern end."
+    },
+    "table": {
+      "title": "Straits and canals",
+      "head": [
+        "Name",
+        "Lies between or in",
+        "Joins"
+      ],
+      "rows": [
+        [
+          "Palk Strait",
+          "India and Sri Lanka",
+          "Palk Bay and Bay of Bengal"
+        ],
+        [
+          "Strait of Malacca",
+          "Malay Peninsula and Sumatra",
+          "Andaman Sea and South China Sea"
+        ],
+        [
+          "Strait of Hormuz",
+          "Iran and Oman",
+          "Persian Gulf and Gulf of Oman"
+        ],
+        [
+          "Bab-el-Mandeb",
+          "Yemen and Djibouti",
+          "Red Sea and Gulf of Aden"
+        ],
+        [
+          "Strait of Gibraltar",
+          "Spain and Morocco",
+          "Atlantic Ocean and Mediterranean Sea"
+        ],
+        [
+          "Bering Strait",
+          "Russia and Alaska",
+          "Bering Sea and Arctic Ocean"
+        ],
+        [
+          "Bosphorus",
+          "European and Asian Turkey",
+          "Black Sea and Sea of Marmara"
+        ],
+        [
+          "Strait of Dover",
+          "England and France",
+          "English Channel and North Sea"
+        ],
+        [
+          "Sunda Strait",
+          "Java and Sumatra",
+          "Java Sea and Indian Ocean"
+        ],
+        [
+          "Bass Strait",
+          "Australia and Tasmania",
+          "Indian Ocean and Tasman Sea"
+        ],
+        [
+          "Cook Strait",
+          "North and South Islands of New Zealand",
+          "Tasman Sea and Pacific Ocean"
+        ],
+        [
+          "Torres Strait",
+          "Australia and Papua New Guinea",
+          "Arafura Sea and Coral Sea"
+        ],
+        [
+          "Ten Degree Channel",
+          "Andaman and Nicobar Islands",
+          "Bay of Bengal and Andaman Sea"
+        ],
+        [
+          "Nine Degree Channel",
+          "Minicoy and main Lakshadweep",
+          "Parts of the Arabian Sea"
+        ],
+        [
+          "Eight Degree Channel",
+          "Minicoy and Maldives",
+          "Parts of the Arabian Sea"
+        ],
+        [
+          "Suez Canal",
+          "Egypt",
+          "Mediterranean Sea and Red Sea"
+        ],
+        [
+          "Panama Canal",
+          "Panama",
+          "Atlantic Ocean and Pacific Ocean"
+        ],
+        [
+          "Kiel Canal",
+          "Germany",
+          "North Sea and Baltic Sea"
+        ]
+      ]
+    },
+    "shortcuts": [
+      "PAISA gives the oceans in order of size: Pacific, Atlantic, Indian, Southern, Arctic.",
+      "Red Sea gates: Suez Canal in the north, Bab-el-Mandeb in the south. Persian Gulf gate: Hormuz.",
+      "Channels by degree from south to north in the Arabian Sea: Eight is Maldives side, Nine is Minicoy and Lakshadweep. Ten is in the Bay of Bengal, between Andaman and Nicobar.",
+      "Largest island Greenland, largest hot desert Sahara, largest ocean Pacific, largest continent Asia."
+    ],
+    "mistakes": [
+      "Saying the Strait of Malacca lies between Java and Sumatra. That is the Sunda Strait.",
+      "Calling the Sahara the largest desert without the word hot. By rainfall, Antarctica is the largest desert.",
+      "Swapping the Suez and Panama canals. Suez is in Egypt and Panama is in Central America."
+    ],
+    "task": "On a blank world map mark ten straits and three canals from the table. Beside each, write the two waters it joins. Then list the continents and the oceans in order of size from memory and check them with an atlas.",
+    "questions": [
+      {
+        "q": "Which is the largest ocean in the world?",
+        "options": [
+          "Atlantic Ocean",
+          "Indian Ocean",
+          "Arctic Ocean",
+          "Pacific Ocean"
+        ],
+        "answer": 3,
+        "why": "The Pacific is the largest and deepest ocean. The Atlantic is second and the Indian Ocean third."
+      },
+      {
+        "q": "The Suez Canal joins which two seas?",
+        "options": [
+          "Mediterranean Sea and Red Sea",
+          "Black Sea and Mediterranean Sea",
+          "North Sea and Baltic Sea",
+          "Red Sea and Arabian Sea"
+        ],
+        "answer": 0,
+        "why": "The Suez Canal in Egypt joins the Mediterranean Sea with the Red Sea. The Kiel Canal joins the North Sea and the Baltic Sea."
+      },
+      {
+        "q": "The Atacama, the driest desert in the world, is mainly in which country?",
+        "options": [
+          "Argentina",
+          "Chile",
+          "Namibia",
+          "Mongolia"
+        ],
+        "answer": 1,
+        "why": "The Atacama desert lies in northern Chile. The Namib is in Namibia and the Gobi in Mongolia and China."
+      },
+      {
+        "q": "Which strait separates India from Sri Lanka?",
+        "options": [
+          "Strait of Malacca",
+          "Sunda Strait",
+          "Palk Strait",
+          "Strait of Hormuz"
+        ],
+        "answer": 2,
+        "why": "The Palk Strait lies between Tamil Nadu and northern Sri Lanka."
+      },
+      {
+        "q": "Consider these statements. 1. The Strait of Hormuz joins the Persian Gulf with the Gulf of Oman. 2. Bab-el-Mandeb joins the Red Sea with the Gulf of Aden. 3. The Strait of Malacca lies between Java and Sumatra. Which are correct?",
+        "options": [
+          "1 and 2 only",
+          "2 and 3 only",
+          "1 and 3 only",
+          "1, 2 and 3"
+        ],
+        "answer": 0,
+        "why": "Statements 1 and 2 are correct. The Strait of Malacca lies between the Malay Peninsula and Sumatra. The Sunda Strait lies between Java and Sumatra."
+      }
+    ],
+    "prompt": "Name a strait or canal and ask me which two lands it lies between and which two waters it joins. Do ten of these, wait for my answer each time, and then ask me to rank the oceans and continents by size."
+  },
+  {
+    "n": 13,
+    "goal": "name the eight classical dances of India with their states and link famous dancers to the right dance form.",
+    "lesson": [
+      "A classical dance follows fixed rules laid down in old texts, mainly the Natya Shastra of Bharata Muni. The Sangeet Natak Akademi, the national academy for music, dance and drama, recognises eight classical dances. Bank exams ask the state of a dance or the dance of a famous artist. These questions follow news such as a Padma award, a dance festival or the death of a great dancer.",
+      "Learn the eight dances as a fixed list with states: Bharatanatyam, Tamil Nadu. Kathak, north India. Kathakali and Mohiniyattam, Kerala. Kuchipudi, Andhra Pradesh. Odissi, Odisha. Manipuri, Manipur. Sattriya, Assam. Then add one feature and two famous names to each. Notice that Kerala has two dances. For the names, tie the person to a place where you can, such as Kelucharan Mohapatra with Odisha.",
+      "Mains asks three things beyond the state: the special feature, the artist and the odd one out between classical and folk dances. Kathakali, Kathak and Kuchipudi all begin with K and are swapped in options. Statements may also call a folk dance classical. Use the list of eight as a filter. If a dance is not on it, it is not classical for the exam, unless the question says otherwise."
+    ],
+    "topics": [
+      {
+        "name": "Dance forms",
+        "what": "The eight dances recognised as classical by the Sangeet Natak Akademi.",
+        "explain": "The eight are Bharatanatyam, Kathak, Kathakali, Kuchipudi, Manipuri, Mohiniyattam, Odissi and Sattriya. Sattriya was the last to be recognised, in 2000. Each has a mark of its own. Kathak has fast spins and footwork. Kathakali uses heavy face make-up and tells stories from the epics. In Kuchipudi the dancer may dance on the rim of a brass plate. Odissi uses the three-bend tribhanga pose.",
+        "tip": "The Ministry of Culture also treats Chhau as classical, so some sources say nine. In an exam, follow the number the question itself points to. Eight is the Sangeet Natak Akademi count."
+      },
+      {
+        "name": "Associated states",
+        "what": "The state or region where each classical dance grew.",
+        "explain": "Bharatanatyam grew in the temples of Tamil Nadu. Kathak grew in north India, in temples and later in royal courts, and has the Lucknow, Jaipur and Banaras schools called gharanas. Kathakali and Mohiniyattam belong to Kerala. Kuchipudi is named after a village in Andhra Pradesh. Odissi belongs to Odisha, Manipuri to Manipur and Sattriya to the monasteries of Assam, started by the saint Sankardeva.",
+        "tip": "Kerala is the only state with two classical dances: Kathakali, done mostly by men, and Mohiniyattam, a solo dance by women."
+      },
+      {
+        "name": "Famous personalities",
+        "what": "Great dancers and teachers linked with each dance.",
+        "explain": "Rukmini Devi Arundale revived Bharatanatyam and founded Kalakshetra in Chennai. Birju Maharaj and Sitara Devi are the great names of Kathak. Kelucharan Mohapatra and Sonal Mansingh are tied to Odissi. Vempati Chinna Satyam and the couple Raja and Radha Reddy are tied to Kuchipudi. Kalamandalam Gopi is a Kathakali master. Guru Bipin Singh is the best known Manipuri teacher.",
+        "tip": "A name starting with Kalamandalam points to Kerala's dances, because Kerala Kalamandalam is the state's famous arts school. For recent award winners, check sangeetnatak.gov.in."
+      }
+    ],
+    "example": {
+      "intro": "This shows how to link an artist to a dance by removing the dances you can place.",
+      "text": "Q. Guru Kelucharan Mohapatra is associated with\nwhich classical dance?\n(a) Kathak  (b) Odissi  (c) Kuchipudi  (d) Manipuri\n\nStep 1. Recall the big names of each option.\nKathak: Birju Maharaj, Sitara Devi. Strike (a).\nStep 2. Kuchipudi: Vempati Chinna Satyam, Raja and\nRadha Reddy. Strike (c).\nStep 3. Manipuri: Guru Bipin Singh. Strike (d).\nStep 4. Mohapatra is a common surname in Odisha, and\nthe dance of Odisha is Odissi.\n\nAnswer: (b) Odissi.\nMethod: when the name is new to you, the surname or\nthe title often points to the state."
+    },
+    "table": {
+      "title": "Dancers and their dance forms",
+      "head": [
+        "Person",
+        "Dance",
+        "State of the dance"
+      ],
+      "rows": [
+        [
+          "Rukmini Devi Arundale",
+          "Bharatanatyam",
+          "Tamil Nadu"
+        ],
+        [
+          "T. Balasaraswati",
+          "Bharatanatyam",
+          "Tamil Nadu"
+        ],
+        [
+          "Padma Subrahmanyam",
+          "Bharatanatyam",
+          "Tamil Nadu"
+        ],
+        [
+          "Mrinalini Sarabhai",
+          "Bharatanatyam",
+          "Tamil Nadu"
+        ],
+        [
+          "Birju Maharaj",
+          "Kathak",
+          "North India"
+        ],
+        [
+          "Sitara Devi",
+          "Kathak",
+          "North India"
+        ],
+        [
+          "Shambhu Maharaj",
+          "Kathak",
+          "North India"
+        ],
+        [
+          "Kelucharan Mohapatra",
+          "Odissi",
+          "Odisha"
+        ],
+        [
+          "Sanjukta Panigrahi",
+          "Odissi",
+          "Odisha"
+        ],
+        [
+          "Sonal Mansingh",
+          "Odissi",
+          "Odisha"
+        ],
+        [
+          "Vempati Chinna Satyam",
+          "Kuchipudi",
+          "Andhra Pradesh"
+        ],
+        [
+          "Raja and Radha Reddy",
+          "Kuchipudi",
+          "Andhra Pradesh"
+        ],
+        [
+          "Kalamandalam Gopi",
+          "Kathakali",
+          "Kerala"
+        ],
+        [
+          "Kanak Rele",
+          "Mohiniyattam",
+          "Kerala"
+        ],
+        [
+          "Guru Bipin Singh",
+          "Manipuri",
+          "Manipur"
+        ],
+        [
+          "Srimanta Sankardeva",
+          "Sattriya (founder)",
+          "Assam"
+        ]
+      ]
+    },
+    "shortcuts": [
+      "Eight dances, seven homes: Kerala has two, Kathakali and Mohiniyattam.",
+      "The three K dances: Kathak is north India, Kathakali is Kerala, Kuchipudi is Andhra Pradesh.",
+      "Sattriya is the newest on the list, recognised in 2000, and comes from the sattras, the monasteries of Assam.",
+      "Natya Shastra by Bharata Muni is the base text for all classical dance."
+    ],
+    "mistakes": [
+      "Calling Garba, Bhangra or Bihu a classical dance. They are folk dances.",
+      "Placing Kuchipudi in Kerala because it sounds like Kathakali. Kuchipudi is from Andhra Pradesh.",
+      "Linking Birju Maharaj with Bharatanatyam. He was the leading name of the Lucknow school of Kathak."
+    ],
+    "task": "Write the eight classical dances in a column. Beside each write the state, one special feature and two famous dancers from memory. Then watch a two-minute clip of any three of them and note one thing you can see that matches the feature you wrote.",
+    "questions": [
+      {
+        "q": "Kathakali is a classical dance of which state?",
+        "options": [
+          "Tamil Nadu",
+          "Karnataka",
+          "Kerala",
+          "Andhra Pradesh"
+        ],
+        "answer": 2,
+        "why": "Kathakali belongs to Kerala and is known for heavy make-up and stories from the epics."
+      },
+      {
+        "q": "Sattriya, recognised as a classical dance in 2000, belongs to which state?",
+        "options": [
+          "Manipur",
+          "Assam",
+          "Odisha",
+          "West Bengal"
+        ],
+        "answer": 1,
+        "why": "Sattriya comes from the sattras, the monasteries of Assam founded by Sankardeva."
+      },
+      {
+        "q": "Birju Maharaj was a famous exponent of which dance?",
+        "options": [
+          "Bharatanatyam",
+          "Odissi",
+          "Kuchipudi",
+          "Kathak"
+        ],
+        "answer": 3,
+        "why": "Birju Maharaj belonged to the Lucknow school of Kathak."
+      },
+      {
+        "q": "In which classical dance may the dancer perform on the rim of a brass plate?",
+        "options": [
+          "Kuchipudi",
+          "Kathak",
+          "Manipuri",
+          "Mohiniyattam"
+        ],
+        "answer": 0,
+        "why": "Dancing on a brass plate, called Tarangam, is a special item of Kuchipudi."
+      },
+      {
+        "q": "Consider these statements. 1. The Natya Shastra was written by Bharata Muni. 2. The Sangeet Natak Akademi recognises eight classical dances. 3. Mohiniyattam belongs to Tamil Nadu. Which are correct?",
+        "options": [
+          "1 only",
+          "1 and 2 only",
+          "2 and 3 only",
+          "1, 2 and 3"
+        ],
+        "answer": 1,
+        "why": "Statements 1 and 2 are correct. Mohiniyattam belongs to Kerala, so statement 3 is wrong."
+      }
+    ],
+    "prompt": "Test me on the classical dances of India. Ask me the state, one feature and one famous dancer for each of the eight, in random order. Wait for my answers and tell me which of the three K dances I mixed up."
+  },
+  {
+    "n": 14,
+    "goal": "match the main folk and tribal dances of India with their states and communities and separate them from the classical dances.",
+    "lesson": [
+      "A folk dance belongs to the common people of a region and is danced at harvests, weddings and festivals. It has no fixed textbook rules, unlike a classical dance. Bank exams ask the state of a folk dance. The trigger is often news: a dance gets a UNESCO tag, a state shows it in the Republic Day parade, or a group sets a record with thousands of dancers.",
+      "Learn folk dances state by state, two or three for each state. Punjab: Bhangra and Giddha. Rajasthan: Ghoomar and Kalbelia. Gujarat: Garba and Dandiya. Maharashtra: Lavani. Assam: Bihu. Then add the tribal dances with the name of the community. Say the pairs aloud in a rhythm. If you can, watch a short clip of each. A dance you have seen is hard to forget.",
+      "Mains gives four dance and state pairs and asks which is wrong, or asks the tribe behind a dance. The north-eastern states are the usual trap, since many readers cannot tell them apart. A few dances are shared by more than one state, such as Chhau. For those, learn every state and the style in each. Do not mark a pair wrong only because you know a different state for it."
+    ],
+    "topics": [
+      {
+        "name": "State-wise folk dances",
+        "what": "The popular dances that are the identity of each state.",
+        "explain": "Bhangra and Giddha are from Punjab, Ghoomar and Kalbelia from Rajasthan, Garba and Dandiya from Gujarat and Lavani from Maharashtra. Bihu is from Assam, Yakshagana from Karnataka, Theyyam from Kerala and Karakattam from Tamil Nadu. Nati is from Himachal Pradesh and Rauf from Jammu and Kashmir. Chhau has three styles: Seraikela in Jharkhand, Purulia in West Bengal and Mayurbhanj in Odisha.",
+        "tip": "UNESCO has listed Kalbelia and Chhau since 2010 and Garba since 2023 as intangible cultural heritage. A UNESCO tag in the question narrows the answer to these."
+      },
+      {
+        "name": "Tribal dances",
+        "what": "Dances of India's tribal communities, tied to harvest and worship.",
+        "explain": "The Cheraw of Mizoram is the bamboo dance, where dancers step between moving bamboo poles. Hojagiri is danced by the Reang community of Tripura. Wangala is the harvest dance of the Garo people of Meghalaya. Dhimsa is danced by tribes of the Araku valley in Andhra Pradesh. Bagurumba belongs to the Bodo people of Assam. Karma is danced by tribes of Jharkhand and Chhattisgarh.",
+        "tip": "Bamboo dance means Cheraw and Mizoram. Garo means Wangala and Meghalaya. Learn the community name, because Mains asks it directly."
+      }
+    ],
+    "example": {
+      "intro": "This shows how to handle a dance that is shared by three states.",
+      "text": "Q. Chhau is performed in three styles. The Purulia\nstyle of Chhau belongs to which state?\n(a) Odisha  (b) Jharkhand\n(c) West Bengal  (d) Bihar\n\nStep 1. Chhau belongs to three states of eastern\nIndia. Bihar is not one of them. Strike (d).\nStep 2. Match each style to its place.\nMayurbhanj is a district of Odisha. Strike (a).\nSeraikela is in Jharkhand. Strike (b).\nStep 3. Purulia is a district of West Bengal.\n\nAnswer: (c) West Bengal.\nTrap: all of (a), (b) and (c) are correct for Chhau\nin general. Only the style name decides the state."
+    },
+    "table": {
+      "title": "Folk and tribal dances by state",
+      "head": [
+        "Dance",
+        "State",
+        "Note"
+      ],
+      "rows": [
+        [
+          "Bhangra",
+          "Punjab",
+          "Harvest dance, linked with Baisakhi"
+        ],
+        [
+          "Giddha",
+          "Punjab",
+          "Danced by women"
+        ],
+        [
+          "Ghoomar",
+          "Rajasthan",
+          "Women spin in wide skirts"
+        ],
+        [
+          "Kalbelia",
+          "Rajasthan",
+          "UNESCO list, 2010"
+        ],
+        [
+          "Garba",
+          "Gujarat",
+          "Navratri dance, UNESCO list, 2023"
+        ],
+        [
+          "Lavani",
+          "Maharashtra",
+          "Danced to the dholki drum"
+        ],
+        [
+          "Bihu",
+          "Assam",
+          "Danced at the Bihu festival"
+        ],
+        [
+          "Yakshagana",
+          "Karnataka",
+          "Dance drama of the coast"
+        ],
+        [
+          "Theyyam",
+          "Kerala",
+          "Ritual dance of north Kerala"
+        ],
+        [
+          "Karakattam",
+          "Tamil Nadu",
+          "Pot balanced on the head"
+        ],
+        [
+          "Chhau",
+          "Jharkhand, West Bengal, Odisha",
+          "Masked dance, UNESCO list, 2010"
+        ],
+        [
+          "Nati",
+          "Himachal Pradesh",
+          "Group dance of the hills"
+        ],
+        [
+          "Rauf",
+          "Jammu and Kashmir",
+          "Danced by women in spring"
+        ],
+        [
+          "Cheraw",
+          "Mizoram",
+          "Bamboo dance"
+        ],
+        [
+          "Hojagiri",
+          "Tripura",
+          "Reang community"
+        ],
+        [
+          "Wangala",
+          "Meghalaya",
+          "Garo harvest dance"
+        ],
+        [
+          "Bagurumba",
+          "Assam",
+          "Bodo community"
+        ],
+        [
+          "Dhimsa",
+          "Andhra Pradesh",
+          "Tribes of the Araku valley"
+        ],
+        [
+          "Raut Nacha",
+          "Chhattisgarh",
+          "Danced by the Yadav community"
+        ],
+        [
+          "Fugdi",
+          "Goa",
+          "Danced by women"
+        ]
+      ]
+    },
+    "shortcuts": [
+      "Punjab pair: Bhangra for men, Giddha for women. Gujarat pair: Garba and Dandiya. Rajasthan pair: Ghoomar and Kalbelia.",
+      "Chhau styles follow place names: Seraikela in Jharkhand, Purulia in West Bengal, Mayurbhanj in Odisha.",
+      "North-east set: Bihu - Assam, Cheraw - Mizoram, Hojagiri - Tripura, Wangala - Meghalaya.",
+      "UNESCO dance tags: Kalbelia 2010, Chhau 2010, Garba 2023."
+    ],
+    "mistakes": [
+      "Calling Yakshagana or Chhau one of the eight classical dances. Both are treated as folk or traditional forms in the standard list.",
+      "Placing Cheraw in Manipur or Nagaland. The bamboo dance is from Mizoram.",
+      "Marking a correct pair as wrong because a dance has more than one home, as with Chhau or Karma."
+    ],
+    "task": "List all 28 states and write at least one folk dance for each from memory. Fill the gaps from the Ministry of Culture site, indiaculture.gov.in. Then make a separate list of eight tribal dances with the community and the state.",
+    "questions": [
+      {
+        "q": "Ghoomar is a folk dance of which state?",
+        "options": [
+          "Rajasthan",
+          "Gujarat",
+          "Haryana",
+          "Madhya Pradesh"
+        ],
+        "answer": 0,
+        "why": "Ghoomar is the well known women's dance of Rajasthan."
+      },
+      {
+        "q": "Cheraw, the bamboo dance, belongs to which state?",
+        "options": [
+          "Nagaland",
+          "Manipur",
+          "Mizoram",
+          "Tripura"
+        ],
+        "answer": 2,
+        "why": "Cheraw is the bamboo dance of Mizoram. Hojagiri is the dance linked with Tripura."
+      },
+      {
+        "q": "Garba, added to the UNESCO list of intangible cultural heritage in 2023, is a dance of which state?",
+        "options": [
+          "Rajasthan",
+          "Maharashtra",
+          "Punjab",
+          "Gujarat"
+        ],
+        "answer": 3,
+        "why": "Garba is danced during Navratri in Gujarat and was added to the UNESCO list in 2023."
+      },
+      {
+        "q": "Wangala is the harvest dance of which community?",
+        "options": [
+          "Khasi",
+          "Garo",
+          "Bodo",
+          "Reang"
+        ],
+        "answer": 1,
+        "why": "Wangala is danced by the Garo people of Meghalaya. Bagurumba belongs to the Bodo and Hojagiri to the Reang."
+      },
+      {
+        "q": "Which dance is wrongly matched with its state?",
+        "options": [
+          "Lavani - Maharashtra",
+          "Yakshagana - Karnataka",
+          "Hojagiri - Nagaland",
+          "Nati - Himachal Pradesh"
+        ],
+        "answer": 2,
+        "why": "Hojagiri is a dance of the Reang community of Tripura, not Nagaland. The other three pairs are correct."
+      }
+    ],
+    "prompt": "Give me fifteen folk and tribal dances one at a time and ask for the state and, where it applies, the community. Wait for each answer, mark it right or wrong, and at the end group my mistakes by region."
+  },
+  {
+    "n": 15,
+    "goal": "place India's famous temples in their city and state and recall the deity, the building style and the dynasty behind each.",
+    "lesson": [
+      "Temple questions test four links: place, deity, style and builder. Bank exams ask them when a temple is in the news, for example a new corridor is opened, a temple enters the UNESCO World Heritage list, or a yearly festival such as the Rath Yatra takes place. The facts are centuries old and do not change, which makes this a safe scoring area.",
+      "Make a four-part line for each temple: temple, place, deity, builder. Konark Sun Temple, Odisha, Sun god, Narasimhadeva I. Learn temples in groups: Odisha temples, Chola and Pallava temples of Tamil Nadu, rock-cut temples of Maharashtra, Chandela temples of Khajuraho. Then learn the three building styles and one sign of each: Nagara in the north, Dravida in the south and Vesara, a mix of both, in the Deccan.",
+      "Mains asks the dynasty and the style more than the place. It also uses sets, such as the four Char Dham sites or the twelve jyotirlingas, and asks which name does not belong. Statements may give a temple the wrong dynasty, for example Chola in place of Kakatiya. Learn the dynasty with its region. A Kakatiya temple must be in Telangana and a Chandela temple in Madhya Pradesh."
+    ],
+    "topics": [
+      {
+        "name": "Location",
+        "what": "The city and state where a famous temple stands.",
+        "explain": "The Sun Temple is at Konark and the Jagannath Temple at Puri, both in Odisha. Brihadeeswara is at Thanjavur and Meenakshi at Madurai, both in Tamil Nadu. Somnath and Dwarkadhish are in Gujarat. Kedarnath and Badrinath are in Uttarakhand. Kashi Vishwanath is at Varanasi. The Kamakhya Temple is at Guwahati in Assam and the Venkateswara Temple at Tirumala in Andhra Pradesh.",
+        "tip": "The Char Dham set up by Adi Shankaracharya has one site in each direction: Badrinath in the north, Dwarka in the west, Puri in the east and Rameswaram in the south."
+      },
+      {
+        "name": "Deity",
+        "what": "The god or goddess to whom a temple is dedicated.",
+        "explain": "Shiva temples include Brihadeeswara, Kedarnath, Somnath, Kashi Vishwanath and Lingaraja. Vishnu temples include Badrinath, Venkateswara at Tirumala and Padmanabhaswamy at Thiruvananthapuram. Jagannath at Puri and Dwarkadhish at Dwarka are forms of Krishna. Kamakhya is a temple of the goddess. Konark is a temple of the Sun god. The Dilwara temples at Mount Abu are Jain temples.",
+        "tip": "Kedarnath is Shiva and Badrinath is Vishnu. They are neighbours in Uttarakhand and examiners swap the deities."
+      },
+      {
+        "name": "Architecture",
+        "what": "The building style of a temple: Nagara, Dravida or Vesara.",
+        "explain": "The Nagara style of north India has a curved tower called a shikhara. Khajuraho and Konark are examples. The Dravida style of south India has a stepped pyramid tower called a vimana and tall gateways called gopurams. Brihadeeswara and Meenakshi are examples. The Vesara style mixes the two and is seen in Chalukya and Hoysala temples of Karnataka. The Kailasa temple at Ellora is cut from a single rock.",
+        "tip": "Shikhara means north, gopuram means south. If a statement puts a gopuram on a Nagara temple, it is wrong."
+      },
+      {
+        "name": "Historical significance",
+        "what": "The ruler or dynasty that built a temple, and its heritage status.",
+        "explain": "Rajaraja Chola I built Brihadeeswara. Narasimhadeva I of the Eastern Ganga dynasty built Konark. The Rashtrakuta king Krishna I built the Kailasa temple. The Chandelas built Khajuraho, the Pallavas built the Shore Temple at Mahabalipuram and the Kakatiyas built the Ramappa temple in Telangana. Ramappa joined the UNESCO World Heritage list in 2021 and the Hoysala temples of Karnataka joined in 2023.",
+        "tip": "Konark is called the Black Pagoda and the Jagannath Temple at Puri the White Pagoda. Both are in Odisha."
+      }
+    ],
+    "example": {
+      "intro": "This shows how a known set of four helps you find the name that does not belong.",
+      "text": "Q. Which of these is NOT one of the four Char Dham\nsites set up by Adi Shankaracharya?\n(a) Badrinath  (b) Dwarka  (c) Puri  (d) Kedarnath\n\nStep 1. Recall the set by direction.\nNorth: Badrinath. West: Dwarka.\nEast: Puri. South: Rameswaram.\nStep 2. Strike (a), (b) and (c). All are in the set.\nStep 3. Kedarnath is not in it. Rameswaram is the\nfourth site.\n\nAnswer: (d) Kedarnath.\nTrap: Kedarnath belongs to the smaller Char Dham\ncircuit of Uttarakhand, with Badrinath, Gangotri and\nYamunotri. The question names Adi Shankaracharya, so\nit means the all-India set."
+    },
+    "table": {
+      "title": "Temples to remember",
+      "head": [
+        "Temple",
+        "Place",
+        "Deity or note"
+      ],
+      "rows": [
+        [
+          "Konark Sun Temple",
+          "Konark, Odisha",
+          "Sun god, built by Narasimhadeva I"
+        ],
+        [
+          "Jagannath Temple",
+          "Puri, Odisha",
+          "Jagannath, Rath Yatra"
+        ],
+        [
+          "Lingaraja Temple",
+          "Bhubaneswar, Odisha",
+          "Shiva"
+        ],
+        [
+          "Brihadeeswara Temple",
+          "Thanjavur, Tamil Nadu",
+          "Shiva, built by Rajaraja Chola I"
+        ],
+        [
+          "Meenakshi Temple",
+          "Madurai, Tamil Nadu",
+          "Meenakshi and Sundareswarar"
+        ],
+        [
+          "Ramanathaswamy Temple",
+          "Rameswaram, Tamil Nadu",
+          "Shiva, long corridors"
+        ],
+        [
+          "Shore Temple",
+          "Mahabalipuram, Tamil Nadu",
+          "Built by the Pallavas"
+        ],
+        [
+          "Kailasa Temple",
+          "Ellora, Maharashtra",
+          "Shiva, cut from one rock"
+        ],
+        [
+          "Kandariya Mahadeva",
+          "Khajuraho, Madhya Pradesh",
+          "Shiva, built by the Chandelas"
+        ],
+        [
+          "Somnath Temple",
+          "Gujarat",
+          "Shiva, first jyotirlinga"
+        ],
+        [
+          "Dwarkadhish Temple",
+          "Dwarka, Gujarat",
+          "Krishna"
+        ],
+        [
+          "Kedarnath Temple",
+          "Uttarakhand",
+          "Shiva"
+        ],
+        [
+          "Badrinath Temple",
+          "Uttarakhand",
+          "Vishnu"
+        ],
+        [
+          "Kashi Vishwanath",
+          "Varanasi, Uttar Pradesh",
+          "Shiva"
+        ],
+        [
+          "Venkateswara Temple",
+          "Tirumala, Andhra Pradesh",
+          "Vishnu"
+        ],
+        [
+          "Padmanabhaswamy Temple",
+          "Thiruvananthapuram, Kerala",
+          "Vishnu"
+        ],
+        [
+          "Virupaksha Temple",
+          "Hampi, Karnataka",
+          "Shiva, Vijayanagara capital"
+        ],
+        [
+          "Ramappa Temple",
+          "Telangana",
+          "Shiva, Kakatiya, UNESCO 2021"
+        ],
+        [
+          "Kamakhya Temple",
+          "Guwahati, Assam",
+          "Goddess, Ambubachi Mela"
+        ],
+        [
+          "Dilwara Temples",
+          "Mount Abu, Rajasthan",
+          "Jain temples in marble"
+        ]
+      ]
+    },
+    "shortcuts": [
+      "Char Dham by direction: Badrinath north, Dwarka west, Puri east, Rameswaram south.",
+      "Builder pairs: Chola - Brihadeeswara, Pallava - Shore Temple, Rashtrakuta - Kailasa, Chandela - Khajuraho, Kakatiya - Ramappa.",
+      "Nagara has a shikhara, Dravida has a vimana and gopuram, Vesara is the mix.",
+      "Odisha trio: Konark for the Sun, Puri for Jagannath, Bhubaneswar for Lingaraja."
+    ],
+    "mistakes": [
+      "Giving the Kailasa temple to the Chalukyas or the Cholas. It was built by the Rashtrakutas.",
+      "Swapping the deities of Kedarnath and Badrinath.",
+      "Placing the Ramappa temple in Andhra Pradesh. It is in Telangana and was built in the Kakatiya period."
+    ],
+    "task": "Write twenty temple names on small slips of paper. On the back of each write the place, deity, style and builder. Shuffle the slips and test yourself until you get all four links right for every temple, then list the UNESCO-listed ones from whc.unesco.org.",
+    "questions": [
+      {
+        "q": "The Sun Temple at Konark is in which state?",
+        "options": [
+          "Gujarat",
+          "Odisha",
+          "Andhra Pradesh",
+          "Madhya Pradesh"
+        ],
+        "answer": 1,
+        "why": "Konark is on the coast of Odisha. Gujarat also has a Sun Temple, at Modhera, which is why it is used as a trap."
+      },
+      {
+        "q": "Who built the Brihadeeswara Temple at Thanjavur?",
+        "options": [
+          "Narasimhadeva I",
+          "Krishna I",
+          "Krishnadevaraya",
+          "Rajaraja Chola I"
+        ],
+        "answer": 3,
+        "why": "The Chola king Rajaraja I built the Brihadeeswara Temple. Narasimhadeva I built Konark and Krishna I built the Kailasa temple."
+      },
+      {
+        "q": "The rock-cut Kailasa temple at Ellora was built under which dynasty?",
+        "options": [
+          "Rashtrakuta",
+          "Chola",
+          "Pallava",
+          "Chandela"
+        ],
+        "answer": 0,
+        "why": "The Rashtrakuta king Krishna I had the Kailasa temple cut from a single rock."
+      },
+      {
+        "q": "The Meenakshi Temple is in which city?",
+        "options": [
+          "Thanjavur",
+          "Kanchipuram",
+          "Madurai",
+          "Rameswaram"
+        ],
+        "answer": 2,
+        "why": "The Meenakshi Temple stands in Madurai in Tamil Nadu."
+      },
+      {
+        "q": "Consider these statements. 1. The Nagara style of north India has a curved tower called a shikhara. 2. The gopuram is a feature of the Dravida style. 3. The Ramappa temple was built by the Cholas. Which are correct?",
+        "options": [
+          "1 only",
+          "2 and 3 only",
+          "1, 2 and 3",
+          "1 and 2 only"
+        ],
+        "answer": 3,
+        "why": "Statements 1 and 2 are correct. The Ramappa temple in Telangana belongs to the Kakatiya period, so statement 3 is wrong."
+      }
+    ],
+    "prompt": "Ask me about famous Indian temples. For each temple give me the name and ask for the place, deity and builder or style. Wait for my answer, correct me, and then give me one which-does-not-belong question on Char Dham or temple styles."
+  },
+  {
+    "n": 16,
+    "goal": "match the main festivals, tribal festivals and fairs of India with their states and say what each one celebrates.",
+    "lesson": [
+      "Festival questions are the clearest case of static GK tied to news. When a festival is held, or the Prime Minister greets a state on it, or UNESCO lists it, the next exam asks its state. The paper may also ask the community that celebrates it or the season. Since festivals come back every year, the same twenty or thirty names are asked again and again.",
+      "Learn festivals by the calendar and by state together. January brings the harvest group: Pongal in Tamil Nadu, Lohri in Punjab, Magh Bihu in Assam and Uttarayan in Gujarat. Spring brings the new year group: Ugadi, Gudi Padwa, Baisakhi, Vishu and Bohag Bihu. Then add the north-eastern and tribal festivals with their communities, and last the big fairs. Write each as festival, state, reason.",
+      "Mains asks the tribe, the place of a fair or the river of a mela. It also asks pairs from the north-east, where states are easily confused. Festivals shared by many states, such as Makar Sankranti, are asked by their local names. Dates that follow the moon change each year, so do not learn exact dates for them. Learn the month or the season only."
+    ],
+    "topics": [
+      {
+        "name": "State-wise festivals",
+        "what": "The main regional festival that each state is known for.",
+        "explain": "Pongal is the harvest festival of Tamil Nadu and Onam of Kerala. Assam has three Bihus in a year. Baisakhi and Lohri belong to Punjab. Ugadi is the new year in Karnataka, Andhra Pradesh and Telangana, and Gudi Padwa in Maharashtra. Chhath, the worship of the Sun god, is linked with Bihar. Bathukamma is the flower festival of Telangana. Durga Puja is the great festival of West Bengal.",
+        "tip": "One harvest, many names: Pongal, Lohri, Magh Bihu, Uttarayan and Makar Sankranti all fall in mid January."
+      },
+      {
+        "name": "Tribal festivals",
+        "what": "Festivals of tribal communities, tied to nature, sowing and harvest.",
+        "explain": "The Hornbill Festival of Nagaland runs from 1 to 10 December and brings all Naga tribes together. Chapchar Kut is the spring festival of Mizoram. Wangala is the harvest festival of the Garo people of Meghalaya. Sarhul, the worship of the sal tree, is celebrated by tribes of Jharkhand. Losar is the Tibetan new year, celebrated in Ladakh, Sikkim and Arunachal Pradesh. Medaram Jatara is a tribal fair of Telangana.",
+        "tip": "The Hornbill Festival starts on 1 December, which is also the formation day of Nagaland. One date answers two questions."
+      },
+      {
+        "name": "Cultural fairs",
+        "what": "Large gatherings, called melas, for trade, pilgrimage or culture.",
+        "explain": "The Kumbh Mela is held in turn at four places: Prayagraj, Haridwar, Ujjain and Nashik. UNESCO listed it as intangible cultural heritage in 2017. The Pushkar Fair in Rajasthan is known for camels. The Sonepur Mela in Bihar is a famous cattle fair. The Surajkund Mela in Haryana is a crafts fair. The Gangasagar Mela is held in West Bengal, where the Ganga meets the sea.",
+        "tip": "Kumbh rivers: Prayagraj at the meeting of the Ganga and Yamuna, Haridwar on the Ganga, Ujjain on the Shipra and Nashik on the Godavari."
+      }
+    ],
+    "example": {
+      "intro": "This shows how to place a tribal fair by ruling out the states of the other options.",
+      "text": "Q. The Medaram Jatara, a large tribal fair held once\nin two years, was in the news. It is held in which\nstate?\n(a) Chhattisgarh  (b) Odisha\n(c) Telangana  (d) Andhra Pradesh\n\nStep 1. Recall the best known tribal event of each.\nChhattisgarh: Bastar Dussehra. Strike (a).\nOdisha: Nuakhai and Rath Yatra. Strike (b).\nStep 2. Two Telugu states remain. Medaram is a\nvillage in the forests of Telangana, and the fair\nhonours Sammakka and Saralamma.\nStep 3. Bathukamma and Bonalu also belong to\nTelangana, so its festival list is long.\n\nAnswer: (c) Telangana.\nTrap: Andhra Pradesh was one state with Telangana\nuntil 2014, so older books may print it."
+    },
+    "table": {
+      "title": "Festivals and fairs by state",
+      "head": [
+        "Festival or fair",
+        "State or UT",
+        "Note"
+      ],
+      "rows": [
+        [
+          "Pongal",
+          "Tamil Nadu",
+          "Harvest festival in January"
+        ],
+        [
+          "Onam",
+          "Kerala",
+          "King Mahabali, boat races"
+        ],
+        [
+          "Bihu",
+          "Assam",
+          "Three Bihus in a year"
+        ],
+        [
+          "Baisakhi",
+          "Punjab",
+          "Harvest festival in April"
+        ],
+        [
+          "Lohri",
+          "Punjab",
+          "Bonfire festival in January"
+        ],
+        [
+          "Uttarayan",
+          "Gujarat",
+          "Kite festival in January"
+        ],
+        [
+          "Gudi Padwa",
+          "Maharashtra",
+          "New year"
+        ],
+        [
+          "Ugadi",
+          "Karnataka, Andhra Pradesh, Telangana",
+          "New year"
+        ],
+        [
+          "Durga Puja",
+          "West Bengal",
+          "UNESCO list, 2021"
+        ],
+        [
+          "Chhath",
+          "Bihar",
+          "Worship of the Sun god"
+        ],
+        [
+          "Bathukamma",
+          "Telangana",
+          "Flower festival"
+        ],
+        [
+          "Hornbill Festival",
+          "Nagaland",
+          "1 to 10 December"
+        ],
+        [
+          "Losar",
+          "Ladakh",
+          "Tibetan new year"
+        ],
+        [
+          "Chapchar Kut",
+          "Mizoram",
+          "Spring festival"
+        ],
+        [
+          "Wangala",
+          "Meghalaya",
+          "Garo harvest festival"
+        ],
+        [
+          "Sarhul",
+          "Jharkhand",
+          "Tribal worship of the sal tree"
+        ],
+        [
+          "Medaram Jatara",
+          "Telangana",
+          "Tribal fair once in two years"
+        ],
+        [
+          "Pushkar Fair",
+          "Rajasthan",
+          "Camel fair"
+        ],
+        [
+          "Sonepur Mela",
+          "Bihar",
+          "Cattle fair"
+        ],
+        [
+          "Kumbh Mela",
+          "Four cities by turn",
+          "UNESCO list, 2017"
+        ]
+      ]
+    },
+    "shortcuts": [
+      "January harvest set: Pongal - Tamil Nadu, Lohri - Punjab, Magh Bihu - Assam, Uttarayan - Gujarat.",
+      "New year set: Ugadi - Karnataka and the Telugu states, Gudi Padwa - Maharashtra, Vishu - Kerala, Baisakhi - Punjab.",
+      "North-east set: Hornbill - Nagaland, Chapchar Kut - Mizoram, Wangala - Meghalaya, Losar - Arunachal Pradesh and Sikkim.",
+      "Kumbh has four homes: Prayagraj, Haridwar, Ujjain and Nashik."
+    ],
+    "mistakes": [
+      "Placing the Hornbill Festival in Mizoram or Manipur. It belongs to Nagaland.",
+      "Learning exact dates of festivals that follow the moon. They shift every year.",
+      "Mixing the Pushkar camel fair of Rajasthan with the Sonepur cattle fair of Bihar."
+    ],
+    "task": "Draw a twelve-month calendar on one page. Write at least two festivals with their states in each month, using the season and not the exact date. Add five fairs with their places at the bottom. Check new UNESCO listings on ich.unesco.org.",
+    "questions": [
+      {
+        "q": "Onam is the main festival of which state?",
+        "options": [
+          "Tamil Nadu",
+          "Karnataka",
+          "Kerala",
+          "Goa"
+        ],
+        "answer": 2,
+        "why": "Onam is the harvest festival of Kerala and marks the yearly visit of King Mahabali."
+      },
+      {
+        "q": "The Hornbill Festival is celebrated in which state?",
+        "options": [
+          "Nagaland",
+          "Mizoram",
+          "Manipur",
+          "Arunachal Pradesh"
+        ],
+        "answer": 0,
+        "why": "The Hornbill Festival is held in Nagaland from 1 to 10 December every year."
+      },
+      {
+        "q": "Chhath Puja is mainly a worship of which deity?",
+        "options": [
+          "Moon god",
+          "Sun god",
+          "Rain god",
+          "Fire god"
+        ],
+        "answer": 1,
+        "why": "In Chhath, devotees stand in water and offer prayers to the setting and the rising Sun."
+      },
+      {
+        "q": "The Pushkar Fair, known for its camel trade, is held in which state?",
+        "options": [
+          "Gujarat",
+          "Haryana",
+          "Bihar",
+          "Rajasthan"
+        ],
+        "answer": 3,
+        "why": "The Pushkar Fair is held at Pushkar near Ajmer in Rajasthan. Bihar is known for the Sonepur cattle fair."
+      },
+      {
+        "q": "Consider these statements. 1. The Kumbh Mela is held at Prayagraj, Haridwar, Ujjain and Nashik. 2. Sarhul is a tribal festival of Jharkhand. 3. Bathukamma is a festival of Kerala. Which are correct?",
+        "options": [
+          "1 and 2 only",
+          "2 and 3 only",
+          "1 and 3 only",
+          "1, 2 and 3"
+        ],
+        "answer": 0,
+        "why": "Statements 1 and 2 are correct. Bathukamma is the flower festival of Telangana, so statement 3 is wrong."
+      }
+    ],
+    "prompt": "Name a month and ask me which Indian festivals and fairs fall in it and in which states. Go through six months this way, wait for my answers, and correct any north-eastern festival I place in the wrong state."
+  }
+]

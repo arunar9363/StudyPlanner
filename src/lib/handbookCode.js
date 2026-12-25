@@ -1,6 +1,6 @@
 const languageLabels = {
   bash: 'Bash', css: 'CSS', dockerfile: 'Dockerfile', html: 'HTML', java: 'Java', javascript: 'JavaScript',
-  js: 'JavaScript', json: 'JSON', jsx: 'JSX', python: 'Python', py: 'Python', sql: 'SQL',
+  js: 'JavaScript', json: 'JSON', jsx: 'JSX', properties: 'Properties', python: 'Python', py: 'Python', sql: 'SQL',
   ts: 'TypeScript', tsx: 'TSX', typescript: 'TypeScript', xml: 'XML', yaml: 'YAML', yml: 'YAML',
 }
 

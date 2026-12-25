@@ -1,0 +1,1664 @@
+[
+  {
+    "n": 1,
+    "goal": "explain what an AI engineer builds, create a Python project with uv and keep an API key safe.",
+    "lesson": [
+      "Think of a tiffin service that hires a very well-read cook. You do not train the cook from childhood. You give clear orders, good ingredients and a checking step before the box leaves. AI engineering is similar. Someone else has already trained a large model on huge amounts of text. You build a useful product around it: you decide what goes in, check what comes out, and connect it to real data and real users.",
+      "A model is a program whose behaviour was learned from examples instead of being written as rules. Your code sends it some text over the internet, together with a secret key that says who you are. This is one model call. The model returns new text, and your code shows it, stores it or rejects it. The model can be wrong while sounding sure, so the code around it matters as much as the model.",
+      "Before any AI code, you need a clean project. Each project should have its own Python version and its own packages, so that one project cannot break another. A tool called uv does this. It creates the project, downloads packages, writes down their exact versions and runs your files. Another developer can then get the same setup with one command. You will use this same project through the whole course.",
+      "Professionals start with the smallest thing that works, then measure it. They ask three questions about every feature: is the answer good enough, is it fast enough, and can we afford it for every user? Most early trouble is not about AI at all. It is a package installed in the wrong place, or a secret key pasted into code and pushed to GitHub. Fix both habits on the first day."
+    ],
+    "topics": [
+      {
+        "name": "The AI engineer role",
+        "what": "An AI engineer builds dependable products on top of trained models.",
+        "explain": "Compare three jobs. A data analyst explains what happened in the past. A machine learning engineer trains models from data. An AI engineer mostly takes a model that already exists and turns it into a working feature. For example, a college wants a help desk that answers fee questions from its own rule book. The AI engineer writes the code, connects the documents, tests the answers and keeps it running.",
+        "tip": "Job titles overlap a lot between companies. Read what the work is, not only the title."
+      },
+      {
+        "name": "Models, apps and systems",
+        "what": "The model gives text, the app serves people, and the system keeps it all working.",
+        "explain": "A model is the engine. An app is the car that a person drives. A system is the car plus fuel, roads and repairs. In a bank help chat, the model writes the reply. The app has the chat box and login. The system adds the bank's documents, permission checks, logs, tests and a human to take over. Changing the model changes only one part of this.",
+        "tip": "When an answer is bad, first ask which part failed. Often the model was fine but received the wrong document."
+      },
+      {
+        "name": "What a model call does",
+        "what": "A model call sends text to a model and gets new text back.",
+        "explain": "Your program sends a request with your instructions and the user's message. The model reads the text as small pieces called tokens, which are words or parts of words. It then produces its reply one token at a time. The model itself keeps no memory of your last call. If you ask \"What is its price?\" in a new call, it does not know what \"its\" means unless you send the earlier messages again.",
+        "tip": "Treat every reply as a draft from outside your program. Check it before you store it or act on it."
+      },
+      {
+        "name": "Quality, speed and cost",
+        "what": "Every AI feature balances how good, how fast and how costly it is.",
+        "explain": "Providers usually charge for the tokens you send and the tokens you receive. Suppose one answer costs 20 paise. For 50 test calls that is Rs 10. For 10,000 users asking 5 questions a day it is Rs 10,000 every day. A bigger model may answer better but cost more and respond more slowly. So you choose the smallest model that passes your own tests.",
+        "tip": "Look up current prices on the provider's own pricing page. They change often, so never copy a number from an old blog post."
+      },
+      {
+        "name": "Python project setup with uv",
+        "what": "uv creates a project, installs its packages and runs your files.",
+        "explain": "Run uv init to create a project folder. The file pyproject.toml lists the packages you asked for. When you run uv add numpy, uv installs it inside a hidden folder called .venv, which belongs only to this project. It also writes uv.lock, a list of the exact versions. A teammate runs uv sync and gets the same packages. You start files with uv run, so the right Python is always used.",
+        "tip": "Commit pyproject.toml and uv.lock to Git. Never commit the .venv folder, because uv can build it again."
+      },
+      {
+        "name": "API keys and secrets",
+        "what": "An API key is a secret password that lets your code use a paid service.",
+        "explain": "An API is a way for one program to use another program. The provider gives you a key, like a UPI PIN for your code. Anyone who has the key can spend your money. So keep it out of your code. Put it in a file named .env, and let your program read it from the environment, which is a set of named values given to a program when it starts.",
+        "tip": "Set a spending limit in your provider account. If a key is ever leaked, cancel it and make a new one at once. Deleting the file is not enough."
+      }
+    ],
+    "examples": [
+      {
+        "title": "Create the project and run it",
+        "lang": "bash",
+        "code": "# Check that uv is installed\nuv --version\n\n# Create a simple project folder with a sample main.py\nuv init --no-package --python 3.14 ai-course\ncd ai-course\n\n# Run the sample file\nuv run main.py\n\n# Add two packages that you will use in later chapters\nuv add numpy pandas",
+        "explain": "The option --no-package asks for a plain project with a main.py file, which is the easiest kind for learning. uv downloads Python 3.14 if you do not have it. The first run creates the .venv folder and prints Hello from ai-course! The last command installs two packages and records them for your teammates."
+      },
+      {
+        "title": "Settings file .env",
+        "lang": "properties",
+        "code": "# .env - keep this file on your computer only.\n# One setting per line, with no spaces around the equals sign.\n\n# The secret key from your AI provider\nAPI_KEY=paste-your-key-here\n\n# The model name, copied from your provider's model list\nMODEL=paste-a-model-name-here",
+        "explain": "Each line is a name and a value. This file sits next to pyproject.toml. The .gitignore file that uv creates does not mention .env, so open .gitignore in your editor and add a new line with only .env in it. Git will then leave this file out of your commits."
+      },
+      {
+        "title": "Read the settings: settings_check.py",
+        "lang": "python",
+        "code": "import os\n\n# Read two settings. Use an empty text if one is missing.\nkey = os.environ.get(\"API_KEY\", \"\")\nmodel = os.environ.get(\"MODEL\", \"\")\n\nif key == \"\":\n    print(\"API_KEY is missing. Check your .env file.\")\nelse:\n    # Never print the key itself. Its length is enough.\n    print(\"API_KEY found, length\", len(key))\n\nif model == \"\":\n    print(\"MODEL is missing. Check your .env file.\")\nelse:\n    print(\"MODEL is\", model)",
+        "output": "API_KEY found, length 19\nMODEL is paste-a-model-name-here",
+        "explain": "Run it with: uv run --env-file .env settings_check.py. The option loads the file before Python starts. The program uses if and else to choose a message: the lines pushed to the right run only when the test is true. Without the option, both settings are reported as missing. The output here uses the placeholder values from the file above."
+      }
+    ],
+    "table": {
+      "title": "Files in your project",
+      "head": [
+        "File or folder",
+        "What it holds",
+        "Commit to Git?"
+      ],
+      "rows": [
+        [
+          "pyproject.toml",
+          "Project name and the packages you asked for",
+          "Yes"
+        ],
+        [
+          "uv.lock",
+          "Exact versions of every package",
+          "Yes"
+        ],
+        [
+          ".python-version",
+          "The Python version for this project",
+          "Yes"
+        ],
+        [
+          ".gitignore",
+          "Names of files that Git must skip",
+          "Yes"
+        ],
+        [
+          ".venv",
+          "The installed packages",
+          "No"
+        ],
+        [
+          ".env",
+          "Secret keys and settings",
+          "Never"
+        ]
+      ]
+    },
+    "lab": {
+      "title": "Set up your course project",
+      "steps": [
+        "Open the uv installation page linked below and run the one command given for your system. Open a new terminal window afterwards.",
+        "Run uv --version. If the command is not found, close every terminal and try again.",
+        "Create the project with the first example and run main.py.",
+        "Create the .env file with placeholder values. Do not put a real key in it yet.",
+        "Add a line with .env to the .gitignore file, then run git status and check that .env is not listed.",
+        "Save settings_check.py and run it with the --env-file option.",
+        "Run it once more without the option and read the difference."
+      ],
+      "result": "With the option, you see the length of the key and the model name. Without it, both settings are reported as missing. Git does not list your .env file."
+    },
+    "remember": [
+      "The model writes text. Your code decides what to send and what to trust.",
+      "Use one uv project for each piece of work, and start files with uv run.",
+      "Keep keys in .env, keep .env out of Git, and never print a key.",
+      "Judge every AI feature on quality, speed and cost together."
+    ],
+    "mistakes": [
+      "Installing packages with a different tool outside the project. Fix: use uv add inside the project folder, then uv run.",
+      "Writing the API key directly in a Python file. Fix: read it from the environment, and replace the key if it was ever shared.",
+      "Believing an answer because it is written with confidence. Fix: check important answers against a source you trust."
+    ],
+    "task": "Pick one AI feature you use, such as a shopping search or a chat helper. Draw three boxes for its model, its app and its system, and write two things in each. Then write one way it could give a wrong answer, and what the app should do when that happens.",
+    "questions": [
+      {
+        "q": "What does an AI engineer mostly do?",
+        "options": [
+          "Trains every model from the beginning",
+          "Builds working products around existing models",
+          "Repairs the computers that run models",
+          "Writes reports about past sales"
+        ],
+        "answer": 1,
+        "why": "The main work is turning a trained model into a dependable feature, with code, data and tests around it."
+      },
+      {
+        "q": "Your teammate downloads your project. Which file gives them the same exact package versions?",
+        "options": [
+          "README.md",
+          ".gitignore",
+          "uv.lock",
+          "main.py"
+        ],
+        "answer": 2,
+        "why": "uv.lock records the exact version of every package. Running uv sync installs from it."
+      },
+      {
+        "q": "You ask a model a question in one call, then ask \"Why?\" in a separate new call. What happens?",
+        "options": [
+          "The model remembers the first question",
+          "The provider rejects any short question",
+          "The model asks your program for the history",
+          "The model does not know what \"Why?\" refers to"
+        ],
+        "answer": 3,
+        "why": "The model keeps no memory between calls. Your program must send the earlier messages again."
+      },
+      {
+        "q": "You find that your real API key was pushed to a public GitHub page an hour ago. What should you do first?",
+        "options": [
+          "Cancel the key with the provider and create a new one",
+          "Delete the file and push again",
+          "Rename the variable in your code",
+          "Make the page private and keep using the key"
+        ],
+        "answer": 0,
+        "why": "Someone may already have copied the key, and Git history still holds it. Only cancelling the key makes it useless."
+      },
+      {
+        "q": "One answer costs 30 paise. You expect 2,000 users asking 4 questions each day. What is the daily cost?",
+        "options": [
+          "Rs 240",
+          "Rs 600",
+          "Rs 2,400",
+          "Rs 24,000"
+        ],
+        "answer": 2,
+        "why": "2,000 users times 4 questions is 8,000 answers. 8,000 times Rs 0.30 is Rs 2,400."
+      }
+    ],
+    "prompt": "I am new to AI engineering. Ask me to describe one app idea in two sentences. Then ask me, one question at a time, what the model does, what the app does and what the rest of the system does. Correct me in simple English and end with the smallest first version I could build.",
+    "links": [
+      {
+        "name": "uv: Installing uv",
+        "url": "https://docs.astral.sh/uv/getting-started/installation/"
+      },
+      {
+        "name": "uv: Working on projects",
+        "url": "https://docs.astral.sh/uv/guides/projects/"
+      },
+      {
+        "name": "uv: Creating projects",
+        "url": "https://docs.astral.sh/uv/concepts/projects/init/"
+      },
+      {
+        "name": "uv: Configuration files and .env",
+        "url": "https://docs.astral.sh/uv/concepts/configuration-files/"
+      }
+    ]
+  },
+  {
+    "n": 2,
+    "goal": "write small Python programs that hold data, make decisions, save to a file and handle errors.",
+    "lesson": [
+      "Imagine the notebook in a kirana shop. Each page has names, amounts and dates. The owner adds lines, looks things up, totals a column and crosses out mistakes. A Python program does the same work with data in the computer's memory. AI programs are mostly this kind of code: collect some text, arrange it, send it somewhere, read the reply and save it. If you are comfortable with basic Python, the AI part becomes a small extra step.",
+      "Python runs your file from the top to the bottom, one line at a time. You store values in named variables. You group many values in lists and dictionaries. An if statement chooses between paths, and a loop repeats work for each item. A function gives a name to a block of steps, so you can use it again. Spaces at the start of a line matter, because they show which lines belong together.",
+      "Data in memory disappears when the program ends, so you save it to a file. JSON is the most common format for this. It is plain text that looks almost like Python lists and dictionaries, and nearly every AI service sends and receives it. Real input is messy: a file is missing, or an amount says \"free\" instead of a number. Python then raises an error, and your code can catch it and decide what to do.",
+      "Good programmers write short functions that do one job, and run the code after every few lines. When something breaks, they read the last line of the error message first, because it names the problem. The lines above it show where it happened. Beginners often write fifty lines before the first run, or hide every error with a catch-all. Both make a small mistake very hard to find."
+    ],
+    "topics": [
+      {
+        "name": "Variables and data types",
+        "what": "A variable is a name for a value, and every value has a type.",
+        "explain": "Write name = \"Asha\" and Python remembers the text under that name. Common types are str for text, int for whole numbers, float for decimals, bool for True or False, and None for nothing. The type changes what an action means: 2 + 3 is 5, but \"2\" + \"3\" is \"23\". Convert with int(\"2\") or float(\"2.5\"). An f-string such as f\"Hi {name}\" puts a value inside text.",
+        "tip": "Values from files, forms and models often arrive as text. Convert them once, as soon as they enter your program."
+      },
+      {
+        "name": "Lists and dictionaries",
+        "what": "A list keeps items in order, and a dictionary finds values by name.",
+        "explain": "A list is like a queue: fees = [500, 700, 650]. Counting starts at 0, so fees[0] is 500 and fees[-1] is the last item. Add one with fees.append(800). A dictionary is like a contact list: student = {\"name\": \"Asha\", \"year\": 2}, and student[\"name\"] gives \"Asha\". Asking for a missing key raises a KeyError, but student.get(\"phone\") gives None instead.",
+        "tip": "A list of dictionaries is the most common shape for records. AI chat messages are stored this way too."
+      },
+      {
+        "name": "Conditions and loops",
+        "what": "A condition chooses what to do, and a loop repeats work for each item.",
+        "explain": "An if statement runs its indented lines only when the test is true: if amount > 500: print(\"Ask first\"). Add elif for another test and else for everything left. A for loop takes each item from a list in turn: for fee in fees: total = total + fee. A while loop repeats as long as a test stays true. Use == to compare two values, because a single = stores a value.",
+        "tip": "Prefer a for loop when you have a collection. With a while loop, always make sure that something will end it."
+      },
+      {
+        "name": "Functions",
+        "what": "A function is a named block of steps that takes inputs and returns a result.",
+        "explain": "Think of a juice machine: fruit goes in, juice comes out. Write def add_tax(price, rate=5): and, on the next line with spaces before it, return price + price * rate / 100. Then add_tax(200) gives 210.0, because rate uses its default value of 5. add_tax(200, 18) gives 236.0. The word return sends the result back. Printing only shows it on the screen.",
+        "tip": "Name functions with a verb, such as load_payments. If you need the word \"and\" in the name, split it into two functions."
+      },
+      {
+        "name": "Files and JSON",
+        "what": "Files keep data after the program ends, and JSON stores it as structured text.",
+        "explain": "json.dumps turns Python data into JSON text, and json.loads turns the text back into data. For example, json.loads('{\"seats\": 2}')[\"seats\"] gives 2. Path from the pathlib module points to a file and can read or write its text. JSON looks a little different from Python: it uses true, false and null, and needs double quotes around names.",
+        "tip": "Always pass encoding=\"utf-8\" when you read or write text. Hindi, Tamil and the rupee sign can break without it."
+      },
+      {
+        "name": "Errors and exceptions",
+        "what": "An exception is Python's signal that it could not finish a step.",
+        "explain": "Calling int(\"two\") raises a ValueError. If nothing handles it, the program stops and prints a report called a traceback. Put the risky line inside try, and the plan for failure inside except ValueError. For example, a program that reads 100 payments can note one bad line and continue with the other 99. You can also start an error yourself: raise ValueError(\"amount must be more than zero\").",
+        "tip": "Catch only the errors you expect and know how to handle. Let the rest stop the program, so that you can see and fix them."
+      }
+    ],
+    "examples": [
+      {
+        "title": "Total spending by kind: spending.py",
+        "lang": "python",
+        "code": "# Each payment is a dictionary. All payments sit in one list.\npayments = [\n    {\"to\": \"Tiffin\", \"amount\": 120, \"kind\": \"food\"},\n    {\"to\": \"Metro\", \"amount\": 40, \"kind\": \"travel\"},\n    {\"to\": \"Canteen\", \"amount\": 60, \"kind\": \"food\"},\n    {\"to\": \"Books\", \"amount\": 350, \"kind\": \"study\"},\n]\n\ntotals = {}  # an empty dictionary to collect results\n\nfor payment in payments:\n    kind = payment[\"kind\"]\n    # get() gives 0 the first time we see a kind\n    totals[kind] = totals.get(kind, 0) + payment[\"amount\"]\n\nfor kind, total in totals.items():\n    if total > 150:\n        note = \"high\"\n    else:\n        note = \"ok\"\n    print(f\"{kind}: Rs {total} ({note})\")",
+        "output": "food: Rs 180 (high)\ntravel: Rs 40 (ok)\nstudy: Rs 350 (high)",
+        "explain": "The for loop visits each payment once. The dictionary totals collects one running sum for each kind. The first time a kind appears, get gives 0, so the addition works. The second loop uses items to read each name together with its total, and the f-string builds the line that is printed."
+      },
+      {
+        "title": "Clean an amount and handle bad input: clean_amount.py",
+        "lang": "python",
+        "code": "def clean_amount(text):\n    \"\"\"Turn text such as 'Rs 1,200' into the number 1200.0.\"\"\"\n    text = text.replace(\"Rs\", \"\").replace(\",\", \"\").strip()\n    amount = float(text)  # raises ValueError for bad text\n    if amount <= 0:\n        raise ValueError(\"amount must be more than zero\")\n    return amount\n\n\nfor raw in [\"Rs 1,200\", \"85.50\", \"free\", \"-20\"]:\n    try:\n        print(raw, \"->\", clean_amount(raw))\n    except ValueError as error:\n        print(raw, \"-> skipped:\", error)",
+        "output": "Rs 1,200 -> 1200.0\n85.50 -> 85.5\nfree -> skipped: could not convert string to float: 'free'\n-20 -> skipped: amount must be more than zero",
+        "explain": "One function does one job: it returns a clean number or raises an error. The loop uses try and except, so a bad value is reported and the next value still runs. The variable error holds the message, so you can see why the value was refused."
+      },
+      {
+        "title": "Save payments to a file: save_payments.py",
+        "lang": "python",
+        "code": "import json\nfrom pathlib import Path\n\nFILE = Path(\"payments.json\")\n\n\ndef load_payments():\n    \"\"\"Return saved payments, or an empty list the first time.\"\"\"\n    if not FILE.exists():\n        return []\n    return json.loads(FILE.read_text(encoding=\"utf-8\"))\n\n\ndef add_payment(to, amount, kind):\n    payments = load_payments()\n    payments.append({\"to\": to, \"amount\": amount, \"kind\": kind})\n    text = json.dumps(payments, indent=2, ensure_ascii=False)\n    FILE.write_text(text, encoding=\"utf-8\")\n    return len(payments)\n\n\ncount = add_payment(\"Tiffin\", 120, \"food\")\nprint(\"Payments saved:\", count)\nprint(\"Last one:\", load_payments()[-1])",
+        "output": "Payments saved: 1\nLast one: {'to': 'Tiffin', 'amount': 120, 'kind': 'food'}",
+        "explain": "The first run finds no file, starts with an empty list and creates payments.json. Every later run reads the file, adds one more payment and writes it back, so the count goes up by one. The option ensure_ascii=False keeps Indian scripts readable in the file. This output is from the first run."
+      }
+    ],
+    "table": {
+      "title": "Python types you will use every day",
+      "head": [
+        "Type",
+        "Example",
+        "Use it for"
+      ],
+      "rows": [
+        [
+          "str",
+          "\"Pune\"",
+          "Text, prompts and replies"
+        ],
+        [
+          "int",
+          "3",
+          "Counts and seats"
+        ],
+        [
+          "float",
+          "99.5",
+          "Measurements and scores"
+        ],
+        [
+          "bool",
+          "True",
+          "Yes or no choices"
+        ],
+        [
+          "None",
+          "None",
+          "A value that is missing"
+        ],
+        [
+          "list",
+          "[10, 20]",
+          "Many items in order"
+        ],
+        [
+          "dict",
+          "{\"city\": \"Pune\"}",
+          "Named fields of one record"
+        ]
+      ]
+    },
+    "lab": {
+      "title": "Build a small expense tracker",
+      "steps": [
+        "Inside your ai-course folder, make a folder named ch02 and open a terminal in it.",
+        "Save the three examples there. Run the first with uv run spending.py.",
+        "In save_payments.py, change the add_payment line to a real payment of yours. Run the file three times with different payments.",
+        "Open payments.json in your editor and look at the text that was saved.",
+        "Write a file named report.py. Load payments.json, total each kind as in spending.py and print the result.",
+        "Break the JSON file on purpose by deleting one bracket. Run report.py and read the last line of the traceback.",
+        "Handle json.JSONDecodeError in report.py with a clear message, then repair the file."
+      ],
+      "result": "report.py prints one total for each kind of spending. When the file is damaged, it prints your own message instead of a long traceback."
+    },
+    "remember": [
+      "Choose a list for order and a dictionary for named fields.",
+      "Return a value from a function when other code needs it. Print only for people to read.",
+      "Read the last line of a traceback first.",
+      "Convert and check input at the moment it enters your program."
+    ],
+    "mistakes": [
+      "Mixing text and numbers, so that \"40\" + \"60\" becomes \"4060\". Fix: convert the text with int or float first.",
+      "Writing except: with nothing after it, which hides every problem. Fix: name the error you expect, such as except ValueError.",
+      "Opening a file with \"w\" to add a line, which deletes the old content. Fix: read the data, change it, then write all of it back."
+    ],
+    "task": "Write a program for a class library. Keep books in a JSON file, each with a title, an author and a borrower that may be null. Write functions to add a book, lend it and return it. Lending a book that is already lent must raise a clear error, and the program must survive it.",
+    "questions": [
+      {
+        "q": "What is the result of \"5\" + \"5\" in Python?",
+        "options": [
+          "10",
+          "55 as a number",
+          "\"55\" as text",
+          "An error"
+        ],
+        "answer": 2,
+        "why": "Both values are text, and + joins text. Convert them with int first if you want 10."
+      },
+      {
+        "q": "You have marks = [61, 74, 88]. Which value is marks[1]?",
+        "options": [
+          "74",
+          "61",
+          "88",
+          "1"
+        ],
+        "answer": 0,
+        "why": "Positions start at 0, so position 1 is the second item."
+      },
+      {
+        "q": "student is {\"name\": \"Ravi\"}. What does student.get(\"phone\", \"not given\") return?",
+        "options": [
+          "It raises a KeyError",
+          "None",
+          "An empty text",
+          "\"not given\""
+        ],
+        "answer": 3,
+        "why": "get returns the second value when the key is missing. Square brackets would raise a KeyError."
+      },
+      {
+        "q": "A function ends with print(total) and has no return. You write result = add_all(prices). What is in result?",
+        "options": [
+          "The total",
+          "None",
+          "The text of the total",
+          "An error message"
+        ],
+        "answer": 1,
+        "why": "Printing shows a value on the screen but does not send it back. A function without return gives None."
+      },
+      {
+        "q": "A program reads 500 amounts from a file, and three of them are the word \"pending\". What is the best design?",
+        "options": [
+          "Let the program stop at the first bad value",
+          "Wrap the whole program in one except that does nothing",
+          "Handle ValueError for each amount and report the skipped ones",
+          "Treat every bad value as 0 without telling anyone"
+        ],
+        "answer": 2,
+        "why": "Handling the error for each item saves the good ones, and the report keeps the problem visible."
+      }
+    ],
+    "prompt": "I am learning basic Python. Give me one small exercise at a time about lists, dictionaries, functions or JSON, using examples from daily life in India. Wait for my code. Tell me what is wrong with a hint first, and show the full answer only if I ask for it.",
+    "links": [
+      {
+        "name": "Python tutorial: Data structures",
+        "url": "https://docs.python.org/3/tutorial/datastructures.html"
+      },
+      {
+        "name": "Python tutorial: Errors and exceptions",
+        "url": "https://docs.python.org/3/tutorial/errors.html"
+      },
+      {
+        "name": "Python library: json",
+        "url": "https://docs.python.org/3/library/json.html"
+      },
+      {
+        "name": "Python library: pathlib",
+        "url": "https://docs.python.org/3/library/pathlib.html"
+      }
+    ]
+  },
+  {
+    "n": 3,
+    "goal": "write Python that checks its own input, makes several web requests at once and is covered by tests.",
+    "lesson": [
+      "At a railway counter, a clerk checks your form before touching the booking system. Is the name filled in? Is the number of seats allowed? A wrong form comes back to you at once, with the reason. Real programs need the same counter. Data comes from users, from other companies and from AI models, and all of them make mistakes. Checking at the entrance is far cheaper than finding a broken booking next week.",
+      "Python gives you several tools for this. Type hints write down what each function expects. Classes describe the shape of a record. Pydantic, a widely used package, turns that shape into a real check: it accepts good data, converts simple cases and lists every problem in bad data. AI engineers use Pydantic all the time, because a model's reply is exactly the kind of input that you should not trust.",
+      "The second skill is waiting well. A call to an AI model may take several seconds, and your program does nothing during that time. With async code, one program can start many requests and wait for all of them together, like a waiter who takes orders from five tables instead of standing at one. The third skill is testing: small functions that run your code and check the result, every time you change something.",
+      "On a team, these habits are normal. Data is validated where it enters, functions carry type hints, every web request has a timeout, and tests run before code is merged. The usual trouble comes from half measures. Type hints alone do not stop wrong data while the program runs. One slow normal call inside async code makes everything wait. A test that needs the live internet will fail on a bad day."
+    ],
+    "topics": [
+      {
+        "name": "Type hints",
+        "what": "Type hints state which types a function takes and returns.",
+        "explain": "Write def fare(km: float, seats: int = 1) -> float: and a reader knows at once how to use it. list[str] means a list of texts. str | None means text or nothing. Your editor uses the hints to suggest names and to warn you when you pass the wrong thing. Python itself does not check them when the program runs, so fare(\"ten\") will still start and then fail inside.",
+        "tip": "Add hints to every function that other files use. A type checker can then find mistakes without running the program."
+      },
+      {
+        "name": "Classes and dataclasses",
+        "what": "A class describes a kind of object, and a dataclass is a short way to write one.",
+        "explain": "A class is like a blank form, and each object is one filled form. A class can hold data and also functions, which are then called methods. For a class that mainly holds data, write @dataclass above it and list the fields, such as repo: str. Python then writes the setup code for you. You create an object with Result(\"demo\", \"ok\") and read a field with result.text.",
+        "tip": "Use a dataclass for data that your own code creates. Use Pydantic when the data comes from outside."
+      },
+      {
+        "name": "Data validation with Pydantic",
+        "what": "Pydantic checks outside data against a class and explains what is wrong.",
+        "explain": "Your class inherits from BaseModel, which means it receives all of BaseModel's abilities. Then you list fields with types and limits, such as seats: int = Field(ge=1, le=6), where ge means at least and le means at most. Booking.model_validate(data) checks a dictionary, and model_validate_json checks JSON text. The text \"2\" becomes the number 2. The value 9 raises a ValidationError that names the field.",
+        "tip": "Keep these models in one file and use them at every entrance. In chapter 11 the same models will check the output of an AI model."
+      },
+      {
+        "name": "Async and await",
+        "what": "Async code lets one program do other work while it waits.",
+        "explain": "async def creates a function that can pause. The word await marks the place where it may pause until a result is ready. asyncio.gather starts several of them together and returns their results in the same order. If three requests take 2 seconds each, one after another they need about 6 seconds. Together they need about 2. Async helps with waiting, not with heavy calculation.",
+        "tip": "Limit how many requests run at the same time. Services refuse clients that send too many at once."
+      },
+      {
+        "name": "HTTP requests",
+        "what": "HTTP is the set of rules programs use to ask for things over the web.",
+        "explain": "A request has a method and an address. GET reads something, and POST sends something. The reply has a status code: 200 means success, 404 means not found, 429 means too many requests, and codes from 500 mean trouble on the server. The httpx package sends requests from Python. Call raise_for_status() to turn 4xx and 5xx codes into errors, and json() to read a JSON reply.",
+        "tip": "Always set a timeout. Without a sensible limit, one slow service can make your whole program appear frozen."
+      },
+      {
+        "name": "Testing with pytest",
+        "what": "A test runs a piece of your code and checks that the result is right.",
+        "explain": "pytest finds files named like test_bookings.py and runs every function whose name starts with test_. Inside, you write a plain check: assert total_fare(booking) == 900. If it is false, the test fails and pytest shows both values. pytest.raises checks that bad input is refused. The parametrize mark runs one test with several inputs, so you do not copy the code.",
+        "tip": "When you find a bug, first write a test that fails because of it, then fix the code. The bug cannot return unnoticed."
+      }
+    ],
+    "examples": [
+      {
+        "title": "Check a booking: bookings.py",
+        "lang": "python",
+        "code": "from pydantic import BaseModel, Field, ValidationError\n\n\nclass Booking(BaseModel):\n    name: str = Field(min_length=1)\n    seats: int = Field(ge=1, le=6)  # from 1 to 6\n    fare: float = Field(gt=0)  # fare for one seat\n    coach: str | None = None  # may be missing\n\n\ndef total_fare(booking: Booking) -> float:\n    return booking.seats * booking.fare\n\n\nif __name__ == \"__main__\":\n    good = '{\"name\": \"Asha\", \"seats\": \"2\", \"fare\": 450}'\n    booking = Booking.model_validate_json(good)\n    print(booking)\n    print(\"Total:\", total_fare(booking))\n\n    bad = {\"name\": \"Ravi\", \"seats\": 9}\n    try:\n        Booking.model_validate(bad)\n    except ValidationError as error:\n        for problem in error.errors():\n            print(problem[\"loc\"], problem[\"msg\"])",
+        "output": "name='Asha' seats=2 fare=450.0 coach=None\nTotal: 900.0\n('seats',) Input should be less than or equal to 6\n('fare',) Field required",
+        "explain": "Pydantic converts the text \"2\" to the number 2 and fills in None for the missing coach. For Ravi it reports both problems together: too many seats, and no fare. The line if __name__ == \"__main__\" means that the code below it runs only when you start this file directly, not when another file imports it."
+      },
+      {
+        "title": "Test it: test_bookings.py",
+        "lang": "python",
+        "code": "import pytest\nfrom pydantic import ValidationError\n\nfrom bookings import Booking, total_fare\n\n\ndef test_total_is_seats_times_fare():\n    booking = Booking(name=\"Asha\", seats=3, fare=99.9)\n    # approx allows tiny rounding differences in decimals\n    assert total_fare(booking) == pytest.approx(299.7)\n\n\n@pytest.mark.parametrize(\"seats\", [0, 7, \"two\"])\ndef test_wrong_seat_counts_are_rejected(seats):\n    with pytest.raises(ValidationError):\n        Booking(name=\"Ravi\", seats=seats, fare=100)",
+        "explain": "Run uv run pytest in the same folder. The first test checks the calculation, and approx avoids a false failure from decimal rounding. The second test runs three times, once for each wrong value, and passes only when a ValidationError appears. So pytest reports four passed tests in total."
+      },
+      {
+        "title": "Ask for three pages together: fetch_projects.py",
+        "lang": "python",
+        "code": "import asyncio\nfrom dataclasses import dataclass\n\nimport httpx\n\nBASE = \"https://api.github.com/repos/\"\nREPOS = [\"pydantic/pydantic\", \"pandas-dev/pandas\", \"no/such-repo\"]\n\n\n@dataclass\nclass Result:\n    repo: str\n    text: str\n\n\nasync def fetch(client: httpx.AsyncClient, repo: str) -> Result:\n    try:\n        response = await client.get(BASE + repo)\n        response.raise_for_status()  # 4xx and 5xx become errors\n        return Result(repo, response.json()[\"language\"])\n    except httpx.HTTPStatusError as error:\n        return Result(repo, f\"failed: {error.response.status_code}\")\n    except httpx.RequestError as error:\n        return Result(repo, f\"no answer: {type(error).__name__}\")\n\n\nasync def main() -> None:\n    async with httpx.AsyncClient(timeout=10) as client:\n        jobs = [fetch(client, repo) for repo in REPOS]\n        for result in await asyncio.gather(*jobs):\n            print(result.repo, \"->\", result.text)\n\n\nasyncio.run(main())",
+        "output": "pydantic/pydantic -> Python\npandas-dev/pandas -> Python\nno/such-repo -> failed: 404",
+        "explain": "fetch returns a Result in every case, so one failure does not lose the other answers. One client is shared by all requests, which saves connection time. gather keeps the original order. The third address does not exist, so GitHub answers 404. This public address allows only a limited number of requests each hour without an account."
+      }
+    ],
+    "table": {
+      "title": "Which tool for which job",
+      "head": [
+        "Tool",
+        "Checks at run time?",
+        "Best for"
+      ],
+      "rows": [
+        [
+          "Type hints",
+          "No",
+          "Clear functions and help from the editor"
+        ],
+        [
+          "Dataclass",
+          "No",
+          "Data made by your own code"
+        ],
+        [
+          "Pydantic model",
+          "Yes",
+          "Data from users, files, APIs and AI models"
+        ],
+        [
+          "pytest",
+          "When you run tests",
+          "Proof that behaviour is still right"
+        ]
+      ]
+    },
+    "lab": {
+      "title": "A checked and tested booking form",
+      "steps": [
+        "In your ai-course folder, run uv add pydantic httpx and then uv add --dev pytest. The --dev option marks a tool that only developers need.",
+        "Make a folder named ch03, open a terminal in it and save the three examples there.",
+        "Run uv run bookings.py. Then change Ravi's seats to 3 and add a fare, and see the errors go away.",
+        "Run uv run pytest and check that four tests pass.",
+        "Add a rule that name can have at most 40 characters, using max_length=40 in Field. Write a test for it.",
+        "Break total_fare on purpose by using + in place of *. Run the tests, read the report and repair it.",
+        "Run uv run fetch_projects.py, then change one repository name to a project you like."
+      ],
+      "result": "All tests pass, a wrong booking is refused with a clear reason, and the three web answers appear in the same order as your list."
+    },
+    "remember": [
+      "Type hints inform people and tools. Pydantic enforces rules on real data.",
+      "Validate data once, at the place where it enters.",
+      "Every web request needs a timeout and a plan for failure.",
+      "Use async for waiting on many things, and tests for everything that must not break."
+    ],
+    "mistakes": [
+      "Forgetting await, so you get a coroutine object in place of the result. Fix: write await before the call.",
+      "Calling time.sleep or another slow normal function inside async code, which blocks everything. Fix: use await asyncio.sleep and async packages.",
+      "Writing tests that call a real web service. Fix: test your own logic with fixed data, and keep one separate check for the live service."
+    ],
+    "task": "Build a checker for a college fee form with a name, a roll number, an amount and an optional phone number. Decide the limits yourself. Read a JSON file with ten entries, some of them wrong, and print a list of good entries and a list of problems. Cover it with at least five tests.",
+    "questions": [
+      {
+        "q": "A function is written as def area(side: int) -> int. What happens if you call area(\"4\")?",
+        "options": [
+          "Python refuses the call because of the hint",
+          "Python runs the function with the text \"4\"",
+          "Python changes \"4\" to 4 first",
+          "Python skips the function"
+        ],
+        "answer": 1,
+        "why": "Python does not enforce type hints when the program runs. A type checker or Pydantic is needed for that."
+      },
+      {
+        "q": "Data arrives from another company's API. Which is the best way to receive it?",
+        "options": [
+          "Use the dictionary directly everywhere",
+          "Put it in a dataclass and assume the types are right",
+          "Convert everything to text",
+          "Check it with a Pydantic model at the entrance"
+        ],
+        "answer": 3,
+        "why": "Outside data can be wrong. A Pydantic model checks it once, and the rest of your code can trust the result."
+      },
+      {
+        "q": "Four requests take 3 seconds each. You run them together with asyncio.gather. About how long do you wait?",
+        "options": [
+          "3 seconds",
+          "12 seconds",
+          "7 seconds",
+          "Less than 1 second"
+        ],
+        "answer": 0,
+        "why": "They wait at the same time, so the total is close to the slowest single request."
+      },
+      {
+        "q": "A request returns status 429. What is the service telling you?",
+        "options": [
+          "The page does not exist",
+          "The request worked",
+          "You are sending too many requests",
+          "Your JSON is damaged"
+        ],
+        "answer": 2,
+        "why": "429 means too many requests. Slow down and try again after a pause."
+      },
+      {
+        "q": "A test uses assert 0.1 + 0.2 == 0.3 and fails. What is the right correction?",
+        "options": [
+          "Delete the test",
+          "Compare with pytest.approx(0.3)",
+          "Round every number in the program to 0",
+          "Change the test to != so that it passes"
+        ],
+        "answer": 1,
+        "why": "Computers store decimals with tiny errors. approx compares them within a small tolerance, so the test still checks something real."
+      }
+    ],
+    "prompt": "I am learning Pydantic, async code and pytest. Give me a short description of some messy data from an Indian railway or college. Ask me to write a Pydantic model for it, then two tests. Review my code line by line in simple English, and point out one input that would still break it.",
+    "links": [
+      {
+        "name": "Pydantic: Models",
+        "url": "https://pydantic.dev/docs/validation/latest/concepts/models/"
+      },
+      {
+        "name": "Python library: Coroutines and tasks",
+        "url": "https://docs.python.org/3/library/asyncio-task.html"
+      },
+      {
+        "name": "HTTPX: QuickStart",
+        "url": "https://www.python-httpx.org/quickstart/"
+      },
+      {
+        "name": "pytest: Get started",
+        "url": "https://docs.pytest.org/en/stable/getting-started.html"
+      }
+    ]
+  },
+  {
+    "n": 4,
+    "goal": "clean a messy table, combine it with other data, ask questions in SQL and draw a clear chart.",
+    "lesson": [
+      "A tiffin owner keeps orders in a register. One area is written as Baner, BANER and baner. One order appears twice. One amount is blank. If you add up the column as it is, the total looks exact and is wrong. Most data work is like this. Before any model or chart, you make the register honest: one line for each order, one spelling for each area, and a clear decision for each blank.",
+      "Three tools share the work. NumPy holds many numbers of one type and calculates on all of them at once. pandas adds column names and row labels, so you can filter, group and join tables. SQL is the language for asking questions of a database, where the data of a real company lives. All three avoid writing a loop for each row: you describe the result you want, and the tool does it quickly.",
+      "The usual path is the same each time. Load the data. Look at a few rows and count them. Fix types, duplicates and missing values. Group or join to answer one question. Draw a chart only when it makes the answer easier to see. After each step, check the number of rows again. A join that suddenly gives you more rows than before is a warning that something was counted twice.",
+      "For AI work this matters even more. A model learns from its data, and a search over documents returns whatever you stored, including the mistakes. Professionals keep the original file unchanged and write the cleaning as code, so it can be repeated next month. They also write down each decision, such as leaving out orders without an amount, because another person may need to question it later."
+    ],
+    "topics": [
+      {
+        "name": "NumPy arrays",
+        "what": "An array holds many values of one type and calculates on all of them together.",
+        "explain": "Create one with np.array([100, 150, 200]). Multiplying it by 2 gives 200, 300 and 400 without a loop. The same action on a Python list would repeat the list instead. Every array has a shape: (3,) means three numbers, and (2, 3) means two rows and three columns. A test such as prices[prices > 120] keeps only the values that pass, which are 150 and 200.",
+        "tip": "When a calculation gives an odd result, print the shape first. Wrong shapes cause a large share of the bugs in AI code."
+      },
+      {
+        "name": "pandas DataFrames",
+        "what": "A DataFrame is a table with named columns, like a sheet that code can control.",
+        "explain": "Load one with pd.read_csv(\"orders.csv\"). orders.head() shows the first rows, orders.shape gives the number of rows and columns, and orders[\"amount\"] picks one column. Filter with orders[orders[\"amount\"] > 100]. To change some rows, use one step with loc: orders.loc[orders[\"area\"] == \"Baner\", \"fee\"] = 20. It reads as: in these rows, set this column.",
+        "tip": "Avoid changing data in two steps, such as orders[mask][\"fee\"] = 20. In current pandas that changes a copy, and your table stays the same."
+      },
+      {
+        "name": "Cleaning messy data",
+        "what": "Cleaning gives every value one meaning, one spelling and one type.",
+        "explain": "Remove repeats with drop_duplicates, and choose the column that identifies a record. Tidy text with str.strip and str.title, so that \" BANER\" becomes \"Baner\". Turn text into numbers with pd.to_numeric(column, errors=\"coerce\"), which changes anything unreadable into a missing value, shown as NaN. Then count the missing values and decide: leave the row out, fill it with a sensible value or ask the source.",
+        "tip": "Never fill blanks with 0 out of habit. An unknown amount and an amount of zero are different facts."
+      },
+      {
+        "name": "Grouping and joining",
+        "what": "Grouping summarises rows that share a value, and joining connects two tables.",
+        "explain": "Grouping is like sorting bills into one pile for each area and then adding up each pile. In pandas: orders.groupby(\"area\")[\"amount\"].sum(). Joining adds information from another table through a shared column. orders.merge(riders, on=\"area\", how=\"left\") keeps every order and adds the rider for its area. If one area has two riders in the second table, each order there appears twice.",
+        "tip": "Pass validate=\"many_to_one\" to merge when each key should appear once in the second table. pandas then raises an error if it does not."
+      },
+      {
+        "name": "SQL queries",
+        "what": "SQL asks a database for exactly the rows and totals you need.",
+        "explain": "SELECT names the columns, FROM names the table, WHERE keeps some rows, GROUP BY makes groups and ORDER BY sorts the result. For example: SELECT area, COUNT(*) FROM orders GROUP BY area. WHERE works on rows before grouping. HAVING works on groups after it. SQLite is a small database inside one file, and Python can use it without installing anything.",
+        "tip": "Never build a query by joining user text into it. Send values separately with a ? placeholder, so nobody can slip extra commands into your query."
+      },
+      {
+        "name": "Charts that answer a question",
+        "what": "A good chart answers one question that you can say aloud.",
+        "explain": "Start with the question, then choose the shape. Use bars to compare groups, a line to show change over time, and a scatter of dots to show how two numbers move together. Write the question or the answer as the title, and name the units: \"Sales in rupees\", not \"amount\". Sort the bars from high to low when the order has no other meaning.",
+        "tip": "Start the axis of a bar chart at zero. If it starts at 190, then 200 looks many times bigger than 195."
+      }
+    ],
+    "examples": [
+      {
+        "title": "Clean the register: clean_orders.py",
+        "lang": "python",
+        "code": "import pandas as pd\n\nraw = pd.DataFrame({\n    \"order_id\": [1, 2, 2, 3, 4, 5, 6],\n    \"area\": [\"Kothrud\", \" kothrud\", \" kothrud\", \"Baner\",\n             \"BANER\", \"Aundh\", \"Aundh\"],\n    \"amount\": [\"120\", \"90\", \"90\", \"Rs 150\", \"110\", None, \"200\"],\n})\n\n\ndef clean(orders: pd.DataFrame) -> pd.DataFrame:\n    orders = orders.drop_duplicates(subset=\"order_id\").copy()\n    orders[\"area\"] = orders[\"area\"].str.strip().str.title()\n    digits = orders[\"amount\"].str.replace(\"Rs\", \"\").str.strip()\n    # Text that is not a number becomes a missing value\n    orders[\"amount\"] = pd.to_numeric(digits, errors=\"coerce\")\n    return orders\n\n\norders = clean(raw)\n\nif __name__ == \"__main__\":\n    print(\"Rows before and after:\", len(raw), len(orders))\n    print(\"Missing amounts:\", orders[\"amount\"].isna().sum())\n    print(orders.to_string(index=False))",
+        "output": "Rows before and after: 7 6\nMissing amounts: 1\n order_id    area  amount\n        1 Kothrud   120.0\n        2 Kothrud    90.0\n        3   Baner   150.0\n        4   Baner   110.0\n        5   Aundh     NaN\n        6   Aundh   200.0",
+        "explain": "Order 2 appeared twice, so seven rows become six. The different spellings of Baner and Kothrud now agree. The text \"Rs 150\" is a number. The blank amount stays visible as NaN, so you can decide about it later. The function works on a copy, and the raw table does not change."
+      },
+      {
+        "title": "Group, join and draw: area_report.py",
+        "lang": "python",
+        "code": "import matplotlib.pyplot as plt\nimport pandas as pd\n\nfrom clean_orders import orders\n\nriders = pd.DataFrame({\n    \"area\": [\"Kothrud\", \"Baner\", \"Aundh\"],\n    \"rider\": [\"Meena\", \"Imran\", \"Joseph\"],\n})\n\n# One row for each area. Missing amounts are left out of the sum.\nreport = orders.groupby(\"area\", as_index=False).agg(\n    orders=(\"order_id\", \"count\"),\n    sales=(\"amount\", \"sum\"),\n)\nreport = report.merge(riders, on=\"area\", how=\"left\")\nreport = report.sort_values(\"sales\", ascending=False)\nprint(report.to_string(index=False))\n\naxes = report.plot.bar(x=\"area\", y=\"sales\", legend=False, rot=0)\naxes.set_title(\"Which area brings the most sales?\")\naxes.set_xlabel(\"Area\")\naxes.set_ylabel(\"Sales in rupees\")\nplt.tight_layout()\nplt.savefig(\"sales_by_area.png\")",
+        "output": "   area  orders  sales  rider\n  Baner       2  260.0  Imran\nKothrud       2  210.0  Meena\n  Aundh       2  200.0 Joseph",
+        "explain": "count gives the number of orders, and sum gives the sales. The left merge adds a rider to each area and keeps the same three rows. Aundh shows two orders, but one has no amount, so its sales figure is probably too low. The chart is saved as sales_by_area.png."
+      },
+      {
+        "title": "Ask the same data in SQL: orders_sql.py",
+        "lang": "python",
+        "code": "import sqlite3\n\nimport pandas as pd\n\nfrom clean_orders import orders\n\nquery = \"\"\"\nSELECT area,\n       COUNT(*)    AS orders,\n       SUM(amount) AS sales\nFROM orders\nWHERE amount >= ?\nGROUP BY area\nORDER BY sales DESC\n\"\"\"\n\nconnection = sqlite3.connect(\"tiffin.db\")\norders.to_sql(\"orders\", connection, if_exists=\"replace\",\n              index=False)\n\n# The value 100 is sent separately and takes the place of ?\nresult = pd.read_sql_query(query, connection, params=(100,))\nprint(result.to_string(index=False))\nconnection.close()",
+        "output": "   area  orders  sales\n  Baner       2  260.0\n  Aundh       1  200.0\nKothrud       1  120.0",
+        "explain": "to_sql copies the table into a small database file, and read_sql_query brings the answer back as a DataFrame. The WHERE line removes amounts below 100 before grouping, and it also removes the blank one. That is why Kothrud and Aundh now show one order each. Compare this with the pandas report."
+      }
+    ],
+    "table": {
+      "title": "The same question in pandas and SQL",
+      "head": [
+        "You want to",
+        "pandas",
+        "SQL"
+      ],
+      "rows": [
+        [
+          "Pick columns",
+          "df[[\"a\", \"b\"]]",
+          "SELECT a, b"
+        ],
+        [
+          "Keep some rows",
+          "df[df[\"a\"] > 5]",
+          "WHERE a > 5"
+        ],
+        [
+          "Total for each group",
+          "df.groupby(\"a\")[\"b\"].sum()",
+          "SUM(b) ... GROUP BY a"
+        ],
+        [
+          "Connect two tables",
+          "df.merge(other, on=\"id\")",
+          "JOIN other ON ..."
+        ],
+        [
+          "Sort",
+          "df.sort_values(\"a\")",
+          "ORDER BY a"
+        ],
+        [
+          "First 5 rows",
+          "df.head(5)",
+          "LIMIT 5"
+        ]
+      ]
+    },
+    "lab": {
+      "title": "From a messy register to one clear answer",
+      "steps": [
+        "Run uv add matplotlib in your project. Make a folder named ch04 and save the three examples in it.",
+        "Run uv run clean_orders.py and compare the result with the raw rows by eye.",
+        "Run uv run area_report.py and open the saved picture.",
+        "Run uv run orders_sql.py. Change 100 to 0 and explain why Aundh still shows one order.",
+        "Add three new rows to the raw data: one with a new spelling, one repeated order and one amount written as \"free\".",
+        "Run all three files again. Fix the cleaning function until the report is right.",
+        "Write two sentences below your chart: the answer, and one thing the data cannot tell you."
+      ],
+      "result": "Your report shows one row for each area even with the new messy rows. You can explain every order that was left out."
+    },
+    "remember": [
+      "Keep the raw data unchanged and write the cleaning as code.",
+      "Count the rows before and after every step.",
+      "A missing value is not zero. Decide what to do and write the decision down.",
+      "Begin with the question, then choose the query or the chart."
+    ],
+    "mistakes": [
+      "Joining on a column that has repeated keys in both tables, which multiplies rows and totals. Fix: check for repeats first and use validate in merge.",
+      "Building SQL with an f-string that contains user input. Fix: use ? placeholders and pass the values through params.",
+      "Comparing averages without looking at how many rows are behind them. Fix: always show the count next to the average."
+    ],
+    "task": "Collect 30 rows of real data from your own life, such as bus trips, phone recharges or canteen bills. Include the natural mess. Clean it in code, store it in SQLite and answer one useful question with a query and one chart. Note every row you left out, with the reason.",
+    "questions": [
+      {
+        "q": "prices = np.array([10, 20]). What is prices * 3?",
+        "options": [
+          "An array with 30 and 60",
+          "An array with 10, 20, 10, 20, 10, 20",
+          "The single number 90",
+          "An error"
+        ],
+        "answer": 0,
+        "why": "NumPy multiplies each value. A Python list would be repeated three times instead."
+      },
+      {
+        "q": "pd.to_numeric(column, errors=\"coerce\") meets the text \"unknown\". What does it do?",
+        "options": [
+          "It stops with an error",
+          "It writes 0",
+          "It keeps the text \"unknown\"",
+          "It writes a missing value"
+        ],
+        "answer": 3,
+        "why": "coerce turns unreadable text into a missing value, so you can count these and decide what to do."
+      },
+      {
+        "q": "You need areas whose total sales are more than Rs 5,000. Where does this condition go in SQL?",
+        "options": [
+          "In WHERE",
+          "In HAVING",
+          "In SELECT",
+          "In ORDER BY"
+        ],
+        "answer": 1,
+        "why": "The total exists only after grouping. HAVING filters groups, and WHERE filters single rows before grouping."
+      },
+      {
+        "q": "You had 1,000 orders. After a left join with a table of customers you have 1,040 rows. What is the likely reason?",
+        "options": [
+          "40 orders had no customer",
+          "The join sorted the rows",
+          "Some customers appear more than once in the customer table",
+          "Missing amounts were filled"
+        ],
+        "answer": 2,
+        "why": "A left join keeps every order, and repeats an order when its key matches several rows on the other side."
+      },
+      {
+        "q": "Average delivery time is 20 minutes in area A, from 3 orders, and 25 minutes in area B, from 900 orders. What can you say?",
+        "options": [
+          "Area A is surely faster",
+          "Area A has too few orders to be sure",
+          "Area B needs more riders",
+          "The two areas are the same"
+        ],
+        "answer": 1,
+        "why": "Three orders can be fast by luck. Show the count and collect more data before you decide."
+      }
+    ],
+    "prompt": "I am learning pandas and SQL. Give me a small messy table of 8 rows as Python data, from an Indian shop or school. Ask me to find every problem before I write any code. Then give me two questions to answer, one with pandas and one with SQL, and check my work.",
+    "links": [
+      {
+        "name": "NumPy: The absolute basics for beginners",
+        "url": "https://numpy.org/doc/stable/user/absolute_beginners.html"
+      },
+      {
+        "name": "pandas: Getting started",
+        "url": "https://pandas.pydata.org/docs/getting_started/index.html"
+      },
+      {
+        "name": "pandas: What is new in 3.0",
+        "url": "https://pandas.pydata.org/docs/whatsnew/v3.0.0.html"
+      },
+      {
+        "name": "Python library: sqlite3",
+        "url": "https://docs.python.org/3/library/sqlite3.html"
+      }
+    ]
+  },
+  {
+    "n": 5,
+    "goal": "use vectors, probability and gradient descent to explain how a model compares, guesses and learns.",
+    "lesson": [
+      "Suppose you stand on a hill in thick fog and want to reach the lowest point. You cannot see the valley, but your feet feel which way the ground slopes. So you take a small step downhill, feel again and repeat. A model learns in the same way. The height of the hill is how wrong the model is. Each step changes its numbers a little, in the direction that makes it less wrong.",
+      "You need only a few ideas to follow almost everything in this course. A vector is a list of numbers that describes a thing. The dot product compares two vectors. A matrix is a table of numbers that handles many vectors at once. Probability says how likely something is. Mean and variance describe a set of numbers. Loss measures how wrong a model is, and gradient descent makes the loss smaller.",
+      "You do not have to solve long equations by hand. You do need to know what each idea means and what a sensible result looks like. The best way is to work one tiny case on paper, with two or three numbers, and then let Python repeat it for thousands. If your paper answer and the program disagree, you have found either a bug or a gap in your understanding.",
+      "Professionals use this knowledge mostly for judging. Is a similarity of 0.8 high for this data? Did the loss fall because the model learned, or because of a mistake? Is a difference between two test results real, or only luck from a small sample? People who skip the meaning tend to trust any decimal number on the screen. Always ask what the number would be for a useless model."
+    ],
+    "topics": [
+      {
+        "name": "Vectors",
+        "what": "A vector is an ordered list of numbers that describes one thing.",
+        "explain": "Describe a dish by how spicy, sweet and oily it is: misal pav is [9, 1, 7] and gulab jamun is [0, 10, 6]. The order matters, because each position has a fixed meaning. You can picture a vector as an arrow from zero to a point. Its length comes from Pythagoras: the length of [3, 4] is the square root of 9 + 16, which is 5.",
+        "tip": "AI models describe words, images and documents with vectors of hundreds or thousands of numbers. There, single positions rarely have a clear meaning."
+      },
+      {
+        "name": "Dot product and cosine similarity",
+        "what": "Both compare two vectors, and cosine looks only at their direction.",
+        "explain": "For the dot product, multiply matching positions and add: [3, 4] and [4, 3] give 12 + 12 = 24. Long vectors give big results even when they are not alike. Cosine similarity fixes this by dividing by both lengths: 24 / (5 x 5) = 0.96. A cosine of 1 means the same direction, 0 means nothing in common, and -1 means opposite directions.",
+        "tip": "If every vector already has length 1, the dot product and the cosine are the same number. Many search systems store vectors that way because it is faster."
+      },
+      {
+        "name": "Matrices",
+        "what": "A matrix is a table of numbers, often one vector in each row.",
+        "explain": "Put four dishes with three numbers each into a matrix of shape (4, 3). Multiply it by one vector of shape (3,), and you get four dot products at once, one for each dish. The rule is that the inside sizes must match: (4, 3) with (3, 2) works and gives (4, 2). (4, 3) with (4, 3) does not. In Python the sign for this is @.",
+        "tip": "Write the shape next to each line while you learn. When the inside sizes do not match, you have usually swapped rows and columns."
+      },
+      {
+        "name": "Probability",
+        "what": "Probability is a number from 0 to 1 that says how likely something is.",
+        "explain": "If 3 out of 10 trains on a route are late, the chance that one is late is about 0.3. The chances of all possible results add up to 1, so the chance of being on time is 0.7. A conditional probability includes something you already know: late, given heavy rain, may be 0.6. Language models work this way. Given the words so far, they give a chance to every possible next token.",
+        "tip": "A chance of 0.9 should be right about 9 times in 10. Check this on real results before you rely on a model's own confidence."
+      },
+      {
+        "name": "Mean, variance and spread",
+        "what": "The mean is the centre of a set of numbers, and variance shows how far they spread.",
+        "explain": "Two shops both deliver in 30 minutes on average. Shop A takes 28, 30 and 32 minutes. Shop B takes 10, 30 and 50. The mean hides the difference. For variance, take each distance from the mean, square it and average the squares. The standard deviation is its square root, back in minutes: about 1.6 for A and 16.3 for B.",
+        "tip": "Report a typical value and a spread together. For waiting times, teams also track the 95th percentile, the time that 95 of 100 requests stay under."
+      },
+      {
+        "name": "Loss and gradient descent",
+        "what": "Loss measures how wrong a model is, and gradient descent lowers it step by step.",
+        "explain": "Your model says an auto ride costs Rs 40, and the real fare is Rs 50. The error is -10, and the squared loss is 100. The gradient is the slope of the loss: it says which way the loss rises if you change a number in the model. So you move the other way, by a small amount called the learning rate. Repeat this until the loss stops falling.",
+        "tip": "If the loss grows or jumps around, the learning rate is often too high. If it falls very slowly, the rate may be too low."
+      }
+    ],
+    "examples": [
+      {
+        "title": "Compare dishes by hand-made vectors: similar_food.py",
+        "lang": "python",
+        "code": "import math\n\n# Each dish is a vector: [spicy, sweet, oily], from 0 to 10\ndishes = {\n    \"chole bhature\": [7, 1, 9],\n    \"gulab jamun\": [0, 10, 6],\n    \"misal pav\": [9, 1, 7],\n    \"idli\": [1, 1, 1],\n}\n\n\ndef dot(a, b):\n    return sum(x * y for x, y in zip(a, b, strict=True))\n\n\ndef cosine(a, b):\n    length_a = math.sqrt(dot(a, a))\n    length_b = math.sqrt(dot(b, b))\n    return dot(a, b) / (length_a * length_b)\n\n\nliked = dishes[\"misal pav\"]\nfor name, vector in dishes.items():\n    print(f\"{name:14} dot {dot(liked, vector):3}  \"\n          f\"cosine {cosine(liked, vector):.2f}\")",
+        "output": "chole bhature  dot 127  cosine 0.97\ngulab jamun    dot  52  cosine 0.39\nmisal pav      dot 131  cosine 1.00\nidli           dot  17  cosine 0.86",
+        "explain": "zip pairs the matching positions, and strict=True raises an error if the lengths differ. Chole bhature is very close to misal pav, and gulab jamun is far away. Idli has a tiny dot product because its numbers are small, but a high cosine, because its three equal values point in a fairly similar direction."
+      },
+      {
+        "title": "Do it for all dishes at once: similar_matrix.py",
+        "lang": "python",
+        "code": "import numpy as np\n\nnames = [\"chole bhature\", \"gulab jamun\", \"misal pav\", \"idli\"]\nmatrix = np.array([\n    [7, 1, 9],\n    [0, 10, 6],\n    [9, 1, 7],\n    [1, 1, 1],\n], dtype=float)\n\n# Divide each row by its own length, so every length becomes 1\nlengths = np.linalg.norm(matrix, axis=1, keepdims=True)\nunit = matrix / lengths\n\nliked = unit[2]  # misal pav, shape (3,)\nscores = unit @ liked  # (4, 3) @ (3,) gives (4,)\nprint(\"Shapes:\", unit.shape, liked.shape, scores.shape)\n\n# argsort gives positions from low to high, so we reverse it\nfor index in np.argsort(scores)[::-1]:\n    print(f\"{names[index]:14} {scores[index]:.2f}\")",
+        "output": "Shapes: (4, 3) (3,) (4,)\nmisal pav      1.00\nchole bhature  0.97\nidli           0.86\ngulab jamun    0.39",
+        "explain": "Each row is divided by its length, so one matrix multiplication gives every cosine together. The scores match the first program. argsort returns positions, not values, so you can use it to pick the names. This is the heart of the vector search that you will build in chapter 12."
+      },
+      {
+        "title": "Learn a fare with gradient descent: fit_fare.py",
+        "lang": "python",
+        "code": "import numpy as np\n\nkm = np.array([1.0, 2.0, 3.0, 4.0])\nfare = np.array([32.0, 41.0, 53.0, 62.0])  # practice data\n\nrate = 0.0  # rupees for each km, a bad first guess\nbase = 0.0  # fixed starting charge\nstep = 0.05  # the learning rate\n\nfor turn in range(2001):\n    guess = rate * km + base\n    error = guess - fare\n    loss = np.mean(error ** 2)  # mean squared error\n    if turn in (0, 10, 100, 2000):\n        print(f\"turn {turn:4}  loss {loss:8.2f}  \"\n              f\"rate {rate:5.2f}  base {base:5.2f}\")\n    # The slope of the loss for each number we can change\n    rate -= step * np.mean(2 * error * km)\n    base -= step * np.mean(2 * error)\n\nprint(f\"Fare for 5 km: Rs {rate * 5 + base:.0f}\")",
+        "output": "turn    0  loss  2339.50  rate  0.00  base  0.00\nturn   10  loss    32.71  rate 14.93  base  7.60\nturn  100  loss     2.59  rate 11.42  base 17.92\nturn 2000  loss     0.45  rate 10.20  base 21.50\nFare for 5 km: Rs 73",
+        "explain": "The program starts with a useless guess and changes two numbers 2,001 times. The loss drops fast at first and slowly later. It ends near 10.2 rupees for each km plus a base of 21.5. The loss never reaches zero, because no straight line passes through all four fares."
+      }
+    ],
+    "table": {
+      "title": "Where each idea appears in AI",
+      "head": [
+        "Idea",
+        "Where you will meet it"
+      ],
+      "rows": [
+        [
+          "Vector",
+          "A word, picture or document as numbers"
+        ],
+        [
+          "Cosine similarity",
+          "Finding text with a similar meaning"
+        ],
+        [
+          "Matrix",
+          "The weights inside every layer of a model"
+        ],
+        [
+          "Probability",
+          "Choosing the next token"
+        ],
+        [
+          "Standard deviation",
+          "Judging if two test results really differ"
+        ],
+        [
+          "Loss",
+          "Watching whether training is working"
+        ],
+        [
+          "Gradient descent",
+          "Changing the weights during training"
+        ]
+      ]
+    },
+    "lab": {
+      "title": "Find the learning rate that breaks learning",
+      "steps": [
+        "Make a folder named ch05 and save the three examples. Run each one with uv run.",
+        "On paper, find the dot product and the cosine of [1, 2] and [2, 1]. Check your answers in Python with the two functions.",
+        "Add your favourite dish to similar_food.py and guess its closest match before you run it.",
+        "In fit_fare.py, change step to 0.005. Compare the loss at turn 100 with the first run.",
+        "Now change step to 0.2 and range(2001) to range(11), and look at the loss at turn 10.",
+        "Put step back to 0.05, add a fifth ride of 5 km for Rs 90 and see how the line moves."
+      ],
+      "result": "With 0.005 the loss falls more slowly. With 0.2 it becomes enormous, because each step jumps over the valley and lands higher on the other side."
+    },
+    "remember": [
+      "A vector describes a thing, and cosine similarity compares two descriptions by direction.",
+      "For matrix multiplication, the inside sizes must match.",
+      "An average without a spread hides half of the story.",
+      "Learning means moving the numbers in small steps so that the loss falls."
+    ],
+    "mistakes": [
+      "Comparing vectors of different lengths with a plain dot product. Fix: use cosine similarity, or make every vector length 1 first.",
+      "Reading a similarity score as a percentage of truth. Fix: look at scores for pairs you know are good and bad, and choose a limit from them.",
+      "Trusting a difference between two averages from a few samples. Fix: check the spread and collect more examples."
+    ],
+    "task": "Describe eight films or songs with four numbers each, using a scale that you define. Write a program that takes three titles you liked, averages their vectors and suggests the two closest titles that are not among them. Then explain one suggestion that feels wrong and which missing number would fix it.",
+    "questions": [
+      {
+        "q": "What is the dot product of [2, 0, 1] and [3, 5, 4]?",
+        "options": [
+          "10",
+          "15",
+          "11",
+          "6"
+        ],
+        "answer": 0,
+        "why": "Multiply matching positions and add: 2 x 3 is 6, 0 x 5 is 0, and 1 x 4 is 4. The total is 10."
+      },
+      {
+        "q": "Vector B is exactly 10 times vector A. What is the cosine similarity of A and B, if A is not all zeros?",
+        "options": [
+          "10",
+          "0",
+          "0.1",
+          "1"
+        ],
+        "answer": 3,
+        "why": "Both point in the same direction. Cosine ignores length, so the result is 1."
+      },
+      {
+        "q": "A matrix has shape (100, 8). Which vector can you put on its right side with @?",
+        "options": [
+          "One of shape (100,)",
+          "One of shape (8,)",
+          "One of shape (108,)",
+          "Any vector"
+        ],
+        "answer": 1,
+        "why": "The inside sizes must match. (100, 8) with (8,) gives 100 results, one for each row."
+      },
+      {
+        "q": "Two clinics have the same mean waiting time of 20 minutes. Clinic B has a much larger standard deviation. What does it mean?",
+        "options": [
+          "Clinic B has more patients",
+          "Clinic B is slower on average",
+          "Waiting times at clinic B vary much more",
+          "Clinic B recorded its times wrongly"
+        ],
+        "answer": 2,
+        "why": "The standard deviation shows spread. At clinic B, some people wait far less and some far more than 20 minutes."
+      },
+      {
+        "q": "During training the loss goes 5, 9, 40, 300. What should you try first?",
+        "options": [
+          "Train for more turns",
+          "Lower the learning rate",
+          "Remove the loss",
+          "Raise the learning rate"
+        ],
+        "answer": 1,
+        "why": "A loss that grows quickly usually means that each step is too large and jumps past the lowest point."
+      }
+    ],
+    "prompt": "I am learning the maths behind AI and I am nervous about equations. Teach me vectors, cosine similarity and gradient descent with very small numbers that I can do on paper. Give me one calculation at a time, wait for my answer, and use examples from food, travel or cricket.",
+    "links": [
+      {
+        "name": "NumPy: The absolute basics for beginners",
+        "url": "https://numpy.org/doc/stable/user/absolute_beginners.html"
+      },
+      {
+        "name": "NumPy: Linear algebra",
+        "url": "https://numpy.org/doc/stable/reference/routines.linalg.html"
+      },
+      {
+        "name": "Python library: statistics",
+        "url": "https://docs.python.org/3/library/statistics.html"
+      }
+    ]
+  },
+  {
+    "n": 6,
+    "goal": "train a small model, test it fairly and say whether it is good enough.",
+    "lesson": [
+      "A new delivery boy learns the city slowly. After a few hundred trips he can tell you which orders will be late, although nobody gave him a rule. He has seen distance, rain and order size, and he remembers what happened. Machine learning does this with a table. You show the computer many past cases with their results, and it finds a pattern that it can use on a case it has never seen.",
+      "The steps are short. First choose what you know before the event, called features, and what you want to predict, called the label. Split the rows into three parts. The model learns from the training part. You compare different models on the validation part. At the very end, you check the chosen model once on the test part. In scikit-learn, learning is the method fit and answering is the method predict.",
+      "The hard part is not the training, which takes one line. It is being honest about the result. If only 3 of 100 payments are fraud, a model that always says \"no fraud\" is right 97 times out of 100 and still useless. So you first build the simplest possible baseline, choose a measure that fits the real cost of a mistake, and compare every model with that baseline.",
+      "Two traps catch most beginners. The first is overfitting: the model memorises the training rows and does badly on new ones. The second is leakage: some information from the future or from the test rows sneaks into training, and the score looks wonderful until the first real day. Professionals become suspicious when a result is too good. They ask what the model could know at the exact moment of prediction."
+    ],
+    "topics": [
+      {
+        "name": "Features and labels",
+        "what": "Features are the inputs. The label is the answer to predict.",
+        "explain": "To predict whether a delivery will be late, the features may be distance, rain and number of items. The label is late: 1 for yes, 0 for no. When the label is a group, the task is called classification. When it is a number, such as minutes of delay, it is regression. A feature is allowed only if you know it before the event. \"Refund given\" is known only after a late delivery, so it is not allowed.",
+        "tip": "Time spent on better features usually helps more than time spent on a more complicated model."
+      },
+      {
+        "name": "Training, validation and test data",
+        "what": "Three separate parts of the data for learning, choosing and one final check.",
+        "explain": "Think of a textbook, a practice paper and the final exam. The model learns from the textbook, which is the training part. You use the practice paper, the validation part, to choose between models and settings. The final exam, the test part, is opened once. With 1,000 rows you might use 600, 200 and 200. If you keep adjusting the model after seeing the test score, the test becomes just another practice paper.",
+        "tip": "When data has dates, train on the past and test on later rows. A random split would let the model learn from the future."
+      },
+      {
+        "name": "Linear and logistic regression",
+        "what": "Linear regression predicts a number, and logistic regression predicts a chance.",
+        "explain": "Both multiply each feature by a weight and add the results. Linear regression gives that sum as the answer: 10 rupees x km + 21 gives a fare. Logistic regression squeezes the sum into a value between 0 and 1 with a curve called the sigmoid. A sum of 0 becomes 0.5, and a large positive sum comes close to 1. You then choose a limit, often 0.5, to say yes or no.",
+        "tip": "Start here. These models train in moments, and you can read their weights to see what pushes an answer up or down."
+      },
+      {
+        "name": "Decision trees and random forests",
+        "what": "A tree asks yes or no questions, and a forest combines many different trees.",
+        "explain": "A tree might ask: is the distance above 8 km? If yes, is it raining? At the end of each path it gives an answer. One deep tree can grow a path for almost every training row, so it memorises. A random forest builds many trees, each on a random sample of the rows and features, and combines their answers. The mistakes of single trees partly cancel out.",
+        "tip": "Forests are a strong choice for tables with mixed columns. They need little preparation, but they are harder to explain than one small tree."
+      },
+      {
+        "name": "Metrics that match the problem",
+        "what": "A metric turns predictions into a score that reflects the real cost of mistakes.",
+        "explain": "Suppose the model marks 10 orders as late, and 8 of them really are. Precision is 8 out of 10. If 16 orders were late in total, it found only half, so recall is 8 out of 16. Precision matters when a false alarm is costly. Recall matters when a miss is costly, as in finding a disease. F1 is one score that is high only when both are high.",
+        "tip": "Ask the person who uses the result which mistake hurts more, before you choose the metric. For predicted numbers, mean absolute error is easy to explain."
+      },
+      {
+        "name": "Overfitting and data leakage",
+        "what": "Overfitting is memorising, and leakage is learning from information you will not have.",
+        "explain": "A student who memorises last year's answers scores 100 at home and 40 in the hall. A model does the same when its training score is far above its validation score. Use a simpler model or more data. Leakage is different, because the validation score is high too. For example, if you calculate an average from all rows before splitting, the test rows have already helped the model to learn.",
+        "tip": "Split first, then prepare. Put the preparation steps and the model in one scikit-learn pipeline, so they learn from the training rows only."
+      }
+    ],
+    "examples": [
+      {
+        "title": "Make practice data and split it: delivery_data.py",
+        "lang": "python",
+        "code": "import numpy as np\nimport pandas as pd\nfrom sklearn.model_selection import train_test_split\n\nrng = np.random.default_rng(7)  # same practice data every time\nrows = 1200\ndata = pd.DataFrame({\n    \"km\": rng.uniform(1, 12, rows).round(1),\n    \"rain\": rng.integers(0, 2, rows),\n    \"items\": rng.integers(1, 9, rows),\n})\n\n# Hidden rule plus luck decides which deliveries are late\nscore = 0.5 * data[\"km\"] + 1.8 * data[\"rain\"] - 5.6\nchance = 1 / (1 + np.exp(-score))\ndata[\"late\"] = (rng.random(rows) < chance).astype(int)\n\nX = data[[\"km\", \"rain\", \"items\"]]  # features\ny = data[\"late\"]  # label\n\n# First 60% and 40%, then cut the 40% into two equal halves\nX_train, X_rest, y_train, y_rest = train_test_split(\n    X, y, test_size=0.4, random_state=1, stratify=y)\nX_val, X_test, y_val, y_test = train_test_split(\n    X_rest, y_rest, test_size=0.5, random_state=1, stratify=y_rest)\n\nif __name__ == \"__main__\":\n    print(\"Rows:\", len(X_train), len(X_val), len(X_test))\n    print(f\"Late share: {y.mean():.2f}\")",
+        "output": "Rows: 720 240 240\nLate share: 0.28",
+        "explain": "The program invents 1,200 deliveries with a hidden rule and some luck, so you know that a pattern exists but cannot be perfect. The first split keeps 60 percent for training. The second divides the rest into two equal parts. stratify keeps the same share of late orders in every part."
+      },
+      {
+        "title": "Compare four models: compare_models.py",
+        "lang": "python",
+        "code": "from sklearn.dummy import DummyClassifier\nfrom sklearn.ensemble import RandomForestClassifier\nfrom sklearn.linear_model import LogisticRegression\nfrom sklearn.metrics import f1_score\nfrom sklearn.pipeline import make_pipeline\nfrom sklearn.preprocessing import StandardScaler\nfrom sklearn.tree import DecisionTreeClassifier\n\nfrom delivery_data import X_train, X_val, y_train, y_val\n\nmodels = {\n    \"always late\": DummyClassifier(strategy=\"constant\", constant=1),\n    \"logistic\": make_pipeline(StandardScaler(),\n                              LogisticRegression()),\n    \"full tree\": DecisionTreeClassifier(random_state=1),\n    \"forest\": RandomForestClassifier(\n        n_estimators=200, max_depth=5, random_state=1),\n}\n\nprint(\"model         train F1   validation F1\")\nfor name, model in models.items():\n    model.fit(X_train, y_train)\n    train = f1_score(y_train, model.predict(X_train))\n    val = f1_score(y_val, model.predict(X_val))\n    print(f\"{name:12}  {train:8.2f}   {val:13.2f}\")",
+        "output": "model         train F1   validation F1\nalways late       0.44            0.44\nlogistic          0.64            0.56\nfull tree         0.91            0.55\nforest            0.72            0.58",
+        "explain": "The first model calls every order late, so it is the baseline to beat. The full tree looks brilliant on training rows and drops sharply on new ones, which is overfitting. The forest and logistic regression are almost equal on validation rows. With only 240 rows this gap is too small to matter, so you can choose the simpler model. StandardScaler puts all features on a similar scale before logistic regression."
+      },
+      {
+        "title": "One final check: final_test.py",
+        "lang": "python",
+        "code": "from sklearn.linear_model import LogisticRegression\nfrom sklearn.metrics import (confusion_matrix, precision_score,\n                             recall_score)\nfrom sklearn.pipeline import make_pipeline\nfrom sklearn.preprocessing import StandardScaler\n\nfrom delivery_data import X_test, X_train, y_test, y_train\n\nmodel = make_pipeline(StandardScaler(), LogisticRegression())\nmodel.fit(X_train, y_train)\nguess = model.predict(X_test)  # use the test rows only once\n\nprint(confusion_matrix(y_test, guess))\nprint(f\"Precision: {precision_score(y_test, guess):.2f}\")\nprint(f\"Recall:    {recall_score(y_test, guess):.2f}\")\n\n# Ask for a chance instead of a yes or no\none = X_test.iloc[[0]]\nprint(one.to_string(index=False))\nprint(f\"Chance of late: {model.predict_proba(one)[0, 1]:.2f}\")",
+        "output": "[[151  20]\n [ 32  37]]\nPrecision: 0.65\nRecall:    0.54\n km  rain  items\n2.8     0      1\nChance of late: 0.01",
+        "explain": "Rows of the matrix are the truth, and columns are the predictions. The model found 37 late orders, missed 32 and raised 20 false alarms. It is useful but misses almost half of the late orders. If a miss is costly, lower the limit from 0.5, and choose the new limit on validation rows. Your numbers may differ slightly with other package versions."
+      }
+    ],
+    "table": {
+      "title": "Choosing a metric",
+      "head": [
+        "Situation",
+        "Use",
+        "Because"
+      ],
+      "rows": [
+        [
+          "Both groups are about equal in size",
+          "Accuracy",
+          "Every mistake costs about the same"
+        ],
+        [
+          "A miss is dangerous",
+          "Recall",
+          "You want to find nearly all real cases"
+        ],
+        [
+          "A false alarm is costly",
+          "Precision",
+          "You want to be right when you say yes"
+        ],
+        [
+          "A rare group, and both mistakes matter",
+          "F1",
+          "It needs good precision and good recall"
+        ],
+        [
+          "Predicting a number",
+          "Mean absolute error",
+          "It is in the same unit as the answer"
+        ]
+      ]
+    },
+    "lab": {
+      "title": "Predict late deliveries",
+      "steps": [
+        "Run uv add scikit-learn, make a folder named ch06 and save the three examples there.",
+        "Run delivery_data.py. Check the size of each part and the share of late orders.",
+        "Run compare_models.py. Write down the gap between the training and validation scores of each model.",
+        "Give the full tree max_depth=3 and run it again. See how the gap changes.",
+        "Create leakage on purpose: in delivery_data.py, add a copy of late as a new column, include it in X and compare the models again. Then remove it.",
+        "In compare_models.py, use predict_proba and try limits of 0.3, 0.4 and 0.5 on the validation rows for logistic regression.",
+        "In final_test.py, set guess to (model.predict_proba(X_test)[:, 1] >= 0.4).astype(int) with your chosen limit. Run it once and write one sentence that says whether the model is good enough and for what."
+      ],
+      "result": "The smaller tree has a smaller gap. The leaked column gives every trained model a perfect score that means nothing. A lower limit finds more late orders and raises more false alarms."
+    },
+    "remember": [
+      "Use only features that you know before the event.",
+      "Split first, compare on validation rows and open the test rows once.",
+      "Always compare with a simple baseline.",
+      "Choose the metric from the real cost of each mistake.",
+      "A result that looks too good is a reason to search for leakage."
+    ],
+    "mistakes": [
+      "Reporting accuracy on data where one group is rare. Fix: show precision, recall and the baseline.",
+      "Fitting a scaler on the full table before splitting. Fix: put the scaler inside a pipeline and fit it on the training rows.",
+      "Trying many settings against the test part and keeping the best. Fix: choose with the validation part, and use the test part only at the end."
+    ],
+    "task": "Predict whether a student will pass, using a table that you create or a public one with permission to use it. Choose features known before the exam. Build a baseline and two models, pick a metric, and write half a page for the college head: what the model can do, what it misses and who could be treated unfairly by it.",
+    "questions": [
+      {
+        "q": "You want to predict today whether a customer will cancel next month. Which feature must you leave out?",
+        "options": [
+          "Number of orders last month",
+          "The reason written on the cancellation form",
+          "City",
+          "Months since joining"
+        ],
+        "answer": 1,
+        "why": "The reason exists only after the customer has cancelled, so you cannot know it at the time of prediction."
+      },
+      {
+        "q": "What is the validation part used for?",
+        "options": [
+          "Teaching the model its weights",
+          "Storing broken rows",
+          "Comparing models and settings",
+          "Giving the final score to the client"
+        ],
+        "answer": 2,
+        "why": "You choose between models on the validation part. The test part stays closed for the final check."
+      },
+      {
+        "q": "A model scores 0.99 on training rows and 0.61 on validation rows. What is the most likely problem?",
+        "options": [
+          "Overfitting",
+          "The model is too simple",
+          "The label is missing",
+          "The metric is recall"
+        ],
+        "answer": 0,
+        "why": "A large gap between the two scores shows that the model memorised the training rows."
+      },
+      {
+        "q": "Of 1,000 people, 20 have a disease. A model finds 15 of them and also marks 30 healthy people. What is its recall?",
+        "options": [
+          "15 out of 45",
+          "15 out of 30",
+          "15 out of 1,000",
+          "15 out of 20"
+        ],
+        "answer": 3,
+        "why": "Recall asks how many real cases were found: 15 of the 20 people. 15 out of 45 is the precision."
+      },
+      {
+        "q": "Your first model for predicting loan failure gets 100 percent on validation and test rows. What should you do?",
+        "options": [
+          "Release it immediately",
+          "Train it for longer",
+          "Check each feature for information from the future",
+          "Remove the validation part"
+        ],
+        "answer": 2,
+        "why": "Perfect results on a hard problem usually mean leakage. A feature may contain the answer or something recorded later."
+      }
+    ],
+    "prompt": "I am learning machine learning basics. Describe a real problem from an Indian business in three sentences. Ask me to name the features, the label, the baseline, the metric and one possible leak. Mark my answers one by one, explain my mistakes with a small number example, and then make the next problem harder.",
+    "links": [
+      {
+        "name": "scikit-learn: Getting started",
+        "url": "https://scikit-learn.org/stable/getting_started.html"
+      },
+      {
+        "name": "scikit-learn: Common pitfalls",
+        "url": "https://scikit-learn.org/stable/common_pitfalls.html"
+      },
+      {
+        "name": "scikit-learn: Metrics and scoring",
+        "url": "https://scikit-learn.org/stable/modules/model_evaluation.html"
+      },
+      {
+        "name": "scikit-learn: Decision trees",
+        "url": "https://scikit-learn.org/stable/modules/tree.html"
+      }
+    ]
+  },
+  {
+    "n": 7,
+    "goal": "build a small neural network in PyTorch, train it, save it and use it again.",
+    "lesson": [
+      "Picture a sorting centre for parcels. The first row of workers looks at simple things, such as size and weight. They pass notes to the second row, who combine the notes and pass on their own. The last person decides which truck to use. A neural network has the same shape. Each worker is a tiny calculation called a neuron, each row is a layer, and nobody writes the sorting rules by hand.",
+      "In the last chapter, logistic regression could draw only one straight line between two groups. Many real patterns bend. A network can follow them because it stacks layers and puts a simple bend, called an activation, between them. Training repeats four steps: make a prediction, measure the loss, find how each weight affected the loss, and move every weight a little. PyTorch does the third step for you.",
+      "You write the network as a class and write the training loop yourself. That loop is short, but its order matters. You feed the data in small groups, watch the loss on the training rows and check a score on validation rows after some rounds. When the result is good, you save the learned weights to a file. Later, another program builds the same network, loads the weights and answers questions without any training.",
+      "Large language models are trained with this same loop, only far bigger. In daily AI work you will rarely train one yourself, but you will load models, read shapes and look at loss curves. For ordinary tables, a random forest is often as good and simpler. Common trouble includes old gradients that were not cleared, a wrong tensor shape, and a model left in training mode while it serves users."
+    ],
+    "topics": [
+      {
+        "name": "Neurons, layers and activations",
+        "what": "A neuron makes a weighted sum, a layer holds many neurons, and activations add bends.",
+        "explain": "One neuron with inputs 2 and 3, weights 0.5 and -1, and a bias of 4 gives 2 x 0.5 + 3 x -1 + 4 = 2. The bias is a number that is added every time. A layer does this for many neurons together. Then an activation such as ReLU changes the result: negative values become 0, and positive values stay. Without activations, ten layers would be no more powerful than one.",
+        "tip": "Begin with one or two hidden layers and ReLU. Hidden means between the input and the output. Make it bigger only when validation results ask for it."
+      },
+      {
+        "name": "Tensors",
+        "what": "A tensor is an array of numbers that PyTorch can train with and run on a GPU.",
+        "explain": "It looks like a NumPy array. torch.tensor([[4.0, 0.0], [9.0, 1.0]]) has the shape (2, 2): two rows with two features each. A GPU is a chip that does many simple calculations at the same time, which makes large networks much faster. Move data with x.to(device), where device is a name such as \"cpu\" or \"cuda\". The model and its data must be on the same device.",
+        "tip": "Most errors are about shape, type or device. Print x.shape, x.dtype and x.device before you change anything else."
+      },
+      {
+        "name": "The training loop",
+        "what": "Predict, measure the loss, find the gradients and update the weights, again and again.",
+        "explain": "The core is five lines. logits = model(x) makes a prediction. loss = loss_fn(logits, y) measures it. optimizer.zero_grad() clears the old gradients. loss.backward() finds the new ones. optimizer.step() changes the weights. PyTorch adds new gradients to the old ones unless you clear them. The optimizer is the part that decides how each weight moves. Adam is a common and forgiving choice.",
+        "tip": "Before a long run, train on just 20 rows. If the network cannot get those almost perfect, there is a bug in the code."
+      },
+      {
+        "name": "Backpropagation",
+        "what": "Backpropagation finds how much each weight added to the loss, working from the end backwards.",
+        "explain": "Imagine a wrong bill. You start from the total and go back through each step to see who caused how much of the error. For the prediction 2 x 3 = 6 with a target of 10, the squared loss is 16. The slope for the weight is 2 x (6 - 10) x 3 = -24. A negative slope means that a larger weight will lower the loss. PyTorch does this for millions of weights when you call backward.",
+        "tip": "You need this only while training. Wrap predictions in torch.no_grad(), which saves memory and time."
+      },
+      {
+        "name": "Batches, epochs and learning rate",
+        "what": "A batch is a small group of rows, and an epoch is one pass over all rows.",
+        "explain": "With 800 rows and a batch size of 32, the model updates its weights 25 times in each epoch. After 40 epochs that is 1,000 updates. Small batches use less memory and make noisy steps. The learning rate sets the size of each step. If the loss jumps up and down or becomes nan, which means not a number, try a rate ten times smaller. If it hardly moves, try a larger one.",
+        "tip": "Stop when the validation score no longer improves. More epochs after that point mostly teach the model to memorise."
+      },
+      {
+        "name": "Saving and loading a model",
+        "what": "You save the learned weights and load them into a network of the same shape.",
+        "explain": "model.state_dict() is a dictionary with every weight. torch.save writes it to a file. To use it later, create the same class, call load_state_dict and then model.eval(). The eval mode matters because some layers behave differently while training. The file has no idea what your features meant, so you must also store the order and scaling of the inputs.",
+        "tip": "Load only files from people you trust, and keep weights_only=True. Saved model files can carry harmful code when they are loaded without that protection."
+      }
+    ],
+    "examples": [
+      {
+        "title": "Tensors and one step of learning: tensors.py",
+        "lang": "python",
+        "code": "import torch\n\n# Two deliveries, each with distance and rain\nx = torch.tensor([[4.0, 0.0], [9.0, 1.0]])\nprint(x.shape, x.dtype)\n\n# One weight that the model is allowed to change\nweight = torch.tensor(2.0, requires_grad=True)\ndistance = torch.tensor(3.0)\ntarget = torch.tensor(10.0)\n\nloss = (weight * distance - target) ** 2  # (6 - 10) squared\nloss.backward()  # work out the slope\nprint(\"Loss:\", loss.item())\nprint(\"Slope:\", weight.grad.item())\n\nwith torch.no_grad():  # change the weight without recording it\n    weight -= 0.01 * weight.grad\nprint(f\"New weight: {weight.item():.2f}\")",
+        "explain": "requires_grad tells PyTorch to remember what happens to this number. You can check the result by hand: the loss is 16, and the slope is -24. The step subtracts 0.01 x -24, so the weight grows from 2 to 2.24. The next prediction, 6.72, is closer to 10."
+      },
+      {
+        "title": "The network, and how to load it: late_model.py",
+        "lang": "python",
+        "code": "import torch\nfrom torch import nn\n\n\nclass LateModel(nn.Module):\n    def __init__(self) -> None:\n        super().__init__()\n        self.layers = nn.Sequential(\n            nn.Linear(2, 16),  # 2 inputs, 16 neurons\n            nn.ReLU(),\n            nn.Linear(16, 1),  # 16 inputs, 1 output\n        )\n\n    def forward(self, x: torch.Tensor) -> torch.Tensor:\n        return self.layers(x)\n\n\ndef load_model(path: str) -> LateModel:\n    model = LateModel()  # same shape as the saved one\n    model.load_state_dict(torch.load(path, weights_only=True))\n    model.eval()\n    return model\n\n\nif __name__ == \"__main__\":\n    model = load_model(\"late_model.pt\")\n    with torch.no_grad():\n        logit = model(torch.tensor([[0.9, 0.1]]))\n    print(f\"Chance of late: {torch.sigmoid(logit).item():.2f}\")",
+        "explain": "The class says which layers exist, super().__init__() runs PyTorch's own setup, and forward says how data passes through them. The output is one raw score called a logit. torch.sigmoid turns it into a chance between 0 and 1. The lower part runs only after training, because it needs the file late_model.pt."
+      },
+      {
+        "title": "Train and save: train_late.py",
+        "lang": "python",
+        "code": "import torch\nfrom torch import nn\nfrom torch.utils.data import DataLoader, TensorDataset\n\nfrom late_model import LateModel\n\ntorch.manual_seed(3)\nx = torch.rand(1000, 2)  # distance and traffic, from 0 to 1\n# Late when exactly one is high. One straight line cannot do this.\ny = ((x[:, 0] > 0.5) != (x[:, 1] > 0.5)).float().unsqueeze(1)\n\ntrain_set = TensorDataset(x[:800], y[:800])\nloader = DataLoader(train_set, batch_size=32, shuffle=True)\nmodel = LateModel()\nloss_fn = nn.BCEWithLogitsLoss()\noptimizer = torch.optim.Adam(model.parameters(), lr=0.01)\n\nfor epoch in range(1, 41):\n    model.train()\n    for batch_x, batch_y in loader:\n        loss = loss_fn(model(batch_x), batch_y)\n        optimizer.zero_grad()  # clear the old slopes\n        loss.backward()  # find the new slopes\n        optimizer.step()  # change the weights\n    if epoch % 10 == 0:\n        model.eval()\n        with torch.no_grad():\n            logits = model(x[800:])\n        right = (logits > 0) == (y[800:] > 0)\n        accuracy = right.float().mean().item()\n        print(f\"epoch {epoch}: validation accuracy {accuracy:.2f}\")\n\ntorch.save(model.state_dict(), \"late_model.pt\")",
+        "explain": "The made-up label is late when exactly one of distance and traffic is high, a pattern that no single straight line can separate. BCEWithLogitsLoss is the loss for yes or no answers and applies the sigmoid itself. DataLoader gives shuffled batches. The last 200 rows are never used for learning. A logit above 0 means a chance above one half. The accuracy printed at the end should be about 0.9 or higher."
+      }
+    ],
+    "table": {
+      "title": "When training goes wrong",
+      "head": [
+        "What you see",
+        "Likely cause",
+        "Try first"
+      ],
+      "rows": [
+        [
+          "Loss becomes nan or very large",
+          "Steps are too large",
+          "A learning rate ten times smaller"
+        ],
+        [
+          "Loss does not move",
+          "Rate too small, or labels are wrong",
+          "Train on 20 rows and check the labels"
+        ],
+        [
+          "Training good, validation poor",
+          "Overfitting",
+          "Stop earlier, use more data or a smaller network"
+        ],
+        [
+          "Error about shapes",
+          "Input or label has the wrong shape",
+          "Print the shapes just before the line"
+        ],
+        [
+          "Different answers for the same input",
+          "Model is still in training mode",
+          "Call model.eval()"
+        ]
+      ]
+    },
+    "lab": {
+      "title": "Teach a network a pattern that bends",
+      "steps": [
+        "Run uv add torch. It is a large download, so use a good connection. A GPU is not needed.",
+        "Make a folder named ch07 and save the three examples in it.",
+        "Before you run tensors.py, work out the loss and the slope on paper. Then compare.",
+        "Run train_late.py and write down the validation accuracy at each print.",
+        "Run late_model.py. Try the inputs [0.9, 0.9] and [0.1, 0.9], and compare each answer with the rule.",
+        "Remove the nn.ReLU() line, train again and look at the accuracy. Put the line back.",
+        "Set the learning rate to 1.0, then to 0.00001. Describe what each one does."
+      ],
+      "result": "With ReLU, validation accuracy should reach about 0.9 or higher. Without it the network is only a straight line and stays far lower. The loaded model answers without any training."
+    },
+    "remember": [
+      "Layers mix the inputs, and activations let the network bend.",
+      "The order is predict, loss, clear, backward, step.",
+      "Use train mode for learning, and eval mode with no_grad for answering.",
+      "Save the weights together with notes about the inputs."
+    ],
+    "mistakes": [
+      "Leaving out optimizer.zero_grad(), so old gradients keep adding up. Fix: clear them once for every batch.",
+      "Applying a sigmoid before BCEWithLogitsLoss, which applies it a second time. Fix: give the loss the raw logits.",
+      "Using labels of shape (32,) with outputs of shape (32, 1). Fix: add the missing dimension with unsqueeze(1) and print both shapes."
+    ],
+    "task": "Take the late delivery table from chapter 6 and train a small network on it. Scale the features using the training rows only. Compare its F1 score with logistic regression on the same validation rows. Write down which one you would put into use, and include simplicity in your reasons.",
+    "questions": [
+      {
+        "q": "Why do we place an activation such as ReLU between two layers?",
+        "options": [
+          "So the network can learn patterns that bend",
+          "To make the file smaller",
+          "To shuffle the rows",
+          "To clear old gradients"
+        ],
+        "answer": 0,
+        "why": "Without an activation, stacked layers behave like one single layer and can only learn straight-line patterns."
+      },
+      {
+        "q": "You have 1,000 training rows and a batch size of 50. How many weight updates happen in 3 epochs?",
+        "options": [
+          "3",
+          "20",
+          "150",
+          "60"
+        ],
+        "answer": 3,
+        "why": "1,000 divided by 50 gives 20 updates in each epoch. Three epochs give 60."
+      },
+      {
+        "q": "Which line works out the gradients?",
+        "options": [
+          "optimizer.step()",
+          "loss.backward()",
+          "model.eval()",
+          "optimizer.zero_grad()"
+        ],
+        "answer": 1,
+        "why": "backward goes from the loss back through the network. step then uses those gradients to change the weights."
+      },
+      {
+        "q": "The slope of the loss for a weight is -5. Which change makes the loss smaller?",
+        "options": [
+          "Make the weight a little larger",
+          "Make the weight a little smaller",
+          "Set the weight to 0",
+          "Leave the weight as it is"
+        ],
+        "answer": 0,
+        "why": "A negative slope means that the loss falls as the weight grows, so gradient descent increases it."
+      },
+      {
+        "q": "You load saved weights and get an error about sizes that do not match. What is the most likely reason?",
+        "options": [
+          "The computer has no GPU",
+          "The learning rate was too small",
+          "The new network has different layers from the saved one",
+          "The data was not shuffled"
+        ],
+        "answer": 2,
+        "why": "The file holds only the weights. The class that receives them must have the same layers with the same sizes."
+      }
+    ],
+    "prompt": "I am learning PyTorch. Show me a training loop of about 15 lines with one mistake hidden in it. Do not tell me what it is. Let me find it, give me a hint if I ask, and explain what the mistake would do to the loss. Then give me another one about shapes or saving.",
+    "links": [
+      {
+        "name": "PyTorch: Quickstart",
+        "url": "https://docs.pytorch.org/tutorials/beginner/basics/quickstart_tutorial.html"
+      },
+      {
+        "name": "PyTorch: Automatic differentiation",
+        "url": "https://docs.pytorch.org/tutorials/beginner/basics/autogradqs_tutorial.html"
+      },
+      {
+        "name": "PyTorch: What is torch.nn really?",
+        "url": "https://docs.pytorch.org/tutorials/beginner/nn_tutorial.html"
+      },
+      {
+        "name": "uv: Using uv with PyTorch",
+        "url": "https://docs.astral.sh/uv/guides/integration/pytorch/"
+      }
+    ]
+  },
+  {
+    "n": 8,
+    "goal": "follow a sentence through a language model and explain why its answers change or go wrong.",
+    "lesson": [
+      "When you type a message on your phone, the keyboard suggests the next word. A large language model does the same job with far more skill. It reads everything so far, gives a score to every possible next piece of text and picks one. Then it adds that piece to the text and repeats. A whole essay, a program or a polite email is written this way, one small piece after another.",
+      "Inside, your text is first cut into tokens, and each token becomes a vector. The vectors pass through many identical blocks. In each block, a step called attention lets every token collect information from the tokens before it, and a small neural network processes the result. After the last block, the model has a score for every token it knows. A sampling step turns these scores into one choice.",
+      "All this skill comes from training. In pretraining, the model reads a huge amount of text and learns to predict the next token. This teaches it grammar, facts and patterns, but not good manners. In post-training, it learns from good example answers and from feedback about which answer is better. Your questions do not change its weights. It works from what it learned earlier, plus the text you send now.",
+      "This explains many surprises. The model may count letters badly, because it sees tokens and not letters. It may not know recent news, because training ended on some date. It can produce a false statement in perfect English, because it was trained to continue text in a likely way, not to look things up. Professionals give it the facts it needs, ask for checkable output and test it."
+    ],
+    "topics": [
+      {
+        "name": "Tokens",
+        "what": "A token is a small piece of text, often a word or a part of a word.",
+        "explain": "Before a model reads your text, a tokenizer cuts it up and gives each piece a number. A common word is often one token. A rare word such as chaiwala may become several, for example chai, wal and a. The tokenizer built its list of pieces by joining pairs that often appear together in a lot of text. Hindi or Tamil text often needs more tokens than the same meaning in English.",
+        "tip": "Limits and prices are counted in tokens, not words. Every model has its own tokenizer, so count with the tool from your provider."
+      },
+      {
+        "name": "Embeddings inside a model",
+        "what": "An embedding is the vector that stands for a token inside the model.",
+        "explain": "A token number such as 4,217 has no meaning by itself. So the model keeps a big matrix with one row for each token and looks up the row. Training moves these rows until tokens used in similar ways lie close together, for example rupee and dollar. The model also needs to know the order of the words, so it includes position information. \"Dog bites man\" and \"man bites dog\" have the same tokens.",
+        "tip": "These vectors live inside the model. In chapter 12 you will use a different kind: one vector for a whole piece of text, made for searching."
+      },
+      {
+        "name": "Attention",
+        "what": "Attention lets each token decide which earlier tokens matter to it now.",
+        "explain": "Read \"Meena gave Ravi her umbrella because it was raining on him\". To understand \"him\", you look back at Ravi. Attention does this with three vectors for every token. The query says what I am looking for. The key says what I offer. The value is the information that I pass on. A dot product between query and key gives a score, softmax turns the scores into shares that add up to 1, and the values are mixed by those shares.",
+        "tip": "Longer input means more comparisons, more time and more cost. Send the text that helps, not everything you have."
+      },
+      {
+        "name": "The transformer",
+        "what": "A transformer is a stack of blocks that each use attention and a small network.",
+        "explain": "Think of a file that passes through many desks. At each desk, the pages first exchange notes, which is attention. Then each page is worked on separately, which is the small neural network. The original is kept and the new notes are added to it, so nothing important is lost on the way. After many desks, the last token's vector holds enough information to score every possible next token.",
+        "tip": "Attention in most chat models looks only backwards, at earlier tokens. This is why the model writes from left to right and cannot quietly edit an earlier word."
+      },
+      {
+        "name": "Pretraining and post-training",
+        "what": "Pretraining teaches the model language, and post-training teaches it to be useful.",
+        "explain": "Pretraining is like years of reading: the model sees text, guesses the next token and corrects its weights. Such a model may answer \"What is the capital of Goa?\" with another quiz question, because that also looks natural. Post-training is like job training. The model studies good answers, and gets rewards for replies that people prefer or that pass a check. Some models are also trained to write out reasoning steps before the final answer.",
+        "tip": "The training data ends on some date. For anything newer, or anything private to your company, put the facts into the request."
+      },
+      {
+        "name": "Sampling and temperature",
+        "what": "Sampling picks the next token from the scores, and temperature controls how adventurous the pick is.",
+        "explain": "After \"I drink hot\", the model may give chai 57 percent, coffee 26 percent and other words the rest. A low temperature makes the top choice even stronger, so answers become steady. A high temperature flattens the chances, so answers become varied and sometimes strange. The setting top_p keeps only the most likely tokens until their chances reach a total, such as 0.8, and drops the others.",
+        "tip": "Use a low temperature for extracting data. It gives steadier answers, not truer ones. Some models do not accept this setting, so check the documentation."
+      }
+    ],
+    "examples": [
+      {
+        "title": "Build a tiny tokenizer: tiny_tokenizer.py",
+        "lang": "python",
+        "code": "from collections import Counter\n\ntext = \"chai chai chaiwala paani paani puri\"\n# Start with single characters. \"_\" marks the start of a word.\nwords = [list(\"_\" + word) for word in text.split()]\n\n\ndef join_pair(word, pair):\n    \"\"\"Join every place where the two pieces sit together.\"\"\"\n    result = []\n    for piece in word:\n        if result and (result[-1], piece) == pair:\n            result[-1] += piece\n        else:\n            result.append(piece)\n    return result\n\n\nfor step in range(6):\n    pairs = Counter()\n    for word in words:\n        pairs.update(zip(word, word[1:]))\n    pair, count = pairs.most_common(1)[0]\n    words = [join_pair(word, pair) for word in words]\n    print(f\"join {pair[0]!r} + {pair[1]!r}  seen {count} times\")\n\nfor word in words:\n    print(word)",
+        "output": "join '_' + 'c'  seen 3 times\njoin '_c' + 'h'  seen 3 times\njoin '_ch' + 'a'  seen 3 times\njoin '_cha' + 'i'  seen 3 times\njoin '_' + 'p'  seen 3 times\njoin '_p' + 'a'  seen 2 times\n['_chai']\n['_chai']\n['_chai', 'w', 'a', 'l', 'a']\n['_pa', 'a', 'n', 'i']\n['_pa', 'a', 'n', 'i']\n['_p', 'u', 'r', 'i']",
+        "explain": "The program counts neighbouring pieces and joins the most frequent pair, six times. The word chai soon becomes one token, because it appears often. The rare ending of chaiwala stays in single letters. Real tokenizers use the same idea with many thousands of joins learned from a large amount of text."
+      },
+      {
+        "title": "Attention with three words: attention.py",
+        "lang": "python",
+        "code": "import numpy as np\n\nwords = [\"Ravi\", \"ate\", \"idli\"]\n# Small made-up vectors. A real model learns its numbers.\nquery = np.array([[1.0, 0.0], [2.0, 0.5], [0.5, 2.0]])\nkey = np.array([[1.0, 0.2], [0.3, 1.0], [0.8, 0.6]])\nvalue = np.array([[10.0, 0.0], [0.0, 10.0], [5.0, 5.0]])\n\n\ndef softmax(scores: np.ndarray) -> np.ndarray:\n    powers = np.exp(scores - scores.max(axis=-1, keepdims=True))\n    return powers / powers.sum(axis=-1, keepdims=True)\n\n\nscores = query @ key.T / np.sqrt(key.shape[1])\n\n# Hide later words: a word may look only at itself and before\nlater = np.triu(np.ones_like(scores, dtype=bool), k=1)\nscores[later] = -np.inf\n\nweights = softmax(scores)\noutput = weights @ value\n\nfor word, row in zip(words, weights):\n    print(f\"{word:5}\", row.round(2))\nprint(\"New vector for idli:\", output[2].round(2))",
+        "output": "Ravi  [1. 0. 0.]\nate   [0.67 0.33 0.  ]\nidli  [0.2  0.48 0.32]\nNew vector for idli: [3.6 6.4]",
+        "explain": "Each row shows how one word divides its attention, and every row adds up to 1. Ravi is first, so it can look only at itself. The zeros are the hidden later words. For idli, the new vector is a mix: 20 percent of the first value, 48 percent of the second and 32 percent of its own. Dividing by the square root of the key size keeps the scores from becoming too large."
+      },
+      {
+        "title": "Temperature and top_p: sampling.py",
+        "lang": "python",
+        "code": "import numpy as np\n\n# Made-up scores for the word after \"I drink hot ...\"\nwords = np.array([\"chai\", \"coffee\", \"milk\", \"soup\", \"cement\"])\nlogits = np.array([4.0, 3.2, 2.5, 1.5, -2.0])\n\n\ndef chances(logits, temperature=1.0, top_p=1.0):\n    scaled = logits / temperature\n    probs = np.exp(scaled - scaled.max())\n    probs = probs / probs.sum()\n    order = np.argsort(probs)[::-1]  # most likely first\n    # Keep words until their total reaches top_p\n    before = np.cumsum(probs[order]) - probs[order]\n    probs[order[before >= top_p]] = 0\n    return probs / probs.sum()\n\n\nfor t in (0.3, 1.0, 1.8):\n    print(f\"temperature {t}:\", chances(logits, t).round(2))\nprint(\"top_p 0.8:      \", chances(logits, top_p=0.8).round(2))\n\nrng = np.random.default_rng(5)\npicks = rng.choice(words, size=8, p=chances(logits))\nprint(\" \".join(picks))",
+        "output": "temperature 0.3: [0.93 0.06 0.01 0.   0.  ]\ntemperature 1.0: [0.57 0.26 0.13 0.05 0.  ]\ntemperature 1.8: [0.42 0.27 0.18 0.11 0.02]\ntop_p 0.8:       [0.69 0.31 0.   0.   0.  ]\ncoffee coffee chai chai chai chai chai chai",
+        "explain": "At temperature 0.3, chai wins almost every time. At 1.8, even cement gets a small chance. top_p 0.8 keeps chai and coffee, because together they reach 0.8, and then shares the full chance between them. The last line draws eight words. The fixed seed 5 makes the draw the same each time you run it."
+      }
+    ],
+    "table": {
+      "title": "What you see and why it happens",
+      "head": [
+        "What you see",
+        "Reason",
+        "What to do"
+      ],
+      "rows": [
+        [
+          "Wrong count of letters",
+          "It reads tokens, not letters",
+          "Let normal code count"
+        ],
+        [
+          "Old news",
+          "Training ended on some date",
+          "Send the current facts"
+        ],
+        [
+          "A made-up source",
+          "It writes likely text and does not look it up",
+          "Give it sources and check them"
+        ],
+        [
+          "A different answer each time",
+          "Sampling picks by chance",
+          "Lower the temperature, and test many runs"
+        ],
+        [
+          "It forgets the last chat",
+          "Weights do not change when you chat",
+          "Send the history again"
+        ]
+      ]
+    },
+    "lab": {
+      "title": "Look inside with small numbers",
+      "steps": [
+        "Make a folder named ch08 and save the three examples. They need only numpy.",
+        "Run tiny_tokenizer.py. Replace the text with ten words that you use often, and see which pieces join first.",
+        "Change the number of joins to 2 and then to 15. Note how the length of each word in tokens changes.",
+        "Run attention.py. Change the third query to [2.0, 0.5] and explain why idli now looks most at Ravi.",
+        "Remove the line that sets scores[later], run it again and see which words can now look ahead.",
+        "In sampling.py, try temperatures of 0.1 and 5, then top_p of 0.5. Predict each result before you run it."
+      ],
+      "result": "Frequent pieces join first. Without the mask, the first two words also use later words. A low temperature gives one clear winner, and a high one brings the chances much closer together."
+    },
+    "remember": [
+      "A language model writes one token at a time, based on all the text it was given.",
+      "Attention mixes information from earlier tokens by using dot products and shares.",
+      "Chatting does not train the model. It knows its training and your current text.",
+      "Fluent text is not proof. Steady text is not proof either."
+    ],
+    "mistakes": [
+      "Setting a low temperature and expecting true answers. Fix: give the model reliable facts and check its output.",
+      "Guessing the token count from the number of words, especially for Indian languages. Fix: count tokens with the provider's own tool.",
+      "Asking a model about yesterday's prices or your private files without sending them. Fix: put the needed text into the request."
+    ],
+    "task": "Write a one-page explanation for a friend who does not write code. Follow the sentence \"The auto is late because it is stuck in rain\" from typed text to the next word. Cover tokens, vectors, attention and sampling, with one drawing. Then list two tasks where you would trust the model and two where you would not.",
+    "questions": [
+      {
+        "q": "What does a language model produce at each step?",
+        "options": [
+          "A full sentence chosen from a database",
+          "A web search result",
+          "A score for every possible next token",
+          "A new set of weights"
+        ],
+        "answer": 2,
+        "why": "The model scores all the tokens it knows. Sampling then picks one, and the process repeats."
+      },
+      {
+        "q": "A customer writes the same message in English and in Tamil. The Tamil request costs more. What is the most likely reason?",
+        "options": [
+          "Tamil text was split into more tokens",
+          "Tamil needs a second API key",
+          "The model was trained again for Tamil",
+          "The temperature was higher"
+        ],
+        "answer": 0,
+        "why": "You pay for tokens. Many tokenizers cut Indian scripts into more pieces than English text of the same meaning."
+      },
+      {
+        "q": "In attention, what does softmax do?",
+        "options": [
+          "It cuts the text into tokens",
+          "It turns scores into shares that add up to 1",
+          "It removes wrong facts",
+          "It saves the weights"
+        ],
+        "answer": 1,
+        "why": "Softmax turns raw scores into positive shares with a total of 1. The values are then mixed by those shares."
+      },
+      {
+        "q": "You set the temperature close to 0, and the model states a wrong date every time. Why?",
+        "options": [
+          "The temperature is still too high",
+          "The tokenizer is broken",
+          "Attention was switched off",
+          "The wrong date is the model's most likely text"
+        ],
+        "answer": 3,
+        "why": "A low temperature repeats the most likely answer. If the likely answer is wrong, it will be wrong steadily."
+      },
+      {
+        "q": "You explain your shop's return policy to a model in one chat. The next day, a new request without that text gets the policy wrong. What is the right design?",
+        "options": [
+          "Tell the model to remember it",
+          "Send the policy text with every request that needs it",
+          "Raise the temperature",
+          "Use a shorter question"
+        ],
+        "answer": 1,
+        "why": "Your messages do not change the weights. The model can use the policy only when it is part of the current request."
+      }
+    ],
+    "prompt": "I have learned about tokens, attention and sampling. Ask me to explain, in my own words, what happens between typing a question and seeing the first word of the answer. After each part, tell me what was right, what was missing and one common wrong belief about it. Use simple English and a small number example.",
+    "links": [
+      {
+        "name": "Hugging Face LLM Course: Byte-pair encoding",
+        "url": "https://huggingface.co/learn/llm-course/en/chapter6/5"
+      },
+      {
+        "name": "Hugging Face: Tokenization algorithms",
+        "url": "https://huggingface.co/docs/transformers/tokenizer_summary"
+      },
+      {
+        "name": "PyTorch: Scaled dot product attention",
+        "url": "https://docs.pytorch.org/docs/stable/generated/torch.nn.functional.scaled_dot_product_attention.html"
+      },
+      {
+        "name": "Paper: Attention Is All You Need",
+        "url": "https://arxiv.org/abs/1706.03762"
+      }
+    ]
+  }
+]

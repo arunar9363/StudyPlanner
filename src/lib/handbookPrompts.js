@@ -1,5 +1,7 @@
 ﻿import { TUTOR_CODE_GUIDANCE, TUTOR_EXPLANATION_GUIDANCE } from './handbookTutor'
-import { isCourse } from './handbooks'
+import { bankingPrompts } from './bankingPrompts'
+import { engineeringPrompts } from './engineeringPrompts'
+import { isBanking, isCourse } from './handbooks'
 
 const aiEngineer = {
   s1: "Explain Python data structures, functions, OOP, iterators, generators, decorators, typing, validation, and error handling. Show a pipeline with a generator and typed inputs. Compare asyncio, threads, and processes for I/O-bound and CPU-bound work. Explain when to use NumPy or pandas and how to isolate dependencies.",
@@ -321,23 +323,37 @@ const notesByBook = {
   'backend-engineer': backendEngineer,
   'business-analyst': businessAnalyst,
   'digital-marketing': digitalMarketing,
+  ...bankingPrompts,
+  ...engineeringPrompts,
+}
+
+function makeBankingPrompt(book, title, instruction) {
+  return [
+    'Coach me for Indian bank exams such as IBPS PO, IBPS Clerk, SBI PO and SBI Clerk. The subject is ' + book.title + '. Use simple English and define each new term.',
+    'Chapter — ' + title,
+    instruction,
+    'Teach one topic at a time with a short exam-style example. Then give me one question, wait for my answer and show where my method went wrong.',
+    'If I paste the chapter, cover the topics listed there. Check rates, limits, office holders and recent news on official websites, and tell me what you could not verify.',
+  ].join('\n\n')
 }
 
 function makeCoursePrompt(book, title, instruction, isModule) {
+  const marketing = book.id === 'digital-marketing'
   const prompt = [
-    'Teach me ' + book.title.toLowerCase() + ' for real work. I am taking a course that goes from beginner to expert. Explain ideas in clear English and define technical terms.',
+    (marketing ? 'Teach me digital marketing' : 'Teach me the skills in my ' + book.title + ' course') + ' for real work. I am taking a course that goes from beginner to expert. Explain ideas in clear English and define technical terms.',
     'Chapter — ' + title,
     instruction,
   ]
   if (isModule) {
-    prompt.push('For each concept, say what it is, why it matters and how a marketer uses it, with one realistic example. Show the steps in any calculation.')
+    prompt.push('For each concept, say what it is, why it matters and how ' + (marketing ? 'a marketer uses it' : 'it is used at work') + ', with one realistic example. ' + (marketing ? 'Show the steps in any calculation.' : 'Show short, runnable code and explain it line by line.'))
     prompt.push('Work through one concept at a time. Then give me a small task, wait for my answer and tell me what to improve.')
   }
-  prompt.push('If I paste the chapter, cover the topics listed there. Check current official documentation for platform features, prices and laws, and tell me what you could not verify.')
+  prompt.push('If I paste the chapter, cover the topics listed there. Check current official documentation for ' + (marketing ? 'platform features, prices and laws' : 'versions, APIs and prices') + ', and tell me what you could not verify.')
   return prompt.join('\n\n')
 }
 
 function makeTutorPrompt(book, title, instruction, isModule) {
+  if (isBanking(book)) return makeBankingPrompt(book, title, instruction)
   if (isCourse(book)) return makeCoursePrompt(book, title, instruction, isModule)
   const prompt = [
     'Help me prepare for a junior ' + book.title + ' interview. Explain the material in clear English and use standard technical terms.',

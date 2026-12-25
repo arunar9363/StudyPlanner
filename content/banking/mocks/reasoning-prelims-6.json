@@ -1,0 +1,481 @@
+{
+  "id": "reasoning-prelims-6",
+  "title": "Reasoning Prelims Mock 6",
+  "subject": "Reasoning",
+  "level": "Prelims",
+  "minutes": 20,
+  "count": 35,
+  "about": "This mock mixes SBI Clerk and IBPS RRB style sets: a circle with mixed facing, a stack of nine boxes and a row with an unknown number of persons, followed by the short topics.",
+  "groups": [
+    {
+      "topic": "Circular seating arrangement",
+      "passage": "Eight people, J, K, L, M, N, O, P and Q, sit around a circular table at equal distances. Some of them face the centre and some face outside. Four of them face the centre and the other four face outside. K sits third to the left of J. Only one person sits between K and Q. L sits to the immediate right of Q. Both the immediate neighbours of L face outside. O sits second to the left of N. P sits second to the left of J. P faces the same direction as J. K and L face the same direction.",
+      "questions": [
+        {
+          "q": "Who sits exactly opposite N?",
+          "options": [
+            "M",
+            "O",
+            "L",
+            "Q",
+            "K"
+          ],
+          "answer": 3,
+          "why": "Clockwise the circle is J, N, P, K, M, Q, L, O. J, P, K and L face the centre, and N, M, Q and O face outside. N and Q are four seats apart, so they sit opposite each other."
+        },
+        {
+          "q": "What is the position of O with respect to M?",
+          "options": [
+            "Third to the left",
+            "Second to the right",
+            "Second to the left",
+            "Third to the right",
+            "Fourth to the left"
+          ],
+          "answer": 3,
+          "why": "Clockwise the circle is J, N, P, K, M, Q, L, O. J, P, K and L face the centre, and N, M, Q and O face outside. M faces outside, so the right of M is clockwise. Going clockwise from M you pass Q and L and reach O."
+        },
+        {
+          "q": "In which of the following groups do all three persons face outside?",
+          "options": [
+            "M, Q and L",
+            "N, M and O",
+            "P, M and O",
+            "J, P and L",
+            "N, K and Q"
+          ],
+          "answer": 1,
+          "why": "Clockwise the circle is J, N, P, K, M, Q, L, O. J, P, K and L face the centre, and N, M, Q and O face outside. N, M and O are all in the group that faces outside. Every other group has at least one person who faces the centre."
+        },
+        {
+          "q": "Who sits second to the left of the person who sits to the immediate right of K?",
+          "options": [
+            "P",
+            "N",
+            "J",
+            "M",
+            "Q"
+          ],
+          "answer": 3,
+          "why": "Clockwise the circle is J, N, P, K, M, Q, L, O. J, P, K and L face the centre, and N, M, Q and O face outside. K faces the centre, so the immediate right of K is anticlockwise, which is P. P also faces the centre, so second to the left of P is two seats clockwise, which is M."
+        },
+        {
+          "q": "Which of the following statements is true?",
+          "options": [
+            "Q is an immediate neighbour of M",
+            "Exactly two people sit between J and M",
+            "L and J face opposite directions",
+            "K faces outside",
+            "P sits to the immediate left of N"
+          ],
+          "answer": 0,
+          "why": "Clockwise the circle is J, N, P, K, M, Q, L, O. J, P, K and L face the centre, and N, M, Q and O face outside. Q sits next to M. N faces outside, so the immediate left of N is J, not P. J and M are opposite each other, with three people between them."
+        }
+      ]
+    },
+    {
+      "topic": "Box stacking puzzle",
+      "passage": "Nine boxes, A, B, C, D, E, F, G, H and I, are kept one above another in a single stack. Two boxes are kept between box H and box A. Box F is kept immediately above box A. As many boxes are kept above box H as below box G. Box C is kept immediately above box G. Three boxes are kept between box B and box C. Box I is kept somewhere below box F. Box E is kept somewhere below box I.",
+      "questions": [
+        {
+          "q": "How many boxes are kept between box B and box G?",
+          "options": [
+            "Six",
+            "Four",
+            "Five",
+            "Two",
+            "Three"
+          ],
+          "answer": 1,
+          "why": "From top to bottom the stack is D, H, B, F, A, I, C, G, E. Boxes F, A, I and C are between B and G."
+        },
+        {
+          "q": "Which box is third from the bottom of the stack?",
+          "options": [
+            "I",
+            "A",
+            "C",
+            "G",
+            "E"
+          ],
+          "answer": 2,
+          "why": "From top to bottom the stack is D, H, B, F, A, I, C, G, E. From the bottom the boxes are E, G and then C."
+        },
+        {
+          "q": "The number of boxes above box F is the same as the number of boxes below which box?",
+          "options": [
+            "H",
+            "A",
+            "I",
+            "C",
+            "B"
+          ],
+          "answer": 2,
+          "why": "From top to bottom the stack is D, H, B, F, A, I, C, G, E. Three boxes (D, H, B) are above F. Three boxes (C, G, E) are below I."
+        },
+        {
+          "q": "Four of the following five pairs are alike in a certain way based on the arrangement and so form a group. Which pair does not belong to the group?",
+          "options": [
+            "F and I",
+            "H and F",
+            "I and E",
+            "D and B",
+            "A and C"
+          ],
+          "answer": 2,
+          "why": "From top to bottom the stack is D, H, B, F, A, I, C, G, E. In the other pairs exactly one box is kept between the two boxes. Between I and E there are two boxes, C and G."
+        },
+        {
+          "q": "If all the boxes are arranged in alphabetical order from top to bottom, how many boxes stay at the same position as before?",
+          "options": [
+            "None",
+            "Two",
+            "Three",
+            "Four",
+            "One"
+          ],
+          "answer": 0,
+          "why": "From top to bottom the stack is D, H, B, F, A, I, C, G, E. The new order is A, B, C, D, E, F, G, H, I. Compare the two lists place by place and no box matches."
+        }
+      ]
+    },
+    {
+      "topic": "Linear seating arrangement",
+      "passage": "A certain number of persons sit in a straight row, all facing north. Only six of them, R, S, T, V, X and Y, are named in the clues. Only three persons sit to the left of S. Two persons sit between S and V. T sits second to the right of V. X sits to the immediate left of V. As many persons sit between T and R as between S and T. R sits third to the right of Y. As many persons sit to the left of S as to the right of Y.",
+      "questions": [
+        {
+          "q": "How many persons sit in the row?",
+          "options": [
+            "15",
+            "14",
+            "16",
+            "13",
+            "12"
+          ],
+          "answer": 1,
+          "why": "From the left end, S is 4th, X is 6th, V is 7th, T is 9th, Y is 11th and R is 14th. Three persons sit to the left of S, so three sit to the right of Y, and 11 + 3 = 14."
+        },
+        {
+          "q": "What is the position of X with respect to Y?",
+          "options": [
+            "Fourth to the left",
+            "Third to the left",
+            "Fifth to the left",
+            "Fifth to the right",
+            "Sixth to the left"
+          ],
+          "answer": 2,
+          "why": "From the left end, S is 4th, X is 6th, V is 7th, T is 9th, Y is 11th and R is 14th. X is 5 places before Y, and all face north, so X is fifth to the left."
+        },
+        {
+          "q": "If Z sits exactly in the middle of T and Y, how many persons sit to the left of Z?",
+          "options": [
+            "Eleven",
+            "Eight",
+            "Ten",
+            "Nine",
+            "Seven"
+          ],
+          "answer": 3,
+          "why": "From the left end, S is 4th, X is 6th, V is 7th, T is 9th, Y is 11th and R is 14th. The only seat between T and Y is the 10th, so nine persons sit to the left of Z."
+        },
+        {
+          "q": "How many persons sit between V and R?",
+          "options": [
+            "Five",
+            "Eight",
+            "Six",
+            "Four",
+            "Seven"
+          ],
+          "answer": 2,
+          "why": "From the left end, S is 4th, X is 6th, V is 7th, T is 9th, Y is 11th and R is 14th. The 8th to the 13th seats lie between V and R, which is six persons."
+        },
+        {
+          "q": "Which of the following statements is true?",
+          "options": [
+            "No one sits to the right of R",
+            "Four persons sit to the right of T",
+            "X is an immediate neighbour of S",
+            "Y sits tenth from the left end",
+            "Only one person sits between X and T"
+          ],
+          "answer": 0,
+          "why": "From the left end, S is 4th, X is 6th, V is 7th, T is 9th, Y is 11th and R is 14th. The row has 14 persons, so R is at the right end. Two persons sit between X and T, and five sit to the right of T."
+        }
+      ]
+    },
+    {
+      "topic": "Coding-decoding",
+      "passage": "In a code, each letter has a fixed code: M is 4, A is @, T is 7, E is #, K is 2, R is %, U is 9, S is &, I is 5, P is 1, D is $ and O is 6. Three conditions apply. If the first letter is a vowel and the last letter is a consonant, the codes of these two letters are interchanged. If the first letter is a consonant and the last letter is a vowel, both of them are coded as *. If both the first and the last letters are vowels, both are coded with the code of the last letter. In any other case, each letter takes its own code.",
+      "questions": [
+        {
+          "q": "What is the code for 'ITRMK'?",
+          "options": [
+            "57%42",
+            "57%45",
+            "27%42",
+            "25%47",
+            "27%45"
+          ],
+          "answer": 4,
+          "why": "The first letter I is a vowel and the last letter K is a consonant, so their codes 5 and 2 change places. T, R and M stay 7, % and 4."
+        },
+        {
+          "q": "What is the code for 'DRSAE'?",
+          "options": [
+            "*%&@*",
+            "#%&@$",
+            "$%&@#",
+            "#%&@#",
+            "*%@&*"
+          ],
+          "answer": 0,
+          "why": "D is a consonant and E is a vowel, so both the first and the last letters are coded as *. R, S and A in the middle are %, & and @."
+        },
+        {
+          "q": "What is the code for 'AKDPO'?",
+          "options": [
+            "*2$1*",
+            "62$1@",
+            "@2$16",
+            "62$16",
+            "@2$1@"
+          ],
+          "answer": 3,
+          "why": "A and O are both vowels, so both take the code of the last letter O, which is 6. K, D and P in the middle are 2, $ and 1."
+        },
+        {
+          "q": "Which of these groups of letters is coded as '*26%*'?",
+          "options": [
+            "PKROE",
+            "PKORT",
+            "EKORP",
+            "AKORE",
+            "PKORE"
+          ],
+          "answer": 4,
+          "why": "The * at both ends needs a consonant first and a vowel last. The middle codes 2, 6 and % stand for K, O and R in that order, so the group is PKORE."
+        }
+      ]
+    },
+    {
+      "topic": "Inequality",
+      "questions": [
+        {
+          "q": "Statements: A ≥ B = C > D; E < D ≤ F. Conclusions: I. A > E. II. F > C.",
+          "options": [
+            "Only conclusion I follows",
+            "Only conclusion II follows",
+            "Either conclusion I or conclusion II follows",
+            "Neither conclusion I nor conclusion II follows",
+            "Both conclusions I and II follow"
+          ],
+          "answer": 0,
+          "why": "A ≥ B = C > D > E gives A > E, so I follows. C and F both stand at or above D, so no relation between F and C is fixed."
+        },
+        {
+          "q": "Statements: J < K ≤ L = M; N ≥ M > O. Conclusions: I. J > O. II. N > J.",
+          "options": [
+            "Only conclusion I follows",
+            "Only conclusion II follows",
+            "Either conclusion I or conclusion II follows",
+            "Neither conclusion I nor conclusion II follows",
+            "Both conclusions I and II follow"
+          ],
+          "answer": 1,
+          "why": "N ≥ M = L ≥ K > J gives N > J, so II follows. J and O both stand below M, so no relation between them is fixed."
+        },
+        {
+          "q": "Statements: P ≥ Q = R ≥ S; T > P; S ≥ U. Conclusions: I. P > U. II. P = U.",
+          "options": [
+            "Only conclusion I follows",
+            "Only conclusion II follows",
+            "Either conclusion I or conclusion II follows",
+            "Neither conclusion I nor conclusion II follows",
+            "Both conclusions I and II follow"
+          ],
+          "answer": 2,
+          "why": "P ≥ Q = R ≥ S ≥ U gives only P ≥ U. So P is either greater than U or equal to U, and one of the two must be true."
+        },
+        {
+          "q": "Statements: W > X ≥ Y; Z ≥ Y = V; V > H. Conclusions: I. W > H. II. Z > H.",
+          "options": [
+            "Only conclusion I follows",
+            "Only conclusion II follows",
+            "Either conclusion I or conclusion II follows",
+            "Neither conclusion I nor conclusion II follows",
+            "Both conclusions I and II follow"
+          ],
+          "answer": 4,
+          "why": "W > X ≥ Y = V > H gives W > H. Z ≥ Y = V > H gives Z > H. Both follow."
+        }
+      ]
+    },
+    {
+      "topic": "Syllogism",
+      "questions": [
+        {
+          "q": "Statements: Only a few sparrows are parrots. All parrots are eagles. No eagle is a crow. Conclusions: I. All sparrows being eagles is a possibility. II. Some sparrows are not crows.",
+          "options": [
+            "Only conclusion I follows",
+            "Only conclusion II follows",
+            "Either conclusion I or conclusion II follows",
+            "Neither conclusion I nor conclusion II follows",
+            "Both conclusions I and II follow"
+          ],
+          "answer": 4,
+          "why": "The sparrows that are not parrots can still be eagles, so I follows. The sparrows that are parrots are eagles, and no eagle is a crow, so II follows."
+        },
+        {
+          "q": "Statements: Only a few maps are globes. Some globes are atlases. No atlas is a chart. Conclusions: I. Some maps are atlases. II. No globe is a chart.",
+          "options": [
+            "Only conclusion I follows",
+            "Only conclusion II follows",
+            "Either conclusion I or conclusion II follows",
+            "Neither conclusion I nor conclusion II follows",
+            "Both conclusions I and II follow"
+          ],
+          "answer": 3,
+          "why": "The globes that are atlases need not be the globes that are maps, so I is not sure. The globes that are not atlases may be charts, so II is not sure."
+        },
+        {
+          "q": "Statements: All lamps are candles. Only a few candles are torches. Some torches are bulbs. Conclusions: I. Some lamps are torches. II. No lamp is a torch.",
+          "options": [
+            "Only conclusion I follows",
+            "Only conclusion II follows",
+            "Either conclusion I or conclusion II follows",
+            "Neither conclusion I nor conclusion II follows",
+            "Both conclusions I and II follow"
+          ],
+          "answer": 2,
+          "why": "The candles that are torches may or may not be lamps, so neither is sure alone. I and II are a some and no pair on the same two terms, so one of them must be true."
+        },
+        {
+          "q": "Statements: All kings are queens. No queen is a knight. Only a few knights are pawns. Conclusions: I. All pawns being queens is a possibility. II. No king is a knight.",
+          "options": [
+            "Only conclusion I follows",
+            "Only conclusion II follows",
+            "Either conclusion I or conclusion II follows",
+            "Neither conclusion I nor conclusion II follows",
+            "Both conclusions I and II follow"
+          ],
+          "answer": 1,
+          "why": "Some pawns are knights, and no knight is a queen, so all pawns can never be queens. Every king is a queen and no queen is a knight, so II follows."
+        }
+      ]
+    },
+    {
+      "topic": "Direction and distance",
+      "questions": [
+        {
+          "q": "Tanmay walks 7 m west from his office. He turns left and walks 10 m. He turns left again and walks 19 m. Then he turns left once more, walks 5 m and stops. How far and in which direction is he from his office?",
+          "options": [
+            "13 m, south-west",
+            "12 m, east",
+            "17 m, south-east",
+            "13 m, north-east",
+            "13 m, south-east"
+          ],
+          "answer": 4,
+          "why": "He ends 19 - 7 = 12 m east and 10 - 5 = 5 m south of the office. The distance is the square root of 144 + 25, which is 13 m, and the direction is south-east."
+        },
+        {
+          "q": "Point F is 14 m south of point G. Point H is 6 m east of point F. Point J is 22 m north of point H. Point K is 6 m west of point J. Where is point K with respect to point G?",
+          "options": [
+            "8 m to the north",
+            "6 m to the north",
+            "8 m to the south",
+            "36 m to the north",
+            "8 m to the west"
+          ],
+          "answer": 0,
+          "why": "The 6 m east and the 6 m west cancel out, so K is in line with G. K is 22 - 14 = 8 m north of G."
+        },
+        {
+          "q": "'X @ Y' means X is 4 m north of Y. 'X # Y' means X is 6 m east of Y. 'X $ Y' means X is 4 m south of Y. If 'L @ M # N @ O' is true, how far and in which direction is O with respect to L?",
+          "options": [
+            "14 m, south-west",
+            "10 m, south-west",
+            "10 m, north-east",
+            "10 m, south-east",
+            "8 m, south"
+          ],
+          "answer": 1,
+          "why": "N is 4 m north of O, M is 6 m east of N and L is 4 m north of M. So L is 6 m east and 8 m north of O, at a distance of 10 m. Seen from L, point O is to the south-west."
+        }
+      ]
+    },
+    {
+      "topic": "Blood relations",
+      "questions": [
+        {
+          "q": "K is the mother of L. M is the only brother of L. N is the daughter of M. O is the husband of L. P is the son of O and L. How is N related to P?",
+          "options": [
+            "Sister",
+            "Cousin",
+            "Aunt",
+            "Mother",
+            "Niece"
+          ],
+          "answer": 1,
+          "why": "M is the brother of L, who is P's mother. So M is P's uncle, and N, the daughter of M, is P's cousin."
+        },
+        {
+          "q": "Pointing to a woman in a photo, Viraj says, 'She is the only daughter of my wife's father-in-law.' How is the woman related to Viraj?",
+          "options": [
+            "Sister-in-law",
+            "Wife",
+            "Daughter",
+            "Sister",
+            "Mother"
+          ],
+          "answer": 3,
+          "why": "The father-in-law of Viraj's wife is Viraj's own father. The only daughter of his father is his sister."
+        }
+      ]
+    },
+    {
+      "topic": "Alphanumeric series",
+      "passage": "Study this series and answer the questions. Count every letter, number and symbol as one element.\nK 7 & R 3 E @ 9 T 5 $ W A 8 # 4 N * Q 6 2 % I M 1 + D",
+      "questions": [
+        {
+          "q": "How many numbers in the series have a letter immediately before them and a symbol immediately after them?",
+          "options": [
+            "Two",
+            "Three",
+            "Five",
+            "Six",
+            "Four"
+          ],
+          "answer": 4,
+          "why": "The numbers that fit are 7 (K 7 &), 5 (T 5 $), 8 (A 8 #) and 1 (M 1 +)."
+        },
+        {
+          "q": "If all the symbols are removed from the series, which element is eighth from the right end?",
+          "options": [
+            "8",
+            "Q",
+            "4",
+            "6",
+            "N"
+          ],
+          "answer": 4,
+          "why": "Without symbols the series ends with 8 4 N Q 6 2 I M 1 D. Counting from the right, D is first and N is eighth."
+        },
+        {
+          "q": "Which element is fifth to the left of the twelfth element from the right end?",
+          "options": [
+            "$",
+            "A",
+            "T",
+            "5",
+            "W"
+          ],
+          "answer": 0,
+          "why": "The twelfth element from the right is 4. Fifth to its left is the seventeenth element from the right, which is $."
+        }
+      ]
+    }
+  ]
+}

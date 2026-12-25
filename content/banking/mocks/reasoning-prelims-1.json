@@ -1,0 +1,481 @@
+{
+  "id": "reasoning-prelims-1",
+  "title": "Reasoning Prelims Mock 1",
+  "subject": "Reasoning",
+  "level": "Prelims",
+  "minutes": 20,
+  "count": 35,
+  "about": "This mock copies the IBPS and SBI Prelims reasoning section: 35 questions in 20 minutes, with three arrangement sets first and the short topics after them.",
+  "groups": [
+    {
+      "topic": "Linear seating arrangement",
+      "passage": "Eight friends: Amit, Bhavna, Chetan, Divya, Esha, Farhan, Gaurav and Harsh sit in a straight row, all facing north. Amit sits third from one of the ends of the row. Exactly two people sit between Amit and Farhan. Bhavna sits to the immediate left of Farhan. Esha sits at one of the ends of the row, and Chetan is an immediate neighbour of Esha. Exactly one person sits between Divya and Harsh. Gaurav is not an immediate neighbour of Harsh.",
+      "questions": [
+        {
+          "q": "Who sits at the left end of the row?",
+          "options": [
+            "Esha",
+            "Divya",
+            "Gaurav",
+            "Chetan",
+            "Amit"
+          ],
+          "answer": 2,
+          "why": "From left to right the row is Gaurav, Divya, Amit, Harsh, Bhavna, Farhan, Chetan, Esha. Esha cannot be at the left end, because then Divya and Harsh cannot have exactly one person between them."
+        },
+        {
+          "q": "How many people sit between Divya and Farhan?",
+          "options": [
+            "Three",
+            "One",
+            "Two",
+            "Four",
+            "Five"
+          ],
+          "answer": 0,
+          "why": "From left to right the row is Gaurav, Divya, Amit, Harsh, Bhavna, Farhan, Chetan, Esha. Divya is second and Farhan is sixth, so Amit, Harsh and Bhavna sit between them."
+        },
+        {
+          "q": "Who sits second to the right of Harsh?",
+          "options": [
+            "Bhavna",
+            "Chetan",
+            "Divya",
+            "Farhan",
+            "Esha"
+          ],
+          "answer": 3,
+          "why": "From left to right the row is Gaurav, Divya, Amit, Harsh, Bhavna, Farhan, Chetan, Esha. Harsh is fourth from the left, so the sixth person, Farhan, is second to his right."
+        },
+        {
+          "q": "Who are the immediate neighbours of Bhavna?",
+          "options": [
+            "Amit and Farhan",
+            "Harsh and Farhan",
+            "Harsh and Chetan",
+            "Amit and Harsh",
+            "Farhan and Chetan"
+          ],
+          "answer": 1,
+          "why": "From left to right the row is Gaurav, Divya, Amit, Harsh, Bhavna, Farhan, Chetan, Esha. Bhavna is fifth, between Harsh and Farhan."
+        },
+        {
+          "q": "What is the position of Chetan from the left end of the row?",
+          "options": [
+            "Second",
+            "Fourth",
+            "Fifth",
+            "Sixth",
+            "Seventh"
+          ],
+          "answer": 4,
+          "why": "From left to right the row is Gaurav, Divya, Amit, Harsh, Bhavna, Farhan, Chetan, Esha. Esha takes the right end and Chetan sits next to her, so Chetan is seventh from the left."
+        }
+      ]
+    },
+    {
+      "topic": "Floor puzzle",
+      "passage": "Seven people: Kavita, Lokesh, Meena, Nitin, Omkar, Pooja and Rohan live on seven different floors of a building. The lowest floor is numbered 1 and the topmost floor is numbered 7. Meena lives on an even-numbered floor. Exactly two people live between Meena and Lokesh. Omkar lives on the floor immediately above Pooja. As many people live above Kavita as live below Pooja. Rohan lives above Meena. Nitin lives above Rohan.",
+      "questions": [
+        {
+          "q": "Who lives on the topmost floor?",
+          "options": [
+            "Kavita",
+            "Nitin",
+            "Rohan",
+            "Omkar",
+            "Lokesh"
+          ],
+          "answer": 1,
+          "why": "From floor 7 down to floor 1 the order is Nitin, Kavita, Rohan, Meena, Omkar, Pooja, Lokesh. Meena can only be on floor 4 with Lokesh on floor 1, and Nitin, who is above Rohan, takes floor 7."
+        },
+        {
+          "q": "On which floor does Kavita live?",
+          "options": [
+            "Floor 2",
+            "Floor 3",
+            "Floor 4",
+            "Floor 5",
+            "Floor 6"
+          ],
+          "answer": 4,
+          "why": "From floor 7 down to floor 1 the order is Nitin, Kavita, Rohan, Meena, Omkar, Pooja, Lokesh. Pooja is on floor 2 with one person below her, so one person lives above Kavita."
+        },
+        {
+          "q": "Who lives on the floor immediately below Meena?",
+          "options": [
+            "Omkar",
+            "Pooja",
+            "Rohan",
+            "Lokesh",
+            "Kavita"
+          ],
+          "answer": 0,
+          "why": "From floor 7 down to floor 1 the order is Nitin, Kavita, Rohan, Meena, Omkar, Pooja, Lokesh. Meena is on floor 4 and Omkar is on floor 3."
+        },
+        {
+          "q": "How many people live between Rohan and Lokesh?",
+          "options": [
+            "One",
+            "Two",
+            "Three",
+            "Four",
+            "Five"
+          ],
+          "answer": 2,
+          "why": "From floor 7 down to floor 1 the order is Nitin, Kavita, Rohan, Meena, Omkar, Pooja, Lokesh. Rohan is on floor 5 and Lokesh on floor 1, so floors 2, 3 and 4 lie between them."
+        },
+        {
+          "q": "Which of these statements is true?",
+          "options": [
+            "Lokesh lives on floor 2",
+            "Pooja lives immediately above Omkar",
+            "Kavita lives on the topmost floor",
+            "Only one person lives between Meena and Kavita",
+            "Rohan lives below Omkar"
+          ],
+          "answer": 3,
+          "why": "From floor 7 down to floor 1 the order is Nitin, Kavita, Rohan, Meena, Omkar, Pooja, Lokesh. Meena is on floor 4 and Kavita on floor 6, so only Rohan lives between them."
+        }
+      ]
+    },
+    {
+      "topic": "Circular seating arrangement",
+      "passage": "Eight colleagues: Ravi, Sunita, Tarun, Uma, Vikas, Waseem, Yash and Zoya sit around a circular table at equal distances, all facing the centre. Tarun sits third to the left of Sunita. Uma sits second to the left of Tarun. Vikas sits exactly opposite Uma. Zoya sits to the immediate right of Tarun. Yash sits second to the right of Sunita. Waseem is not an immediate neighbour of Uma.",
+      "questions": [
+        {
+          "q": "Who sits exactly opposite Tarun?",
+          "options": [
+            "Sunita",
+            "Yash",
+            "Vikas",
+            "Waseem",
+            "Ravi"
+          ],
+          "answer": 3,
+          "why": "Going clockwise the circle is Sunita, Vikas, Zoya, Tarun, Ravi, Uma, Yash, Waseem. For a person facing the centre, left is clockwise. Tarun and Waseem are four seats apart, so they sit opposite each other."
+        },
+        {
+          "q": "Who sits to the immediate left of Sunita?",
+          "options": [
+            "Waseem",
+            "Vikas",
+            "Zoya",
+            "Yash",
+            "Ravi"
+          ],
+          "answer": 1,
+          "why": "Going clockwise the circle is Sunita, Vikas, Zoya, Tarun, Ravi, Uma, Yash, Waseem. For a person facing the centre, left is clockwise. The next person clockwise from Sunita is Vikas."
+        },
+        {
+          "q": "What is the position of Yash with respect to Ravi?",
+          "options": [
+            "Immediate left",
+            "Immediate right",
+            "Second to the right",
+            "Third to the left",
+            "Second to the left"
+          ],
+          "answer": 4,
+          "why": "Going clockwise the circle is Sunita, Vikas, Zoya, Tarun, Ravi, Uma, Yash, Waseem. For a person facing the centre, left is clockwise. From Ravi, go clockwise past Uma to reach Yash, so Yash is second to the left."
+        },
+        {
+          "q": "Who sits third to the right of Waseem?",
+          "options": [
+            "Ravi",
+            "Tarun",
+            "Uma",
+            "Zoya",
+            "Vikas"
+          ],
+          "answer": 0,
+          "why": "Going clockwise the circle is Sunita, Vikas, Zoya, Tarun, Ravi, Uma, Yash, Waseem. For a person facing the centre, left is clockwise. Right is anticlockwise, so from Waseem count Yash, Uma, Ravi."
+        },
+        {
+          "q": "Who are the immediate neighbours of Zoya?",
+          "options": [
+            "Sunita and Vikas",
+            "Tarun and Ravi",
+            "Vikas and Tarun",
+            "Sunita and Tarun",
+            "Vikas and Ravi"
+          ],
+          "answer": 2,
+          "why": "Going clockwise the circle is Sunita, Vikas, Zoya, Tarun, Ravi, Uma, Yash, Waseem. For a person facing the centre, left is clockwise. Zoya sits between Vikas and Tarun."
+        }
+      ]
+    },
+    {
+      "topic": "Inequality",
+      "questions": [
+        {
+          "q": "Statements: P > Q >= R = S < T. Conclusions: I. P > S. II. T > Q.",
+          "options": [
+            "Only conclusion I follows",
+            "Only conclusion II follows",
+            "Either conclusion I or conclusion II follows",
+            "Neither conclusion I nor conclusion II follows",
+            "Both conclusions I and II follow"
+          ],
+          "answer": 0,
+          "why": "P > Q >= R = S gives P > S, so I follows. Q and T are both only known to be at or above S, so no relation between T and Q is fixed and II does not follow."
+        },
+        {
+          "q": "Statements: A <= B < C; D > C >= E. Conclusions: I. D > A. II. E < D.",
+          "options": [
+            "Only conclusion I follows",
+            "Only conclusion II follows",
+            "Either conclusion I or conclusion II follows",
+            "Neither conclusion I nor conclusion II follows",
+            "Both conclusions I and II follow"
+          ],
+          "answer": 4,
+          "why": "D > C > B >= A gives D > A. D > C >= E gives D > E. Both follow."
+        },
+        {
+          "q": "Statements: M >= N = O; O >= K. Conclusions: I. M > K. II. M = K.",
+          "options": [
+            "Only conclusion I follows",
+            "Only conclusion II follows",
+            "Either conclusion I or conclusion II follows",
+            "Neither conclusion I nor conclusion II follows",
+            "Both conclusions I and II follow"
+          ],
+          "answer": 2,
+          "why": "M >= N = O >= K gives M >= K. So M is either greater than K or equal to K. Neither is sure alone, but one of them must be true."
+        },
+        {
+          "q": "Statements: F > G <= H; H < J. Conclusions: I. F > J. II. G >= J.",
+          "options": [
+            "Only conclusion I follows",
+            "Only conclusion II follows",
+            "Either conclusion I or conclusion II follows",
+            "Neither conclusion I nor conclusion II follows",
+            "Both conclusions I and II follow"
+          ],
+          "answer": 3,
+          "why": "G <= H < J gives G < J, so II is false. F and J both stand above G, so no relation between F and J is fixed. Neither follows."
+        }
+      ]
+    },
+    {
+      "topic": "Syllogism",
+      "questions": [
+        {
+          "q": "Statements: Some pens are books. All books are files. No file is a bag. Conclusions: I. Some pens are files. II. No book is a bag.",
+          "options": [
+            "Only conclusion I follows",
+            "Only conclusion II follows",
+            "Either conclusion I or conclusion II follows",
+            "Neither conclusion I nor conclusion II follows",
+            "Both conclusions I and II follow"
+          ],
+          "answer": 4,
+          "why": "The pens that are books are also files, so I follows. Every book is a file and no file is a bag, so no book is a bag and II follows."
+        },
+        {
+          "q": "Statements: All rivers are lakes. Some lakes are ponds. Conclusions: I. Some rivers are ponds. II. No river is a pond.",
+          "options": [
+            "Only conclusion I follows",
+            "Only conclusion II follows",
+            "Either conclusion I or conclusion II follows",
+            "Neither conclusion I nor conclusion II follows",
+            "Both conclusions I and II follow"
+          ],
+          "answer": 2,
+          "why": "The lakes that are ponds may or may not be rivers, so neither is sure alone. But I and II are a some and no pair on the same two terms, so one of them must be true."
+        },
+        {
+          "q": "Statements: Some coins are notes. No note is a cheque. All cheques are drafts. Conclusions: I. All coins being cheques is a possibility. II. Some drafts being notes is a possibility.",
+          "options": [
+            "Only conclusion I follows",
+            "Only conclusion II follows",
+            "Either conclusion I or conclusion II follows",
+            "Neither conclusion I nor conclusion II follows",
+            "Both conclusions I and II follow"
+          ],
+          "answer": 1,
+          "why": "Some coins are notes and no note is a cheque, so some coins can never be cheques and I is false. Nothing stops a draft that is not a cheque from being a note, so II follows."
+        },
+        {
+          "q": "Statements: Some chairs are tables. Some tables are desks. All desks are shelves. Conclusions: I. Some chairs are desks. II. All shelves are tables.",
+          "options": [
+            "Only conclusion I follows",
+            "Only conclusion II follows",
+            "Either conclusion I or conclusion II follows",
+            "Neither conclusion I nor conclusion II follows",
+            "Both conclusions I and II follow"
+          ],
+          "answer": 3,
+          "why": "The tables that are chairs and the tables that are desks may be different tables, so I is not sure. All desks are shelves, but some shelves may be neither desks nor tables, so II is not sure. The two are not a some and no pair, so either-or does not apply."
+        }
+      ]
+    },
+    {
+      "topic": "Coding-decoding",
+      "passage": "In a certain code language, 'bank gives new loan' is written as 'ta ko ri mu', 'new branch opens today' is written as 'ri su le pa', 'loan officer opens account' is written as 'mu fe le zo' and 'safe bank account today' is written as 'ta zo pa di'. The code words in a sentence are not in the same order as the words.",
+      "questions": [
+        {
+          "q": "What is the code for 'loan'?",
+          "options": [
+            "mu",
+            "ko",
+            "ri",
+            "le",
+            "ta"
+          ],
+          "answer": 0,
+          "why": "'loan' is common to the first and third sentences only, and the only common code there is 'mu'."
+        },
+        {
+          "q": "Which word does the code 'su' stand for?",
+          "options": [
+            "today",
+            "opens",
+            "branch",
+            "new",
+            "officer"
+          ],
+          "answer": 2,
+          "why": "In the second sentence new is 'ri', opens is 'le' and today is 'pa', so the code left, 'su', is branch."
+        },
+        {
+          "q": "What is the code for 'safe new account'?",
+          "options": [
+            "di ri ta",
+            "di ri zo",
+            "pa ri zo",
+            "di ko zo",
+            "di su zo"
+          ],
+          "answer": 1,
+          "why": "safe is 'di' (the code left in the fourth sentence), new is 'ri' and account is 'zo'."
+        },
+        {
+          "q": "Which of these can be the code for 'officer gives bonus'?",
+          "options": [
+            "fe mu yu",
+            "le ko yu",
+            "fe ko zo",
+            "su ko fe",
+            "fe ko yu"
+          ],
+          "answer": 4,
+          "why": "officer is 'fe' and gives is 'ko'. bonus is a new word, so it needs a code not used so far, such as 'yu'."
+        }
+      ]
+    },
+    {
+      "topic": "Direction and distance",
+      "questions": [
+        {
+          "q": "Sneha walks 15 m north from her house. She turns right and walks 8 m. She turns right again and walks 9 m. How far is she from her house now?",
+          "options": [
+            "6 m",
+            "8 m",
+            "14 m",
+            "10 m",
+            "17 m"
+          ],
+          "answer": 3,
+          "why": "She ends 8 m east and 15 - 9 = 6 m north of her house. The distance is the square root of 64 + 36, which is 10 m."
+        },
+        {
+          "q": "Point P is 10 m west of point Q. Point R is 6 m south of P. Point S is 4 m east of R. Point T is 6 m north of S. Where is T with respect to Q?",
+          "options": [
+            "6 m to the west",
+            "4 m to the west",
+            "6 m to the east",
+            "10 m to the west",
+            "6 m to the north"
+          ],
+          "answer": 0,
+          "why": "T comes back to the line PQ, 4 m east of P. PQ is 10 m, so T is 10 - 4 = 6 m west of Q."
+        },
+        {
+          "q": "One morning just after sunrise, Vivek and Priya stand facing each other. Vivek sees that his shadow falls exactly to his right. Which direction is Priya facing?",
+          "options": [
+            "South",
+            "North",
+            "East",
+            "West",
+            "North-east"
+          ],
+          "answer": 1,
+          "why": "In the morning the sun is in the east, so shadows fall to the west. West is to the right of Vivek, so he faces south and Priya, who faces him, faces north."
+        }
+      ]
+    },
+    {
+      "topic": "Blood relations",
+      "questions": [
+        {
+          "q": "Anand is the brother of Bharti. Charu is the daughter of Bharti. Dinesh is the father of Anand. Ela is the wife of Dinesh. How is Charu related to Ela?",
+          "options": [
+            "Daughter",
+            "Niece",
+            "Sister",
+            "Daughter-in-law",
+            "Granddaughter"
+          ],
+          "answer": 4,
+          "why": "Dinesh and Ela are the parents of Anand and his sister Bharti. Charu is the daughter of Bharti, so she is the granddaughter of Ela."
+        },
+        {
+          "q": "'P @ Q' means P is the husband of Q. 'P # Q' means P is the mother of Q. 'P $ Q' means P is the sister of Q. 'P % Q' means P is the father of Q. In 'A @ B # C $ D % E', how is A related to E?",
+          "options": [
+            "Father",
+            "Uncle",
+            "Grandfather",
+            "Brother",
+            "Great-grandfather"
+          ],
+          "answer": 2,
+          "why": "A is the husband of B and B is the mother of C, so A is the father of C. C is the sister of D, so D is also a child of A. D is the father of E, so A is the grandfather of E."
+        }
+      ]
+    },
+    {
+      "topic": "Alphanumeric series",
+      "passage": "Study this series and answer the questions. Count every letter, number and symbol as one element.\nR 4 T % M 7 @ K 2 B # 9 E W 5 $ J 3 A & 8 U N 6 * D 1 H",
+      "questions": [
+        {
+          "q": "How many symbols in the series have a number immediately before them and a letter immediately after them?",
+          "options": [
+            "Two",
+            "Three",
+            "Four",
+            "One",
+            "Five"
+          ],
+          "answer": 1,
+          "why": "The symbols that fit are @ (7 @ K), $ (5 $ J) and * (6 * D). The symbols %, # and & have a letter before them."
+        },
+        {
+          "q": "Which element is seventh to the right of the tenth element from the left end?",
+          "options": [
+            "$",
+            "3",
+            "5",
+            "J",
+            "A"
+          ],
+          "answer": 3,
+          "why": "The tenth element from the left is B. Seven places to its right is the seventeenth element, which is J."
+        },
+        {
+          "q": "If all the numbers are removed from the series, which element is tenth from the right end?",
+          "options": [
+            "W",
+            "E",
+            "$",
+            "#",
+            "J"
+          ],
+          "answer": 0,
+          "why": "Without numbers the series is R T % M @ K B # E W $ J A & U N * D H, which has 19 elements. Counting from the right, H is first and W is tenth."
+        }
+      ]
+    }
+  ]
+}

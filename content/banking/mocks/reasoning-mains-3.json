@@ -1,0 +1,416 @@
+{
+  "id": "reasoning-mains-3",
+  "title": "Reasoning Mains Mock 3",
+  "subject": "Reasoning",
+  "level": "Mains",
+  "minutes": 35,
+  "count": 30,
+  "about": "It mixes the patterns of recent PO, Clerk and RRB Officer papers: a row with an unknown number of people, category and age puzzles, word and number input-output, coded walking directions and critical reasoning.",
+  "groups": [
+    {
+      "topic": "Uncertain linear row",
+      "passage": "A certain number of people sit in a straight row, all facing north. Only some of them are named here: Pranav, Qadir, Ritu, Sahil, Tara, Uday, Varun and Wahida.\nSahil sits fifth from one of the ends of the row. Exactly three people sit between Sahil and Varun. Pranav sits sixth to the right of Varun. The number of people between Sahil and Tara is the same as the number of people between Tara and Pranav. Ritu sits second to the left of Tara. Exactly four people sit between Pranav and Uday. The number of people to the left of Ritu is the same as the number of people to the right of Uday. Wahida sits exactly in the middle of the row and is an immediate neighbour of Pranav. Qadir sits third from one of the ends, and at least ten people sit between him and Sahil.",
+      "questions": [
+        {
+          "q": "How many people sit in the row?",
+          "options": [
+            "25",
+            "26",
+            "28",
+            "27",
+            "29"
+          ],
+          "answer": 3,
+          "why": "Counting from the left, Sahil is 5th, Varun 9th, Pranav 15th, Tara 10th (midway between Sahil and Pranav), Ritu 8th and Uday 20th. Seven people sit to the left of Ritu, so seven sit to the right of Uday, which makes 27. Wahida is then 14th, next to Pranav, so everything fits."
+        },
+        {
+          "q": "How many people sit between Tara and Uday?",
+          "options": [
+            "Nine",
+            "Eight",
+            "Ten",
+            "Seven",
+            "Eleven"
+          ],
+          "answer": 0,
+          "why": "Tara is 10th and Uday is 20th from the left end. The number of people between them is 20 - 10 - 1 = 9."
+        },
+        {
+          "q": "What is the position of Qadir with respect to Wahida?",
+          "options": [
+            "Tenth to the right",
+            "Eleventh to the right",
+            "Eleventh to the left",
+            "Twelfth to the right",
+            "Ninth to the right"
+          ],
+          "answer": 1,
+          "why": "The row has 27 people, so Wahida in the middle is 14th from the left end. Qadir cannot be 3rd from the left end, as he must be far from Sahil, who is 5th. So he is 25th, which is 11 places to the right of Wahida."
+        },
+        {
+          "q": "If Varun and Uday interchange their seats, how many people will sit between Varun and Wahida?",
+          "options": [
+            "Four",
+            "Six",
+            "Three",
+            "Seven",
+            "Five"
+          ],
+          "answer": 4,
+          "why": "Varun moves to Uday's seat, which is 20th from the left end. Wahida is 14th. The people between them are 20 - 14 - 1 = 5."
+        },
+        {
+          "q": "In four of the following pairs, the same number of people sit between the two people. Which pair is different?",
+          "options": [
+            "Sahil and Tara",
+            "Ritu and Wahida",
+            "Tara and Pranav",
+            "Pranav and Uday",
+            "Varun and Wahida"
+          ],
+          "answer": 1,
+          "why": "From the left end the places are Sahil 5, Ritu 8, Varun 9, Tara 10, Wahida 14, Pranav 15 and Uday 20. Five people sit between Ritu and Wahida. Four people sit between the two people in each of the other pairs."
+        }
+      ]
+    },
+    {
+      "topic": "Category puzzle",
+      "passage": "Seven trainees - Arpit, Bela, Chirag, Disha, Eklavya, Falguni and Girish - go to three training centres: Pune, Jaipur and Kochi. At least two and at most three of them go to each centre. Each likes a different sport: Tennis, Chess, Kabaddi, Hockey, Cricket, Football and Badminton.\nDisha goes to Pune and likes neither Tennis nor Kabaddi. Bela goes to a centre with only the one who likes Cricket. The one who likes Hockey goes to Jaipur. Eklavya likes Badminton and goes to neither Pune nor the centre of Bela. The ones who like Tennis and Kabaddi go to the same centre. The one who likes Chess goes to the same centre as Arpit but is not Arpit. The ones who like Football and Badminton go to the same centre. Falguni likes neither Football nor Chess, and she does not go to the same centre as Arpit, Chirag or Girish. Chirag does not go to the same centre as Disha. Girish does not like Tennis.",
+      "questions": [
+        {
+          "q": "Which sport does Girish like?",
+          "options": [
+            "Football",
+            "Tennis",
+            "Kabaddi",
+            "Chess",
+            "Cricket"
+          ],
+          "answer": 2,
+          "why": "Bela and Falguni are in Jaipur and like Hockey and Cricket. Eklavya (Badminton) and Chirag (Football) are in Kochi. Disha, Arpit and Girish are in Pune with Chess, Tennis and Kabaddi. Disha likes Chess, and Girish does not like Tennis, so he likes Kabaddi."
+        },
+        {
+          "q": "Which of the following combinations is correct?",
+          "options": [
+            "Bela - Jaipur - Cricket",
+            "Chirag - Kochi - Badminton",
+            "Arpit - Pune - Chess",
+            "Falguni - Jaipur - Cricket",
+            "Eklavya - Jaipur - Badminton"
+          ],
+          "answer": 3,
+          "why": "Only one other person goes with Bela, and that person likes Cricket. She is Falguni, and their centre is Jaipur, where Bela likes Hockey. Chirag likes Football, Arpit likes Tennis and Eklavya goes to Kochi."
+        },
+        {
+          "q": "Who go to Pune?",
+          "options": [
+            "Only Disha and Girish",
+            "Arpit, Disha and Girish",
+            "Arpit, Chirag and Disha",
+            "Only Arpit and Disha",
+            "Disha, Falguni and Girish"
+          ],
+          "answer": 1,
+          "why": "Jaipur has Bela and Falguni. Kochi has Eklavya and Chirag. The other three, Arpit, Disha and Girish, go to Pune."
+        },
+        {
+          "q": "Chirag goes to the same centre as which of the following?",
+          "options": [
+            "The one who likes Hockey",
+            "The one who likes Tennis",
+            "The one who likes Badminton",
+            "The one who likes Chess",
+            "The one who likes Cricket"
+          ],
+          "answer": 2,
+          "why": "Chirag likes Football and goes to Kochi with Eklavya, who likes Badminton. Hockey and Cricket go with Jaipur, and Tennis and Chess go with Pune."
+        }
+      ]
+    },
+    {
+      "topic": "Year-based puzzle",
+      "passage": "Seven people - Aman, Bipin, Chitra, Deepak, Ekta, Faisal and Gauri - were all born on 10 March, but in seven different years: 1950, 1958, 1967, 1974, 1985, 1992 and 2001. Each comes from a different state: Kerala, Punjab, Odisha, Gujarat, Assam, Bihar and Goa. All ages are in completed years as on 10 March 2026.\nThe ages of Chitra and Aman differ by 17 years. The one from Punjab is exactly twice as old as Bipin. Exactly three people were born between the one from Punjab and the one from Gujarat. The one from Assam was born immediately after Gauri. The number of people older than Gauri is the same as the number of people younger than the one from Kerala. The sum of the ages of Gauri and the one from Goa is a multiple of 37. Chitra is older than the one from Goa. Faisal is older than Aman. Ekta is younger than Deepak. The one from Bihar is younger than the one from Assam.",
+      "questions": [
+        {
+          "q": "Which state does Gauri come from?",
+          "options": [
+            "Kerala",
+            "Goa",
+            "Assam",
+            "Odisha",
+            "Punjab"
+          ],
+          "answer": 0,
+          "why": "The ages are 76, 68, 59, 52, 41, 34 and 25. Only 68 is double another age, so the one from Punjab is 68 and Bipin is 34. Three births after 1958 comes 1992, so Bipin is from Gujarat. Only 52 and 59 add up to a multiple of 37. The one from Assam was born just after Gauri, so Gauri is 52 and the one from Goa is 59, not the other way round. Three people are older than Gauri, so the one from Kerala has three younger people and is Gauri herself."
+        },
+        {
+          "q": "What is the sum of the ages of the one from Punjab and the one from Assam?",
+          "options": [
+            "93 years",
+            "120 years",
+            "102 years",
+            "109 years",
+            "117 years"
+          ],
+          "answer": 3,
+          "why": "The one from Punjab is 68. Gauri is 52, and the one from Assam was born just after her, in 1985, so that person is 41. The sum is 68 + 41 = 109."
+        },
+        {
+          "q": "How many people were born between Aman and the one from Gujarat?",
+          "options": [
+            "Two",
+            "One",
+            "Three",
+            "Four",
+            "None"
+          ],
+          "answer": 0,
+          "why": "Aman was born in 1967 and is from Goa. The one from Gujarat is Bipin, born in 1992. Gauri (1974) and Deepak (1985) were born between them."
+        },
+        {
+          "q": "On 10 March of which year will Aman be exactly twice as old as Ekta?",
+          "options": [
+            "2033",
+            "2034",
+            "2035",
+            "2036",
+            "2060"
+          ],
+          "answer": 2,
+          "why": "Aman is 59 and Ekta is 25, a gap of 34 years. He is twice as old as she is when she is 34, which is 9 years after 2026. In 2035 they are 68 and 34."
+        }
+      ]
+    },
+    {
+      "topic": "Input-output",
+      "passage": "A machine takes an input line of words and numbers and changes it step by step, following fixed rules. An input and its steps are shown below.\nInput: 46 river 29 cloud 62 metal 17 apple 35 token\nStep I: elppa 46 river 29 cloud 62 metal 35 token 34\nStep II: duolc elppa 46 river 62 metal 35 token 34 58\nStep III: latem duolc elppa 46 river 62 token 34 58 70\nStep IV: revir latem duolc elppa 62 token 34 58 70 23\nStep V: nekot revir latem duolc elppa 34 58 70 23 31\nStep V is the last step. Use the same rules on the input given below and answer the questions.\nInput: garden 53 marble 24 candle 36 window 19 pillar 41",
+      "questions": [
+        {
+          "q": "Which element is fourth from the right end in Step III?",
+          "options": [
+            "pillar",
+            "38",
+            "12",
+            "window",
+            "41"
+          ],
+          "answer": 4,
+          "why": "In each step the first word in dictionary order goes to the left end, written backwards, and the lowest number goes to the right end, doubled if odd and halved if even. Step III is: elbram nedrag eldnac 53 window pillar 41 38 12 18. The fourth element from the right end is 41."
+        },
+        {
+          "q": "In which step do the elements '53 window 38 12' appear next to each other in this order?",
+          "options": [
+            "Step I",
+            "Step II",
+            "Step IV",
+            "Step III",
+            "Step V"
+          ],
+          "answer": 2,
+          "why": "Step IV is: rallip elbram nedrag eldnac 53 window 38 12 18 82. Before this step, pillar and 41 are still in the line between window and 38. In Step V, 53 and window have moved."
+        },
+        {
+          "q": "What is the sum of all the numbers in Step II?",
+          "options": [
+            "173",
+            "180",
+            "168",
+            "192",
+            "204"
+          ],
+          "answer": 1,
+          "why": "Step II is: nedrag eldnac 53 marble 36 window pillar 41 38 12. The numbers add up to 53 + 36 + 41 + 38 + 12 = 180."
+        },
+        {
+          "q": "How many elements are there between 'rallip' and '12' in the last step?",
+          "options": [
+            "Four",
+            "Three",
+            "Five",
+            "Two",
+            "Six"
+          ],
+          "answer": 0,
+          "why": "The last step is: wodniw rallip elbram nedrag eldnac 38 12 18 82 106. The elements elbram, nedrag, eldnac and 38 are between rallip and 12."
+        }
+      ]
+    },
+    {
+      "topic": "Coded direction and distance",
+      "passage": "A walk is written in the following code, where n is a distance in metres.\n@ n means walk n m straight ahead.\n# n means turn left and then walk n m.\n& n means turn right and then walk n m.\n$ n means turn back and then walk n m.\nRohan starts from point X facing north. His walk is @ 20, & 10, & 8, # 6, and he stops at point Y.\nSunita starts from the same point X facing west. Her walk is @ 5, # 9, $ 21, and she stops at point Z.",
+      "questions": [
+        {
+          "q": "What is the shortest distance between point X and point Y?",
+          "options": [
+            "28 m",
+            "20 m",
+            "22 m",
+            "24 m",
+            "16 m"
+          ],
+          "answer": 1,
+          "why": "Rohan walks 20 m north, 10 m east, 8 m south and 6 m east. So Y is 16 m east and 12 m north of X. The distance is the square root of 256 + 144, which is 20 m."
+        },
+        {
+          "q": "In which direction is point Z with respect to the point where Rohan takes his second turn?",
+          "options": [
+            "South-east",
+            "North-west",
+            "North-east",
+            "South-west",
+            "West"
+          ],
+          "answer": 3,
+          "why": "Rohan takes his second turn at a point 10 m east and 20 m north of X. Sunita walks 5 m west, 9 m south and then 21 m north, so Z is 5 m west and 12 m north of X. Z is to the west and to the south of Rohan's turning point."
+        },
+        {
+          "q": "If Sunita walks & 8 more from point Z, how far and in which direction will she be from point Y?",
+          "options": [
+            "21 m west",
+            "13 m east",
+            "29 m west",
+            "8 m south-west",
+            "13 m west"
+          ],
+          "answer": 4,
+          "why": "Sunita reaches Z facing north, 5 m west and 12 m north of X. Turning right she walks 8 m east and is 3 m east and 12 m north of X. Y is 16 m east and 12 m north of X, so she is 13 m west of Y."
+        }
+      ]
+    },
+    {
+      "topic": "Data sufficiency",
+      "questions": [
+        {
+          "q": "The question is followed by two statements, I and II. Decide whether the data in the statements is sufficient to answer it.\nAnu, Bala, Chetan, Diya, Esha and Farid sit in a row facing north. Who sits third from the left end?\nI. Exactly three people sit between Chetan and Diya. Chetan sits somewhere to the left of Anu. Diya and Esha are not immediate neighbours.\nII. Bala sits to the immediate left of Esha. Exactly two people sit between Anu and Esha. Diya does not sit at either end.",
+          "options": [
+            "Statement I alone is sufficient, but statement II alone is not",
+            "Statement II alone is sufficient, but statement I alone is not",
+            "Either statement I alone or statement II alone is sufficient",
+            "Statements I and II together are not sufficient",
+            "Both statements I and II together are needed"
+          ],
+          "answer": 4,
+          "why": "Each statement alone allows more than one person in the third seat. Together only one row fits: Chetan, Bala, Esha, Farid, Diya and Anu from the left. So Esha is third."
+        },
+        {
+          "q": "The question is followed by two statements, I and II. Decide whether the data in the statements is sufficient to answer it.\nSix people P, Q, R, S, T and U give a presentation from Monday to Saturday of the same week, one on each day. Who gives it on Tuesday?\nI. S gives it on the day just before T. T gives it on some day before P. T does not give it on Monday or Saturday.\nII. R gives it on the day just before U. P gives it on some day before U. P does not give it on Monday.",
+          "options": [
+            "Statement I alone is sufficient, but statement II alone is not",
+            "Statement II alone is sufficient, but statement I alone is not",
+            "Either statement I alone or statement II alone is sufficient",
+            "Statements I and II together are not sufficient",
+            "Both statements I and II together are needed"
+          ],
+          "answer": 3,
+          "why": "Even with both statements, more than one order fits. For example, S, T, P, Q, R, U and Q, S, T, P, R, U from Monday to Saturday both fit. So Tuesday can go to T or to S."
+        },
+        {
+          "q": "The question is followed by two statements, I and II. Decide whether the data in the statements is sufficient to answer it.\nK, L, M and N are four points on flat ground. In which direction is point M with respect to point K?\nI. K is exactly to the west of L, and M is exactly to the north of L.\nII. N is 5 m to the north of K, and M is 9 m away from N.",
+          "options": [
+            "Statement I alone is sufficient, but statement II alone is not",
+            "Statement II alone is sufficient, but statement I alone is not",
+            "Either statement I alone or statement II alone is sufficient",
+            "Statements I and II together are not sufficient",
+            "Both statements I and II together are needed"
+          ],
+          "answer": 0,
+          "why": "From I, M is to the east and to the north of K whatever the distances are, so the direction is north-east. From II, M can be anywhere on a circle around N, so its direction from K is not fixed."
+        }
+      ]
+    },
+    {
+      "topic": "Reverse syllogism",
+      "questions": [
+        {
+          "q": "Conclusions:\nI. No farmer is a trader.\nII. Some growers are not traders.\nFrom which of the following sets of statements do both conclusions definitely follow?",
+          "options": [
+            "All farmers are growers. Some growers are not traders. No trader is an agent.",
+            "No farmer is an agent. All traders are agents. Some agents are growers.",
+            "Only a few growers are traders. All traders are agents. Some farmers are not agents.",
+            "All farmers are growers. All traders are agents. No farmer is an agent.",
+            "All growers are traders. No trader is an agent. All farmers are agents."
+          ],
+          "answer": 3,
+          "why": "All traders are agents and no farmer is an agent, so no farmer is a trader and I follows. The farmers are growers and are not traders, so II follows. Each other set gives only one of the two conclusions."
+        },
+        {
+          "q": "Conclusions:\nI. Some files are notes.\nII. All memos being notes is a possibility.\nFrom which of the following sets of statements do both conclusions follow?",
+          "options": [
+            "All files are notes. Only a few memos are reports. No report is a note.",
+            "Some files are reports. Only reports are notes. All memos are notes.",
+            "All notes are files. Only a few memos are notes. Some reports are files.",
+            "No file is a memo. Some memos are notes. All notes are reports.",
+            "Some files are reports. All reports are notes. Only a few notes are memos."
+          ],
+          "answer": 4,
+          "why": "The files that are reports are also notes, so I follows. 'Only a few notes are memos' leaves some notes outside memos, but every memo can still be a note, so II follows. 'Only a few memos are notes' would rule II out, and 'Only reports are notes' means all notes are reports, not the reverse."
+        }
+      ]
+    },
+    {
+      "topic": "Critical reasoning",
+      "questions": [
+        {
+          "q": "To reduce crowding in local trains in the morning rush, a state government has asked all offices in the city with more than 500 workers to start work in two batches, one at 9 am and the other at 11 am. Which of the following is an assumption implicit in this step?",
+          "options": [
+            "Most workers would like to start work at 11 am",
+            "The railway cannot run even one more train in the morning",
+            "A good share of the people who travel in the morning rush work in these large offices",
+            "Local trains are crowded only in the morning",
+            "Smaller offices will also start work in two batches"
+          ],
+          "answer": 2,
+          "why": "If only a few of the morning passengers worked in large offices, shifting their hours would not reduce the crowd. The step can still work if workers dislike the late batch, if more trains are possible, if evenings are also crowded or if small offices do not change."
+        },
+        {
+          "q": "At the start of a year, bad loans were 8 percent of all the loans of a bank. At the end of the year they were 6 percent. During the year the total loans of the bank grew by 50 percent. Which of the following can be inferred from this?",
+          "options": [
+            "The amount of bad loans was higher at the end of the year than at the start",
+            "The amount of bad loans fell by one fourth during the year",
+            "The bank recovered a large part of its old bad loans",
+            "None of the loans given during the year turned bad",
+            "The bank now has a smaller share of bad loans than most other banks"
+          ],
+          "answer": 0,
+          "why": "Take total loans of Rs 100 at the start. Bad loans were Rs 8. At the end, total loans were Rs 150 and 6 percent of that is Rs 9. So the share fell but the amount rose. The passage says nothing about recovery, about which loans turned bad or about other banks."
+        },
+        {
+          "q": "A small finance bank plans to replace its SMS reminders, which are in English, with recorded calls in the local language. It expects more of its small borrowers to pay their EMI (monthly instalment) on time. Which of the following most strengthens this expectation?",
+          "options": [
+            "Most borrowers who missed an EMI had lost their income in the same month",
+            "A recorded call costs the bank more than an SMS",
+            "The bank has sent SMS reminders for the last six years",
+            "Many borrowers who pay on time also find it hard to read English",
+            "A check shows that most borrowers who missed the due date could not read the English SMS and did not know that the EMI was due"
+          ],
+          "answer": 4,
+          "why": "If people missed the date because they did not understand the message, a call in their own language removes the cause. If they had lost their income, a better reminder would not help. If many who pay on time also cannot read English, language matters less. Cost and past practice do not affect the result."
+        },
+        {
+          "q": "A software company let its staff work from home three days a week. In the next year the number of people who resigned fell to half. The company says that work from home makes people stay. Which of the following most weakens this claim?",
+          "options": [
+            "Some workers said that they missed meeting their team in the office",
+            "The company saved money on rent and electricity that year",
+            "Hiring fell sharply across the industry that year, and resignations also fell to half in similar companies that did not allow work from home",
+            "Many who had resigned in the earlier year had named long travel as the reason",
+            "The company gave a laptop to every worker before the change"
+          ],
+          "answer": 2,
+          "why": "If similar companies without work from home saw the same fall, the cause is likely to be the weak job market. Long travel as an earlier reason would support the claim. The other facts do not explain the fall in resignations."
+        },
+        {
+          "q": "The government warehouses in a district are full, and a large stock of wheat bought from farmers is lying in the open. The weather office has forecast heavy rain after five days. Which of the following is the most suitable course of action?",
+          "options": [
+            "Build a new warehouse in the district before the rain starts",
+            "Raise and cover the stock at once, and move as much of it as possible to hired stores and to nearby districts with free space",
+            "Stop buying wheat from farmers for the rest of the season",
+            "Set up a committee to find out who is at fault and act after its report",
+            "Sell the whole stock to private traders at any price they offer"
+          ],
+          "answer": 1,
+          "why": "The danger is five days away, so the step must be quick and practical and must save the grain. A warehouse cannot be built in five days, stopping purchases does not protect the stock and hurts farmers, a report will come too late, and a sale at any price causes a needless loss."
+        }
+      ]
+    }
+  ]
+}

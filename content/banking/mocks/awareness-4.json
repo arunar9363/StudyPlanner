@@ -1,0 +1,516 @@
+{
+  "id": "awareness-4",
+  "title": "Banking Awareness Mock 4",
+  "subject": "Banking awareness",
+  "level": "Mains",
+  "minutes": 20,
+  "count": 40,
+  "about": "Forty stand-alone Mains level questions, eight from each part of the syllabus, with more small cases on real banking situations.",
+  "groups": [
+    {
+      "topic": "Banking fundamentals",
+      "questions": [
+        {
+          "q": "The RBI Act, 1934 fixes a minimum number of meetings of the Central Board of Directors of the RBI in a year. What is it?",
+          "options": [
+            "Two",
+            "Twelve",
+            "Six",
+            "Four",
+            "Eight"
+          ],
+          "answer": 2,
+          "why": "The Board must meet at least six times a year and at least once in each quarter. The figure of four a year is the minimum for the Monetary Policy Committee."
+        },
+        {
+          "q": "Rohan is 11 years old and can sign and use a card. He wants a savings account that he can run by himself without his father. Under the RBI instructions of 2025 on accounts of minors, what can the bank do?",
+          "options": [
+            "Refuse, because a minor always needs a guardian to operate an account",
+            "Allow only a current account with an overdraft",
+            "Open the account and let him operate it alone, up to limits set by the bank",
+            "Open it only after permission from the RBI Ombudsman",
+            "Open it only as a joint account with his school"
+          ],
+          "answer": 2,
+          "why": "A minor of 10 years or more may open and operate a savings or term deposit account alone, within limits set under the bank's risk policy. The account must not be overdrawn."
+        },
+        {
+          "q": "When NABARD was formed in 1982, which institution was merged into it?",
+          "options": [
+            "Agricultural Finance Corporation",
+            "Agricultural Refinance and Development Corporation",
+            "Rural Electrification Corporation",
+            "National Cooperative Development Corporation",
+            "Industrial Finance Corporation of India"
+          ],
+          "answer": 1,
+          "why": "NABARD took over the Agricultural Refinance and Development Corporation, along with the farm credit work of two units of the RBI."
+        },
+        {
+          "q": "Read these statements about an inoperative savings account. I. The bank can charge a fee to make it active again. II. The bank goes on crediting savings interest to it. III. The bank cannot charge a penalty for not keeping the minimum balance in it. Which of the statements is/are correct?",
+          "options": [
+            "Only II and III",
+            "I, II and III",
+            "Only I",
+            "Only I and III",
+            "Only I and II"
+          ],
+          "answer": 0,
+          "why": "Under the RBI instructions of 2024, interest continues, there is no penalty for a low balance and there is no charge for activation."
+        },
+        {
+          "q": "Rs 1,00,000 is placed in a cumulative fixed deposit for 6 months at 8 per cent a year, compounded every quarter. What is the maturity amount?",
+          "options": [
+            "Rs 1,04,000",
+            "Rs 1,02,000",
+            "Rs 1,08,160",
+            "Rs 1,04,040",
+            "Rs 1,08,000"
+          ],
+          "answer": 3,
+          "why": "The rate for one quarter is 2 per cent. After two quarters the amount is 1,00,000 x 1.02 x 1.02 = Rs 1,04,040. Simple interest would give Rs 1,04,000."
+        },
+        {
+          "q": "YONO is the digital banking platform of the State Bank of India. What does the name stand for?",
+          "options": [
+            "You Only Need Online",
+            "Your Online Needs Organised",
+            "Your Own Network Online",
+            "Your One New Option",
+            "You Only Need One"
+          ],
+          "answer": 4,
+          "why": "YONO means You Only Need One. It puts banking, investment, insurance and shopping in one app."
+        },
+        {
+          "q": "A state government is short of cash for some days. It has already used its full Ways and Means Advances limit with the RBI and still draws more. What is this extra amount called?",
+          "options": [
+            "Market borrowing",
+            "Consolidated sinking fund",
+            "Special Drawing Facility",
+            "Overdraft",
+            "Open market purchase"
+          ],
+          "answer": 3,
+          "why": "Ways and Means Advances cover short gaps between receipts and payments. Anything a state draws beyond the WMA limit is an overdraft, which it must clear within the days allowed by the RBI."
+        },
+        {
+          "q": "Read these statements about cooperative credit in India. I. State Cooperative Banks stand at the top of the three-tier short-term credit structure. II. NABARD inspects State Cooperative Banks and District Central Cooperative Banks. III. A Primary Agricultural Credit Society can call itself a bank and issue cheques. Which of the statements is/are correct?",
+          "options": [
+            "Only I and III",
+            "I, II and III",
+            "Only II and III",
+            "Only I and II",
+            "Only I"
+          ],
+          "answer": 3,
+          "why": "The three tiers are PACS in the village, district central banks and the State Cooperative Bank. A PACS is a cooperative society outside the Banking Regulation Act, so it cannot use the word bank or issue cheques."
+        }
+      ]
+    },
+    {
+      "topic": "Monetary policy and banking regulation",
+      "questions": [
+        {
+          "q": "The RBI Act, as amended in 2016, sets the primary objective of monetary policy in India. What is it?",
+          "options": [
+            "To raise the profits of public sector banks",
+            "To keep the exchange rate fixed against the US dollar",
+            "To help the Government borrow at the lowest rate",
+            "To keep the stock market stable",
+            "To maintain price stability while keeping in mind the objective of growth"
+          ],
+          "answer": 4,
+          "why": "Price stability comes first, and growth is kept in mind. This is why the target is set for inflation and not for growth or the exchange rate."
+        },
+        {
+          "q": "For priority sector housing, assume these limits. Centres with 50 lakh people or more: loan Rs 50 lakh, house cost Rs 63 lakh. Centres with 10 lakh to below 50 lakh: loan Rs 45 lakh, cost Rs 57 lakh. Smaller centres: loan Rs 35 lakh, cost Rs 44 lakh. Which home loan counts as priority sector?",
+          "options": [
+            "Population 30 lakh, loan Rs 46 lakh, house cost Rs 55 lakh",
+            "Population 6 lakh, loan Rs 36 lakh, house cost Rs 42 lakh",
+            "Population 20 lakh, loan Rs 44 lakh, house cost Rs 60 lakh",
+            "Population 70 lakh, loan Rs 52 lakh, house cost Rs 60 lakh",
+            "Population 60 lakh, loan Rs 48 lakh, house cost Rs 62 lakh"
+          ],
+          "answer": 4,
+          "why": "Both the loan and the cost of the house must be within the limit. Only the loan of Rs 48 lakh on a house of Rs 62 lakh in a city of 60 lakh passes both tests."
+        },
+        {
+          "q": "How large is the Capital Conservation Buffer that Indian banks keep under Basel III, as a share of risk-weighted assets?",
+          "options": [
+            "11.5 per cent",
+            "2.5 per cent",
+            "9 per cent",
+            "1.5 per cent",
+            "4.5 per cent"
+          ],
+          "answer": 1,
+          "why": "The buffer is 2.5 per cent and must be made up of Common Equity Tier 1. With the 9 per cent minimum capital ratio it takes the total to 11.5 per cent."
+        },
+        {
+          "q": "Read these statements about the SARFAESI Act, 2002. I. It cannot be used when less than 20 per cent of the principal and interest is still due. II. It does not cover a security interest for a debt of up to Rs 1 lakh. III. A borrower who objects to the bank's action can apply to the Debts Recovery Tribunal within 45 days. Which of the statements is/are correct?",
+          "options": [
+            "Only II and III",
+            "Only I and II",
+            "I, II and III",
+            "Only I",
+            "Only I and III"
+          ],
+          "answer": 2,
+          "why": "All three are in the Act. Section 31 lists the cases it does not cover, and Section 17 gives the borrower 45 days to go to the Tribunal."
+        },
+        {
+          "q": "A bank has risk-weighted assets of Rs 8,000 crore and total capital of Rs 800 crore. It wants a capital to risk-weighted assets ratio of 11.5 per cent. How much more capital must it raise if its assets stay the same?",
+          "options": [
+            "Rs 80 crore",
+            "Rs 120 crore",
+            "Rs 920 crore",
+            "Rs 12 crore",
+            "Rs 200 crore"
+          ],
+          "answer": 1,
+          "why": "Capital needed = 11.5 per cent of 8,000 = Rs 920 crore. It has 800, so it needs Rs 120 crore more."
+        },
+        {
+          "q": "Under the Priority Sector Lending Directions that took effect on 1 April 2025, up to what loan amount per borrower does a solar power generator qualify under renewable energy?",
+          "options": [
+            "Rs 35 crore",
+            "Rs 8 crore",
+            "Rs 30 crore",
+            "Rs 10 lakh",
+            "Rs 100 crore"
+          ],
+          "answer": 0,
+          "why": "The 2025 Directions raised the limit from Rs 30 crore to Rs 35 crore. The Rs 10 lakh limit is for an individual household."
+        },
+        {
+          "q": "In a price basket, food has a weight of 40 per cent and all other items have 60 per cent. Food prices rise 5 per cent and the rest rise 3 per cent in a year. What is the headline inflation?",
+          "options": [
+            "4 per cent",
+            "8 per cent",
+            "4.2 per cent",
+            "3 per cent",
+            "3.8 per cent"
+          ],
+          "answer": 4,
+          "why": "Headline inflation is the weighted average: 0.40 x 5 + 0.60 x 3 = 2.0 + 1.8 = 3.8 per cent. A simple average of 4 per cent ignores the weights."
+        },
+        {
+          "q": "Read these statements about how banks identify NPAs. I. If one loan of a borrower turns NPA, his other loans in the same bank can still be shown as standard. II. A loan for a short-duration crop becomes an NPA when it is overdue for two crop seasons. III. Interest on an NPA is booked as income only when it is actually received. Which of the statements is/are correct?",
+          "options": [
+            "Only II and III",
+            "Only I and II",
+            "Only I and III",
+            "I, II and III",
+            "Only I"
+          ],
+          "answer": 0,
+          "why": "Classification is done for the borrower, not for each account, so all his loans in that bank turn NPA together. Income on an NPA is booked on cash basis, and crop loans follow crop seasons."
+        }
+      ]
+    },
+    {
+      "topic": "Indian economy and financial markets",
+      "questions": [
+        {
+          "q": "A trader sells an accepted bill of exchange to his bank before its due date and gets a little less than the face value. What is this called?",
+          "options": [
+            "Dishonour of the bill",
+            "Discounting of the bill",
+            "Crossing of the bill",
+            "Retiring of the bill",
+            "Noting of the bill"
+          ],
+          "answer": 1,
+          "why": "The bank pays now, keeps the discount as its return and collects the full amount on the due date. Noting is the record made by a notary when a bill is dishonoured."
+        },
+        {
+          "q": "A small company has Rs 50 lakh idle for three weeks. It wants units of a pooled fund that invests only in treasury bills, commercial papers and certificates of deposit, and it wants its money back quickly. Which product fits best?",
+          "options": [
+            "Equity-linked savings scheme",
+            "Exchange-traded gold fund",
+            "Tax-saver fixed deposit",
+            "Money market mutual fund",
+            "Real estate investment trust"
+          ],
+          "answer": 3,
+          "why": "A money market mutual fund pools money and buys short-term instruments, so it suits idle cash for a few weeks. The other choices carry a lock-in or market risk that does not fit three weeks."
+        },
+        {
+          "q": "Which was the first depository in India to hold shares in electronic form, starting work in 1996?",
+          "options": [
+            "Stock Holding Corporation of India Limited",
+            "Central Depository Services (India) Limited",
+            "National Securities Depository Limited",
+            "National Stock Exchange of India Limited",
+            "Clearing Corporation of India Limited"
+          ],
+          "answer": 2,
+          "why": "NSDL began in 1996 after the Depositories Act. CDSL followed in 1999. Investors open demat accounts with them through a depository participant."
+        },
+        {
+          "q": "Read these statements about funds. I. Units of an exchange-traded fund are bought and sold on a stock exchange at market prices. II. An investor can return units of an open-ended fund to the fund house at a price based on NAV. III. Units of a close-ended fund can be returned to the fund house on any working day. Which of the statements is/are correct?",
+          "options": [
+            "Only II and III",
+            "Only I and III",
+            "Only I",
+            "Only I and II",
+            "I, II and III"
+          ],
+          "answer": 3,
+          "why": "Exchange-traded fund units trade like shares, and open-ended funds sell and buy back units at NAV-based prices. A close-ended fund pays back at maturity, so before that an investor sells the units on the exchange."
+        },
+        {
+          "q": "In a year, the nominal GDP of a country grows 11 per cent and its GDP deflator rises 4 per cent. What is its real GDP growth, to one decimal place?",
+          "options": [
+            "7.0 per cent",
+            "15.0 per cent",
+            "6.7 per cent",
+            "15.4 per cent",
+            "2.8 per cent"
+          ],
+          "answer": 2,
+          "why": "Real GDP grows by 1.11 / 1.04 - 1 = 0.0673, which is 6.7 per cent. Simple subtraction gives 7, which is only a rough answer."
+        },
+        {
+          "q": "Which three items make up the \"major subsidies\" in the Union Budget?",
+          "options": [
+            "Petroleum, railways and water",
+            "Exports, fertiliser and power",
+            "Food, fertiliser and petroleum",
+            "Food, power and housing",
+            "Fertiliser, education and health"
+          ],
+          "answer": 2,
+          "why": "The Budget groups food, fertiliser and petroleum as major subsidies. Subsidies are part of revenue expenditure."
+        },
+        {
+          "q": "Assume the Liberalised Remittance Scheme limit is USD 2,50,000 per person in a financial year. In April Dev sends USD 1,50,000 for his daughter's study abroad, and in July he sends USD 60,000 as a gift to his brother in Canada. How much more can he send under the scheme in the same year?",
+          "options": [
+            "USD 1,00,000",
+            "Nothing, because only one purpose is allowed",
+            "USD 1,90,000",
+            "USD 2,50,000",
+            "USD 40,000"
+          ],
+          "answer": 4,
+          "why": "The limit is one total for all purposes in the year, not a separate limit for each. 2,50,000 - 1,50,000 - 60,000 = USD 40,000."
+        },
+        {
+          "q": "Read these statements about India's balance of payments. I. A loan that an Indian company takes from a foreign bank is shown in the current account. II. A foreign company building a factory in India is shown in the financial account. III. Dividend paid to foreign shareholders is shown in the current account. Which of the statements is/are correct?",
+          "options": [
+            "Only II and III",
+            "Only I and II",
+            "Only I and III",
+            "Only I",
+            "I, II and III"
+          ],
+          "answer": 0,
+          "why": "Foreign borrowing creates a liability, so it goes in the financial account. New foreign direct investment is also a financial account entry, while the dividend it later earns is investment income in the current account."
+        }
+      ]
+    },
+    {
+      "topic": "Banking laws and digital banking",
+      "questions": [
+        {
+          "q": "Which NPCI system, launched in 2010, first gave bank customers in India instant fund transfer at any hour of the day?",
+          "options": [
+            "National Electronic Funds Transfer",
+            "Unified Payments Interface",
+            "National Automated Clearing House",
+            "Immediate Payment Service",
+            "Electronic Clearing Service"
+          ],
+          "answer": 3,
+          "why": "IMPS was launched in 2010 and worked round the clock from the start. UPI came in 2016 and was built on IMPS. NEFT became a 24-hour system only in December 2019."
+        },
+        {
+          "q": "Leela's cheque from a buyer was returned for want of funds. She sent the demand notice in time. The buyer got it and did not pay within 15 days. Within what time after that must she file the complaint in court under the Negotiable Instruments Act?",
+          "options": [
+            "One year",
+            "30 working days",
+            "One month",
+            "15 days",
+            "Three months"
+          ],
+          "answer": 2,
+          "why": "The right to complain arises when the 15 days end without payment. Section 142 then gives one month to file. A court can accept a late complaint only if there is a good reason for the delay."
+        },
+        {
+          "q": "A Business Correspondent uses a small handheld device in a village to take deposits, give cash and check balances. What is it called?",
+          "options": [
+            "Micro ATM",
+            "Kiosk teller",
+            "Brown-label ATM",
+            "Cash recycler",
+            "White-label ATM"
+          ],
+          "answer": 0,
+          "why": "A micro ATM is a portable device that connects to the bank through a mobile network. The cash comes from the correspondent, not from the machine."
+        },
+        {
+          "q": "Read these statements about NEFT. I. The minimum amount for a transfer is Rs 2 lakh. II. It is open on Sundays and bank holidays too. III. A company must give its 20-character Legal Entity Identifier for a single transfer of Rs 50 crore or more. Which of the statements is/are correct?",
+          "options": [
+            "Only I and II",
+            "Only I",
+            "Only II and III",
+            "I, II and III",
+            "Only I and III"
+          ],
+          "answer": 2,
+          "why": "NEFT has no minimum amount. The Rs 2 lakh minimum belongs to RTGS. NEFT has run on all days since December 2019, and the Legal Entity Identifier rule covers large transfers by NEFT and RTGS."
+        },
+        {
+          "q": "Mr Rao gets a video call from a man in police uniform. The man says a parcel in his name had drugs, tells him to stay on camera all night and asks him to transfer money to a \"safe account\" to clear his name. What is this fraud commonly called?",
+          "options": [
+            "Card tokenisation",
+            "Digital arrest",
+            "Juice jacking",
+            "Skimming",
+            "SIM swap"
+          ],
+          "answer": 1,
+          "why": "No police force or agency in India arrests a person over a video call or asks for money that way. Skimming copies card data, and a SIM swap takes over the phone number."
+        },
+        {
+          "q": "Which of these is NOT an Officially Valid Document for KYC?",
+          "options": [
+            "PAN card",
+            "Proof of possession of Aadhaar number",
+            "Driving licence",
+            "Voter identity card",
+            "Passport"
+          ],
+          "answer": 0,
+          "why": "PAN is collected for tax reasons but it shows no address, so it is not in the list of Officially Valid Documents. The others are in the list."
+        },
+        {
+          "q": "A firm has a cash credit limit of Rs 35 lakh. Its stock is Rs 40 lakh with a margin of 25 per cent, and its receivables are Rs 20 lakh with a margin of 40 per cent. It owes nothing to suppliers. What is the most it can draw?",
+          "options": [
+            "Rs 35 lakh",
+            "Rs 60 lakh",
+            "Rs 40 lakh",
+            "Rs 30 lakh",
+            "Rs 42 lakh"
+          ],
+          "answer": 0,
+          "why": "Drawing power = 75 per cent of 40 + 60 per cent of 20 = 30 + 12 = Rs 42 lakh. A firm can use the lower of drawing power and sanctioned limit, so it stops at Rs 35 lakh."
+        },
+        {
+          "q": "Read these statements about KYC in banks. I. If nothing has changed in the KYC details, the customer can give a self-declaration at the time of periodic updating. II. A bank can open an account in a false name if the balance is kept small. III. A bank must do enhanced checks on a customer who is a foreign politically exposed person. Which of the statements is/are correct?",
+          "options": [
+            "I, II and III",
+            "Only I",
+            "Only I and II",
+            "Only II and III",
+            "Only I and III"
+          ],
+          "answer": 4,
+          "why": "A self-declaration is enough when there is no change, and politically exposed persons need enhanced due diligence. No account can be opened in an anonymous or false name, whatever the balance."
+        }
+      ]
+    },
+    {
+      "topic": "Government policies and economic development",
+      "questions": [
+        {
+          "q": "How was the Planning Commission set up in March 1950?",
+          "options": [
+            "By a decision of the Finance Commission",
+            "By a resolution of the Government of India",
+            "By an Act of Parliament",
+            "By an order of the Supreme Court",
+            "By an Article of the Constitution"
+          ],
+          "answer": 1,
+          "why": "It was neither a constitutional nor a statutory body. NITI Aayog was also formed by a Cabinet resolution, in 2015."
+        },
+        {
+          "q": "Sita opened a Pradhan Mantri Jan Dhan Yojana account in 2020 and uses her RuPay card often. How much accident insurance cover comes with the card under the scheme?",
+          "options": [
+            "Rs 1 lakh",
+            "Rs 2 lakh",
+            "Rs 50,000",
+            "Rs 5 lakh",
+            "Rs 30,000"
+          ],
+          "answer": 1,
+          "why": "The cover is Rs 2 lakh for accounts opened after 28 August 2018. Accounts opened before that date had Rs 1 lakh, and Rs 30,000 was a life cover for early accounts."
+        },
+        {
+          "q": "In which year did India become a full member of the Financial Action Task Force?",
+          "options": [
+            "2010",
+            "2000",
+            "1989",
+            "2002",
+            "2016"
+          ],
+          "answer": 0,
+          "why": "India was an observer from 2006 and became a full member in June 2010. The FATF itself was formed in 1989."
+        },
+        {
+          "q": "Read these statements about NITI Aayog. I. It decides how central taxes are shared among the states. II. The Atal Innovation Mission works under it. III. It publishes the SDG India Index. Which of the statements is/are correct?",
+          "options": [
+            "Only I and II",
+            "I, II and III",
+            "Only I",
+            "Only I and III",
+            "Only II and III"
+          ],
+          "answer": 4,
+          "why": "NITI Aayog is a policy think tank that also runs the Atal Innovation Mission for schools and startups. The sharing of central taxes is advised by the Finance Commission."
+        },
+        {
+          "q": "Salim sells tea from a cart. He has repaid his first and second PM SVANidhi loans on time. Under the scheme as restructured in August 2025, up to what amount can he get in the third loan?",
+          "options": [
+            "Rs 15,000",
+            "Rs 25,000",
+            "Rs 1 lakh",
+            "Rs 50,000",
+            "Rs 20,000"
+          ],
+          "answer": 3,
+          "why": "The restructured loans go up to Rs 15,000, then Rs 25,000, then Rs 50,000. The older first two steps were Rs 10,000 and Rs 20,000."
+        },
+        {
+          "q": "The Pension Fund Regulatory and Development Authority got its statutory powers from an Act passed in which year?",
+          "options": [
+            "2009",
+            "2003",
+            "2015",
+            "2013",
+            "1999"
+          ],
+          "answer": 3,
+          "why": "PFRDA was formed in 2003 as an interim body and got full powers from the PFRDA Act, 2013. The year 2009 is when the National Pension System was opened to all citizens."
+        },
+        {
+          "q": "Nisha insures her shop for its full value of Rs 40 lakh against fire. A fire causes damage of Rs 6 lakh, and the insurer pays Rs 6 lakh, not Rs 40 lakh. Which principle of insurance explains this?",
+          "options": [
+            "Subrogation",
+            "Contribution",
+            "Insurable interest",
+            "Utmost good faith",
+            "Indemnity"
+          ],
+          "answer": 4,
+          "why": "Indemnity means the insured is put back in the position before the loss and makes no profit from it. Contribution is about sharing a claim among two or more insurers."
+        },
+        {
+          "q": "Read these statements about recent work of the RBI and its Innovation Hub. I. PRAVAAH is a portal for applying to the RBI for licences and approvals. II. MuleHunter.AI helps banks find accounts used to pass on stolen money. III. The Unified Lending Interface lets lenders fetch a borrower's data digitally, with consent, to give loans faster. Which of the statements is/are correct?",
+          "options": [
+            "Only I",
+            "I, II and III",
+            "Only I and II",
+            "Only II and III",
+            "Only I and III"
+          ],
+          "answer": 1,
+          "why": "All three are right. MuleHunter.AI and the Unified Lending Interface came from the Reserve Bank Innovation Hub, and PRAVAAH was launched by the RBI in 2024."
+        }
+      ]
+    }
+  ]
+}

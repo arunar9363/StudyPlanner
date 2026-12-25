@@ -1,0 +1,516 @@
+{
+  "id": "static-gk-3",
+  "title": "Static GK Mock 3",
+  "subject": "Static GK",
+  "level": "Mains",
+  "minutes": 20,
+  "count": 40,
+  "about": "A mixed set from all parts of the syllabus, eight questions each, with direct, odd-one-out and statement questions on topics that banks ask again and again.",
+  "groups": [
+    {
+      "topic": "Indian and world geography",
+      "questions": [
+        {
+          "q": "Which state was carved out of Bihar on 15 November 2000?",
+          "options": [
+            "Jharkhand",
+            "Telangana",
+            "Chhattisgarh",
+            "Uttarakhand",
+            "West Bengal"
+          ],
+          "answer": 0,
+          "why": "Jharkhand was formed on 15 November 2000, the birth anniversary of Birsa Munda. Chhattisgarh came out of Madhya Pradesh and Uttarakhand out of Uttar Pradesh in the same month."
+        },
+        {
+          "q": "Which pair of country and currency is NOT correctly matched?",
+          "options": [
+            "Bangladesh - Taka",
+            "Russia - Ruble",
+            "Mongolia - Tugrik",
+            "Thailand - Baht",
+            "South Korea - Yen"
+          ],
+          "answer": 4,
+          "why": "South Korea uses the Won. The Yen is the currency of Japan."
+        },
+        {
+          "q": "The Valley of Flowers National Park, known for its alpine meadows, is in which state?",
+          "options": [
+            "West Bengal",
+            "Arunachal Pradesh",
+            "Himachal Pradesh",
+            "Sikkim",
+            "Uttarakhand"
+          ],
+          "answer": 4,
+          "why": "It is in Chamoli district of Uttarakhand. With Nanda Devi National Park it forms one World Heritage Site."
+        },
+        {
+          "q": "Which tiger reserve lies in the Alwar district of Rajasthan?",
+          "options": [
+            "Ramgarh Vishdhari",
+            "Sariska",
+            "Mukundara Hills",
+            "Bandhavgarh",
+            "Ranthambore"
+          ],
+          "answer": 1,
+          "why": "Sariska is in Alwar district. Ranthambore is near Sawai Madhopur, Mukundara Hills near Kota, Ramgarh Vishdhari in Bundi, and Bandhavgarh is in Madhya Pradesh."
+        },
+        {
+          "q": "Which pair of dam and river is NOT correctly matched?",
+          "options": [
+            "Ukai Dam - Tapi",
+            "Srisailam Dam - Krishna",
+            "Rihand Dam - Chambal",
+            "Mettur Dam - Kaveri",
+            "Indira Sagar Dam - Narmada"
+          ],
+          "answer": 2,
+          "why": "Rihand Dam in Uttar Pradesh is on the Rihand river, a tributary of the Son. Its reservoir is Govind Ballabh Pant Sagar."
+        },
+        {
+          "q": "Consider these statements about lakes. 1. Vembanad Lake is in Kerala. 2. Chandra Taal is in Uttarakhand. 3. Kolleru Lake lies between the deltas of the Krishna and the Godavari. Which of them are correct?",
+          "options": [
+            "1, 2 and 3",
+            "1 and 2 only",
+            "1 and 3 only",
+            "2 and 3 only",
+            "2 only"
+          ],
+          "answer": 2,
+          "why": "Chandra Taal is in the Spiti area of Himachal Pradesh, not in Uttarakhand. The statements on Vembanad and Kolleru are true."
+        },
+        {
+          "q": "Near which mountain pass does the Satluj river enter India from Tibet?",
+          "options": [
+            "Bara Lacha La",
+            "Lipulekh",
+            "Zoji La",
+            "Nathu La",
+            "Shipki La"
+          ],
+          "answer": 4,
+          "why": "The Satluj enters Himachal Pradesh near Shipki La in Kinnaur district."
+        },
+        {
+          "q": "Consider these statements about rivers. 1. The Tungabhadra is a tributary of the Godavari. 2. The Chenab is formed when the Chandra and the Bhaga meet. 3. The Yamuna rises from the Yamunotri glacier. Which of them are correct?",
+          "options": [
+            "1, 2 and 3",
+            "1 only",
+            "2 and 3 only",
+            "1 and 3 only",
+            "1 and 2 only"
+          ],
+          "answer": 2,
+          "why": "The Tungabhadra joins the Krishna, not the Godavari. The other two statements are true."
+        }
+      ]
+    },
+    {
+      "topic": "Indian art and culture",
+      "questions": [
+        {
+          "q": "Rukmini Devi Arundale is remembered for her work to revive which classical dance?",
+          "options": [
+            "Kathak",
+            "Kathakali",
+            "Manipuri",
+            "Bharatanatyam",
+            "Odissi"
+          ],
+          "answer": 3,
+          "why": "She helped to revive Bharatanatyam and founded Kalakshetra in Chennai in 1936."
+        },
+        {
+          "q": "Which pair of folk dance and region is NOT correctly matched?",
+          "options": [
+            "Dollu Kunitha - Karnataka",
+            "Giddha - Punjab",
+            "Karakattam - Assam",
+            "Rouf - Jammu and Kashmir",
+            "Nati - Himachal Pradesh"
+          ],
+          "answer": 2,
+          "why": "Karakattam, danced with a pot balanced on the head, belongs to Tamil Nadu."
+        },
+        {
+          "q": "The Lingaraj Temple, a Shiva temple of the Kalinga style, is in which city?",
+          "options": [
+            "Ujjain",
+            "Bhubaneswar",
+            "Cuttack",
+            "Varanasi",
+            "Puri"
+          ],
+          "answer": 1,
+          "why": "The Lingaraj Temple is in Bhubaneswar, Odisha. Puri has the Jagannath Temple."
+        },
+        {
+          "q": "Consider these statements about World Heritage Sites in India. 1. Khangchendzonga National Park is listed as a mixed site. 2. The Western Ghats are listed as a cultural site. 3. Chhatrapati Shivaji Terminus in Mumbai is on the World Heritage List. Which of them are correct?",
+          "options": [
+            "2 only",
+            "2 and 3 only",
+            "1 and 3 only",
+            "1, 2 and 3",
+            "1 and 2 only"
+          ],
+          "answer": 2,
+          "why": "The Western Ghats are a natural site. Khangchendzonga in Sikkim was the first mixed site of India, and the Mumbai station was listed in 2004."
+        },
+        {
+          "q": "Who built the Hawa Mahal in Jaipur in 1799?",
+          "options": [
+            "Man Singh I",
+            "Sawai Pratap Singh",
+            "Sawai Jai Singh II",
+            "Sawai Ram Singh II",
+            "Rana Kumbha"
+          ],
+          "answer": 1,
+          "why": "Sawai Pratap Singh built the Hawa Mahal. Sawai Jai Singh II founded the city of Jaipur earlier, in 1727, which is the usual trap."
+        },
+        {
+          "q": "Bidriware, a GI-tagged craft of silver inlay on dark metal, belongs mainly to which state?",
+          "options": [
+            "Odisha",
+            "Uttar Pradesh",
+            "Bihar",
+            "Karnataka",
+            "Gujarat"
+          ],
+          "answer": 3,
+          "why": "Bidriware takes its name from the town of Bidar in Karnataka."
+        },
+        {
+          "q": "Match the Booker Prize-winning novels with their authors. Novels: 1. The White Tiger, 2. The God of Small Things, 3. The Inheritance of Loss. Authors: A. Kiran Desai, B. Aravind Adiga, C. Arundhati Roy.",
+          "options": [
+            "1-A, 2-B, 3-C",
+            "1-A, 2-C, 3-B",
+            "1-B, 2-A, 3-C",
+            "1-C, 2-A, 3-B",
+            "1-B, 2-C, 3-A"
+          ],
+          "answer": 4,
+          "why": "Arundhati Roy won in 1997, Kiran Desai in 2006 and Aravind Adiga in 2008."
+        },
+        {
+          "q": "Consider these statements about musicians. 1. Hariprasad Chaurasia is known for playing the bansuri (flute). 2. Zakir Hussain was known for playing the sarod. 3. Ravi Shankar was known for playing the sitar. Which of them are NOT correct?",
+          "options": [
+            "2 and 3 only",
+            "2 only",
+            "1 and 2 only",
+            "3 only",
+            "1 only"
+          ],
+          "answer": 1,
+          "why": "Zakir Hussain was a tabla player. The statements on Hariprasad Chaurasia and Ravi Shankar are true."
+        }
+      ]
+    },
+    {
+      "topic": "Infrastructure and energy",
+      "questions": [
+        {
+          "q": "Which major port stands where the Mahanadi river meets the Bay of Bengal?",
+          "options": [
+            "Visakhapatnam",
+            "Thoothukudi",
+            "Kamarajar (Ennore)",
+            "Haldia",
+            "Paradip"
+          ],
+          "answer": 4,
+          "why": "Paradip is in Odisha, at the mouth of the Mahanadi."
+        },
+        {
+          "q": "Swami Vivekananda Airport serves which city?",
+          "options": [
+            "Bhopal",
+            "Kolkata",
+            "Raipur",
+            "Ranchi",
+            "Nagpur"
+          ],
+          "answer": 2,
+          "why": "Swami Vivekananda Airport is at Raipur, Chhattisgarh. Kolkata is a trap: its airport is named after Netaji Subhas Chandra Bose."
+        },
+        {
+          "q": "Which pair of stadium and city is NOT correctly matched?",
+          "options": [
+            "Narendra Modi Stadium - Ahmedabad",
+            "Holkar Stadium - Indore",
+            "JSCA International Stadium - Ranchi",
+            "HPCA Stadium - Dharamshala",
+            "Green Park Stadium - Nagpur"
+          ],
+          "answer": 4,
+          "why": "Green Park Stadium is in Kanpur, Uttar Pradesh."
+        },
+        {
+          "q": "The Vindhyachal Super Thermal Power Station of NTPC is in which state?",
+          "options": [
+            "Maharashtra",
+            "Chhattisgarh",
+            "Madhya Pradesh",
+            "Uttar Pradesh",
+            "Jharkhand"
+          ],
+          "answer": 2,
+          "why": "Vindhyachal is in Singrauli district of Madhya Pradesh. Nearby Singrauli and Rihand power stations are across the border in Uttar Pradesh."
+        },
+        {
+          "q": "Which pair of railway zone and headquarters is NOT correctly matched?",
+          "options": [
+            "North Western Railway - Ajmer",
+            "West Central Railway - Jabalpur",
+            "North Eastern Railway - Gorakhpur",
+            "Southern Railway - Chennai",
+            "Northern Railway - New Delhi"
+          ],
+          "answer": 0,
+          "why": "The headquarters of the North Western Railway is Jaipur."
+        },
+        {
+          "q": "The Dr Syama Prasad Mookerjee road tunnel, earlier called the Chenani-Nashri tunnel, is in which state or Union Territory?",
+          "options": [
+            "Jammu and Kashmir",
+            "Ladakh",
+            "Himachal Pradesh",
+            "Uttarakhand",
+            "Sikkim"
+          ],
+          "answer": 0,
+          "why": "It is on the Jammu-Srinagar highway (NH 44) in Jammu and Kashmir. It opened in 2017."
+        },
+        {
+          "q": "Consider these statements about roads and bridges. 1. The Bandra-Worli Sea Link is in Mumbai. 2. The Pamban Bridge links Rameswaram island with the mainland. 3. The Golden Quadrilateral joins Delhi, Mumbai, Chennai and Hyderabad. Which of them are correct?",
+          "options": [
+            "3 only",
+            "2 and 3 only",
+            "1 and 3 only",
+            "1 and 2 only",
+            "1, 2 and 3"
+          ],
+          "answer": 3,
+          "why": "The fourth city of the Golden Quadrilateral is Kolkata, not Hyderabad."
+        },
+        {
+          "q": "Consider these statements about power plants. 1. Bhadla Solar Park is in Rajasthan. 2. The Kalpakkam nuclear power plant is in Andhra Pradesh. 3. The Nathpa Jhakri hydroelectric project is on the Satluj river. Which of them are correct?",
+          "options": [
+            "2 and 3 only",
+            "1, 2 and 3",
+            "1 and 2 only",
+            "1 and 3 only",
+            "2 only"
+          ],
+          "answer": 3,
+          "why": "Kalpakkam is in Tamil Nadu, near Chennai. The other two statements are true."
+        }
+      ]
+    },
+    {
+      "topic": "Sports, awards and defence",
+      "questions": [
+        {
+          "q": "The Santosh Trophy is a national championship in which sport?",
+          "options": [
+            "Volleyball",
+            "Badminton",
+            "Cricket",
+            "Hockey",
+            "Football"
+          ],
+          "answer": 4,
+          "why": "State teams play for the Santosh Trophy in football. It began in 1941."
+        },
+        {
+          "q": "Who was the first Indian bowler to take all ten wickets in an innings of a Test match?",
+          "options": [
+            "Zaheer Khan",
+            "Harbhajan Singh",
+            "Anil Kumble",
+            "Bishan Singh Bedi",
+            "Kapil Dev"
+          ],
+          "answer": 2,
+          "why": "Anil Kumble took 10 wickets for 74 runs against Pakistan at Delhi in 1999."
+        },
+        {
+          "q": "Consider these statements about sporting events. 1. The Asian Games are normally held every two years. 2. The first Winter Olympic Games were held at Chamonix, France, in 1924. 3. Delhi hosted the Commonwealth Games in 2010. Which of them are correct?",
+          "options": [
+            "1 and 3 only",
+            "1 only",
+            "1, 2 and 3",
+            "2 and 3 only",
+            "1 and 2 only"
+          ],
+          "answer": 3,
+          "why": "The Asian Games are normally held every four years. The other two statements are true."
+        },
+        {
+          "q": "Which is the highest award of the Government of India in the field of cinema?",
+          "options": [
+            "Filmfare Award",
+            "Kalidas Samman",
+            "Swarna Kamal",
+            "Dadasaheb Phalke Award",
+            "Sangeet Natak Akademi Award"
+          ],
+          "answer": 3,
+          "why": "The Dadasaheb Phalke Award is given for lifetime work in Indian cinema. Devika Rani was its first recipient."
+        },
+        {
+          "q": "Which pair of naval exercise and partner country is NOT correctly matched?",
+          "options": [
+            "SLINEX - Sri Lanka",
+            "Konkan - United Kingdom",
+            "Bongosagar - Bangladesh",
+            "JIMEX - Japan",
+            "INDRA - Indonesia"
+          ],
+          "answer": 4,
+          "why": "INDRA is held between India and Russia."
+        },
+        {
+          "q": "Where is the headquarters of the Western Naval Command of the Indian Navy?",
+          "options": [
+            "Goa",
+            "Mumbai",
+            "Visakhapatnam",
+            "Kochi",
+            "Karwar"
+          ],
+          "answer": 1,
+          "why": "The Western Naval Command is at Mumbai, the Eastern at Visakhapatnam and the Southern at Kochi."
+        },
+        {
+          "q": "Consider these statements about Indian missiles. 1. Agni is a series of surface-to-surface ballistic missiles. 2. Astra is an air-to-air missile. 3. Nag is an anti-tank guided missile. Which of them are correct?",
+          "options": [
+            "2 only",
+            "1 and 3 only",
+            "2 and 3 only",
+            "1, 2 and 3",
+            "1 and 2 only"
+          ],
+          "answer": 3,
+          "why": "All three statements are true. Learn each missile with its target: Agni for ground targets, Astra for aircraft and Nag for tanks."
+        },
+        {
+          "q": "Match the ISRO centres with their places. Centres: 1. Satish Dhawan Space Centre, 2. Vikram Sarabhai Space Centre, 3. Space Applications Centre. Places: A. Thiruvananthapuram, B. Ahmedabad, C. Sriharikota.",
+          "options": [
+            "1-C, 2-A, 3-B",
+            "1-B, 2-A, 3-C",
+            "1-B, 2-C, 3-A",
+            "1-A, 2-C, 3-B",
+            "1-A, 2-B, 3-C"
+          ],
+          "answer": 0,
+          "why": "Satish Dhawan Space Centre is the launch site at Sriharikota. Vikram Sarabhai Space Centre is at Thiruvananthapuram and Space Applications Centre at Ahmedabad."
+        }
+      ]
+    },
+    {
+      "topic": "Economy, organisations and reports",
+      "questions": [
+        {
+          "q": "In which city is the headquarters of the International Maritime Organization?",
+          "options": [
+            "London",
+            "Geneva",
+            "Rome",
+            "The Hague",
+            "Montreal"
+          ],
+          "answer": 0,
+          "why": "The International Maritime Organization is in London. Montreal has the civil aviation body ICAO, and Rome has the FAO."
+        },
+        {
+          "q": "Which pair of national organisation and headquarters is NOT correctly matched?",
+          "options": [
+            "Spices Board - Kochi",
+            "National Dairy Development Board - Karnal",
+            "Coffee Board - Bengaluru",
+            "Rubber Board - Kottayam",
+            "Tea Board - Kolkata"
+          ],
+          "answer": 1,
+          "why": "The National Dairy Development Board is at Anand, Gujarat. Karnal has the National Dairy Research Institute, which is why it is used as a trap."
+        },
+        {
+          "q": "Which organisation publishes the World Press Freedom Index?",
+          "options": [
+            "UNESCO",
+            "Reporters Without Borders",
+            "Amnesty International",
+            "Freedom House",
+            "Transparency International"
+          ],
+          "answer": 1,
+          "why": "Reporters Without Borders, based in Paris, publishes it. Freedom House brings out a different report, Freedom in the World."
+        },
+        {
+          "q": "Consider these statements about Census 2011. 1. Uttar Pradesh was the most populous state. 2. Arunachal Pradesh had the highest population density among the states. 3. India had 943 females for every 1,000 males. Which of them are NOT correct?",
+          "options": [
+            "2 only",
+            "3 only",
+            "1 and 2 only",
+            "2 and 3 only",
+            "1 only"
+          ],
+          "answer": 0,
+          "why": "Arunachal Pradesh had the lowest density, 17 persons per sq km. The statements on Uttar Pradesh and the sex ratio are true."
+        },
+        {
+          "q": "Which public sector bank has its head office in Pune?",
+          "options": [
+            "Central Bank of India",
+            "Bank of Maharashtra",
+            "Punjab and Sind Bank",
+            "Union Bank of India",
+            "Bank of India"
+          ],
+          "answer": 1,
+          "why": "Bank of Maharashtra is at Pune. Bank of India, Union Bank and Central Bank are in Mumbai, and Punjab and Sind Bank is in New Delhi."
+        },
+        {
+          "q": "Which pair of area and regulator is NOT correctly matched?",
+          "options": [
+            "Food safety - FSSAI",
+            "Insurance - IRDAI",
+            "Telecom services - TRAI",
+            "Commodity derivatives market - RBI",
+            "Mutual funds - SEBI"
+          ],
+          "answer": 3,
+          "why": "SEBI regulates the commodity derivatives market. The old regulator, the Forward Markets Commission, was merged with SEBI in 2015."
+        },
+        {
+          "q": "National Youth Day, 12 January, marks the birth anniversary of which person?",
+          "options": [
+            "Swami Vivekananda",
+            "Bhagat Singh",
+            "Sardar Vallabhbhai Patel",
+            "Subhas Chandra Bose",
+            "Lal Bahadur Shastri"
+          ],
+          "answer": 0,
+          "why": "Swami Vivekananda was born on 12 January 1863."
+        },
+        {
+          "q": "Consider these statements about the Indian polity. 1. The Vice-President is the ex officio Chairman of the Rajya Sabha. 2. The Rajya Sabha is a permanent House that is not dissolved. 3. The Speaker of the Lok Sabha gives the oath of office to the President. Which of them are correct?",
+          "options": [
+            "1 and 2 only",
+            "3 only",
+            "1 and 3 only",
+            "1, 2 and 3",
+            "2 and 3 only"
+          ],
+          "answer": 0,
+          "why": "The Chief Justice of India gives the oath of office to the President. The other two statements are true."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1712 @@
+[
+  {
+    "n": 9,
+    "goal": "explain how the RBI uses the repo rate, the reserve ratios and its liquidity tools to control money and prices, and answer rate questions without mixing up the tools.",
+    "lesson": [
+      "Monetary policy is how the Reserve Bank of India controls the amount and the cost of money in the economy. When money is cheap and plentiful, people borrow and spend more, and prices rise. When money is costly and scarce, spending slows and prices cool. The exam asks this chapter in every Mains paper, because each policy review changes a rate, a ratio or a stance. Questions test who decides, which tool does what, and which Act gives the power.",
+      "Learn the tools in three groups. First, the rates: repo in the middle, SDF 0.25 percentage points below it as the floor, MSF 0.25 points above it as the ceiling. Second, the reserve ratios: CRR is cash kept with the RBI, SLR is safe assets kept by the bank itself. Third, market tools such as open market operations. For each tool ask one question: does this step add money to banks or take money out? Adding is loosening. Taking out is tightening.",
+      "Mains questions join two or three facts. One line may ask the section of the Act for CRR, the tool that replaced reverse repo as the floor, and the quorum of the committee together. Others give a set of statements and ask which are correct. Read each statement slowly, because one wrong word, such as SLR kept with the RBI, makes it false. Rates and ratios can change at any review, so read the latest policy statement on rbi.org.in and note every figure with its date."
+    ],
+    "topics": [
+      {
+        "name": "Objectives of monetary policy",
+        "what": "The goals the RBI must aim at when it sets rates.",
+        "explain": "The RBI Act, 1934, as amended in 2016, says the main objective is price stability, while keeping growth in mind. The central government sets an inflation target for five years at a time, in consultation with the RBI. The first target, set in 2016, was CPI inflation of 4 per cent with a band of 2 per cent on either side.",
+        "tip": "Price stability comes first and growth second. Check the target now in force on rbi.org.in, because it is reviewed every five years."
+      },
+      {
+        "name": "Monetary Policy Committee",
+        "what": "The six-member body that decides the repo rate.",
+        "explain": "The MPC has six members: three from the RBI, with the Governor as chairperson, and three appointed by the central government. The appointed members serve four years and cannot be reappointed. The committee must meet at least four times a year. The quorum is four. Each member has one vote, and in a tie the Governor has a second, casting vote.",
+        "tip": "The MPC fixes only the policy repo rate; CRR and SLR are set by the RBI itself. Do not learn member names from a book, check the current list on rbi.org.in."
+      },
+      {
+        "name": "Repo rate",
+        "what": "The rate at which the RBI lends short-term money to banks against securities.",
+        "explain": "Repo means repurchase agreement. A bank sells government securities to the RBI and agrees to buy them back, usually the next day. The interest it pays is the repo rate. As of December 2026 the repo rate is 6.00 per cent. A cut makes borrowing cheaper for banks and, in time, for customers. A hike does the opposite.",
+        "tip": "Repo is the policy rate. Repo up means costlier loans and a fight against inflation; repo down means support for growth."
+      },
+      {
+        "name": "Reverse repo rate",
+        "what": "The rate at which the RBI borrows money from banks against securities.",
+        "explain": "Under reverse repo the RBI takes money from banks and gives government securities as collateral. It absorbs extra cash from the system. The fixed-rate reverse repo was the floor of the rate corridor until April 2022, when the Standing Deposit Facility took over that role. The tool still exists, and the RBI holds variable rate reverse repo auctions to remove surplus liquidity.",
+        "tip": "If a question asks for the present floor of the corridor, the answer is SDF, not reverse repo."
+      },
+      {
+        "name": "Bank rate",
+        "what": "The RBI's standard rate for rediscounting bills, now used mainly for penalties.",
+        "explain": "Bank rate is the standard rate at which the RBI is ready to buy or rediscount bills of exchange, under Section 49 of the RBI Act. In simple words, it is lending with no repurchase of securities. Today it is kept equal to the MSF rate, 6.25 per cent as of December 2026. Its main use is to fix the penalty when a bank falls short of CRR or SLR.",
+        "tip": "Repo involves a repurchase of securities and is short term; bank rate does not. Bank rate equals the MSF rate."
+      },
+      {
+        "name": "Cash Reserve Ratio (CRR)",
+        "what": "The share of deposits a bank must keep as cash with the RBI.",
+        "explain": "CRR is the share of a bank's net demand and time liabilities (NDTL, roughly its deposits) that it must keep as cash with the RBI, under Section 42(1) of the RBI Act. The bank earns no interest on it. If CRR were 5 per cent and NDTL were Rs 1,000 crore, Rs 50 crore would stay with the RBI. Check the current ratio on rbi.org.in.",
+        "tip": "CRR: cash only, with the RBI, RBI Act, no interest. A higher CRR leaves banks less to lend."
+      },
+      {
+        "name": "Statutory Liquidity Ratio (SLR)",
+        "what": "The share of deposits a bank must hold itself in liquid assets.",
+        "explain": "SLR is the share of NDTL that a bank must keep with itself in liquid assets: cash, gold or approved securities, mainly government securities. The power comes from Section 24 of the Banking Regulation Act, 1949. The bank earns interest on the securities. SLR also makes sure banks buy government bonds. Check the current ratio on rbi.org.in.",
+        "tip": "SLR: with the bank itself, Banking Regulation Act. CRR: with the RBI, RBI Act. Examiners swap the two."
+      },
+      {
+        "name": "Marginal Standing Facility (MSF)",
+        "what": "An emergency overnight borrowing window for banks, priced above repo.",
+        "explain": "Started in 2011, MSF lets a scheduled commercial bank borrow overnight from the RBI when other sources are dry. The bank may dip into its SLR securities, up to a limit set by the RBI, and offer them as collateral. The rate is 0.25 percentage points above repo: 6.25 per cent as of December 2026. It is the ceiling of the corridor.",
+        "tip": "MSF is the costliest window, so it is the ceiling. Only MSF lets a bank borrow against its SLR holdings."
+      },
+      {
+        "name": "Standing Deposit Facility (SDF)",
+        "what": "A window where banks park surplus money with the RBI without collateral.",
+        "explain": "Introduced in April 2022, SDF lets banks place surplus money with the RBI overnight and earn interest. The RBI gives no securities in return, which is the difference from reverse repo. The rate is 0.25 percentage points below repo: 5.75 per cent as of December 2026. It is the floor of the corridor.",
+        "tip": "SDF: no collateral, floor of the corridor, took over from the fixed-rate reverse repo in April 2022."
+      },
+      {
+        "name": "Liquidity Adjustment Facility (LAF)",
+        "what": "The RBI's daily system for adding and absorbing short-term money.",
+        "explain": "LAF began in 2000 on the advice of the Narasimham Committee on banking sector reforms. It includes repo and reverse repo auctions, with SDF and MSF as the standing facilities at the two ends. The width of the corridor is MSF minus SDF. As of December 2026 that is 6.25 minus 5.75, which is 0.50 percentage points or 50 basis points.",
+        "tip": "The RBI wants the overnight call money rate to stay close to the repo rate, inside the corridor."
+      },
+      {
+        "name": "Open Market Operations (OMO)",
+        "what": "The RBI buying or selling government securities in the market.",
+        "explain": "When the RBI buys government securities, it pays money to banks, so liquidity rises. When it sells, money flows back to the RBI, so liquidity falls. OMO changes liquidity for a long period, unlike overnight repo. Buying long-dated bonds and selling short-dated ones at the same time is called Operation Twist.",
+        "tip": "RBI buys, banks get money. RBI sells, money is sucked out. Selling is the anti-inflation move."
+      },
+      {
+        "name": "Quantitative and qualitative credit controls",
+        "what": "Tools that change total credit against tools that direct credit.",
+        "explain": "Quantitative tools change the total volume of credit: repo, bank rate, CRR, SLR and OMO. Qualitative or selective tools change who gets credit and for what purpose: margin requirements, credit rationing, moral suasion (persuasion without an order), consumer credit rules and direct action against a bank. Example: raising the margin on loans against sugar stocks to stop hoarding.",
+        "tip": "If the tool touches all credit, it is quantitative. If it targets one sector or one use, it is qualitative."
+      },
+      {
+        "name": "Monetary policy transmission",
+        "what": "How a repo change reaches the rates customers pay and earn.",
+        "explain": "Transmission is how fast and how fully a repo change shows up in loan and deposit rates. To speed it up, the RBI moved banks from the base rate (2010) to MCLR (April 2016) and then, from October 2019, to an external benchmark for new floating-rate retail loans and loans to micro and small enterprises. Most banks chose the repo rate as the benchmark.",
+        "tip": "A repo-linked loan resets soon after a rate change; an MCLR loan waits for its reset date. So the external benchmark transmits faster."
+      },
+      {
+        "name": "Monetary policy stance",
+        "what": "The signal about which way rates are likely to move next.",
+        "explain": "Accommodative means the RBI is ready to cut rates to support growth, and a hike is unlikely. Neutral means rates can move either way, as the data demands. Tightening, or withdrawal of accommodation, means the focus is on inflation and a cut is unlikely. Hawkish means leaning towards tightening; dovish means leaning towards loosening.",
+        "tip": "Stance is guidance about the future, not a rate. Read the current stance in the latest policy statement on rbi.org.in."
+      }
+    ],
+    "example": {
+      "intro": "This example builds the rate corridor from the repo rate and shows how reserve ratios lock up a bank's money.",
+      "text": "Q. As of December 2026 the repo rate is 6.00 per cent.\n(a) Find the SDF rate, the MSF rate and the corridor width.\n(b) A bank has NDTL of Rs 2,000 crore. Take CRR as 5 per\n    cent and SLR as 20 per cent (assumed figures, only for\n    practice). How much is locked up?\n\nStep 1. SDF = repo - 0.25 = 6.00 - 0.25 = 5.75 per cent.\nStep 2. MSF = repo + 0.25 = 6.00 + 0.25 = 6.25 per cent.\nStep 3. Corridor = MSF - SDF = 6.25 - 5.75 = 0.50,\n        that is 50 basis points (1 basis point = 0.01).\nStep 4. CRR = 5% of 2,000 = Rs 100 crore.\n        Kept as cash with the RBI. No interest.\nStep 5. SLR = 20% of 2,000 = Rs 400 crore.\n        Kept by the bank in securities, gold or cash.\nStep 6. Total locked = 100 + 400 = Rs 500 crore.\n        Free to lend = 2,000 - 500 = Rs 1,500 crore.\n\nAnswer: 5.75 per cent, 6.25 per cent, 50 basis points;\nRs 500 crore is locked up."
+    },
+    "table": {
+      "title": "Monetary policy tools at a glance",
+      "head": [
+        "Tool",
+        "What happens",
+        "Key fact"
+      ],
+      "rows": [
+        [
+          "Repo",
+          "RBI lends to banks against securities",
+          "Policy rate, set by the MPC"
+        ],
+        [
+          "Reverse repo",
+          "RBI borrows from banks against securities",
+          "Was the floor until April 2022"
+        ],
+        [
+          "SDF",
+          "Banks park money with RBI, no collateral",
+          "Floor: repo minus 0.25"
+        ],
+        [
+          "MSF",
+          "Emergency overnight loan to banks",
+          "Ceiling: repo plus 0.25"
+        ],
+        [
+          "Bank rate",
+          "Rediscounting rate, used for penalties",
+          "Section 49, equals MSF rate"
+        ],
+        [
+          "CRR",
+          "Cash kept with the RBI",
+          "Section 42(1), RBI Act"
+        ],
+        [
+          "SLR",
+          "Liquid assets kept by the bank",
+          "Section 24, Banking Regulation Act"
+        ],
+        [
+          "OMO",
+          "RBI buys or sells government securities",
+          "Buy adds money, sell removes it"
+        ]
+      ]
+    },
+    "shortcuts": [
+      "Corridor order from bottom to top: SDF, repo, MSF. Each step is 0.25 percentage points.",
+      "CRR is Cash with the RBI under the RBI Act. SLR is Securities with the bank under the Banking Regulation Act.",
+      "To fight inflation the RBI raises repo, raises CRR or sells securities. To support growth it does the reverse.",
+      "MPC numbers: 6 members, 4 meetings a year at least, quorum 4, 4-year term for appointed members.",
+      "100 basis points make 1 percentage point, so a 25 basis point cut is 0.25."
+    ],
+    "mistakes": [
+      "Saying SLR is kept with the RBI. Only CRR is kept with the RBI; SLR stays with the bank.",
+      "Calling reverse repo the floor of the corridor. Since April 2022 the floor is the SDF.",
+      "Quoting a rate without its date. Policy rates change, so always attach the month and check rbi.org.in."
+    ],
+    "task": "Draw the corridor on paper: three lines marked SDF, repo and MSF with the December 2026 rates and the gap between them. Under it make a two-column table of CRR and SLR with five rows: form, kept where, Act and section, interest earned or not, effect of a rise. Then open the latest policy statement on rbi.org.in and write the date, the vote split and the stance.",
+    "questions": [
+      {
+        "q": "Which rate does the Monetary Policy Committee decide?",
+        "options": [
+          "Bank rate",
+          "Repo rate",
+          "Cash Reserve Ratio",
+          "Statutory Liquidity Ratio"
+        ],
+        "answer": 1,
+        "why": "The MPC determines the policy repo rate. CRR and SLR are set by the RBI, and the bank rate follows the MSF rate."
+      },
+      {
+        "q": "Under which provision do banks maintain the Statutory Liquidity Ratio?",
+        "options": [
+          "Section 24 of the Banking Regulation Act, 1949",
+          "Section 42(1) of the RBI Act, 1934",
+          "Section 49 of the RBI Act, 1934",
+          "Section 13 of the SARFAESI Act, 2002"
+        ],
+        "answer": 0,
+        "why": "SLR comes from Section 24 of the Banking Regulation Act, 1949. Section 42(1) of the RBI Act is for CRR and Section 49 is for the bank rate."
+      },
+      {
+        "q": "Banks place surplus money with the RBI overnight and receive no securities in return. Which facility is this?",
+        "options": [
+          "Marginal Standing Facility",
+          "Repo",
+          "Reverse repo",
+          "Standing Deposit Facility"
+        ],
+        "answer": 3,
+        "why": "The Standing Deposit Facility absorbs money without collateral. Reverse repo also absorbs money, but the RBI gives securities as collateral."
+      },
+      {
+        "q": "The RBI sells government securities worth Rs 20,000 crore through open market operations. What is the direct effect?",
+        "options": [
+          "Liquidity with banks rises by Rs 20,000 crore",
+          "The repo rate falls automatically",
+          "Liquidity with banks falls by Rs 20,000 crore",
+          "The CRR of banks rises"
+        ],
+        "answer": 2,
+        "why": "Buyers pay the RBI for the securities, so money leaves the banking system. An OMO sale tightens liquidity."
+      },
+      {
+        "q": "Consider three statements about the MPC. (1) Its quorum is four members. (2) Members appointed by the government serve four years and can be reappointed. (3) The Governor has a casting vote in a tie. Which are correct?",
+        "options": [
+          "1 and 2 only",
+          "1 and 3 only",
+          "2 and 3 only",
+          "1, 2 and 3"
+        ],
+        "answer": 1,
+        "why": "Statements 1 and 3 are correct. Statement 2 is wrong because appointed members serve four years and are not eligible for reappointment."
+      }
+    ],
+    "prompt": "Ask me ten rapid questions on monetary policy tools, one at a time: which Act and section, who keeps the reserve, whether a step adds or removes liquidity. After each answer tell me if I am right, and at the end list the tools I keep mixing up."
+  },
+  {
+    "n": 10,
+    "goal": "tell the types of inflation apart, answer CPI and WPI questions correctly, and work out an inflation rate and a real interest rate.",
+    "lesson": [
+      "Inflation is a steady rise in the general level of prices, so each rupee buys less than before. It matters to a banker because it decides interest rates, the real return on deposits and the RBI's next move. The exam asks definitions that sound alike, such as deflation and disinflation, and facts about the two price indices: who publishes each one, what each covers and which one the RBI targets.",
+      "Sort every question into one of three boxes. Box one is the cause: too much demand, or rising costs. Box two is direction and speed: prices rising fast, rising more slowly, or falling. Box three is measurement: CPI at the shop, WPI at the wholesale market. To find the inflation rate, subtract the old index from the new one, divide by the old one and multiply by 100. Always compare with the same month one year earlier.",
+      "Mains mixes the terms in statement questions and adds small calculations. A favourite trap is a fall in the inflation rate from 6 to 4 per cent, described as a fall in prices. Prices are still rising, only more slowly. Another is the real interest rate, which is the nominal rate minus inflation. Base years and weights of the indices get revised, so confirm the present series on mospi.gov.in and eaindustry.nic.in before your exam."
+    ],
+    "topics": [
+      {
+        "name": "Meaning and causes of inflation",
+        "what": "A sustained rise in the general price level over time.",
+        "explain": "Inflation is a continuing rise in prices in general, not a one-time jump in one item. It is measured as the percentage change in a price index over a year. Causes fall into two groups: demand growing faster than supply, and costs of production going up. More money in circulation, higher government spending, a poor monsoon and costly crude oil are common triggers.",
+        "tip": "Inflation hurts lenders, savers and people on fixed incomes. It helps borrowers, who repay in rupees that are worth less."
+      },
+      {
+        "name": "Demand-pull inflation",
+        "what": "Prices rise because demand grows faster than supply.",
+        "explain": "People have more money to spend, from cheap loans, tax cuts, pay hikes or government spending, but the goods available stay the same. Too much money chases too few goods. Example: before Diwali the demand for gold jewellery jumps, and its price rises even though the cost of making it has not changed.",
+        "tip": "The cure is to reduce spending power: a higher repo rate, a higher CRR or lower government spending."
+      },
+      {
+        "name": "Cost-push inflation",
+        "what": "Prices rise because it costs more to produce and supply goods.",
+        "explain": "Inputs such as crude oil, wages, power or raw materials become dearer, and firms pass the cost on to buyers. Supply shocks, such as a failed monsoon or a war that cuts oil supply, do the same. Example: diesel becomes costlier, so truck freight rises, so vegetables cost more in every city.",
+        "tip": "Rate hikes work poorly against cost-push inflation. Supply steps, such as imports or a cut in fuel taxes, work better."
+      },
+      {
+        "name": "Core and headline inflation",
+        "what": "Headline covers the full basket; core leaves out food and fuel.",
+        "explain": "Headline inflation is the change in the full CPI basket. Core inflation leaves out food and fuel, because their prices swing with the weather and world oil prices. Core shows the lasting, demand-driven trend. If headline is 5 per cent mainly because of tomatoes while core is 3 per cent, the pressure is likely to pass.",
+        "tip": "Core = headline minus food and fuel. The RBI's legal target is on headline CPI, not on core."
+      },
+      {
+        "name": "Hyperinflation",
+        "what": "Extremely fast, out-of-control inflation that destroys the value of money.",
+        "explain": "Hyperinflation is usually taken as prices rising 50 per cent or more in a month. Money loses value so fast that people rush to spend it or switch to another currency. It usually follows a government printing money to pay its bills. Germany in 1923 and Zimbabwe in the late 2000s are the standard examples.",
+        "tip": "Milder speeds have names too: creeping, walking, running or galloping, and then hyperinflation. Learn them in order of speed."
+      },
+      {
+        "name": "Deflation",
+        "what": "A fall in the general price level; inflation below zero.",
+        "explain": "Deflation sounds good but harms the economy. Buyers wait for still lower prices, firms sell less and cut wages and jobs, and the real burden of loans rises. Example: a price index that moves from 200 to 196 in a year shows deflation of 2 per cent, because 4 divided by 200 is 0.02.",
+        "tip": "Deflation means negative inflation. Do not confuse it with depreciation, which is about the exchange rate."
+      },
+      {
+        "name": "Disinflation",
+        "what": "A fall in the rate of inflation while prices still rise.",
+        "explain": "If inflation was 6 per cent last year and is 4 per cent this year, that is disinflation. Prices are still going up, only more slowly. An item that cost Rs 100 two years ago cost Rs 106 after the first year and costs Rs 110.24 after the second, because 106 plus 4 per cent of 106 is 110.24.",
+        "tip": "Disinflation: the rate falls, prices rise. Deflation: prices fall. Reflation: a deliberate push to lift prices after deflation."
+      },
+      {
+        "name": "Stagflation",
+        "what": "High inflation together with slow growth and high unemployment.",
+        "explain": "The word joins stagnation and inflation. It is hard to treat: raising rates to fight prices hurts growth further, and cutting rates to help growth lifts prices. The classic case is the 1970s, when an oil price shock raised costs and cut output in many countries at the same time.",
+        "tip": "Normally inflation and unemployment move in opposite directions (the Phillips curve). In stagflation both are high."
+      },
+      {
+        "name": "Consumer Price Index (CPI)",
+        "what": "An index of retail prices paid by households for goods and services.",
+        "explain": "CPI tracks a basket that households buy, including services such as rent, education and health. The all-India CPI (Combined, for rural and urban areas) is published every month by the National Statistics Office under the Ministry of Statistics and Programme Implementation. It is the index used for the RBI's inflation target. Food and beverages carry the largest weight.",
+        "tip": "The Labour Bureau publishes separate CPIs for industrial workers and for agricultural and rural labourers. Base years get revised, so check the current series on mospi.gov.in."
+      },
+      {
+        "name": "Wholesale Price Index (WPI)",
+        "what": "An index of prices of goods at the wholesale level.",
+        "explain": "WPI is published every month by the Office of the Economic Adviser in the Department for Promotion of Industry and Internal Trade, Ministry of Commerce and Industry. It has three groups: primary articles, fuel and power, and manufactured products. Manufactured products carry the largest weight. WPI does not include services.",
+        "tip": "WPI: goods only, Commerce Ministry, manufactured products heaviest. CPI: goods and services, Statistics Ministry, food heaviest."
+      },
+      {
+        "name": "Inflation targeting",
+        "what": "Giving the central bank a numerical inflation goal to meet.",
+        "explain": "India adopted flexible inflation targeting on the advice of the Urjit Patel Committee (2014). An agreement between the government and the RBI in 2015 was followed by a change in the RBI Act in 2016. If average inflation stays outside the band for three quarters in a row, the RBI must report the reasons and its remedy to the government.",
+        "tip": "The target is set by the central government in consultation with the RBI, not by the MPC. The MPC sets the repo rate to reach it."
+      },
+      {
+        "name": "Measures to control inflation",
+        "what": "Monetary, fiscal and supply steps that bring prices down.",
+        "explain": "Monetary steps by the RBI: raise the repo rate, raise CRR, sell securities in the open market. Fiscal steps by the government: cut its own spending, or cut taxes on fuel to lower costs. Supply steps: release buffer stocks of grain, allow imports, limit exports, and put stock limits on traders to stop hoarding.",
+        "tip": "Match the cure to the cause: demand-pull needs monetary and fiscal tightening, cost-push needs supply measures."
+      }
+    ],
+    "example": {
+      "intro": "This example finds an inflation rate from index numbers, then the real return on a deposit, and names the trend.",
+      "text": "Q. A price index was 160 in November last year and is 168\nin November this year. A bank pays 7 per cent a year on a\nfixed deposit. Inflation one year ago was 8 per cent.\n(a) Find this year's inflation rate.\n(b) Find the real interest rate on the deposit.\n(c) Is the change from last year deflation or\n    disinflation?\n\nStep 1. Rise in index = 168 - 160 = 8.\nStep 2. Inflation = 8 / 160 x 100 = 5 per cent.\nStep 3. Real rate = nominal rate - inflation\n        = 7 - 5 = 2 per cent.\nStep 4. The rate fell from 8 to 5 but is still above zero.\n        Prices are still rising, only more slowly.\n        That is disinflation, not deflation.\n\nAnswer: (a) 5 per cent  (b) 2 per cent  (c) disinflation."
+    },
+    "table": {
+      "title": "CPI against WPI",
+      "head": [
+        "Point",
+        "CPI",
+        "WPI"
+      ],
+      "rows": [
+        [
+          "Price level",
+          "Retail",
+          "Wholesale"
+        ],
+        [
+          "Published by",
+          "National Statistics Office",
+          "Office of the Economic Adviser, DPIIT"
+        ],
+        [
+          "Ministry",
+          "Statistics and Programme Implementation",
+          "Commerce and Industry"
+        ],
+        [
+          "Services",
+          "Included",
+          "Not included"
+        ],
+        [
+          "Largest weight",
+          "Food and beverages",
+          "Manufactured products"
+        ],
+        [
+          "Used for the RBI target",
+          "Yes",
+          "No"
+        ],
+        [
+          "How often",
+          "Monthly",
+          "Monthly"
+        ]
+      ]
+    },
+    "shortcuts": [
+      "Inflation rate = (new index - old index) / old index x 100.",
+      "Real interest rate = nominal rate - inflation rate.",
+      "Disinflation is a slower rise. Deflation is a fall. Stagflation is high prices with no growth.",
+      "C for CPI, C for consumer and for the Combined index the RBI targets. W for WPI, W for wholesale, with no services."
+    ],
+    "mistakes": [
+      "Reading a fall in the inflation rate as a fall in prices. A lower positive rate still means prices are rising.",
+      "Saying the RBI or the MPC sets the inflation target. The central government sets it in consultation with the RBI.",
+      "Putting services inside WPI. WPI covers goods only; services are counted in CPI."
+    ],
+    "task": "Take any five index pairs, for example 120 to 126, 200 to 196, 150 to 159, 80 to 84 and 250 to 250, and work out the inflation rate for each on paper. Label each result as inflation, deflation or no change. Then open the latest CPI press release on mospi.gov.in and write down the headline rate, the month and the base year of the series.",
+    "questions": [
+      {
+        "q": "Inflation falls from 7 per cent to 4 per cent over a year. What is this called?",
+        "options": [
+          "Deflation",
+          "Stagflation",
+          "Disinflation",
+          "Hyperinflation"
+        ],
+        "answer": 2,
+        "why": "The rate has fallen but is still positive, so prices are rising more slowly. That is disinflation."
+      },
+      {
+        "q": "Who publishes the Wholesale Price Index in India?",
+        "options": [
+          "Office of the Economic Adviser, DPIIT",
+          "National Statistics Office",
+          "Labour Bureau",
+          "Reserve Bank of India"
+        ],
+        "answer": 0,
+        "why": "WPI is published by the Office of the Economic Adviser in DPIIT, under the Ministry of Commerce and Industry. The NSO publishes the all-India CPI."
+      },
+      {
+        "q": "Core inflation is headline inflation without which items?",
+        "options": [
+          "Housing and clothing",
+          "Services",
+          "Manufactured goods",
+          "Food and fuel"
+        ],
+        "answer": 3,
+        "why": "Core inflation leaves out food and fuel, because their prices are volatile and driven by supply shocks."
+      },
+      {
+        "q": "A price index rises from 250 to 265 in a year. A fixed deposit pays 8 per cent. What is the real interest rate?",
+        "options": [
+          "6 per cent",
+          "2 per cent",
+          "8 per cent",
+          "14 per cent"
+        ],
+        "answer": 1,
+        "why": "Inflation = 15 / 250 x 100 = 6 per cent. Real rate = 8 - 6 = 2 per cent."
+      },
+      {
+        "q": "A poor monsoon cuts the pulses crop and the price of pulses jumps. Which pairing of the type of inflation and the best first response is correct?",
+        "options": [
+          "Demand-pull; raise the CRR",
+          "Cost-push; release buffer stocks and allow imports",
+          "Demand-pull; cut income tax",
+          "Cost-push; raise government spending"
+        ],
+        "answer": 1,
+        "why": "The price rise comes from a supply shock, so it is cost-push. Adding supply through buffer stocks and imports treats the cause; more government spending would add demand and make it worse."
+      }
+    ],
+    "prompt": "Describe eight short economic situations, one at a time, and ask me to name each as demand-pull, cost-push, deflation, disinflation, stagflation or hyperinflation. Correct me after each one, then give me three index-number sums to find the inflation rate and the real interest rate."
+  },
+  {
+    "n": 11,
+    "goal": "name the priority sector categories, apply the lending targets to a bank's figures, and explain how a shortfall is met through certificates and funds such as RIDF.",
+    "lesson": [
+      "Priority sector lending (PSL) is a rule that makes banks give a fixed share of their loans to sectors that matter for jobs and fairness but find credit hard to get: farmers, small firms, students, low-cost housing and weaker sections. Without the rule, banks would lend mostly to large, safe borrowers. The exam asks the categories, the targets and sub-targets, what happens on a shortfall, and how Priority Sector Lending Certificates work.",
+      "Start with the base. Targets are a percentage of Adjusted Net Bank Credit (ANBC) or the Credit Equivalent of Off-Balance Sheet Exposure (CEOBE), whichever is higher, as on 31 March of the previous year. Next, learn the overall target and the sub-targets inside it. Then learn the eight categories. For a numerical question, multiply the base by each target, compare with what the bank actually lent, and name the shortfall.",
+      "Mains asks finer points: which type of bank has which target, which loans count only up to a ceiling, and whether buying a certificate moves the loan or the risk. It does not. Loan ceilings for housing, education, renewable energy and social infrastructure are revised by the RBI, and the Master Directions were rewritten with effect from 1 April 2025. Read the current Master Directions on Priority Sector Lending on rbi.org.in and note every ceiling before the exam."
+    ],
+    "topics": [
+      {
+        "name": "Objectives and targets",
+        "what": "Why the rule exists and what share of credit banks must give.",
+        "explain": "The aim is to direct credit to important but underserved sectors. Under the Master Directions in force from 1 April 2025, a domestic commercial bank must lend 40 per cent of ANBC to the priority sector. Inside this, 18 per cent goes to agriculture, 7.5 per cent to micro enterprises and 12 per cent to weaker sections. Regional Rural Banks have a higher overall target of 75 per cent.",
+        "tip": "Sub-targets sit inside the 40; they are not added to it. The RBI revises targets, so confirm them on rbi.org.in."
+      },
+      {
+        "name": "Agriculture and allied activities",
+        "what": "Loans for farming, farm infrastructure and related services.",
+        "explain": "Agriculture has three parts: farm credit (crop loans, machinery loans and allied activities such as dairy, fishery, poultry and bee-keeping), agriculture infrastructure (storage, soil conservation) and ancillary services (agri-clinics, food processing within a ceiling). Inside the 18 per cent, 10 per cent is for small and marginal farmers. A marginal farmer holds up to 1 hectare; a small farmer holds more than 1 and up to 2 hectares.",
+        "tip": "Marginal is smaller than small: up to 1 hectare, then 1 to 2 hectares. Examiners reverse them."
+      },
+      {
+        "name": "Micro, Small and Medium Enterprises",
+        "what": "Loans to enterprises that meet the MSME definition.",
+        "explain": "The definition uses two tests together: investment in plant and machinery, and annual turnover. From 1 April 2025 the limits are: micro up to Rs 2.5 crore and Rs 10 crore, small up to Rs 25 crore and Rs 100 crore, medium up to Rs 125 crore and Rs 500 crore. Only micro enterprises have a sub-target of their own.",
+        "tip": "An enterprise registers on the Udyam portal. The limits were raised in 2020 and again in 2025, so check msme.gov.in."
+      },
+      {
+        "name": "Education loans",
+        "what": "Loans to individuals for studies, within a ceiling per borrower.",
+        "explain": "Loans to individuals for education, including vocational courses, count as priority sector only within a ceiling per borrower set by the RBI. The loan is to the student as an individual, not to a college. A loan to a trust to build a school is not an education loan under this head; it may fall under social infrastructure.",
+        "tip": "The ceiling was raised in the 2025 Master Directions. Check the present figure on rbi.org.in, not in an older book."
+      },
+      {
+        "name": "Housing loans",
+        "what": "Home loans to individuals within loan and house-cost ceilings.",
+        "explain": "A home loan to an individual counts when both the loan and the total cost of the house are within ceilings set by the RBI. The ceilings depend on the population of the centre, and bigger cities get higher ceilings. Loans to repair damaged houses and loans for affordable housing projects also count, within their own ceilings.",
+        "tip": "Two tests apply together: loan size and cost of the dwelling. A large loan for a costly flat is not priority sector."
+      },
+      {
+        "name": "Export credit",
+        "what": "Short-term finance to exporters, counted only within a cap.",
+        "explain": "Export credit is finance given to exporters before shipment (packing credit) and after shipment. For domestic banks only the incremental export credit over the same date of the previous year counts, within a cap linked to ANBC and a ceiling on the sanctioned limit per borrower. Foreign banks with fewer than 20 branches are allowed a much larger share for exports.",
+        "tip": "Export credit to farm and MSME exporters is counted under agriculture and MSME, not under this head."
+      },
+      {
+        "name": "Renewable energy",
+        "what": "Loans for solar, wind, biomass and similar clean power projects.",
+        "explain": "Loans for solar, biomass, wind and micro-hydel power, and for renewable-based public utilities such as street lighting and remote village electrification, count as priority sector up to a ceiling per borrower. A separate, much smaller ceiling applies to individual households, for example a family in Jaipur that borrows to put solar panels on its roof.",
+        "tip": "There are two ceilings here, one for other borrowers and one for households. Check both on rbi.org.in."
+      },
+      {
+        "name": "Social infrastructure",
+        "what": "Loans for schools, drinking water, sanitation and health care facilities.",
+        "explain": "Loans for setting up schools, drinking water facilities, sanitation facilities including household toilets, and health care facilities count as priority sector up to a ceiling per borrower. Bank loans to micro finance institutions for on-lending to people for water and sanitation also count. A loan for a very large corporate hospital would cross the ceiling and not qualify.",
+        "tip": "Think of four words: school, water, toilet, clinic. The ceilings are in the Master Directions on rbi.org.in."
+      },
+      {
+        "name": "Weaker sections",
+        "what": "Borrowers who get a 12 per cent sub-target inside priority sector.",
+        "explain": "Loans to these borrowers count towards the sub-target: small and marginal farmers, artisans and village and cottage industries within a loan limit, Scheduled Castes and Scheduled Tribes, self help groups, beneficiaries of the national rural and urban livelihood missions, persons with disabilities, minority communities, and individual women within a limit. One loan can count under a category and under weaker sections.",
+        "tip": "A crop loan to a marginal farmer counts three times: agriculture, small and marginal farmers, and weaker sections."
+      },
+      {
+        "name": "Priority Sector Lending Certificates (PSLC)",
+        "what": "Tradable certificates that let a bank buy priority sector achievement.",
+        "explain": "A bank that has lent more than its target can sell the surplus achievement to a bank that is short. PSLCs were introduced in April 2016 and are traded on the RBI's e-Kuber platform. There are four kinds: Agriculture, Small and Marginal Farmers, Micro Enterprises and General. The buyer pays a fee. The loans and the credit risk stay with the seller. Every PSLC expires on 31 March.",
+        "tip": "A PSLC transfers only the achievement, never the loan or the risk. Four types, e-Kuber, expiry 31 March."
+      }
+    ],
+    "example": {
+      "intro": "This example turns the percentage targets into rupee targets for one bank and finds its shortfall.",
+      "text": "Q. Bank X is a domestic commercial bank. Its ANBC on\n31 March of the previous year was Rs 50,000 crore, which is\nhigher than its CEOBE. Use the targets 40, 18, 7.5 and 12\nper cent. This year it lent Rs 18,800 crore to the priority\nsector, of which agriculture got Rs 9,400 crore.\nFind the rupee targets and the shortfall.\n\nStep 1. Base = higher of ANBC and CEOBE = Rs 50,000 crore.\nStep 2. Overall = 40% of 50,000 = Rs 20,000 crore.\nStep 3. Agriculture = 18% of 50,000 = Rs 9,000 crore.\nStep 4. Micro enterprises = 7.5% of 50,000\n        = Rs 3,750 crore.\nStep 5. Weaker sections = 12% of 50,000 = Rs 6,000 crore.\nStep 6. Overall shortfall = 20,000 - 18,800\n        = Rs 1,200 crore.\nStep 7. Agriculture: 9,400 is more than 9,000,\n        so that sub-target is met.\n\nAnswer: Bank X is short by Rs 1,200 crore overall. It can\nbuy PSLC-General for that amount before 31 March. If it\ndoes not, it will be asked to deposit the shortfall in\nfunds such as RIDF with NABARD."
+    },
+    "table": {
+      "title": "PSL targets under the 2025 Master Directions (confirm on rbi.org.in)",
+      "head": [
+        "Target",
+        "Share of ANBC",
+        "Note"
+      ],
+      "rows": [
+        [
+          "Overall priority sector",
+          "40 per cent",
+          "Domestic commercial banks"
+        ],
+        [
+          "Agriculture",
+          "18 per cent",
+          "Inside the 40"
+        ],
+        [
+          "Small and marginal farmers",
+          "10 per cent",
+          "Inside agriculture"
+        ],
+        [
+          "Micro enterprises",
+          "7.5 per cent",
+          "Inside the 40"
+        ],
+        [
+          "Weaker sections",
+          "12 per cent",
+          "Inside the 40"
+        ],
+        [
+          "Regional Rural Banks, overall",
+          "75 per cent",
+          "Higher than commercial banks"
+        ],
+        [
+          "Small finance banks, overall",
+          "60 per cent",
+          "Cut from 75 per cent in 2025"
+        ]
+      ]
+    },
+    "shortcuts": [
+      "Base for every target: ANBC or CEOBE, whichever is higher, as on 31 March of the previous year.",
+      "Eight categories: agriculture, MSME, export credit, education, housing, social infrastructure, renewable energy and others.",
+      "Land holding: marginal up to 1 hectare, small above 1 and up to 2 hectares.",
+      "PSLC: four types, traded on e-Kuber, no transfer of loan or risk, expires on 31 March.",
+      "Shortfall goes to the Rural Infrastructure Development Fund (RIDF) with NABARD and to similar funds."
+    ],
+    "mistakes": [
+      "Adding the sub-targets to the overall target. Agriculture, micro enterprises and weaker sections are all inside the 40 per cent.",
+      "Thinking a PSLC sale moves the loans to the buyer. Only the priority sector achievement moves; loans and risk stay with the seller.",
+      "Quoting old loan ceilings for housing or education. The RBI raised several of them in 2025, so read the current Master Directions."
+    ],
+    "task": "On paper, take a bank with ANBC of Rs 80,000 crore and work out its rupee targets for overall priority sector, agriculture, small and marginal farmers, micro enterprises and weaker sections. Then open the Master Directions on Priority Sector Lending on rbi.org.in and write the current loan ceilings for education, housing, renewable energy and social infrastructure beside the eight categories.",
+    "questions": [
+      {
+        "q": "On which platform are Priority Sector Lending Certificates traded?",
+        "options": [
+          "NDS-OM",
+          "TReDS",
+          "e-Kuber",
+          "CRILC"
+        ],
+        "answer": 2,
+        "why": "PSLCs are traded on the RBI's e-Kuber portal, its core banking platform. CRILC is a database of large credits, not a trading platform."
+      },
+      {
+        "q": "A bank that misses its priority sector target is asked to deposit the shortfall mainly in which fund?",
+        "options": [
+          "Rural Infrastructure Development Fund with NABARD",
+          "Depositor Education and Awareness Fund",
+          "National Investment Fund",
+          "Consolidated Sinking Fund"
+        ],
+        "answer": 0,
+        "why": "Shortfall is allocated to the Rural Infrastructure Development Fund kept with NABARD and to other funds decided by the RBI."
+      },
+      {
+        "q": "Gurpreet owns 0.8 hectare of farm land. For priority sector purposes he is which kind of farmer?",
+        "options": [
+          "Small farmer",
+          "Marginal farmer",
+          "Medium farmer",
+          "Large farmer"
+        ],
+        "answer": 1,
+        "why": "A marginal farmer holds up to 1 hectare. A small farmer holds more than 1 hectare and up to 2 hectares."
+      },
+      {
+        "q": "A domestic commercial bank has ANBC of Rs 80,000 crore and CEOBE of Rs 70,000 crore. With a 12 per cent sub-target, how much must it lend to weaker sections?",
+        "options": [
+          "Rs 8,400 crore",
+          "Rs 14,400 crore",
+          "Rs 6,000 crore",
+          "Rs 9,600 crore"
+        ],
+        "answer": 3,
+        "why": "The base is the higher figure, Rs 80,000 crore. 12 per cent of 80,000 is Rs 9,600 crore. Rs 8,400 crore wrongly uses CEOBE."
+      },
+      {
+        "q": "Bank A buys PSLC-Agriculture of Rs 500 crore from Bank B. Which statement is correct?",
+        "options": [
+          "The farm loans move to Bank A's balance sheet",
+          "Bank A must repay Rs 500 crore to Bank B on 31 March",
+          "Bank B keeps the loans and the credit risk; Bank A gets only the achievement",
+          "The certificate stays valid for one year from the date of purchase"
+        ],
+        "answer": 2,
+        "why": "A PSLC transfers only the priority sector achievement for a fee. The loans and the risk stay with the seller, and all PSLCs expire on 31 March."
+      }
+    ],
+    "prompt": "Give me a bank's ANBC, CEOBE and its actual lending to agriculture, micro enterprises and weaker sections. Wait for me to work out each target and shortfall, then check my figures and ask me which type of PSLC the bank should buy."
+  },
+  {
+    "n": 12,
+    "goal": "classify a loan by the number of days it is overdue, work out gross and net NPA ratios, and match each recovery law to its year, forum and threshold.",
+    "lesson": [
+      "A loan is an asset for a bank because it earns interest. When the borrower stops paying, the loan stops earning and becomes a non-performing asset (NPA). High NPAs eat profit, lock up capital and make a bank slow to lend. That is why the RBI makes banks classify every loan by how long it has been overdue and set aside money for likely losses. This chapter is asked in every Mains paper, in facts and in small sums.",
+      "Keep one timeline in your head. Overdue for 1 to 30 days is SMA-0, 31 to 60 days is SMA-1, 61 to 90 days is SMA-2, and beyond 90 days the loan is an NPA. An NPA is substandard for its first 12 months, doubtful after that, and a loss asset once it is judged not recoverable. For sums, gross NPA is the full amount of bad loans, and net NPA is gross NPA minus the provisions already made.",
+      "Mains joins classification with law. You may be told the size of a default and asked which route fits: the Debt Recovery Tribunal, SARFAESI action or the insolvency process at the NCLT. Learn each law's year, threshold and time limit together. Ratio questions hide a trap in the denominator: the net NPA ratio uses net advances, not gross advances. Provisioning rates and thresholds are revised from time to time, so confirm them on rbi.org.in and ibbi.gov.in."
+    ],
+    "topics": [
+      {
+        "name": "Performing and non-performing assets",
+        "what": "A loan that earns income against a loan overdue beyond 90 days.",
+        "explain": "A performing asset is a loan on which interest and instalments are paid on time. It becomes non-performing when interest or principal stays overdue for more than 90 days. A cash credit or overdraft account becomes an NPA when it stays out of order for more than 90 days. For crop loans the test is crop seasons: two seasons for short-duration crops, one season for long-duration crops.",
+        "tip": "The number to remember is 90 days. For crop loans it is crop seasons, not days."
+      },
+      {
+        "name": "Standard assets",
+        "what": "Loans that are not NPAs and carry only normal business risk.",
+        "explain": "A standard asset is a loan that is being repaid as agreed. Banks still keep a small general provision on standard assets, as a cushion against losses that have not yet shown up. Example: Ramesh pays every EMI of his car loan on or before the due date, so his loan is a standard asset in the bank's books.",
+        "tip": "Standard does not mean zero provision. Special Mention Accounts are also still standard assets."
+      },
+      {
+        "name": "Substandard assets",
+        "what": "Loans that have been NPAs for 12 months or less.",
+        "explain": "In a substandard asset the borrower's weakness is clear, and the bank is likely to lose some money if the problem is not fixed. Example: a loan that turned NPA on 1 April 2026 is substandard up to 31 March 2027. The provision is higher than for a standard asset, and higher still if the loan is unsecured.",
+        "tip": "Substandard = NPA for up to 12 months. Count from the date it became an NPA, not from the date of the loan."
+      },
+      {
+        "name": "Doubtful assets",
+        "what": "Loans that have stayed substandard for 12 months.",
+        "explain": "Full recovery of a doubtful asset is highly unlikely. There are three stages by time spent as doubtful: D1 up to one year, D2 more than one year and up to three years, D3 more than three years. The provision on the secured part rises at each stage, and the unsecured part needs 100 per cent provision.",
+        "tip": "Doubtful starts 12 months after the NPA date. A loan that has been an NPA for 30 months has been doubtful for 18 months, so it is D2."
+      },
+      {
+        "name": "Loss assets",
+        "what": "Loans identified as not collectable but not yet fully written off.",
+        "explain": "A loss asset is one where the bank, its auditors or the RBI's inspectors have identified the loss, but the amount has not been fully written off. It needs 100 per cent provision. A loan can move straight to this category, without waiting, when the security has almost no value left, for example after a fraud.",
+        "tip": "Loss asset = loss identified, write-off pending. Provision is 100 per cent."
+      },
+      {
+        "name": "Gross NPA and Net NPA",
+        "what": "Total bad loans, before and after subtracting provisions.",
+        "explain": "Gross NPA is the total of all substandard, doubtful and loss assets. Net NPA is gross NPA minus the provisions held against them. Gross NPA ratio = gross NPA / gross advances x 100. Net NPA ratio = net NPA / net advances x 100, where net advances are gross advances minus provisions. Provision coverage ratio (PCR) = provisions / gross NPA x 100.",
+        "tip": "Net NPA shows the uncovered burden. A high PCR means the bank has already set money aside for most of its bad loans."
+      },
+      {
+        "name": "Special Mention Accounts",
+        "what": "Early warning labels for loans overdue up to 90 days.",
+        "explain": "An SMA is overdue but not yet an NPA. SMA-0: overdue 1 to 30 days. SMA-1: 31 to 60 days. SMA-2: 61 to 90 days. Banks report SMA data on large borrowers to the RBI's Central Repository of Information on Large Credits (CRILC), which covers borrowers with exposure of Rs 5 crore and above.",
+        "tip": "An SMA account is still a standard asset. Once it crosses 90 days it becomes an NPA."
+      },
+      {
+        "name": "Loan provisioning",
+        "what": "Money set aside from profit to absorb loan losses.",
+        "explain": "The worse the category, the higher the provision. The long-standing structure is: a small general provision on standard assets, 15 per cent on secured substandard assets, rising rates on the secured part of doubtful assets, and 100 per cent on the unsecured part of doubtful assets and on loss assets. Provisions reduce profit in the year they are made.",
+        "tip": "From 1 April 2027 commercial banks move to the expected credit loss (ECL) method, under RBI directions issued in April 2026. Regional Rural Banks, small finance banks and payments banks are outside it. The 90-day NPA rule stays."
+      },
+      {
+        "name": "Loan restructuring",
+        "what": "Changing the terms of a loan for a borrower in difficulty.",
+        "explain": "The bank may give a longer repayment period, a lower rate, a repayment holiday, or convert part of the debt into equity. Under the RBI's Prudential Framework for Resolution of Stressed Assets of 7 June 2019, lenders review a large account within 30 days of default and sign an inter-creditor agreement to carry out a resolution plan.",
+        "tip": "Restructuring is not a write-off or a waiver. As a rule a restructured account is downgraded, and it is upgraded only after it performs well for a set period."
+      },
+      {
+        "name": "Wilful defaulters",
+        "what": "Borrowers who can repay but choose not to.",
+        "explain": "A wilful defaulter does not repay even though he is able to, or has diverted the loan to another use, siphoned off the money, or sold the security without telling the bank. The RBI's rules apply the tag to defaults of Rs 25 lakh and above. Such borrowers get no new loans from banks and can face criminal action.",
+        "tip": "Cannot pay is default. Can pay but will not pay is wilful default. Confirm the threshold on rbi.org.in."
+      },
+      {
+        "name": "Asset Reconstruction Companies",
+        "what": "Companies that buy bad loans from banks and recover them.",
+        "explain": "An ARC buys bad loans from banks, usually at a discount, and then tries to recover the money. ARCs are registered with the RBI under the SARFAESI Act, 2002. An ARC often pays part of the price in cash and the rest in security receipts, which are redeemed as it recovers. ARCIL, set up in 2002, was the first ARC in India.",
+        "tip": "Security receipts are issued by ARCs. An ARC cleans a bank's books; it does not take deposits or lend to the public."
+      },
+      {
+        "name": "Bad bank and NARCL",
+        "what": "A government-backed ARC for large bad loans of banks.",
+        "explain": "A bad bank takes over large bad loans so that banks can return to lending. India's version was announced in the Union Budget 2021-22. National Asset Reconstruction Company Limited (NARCL) buys the loans, paying 15 per cent in cash and 85 per cent in security receipts that carry a government guarantee. India Debt Resolution Company Limited (IDRCL) then manages and sells the assets.",
+        "tip": "NARCL acquires, IDRCL resolves. NARCL is majority owned by public sector banks; IDRCL is majority owned by private sector lenders."
+      },
+      {
+        "name": "SARFAESI Act",
+        "what": "The 2002 law that lets secured lenders enforce security without a court.",
+        "explain": "The Securitisation and Reconstruction of Financial Assets and Enforcement of Security Interest Act, 2002 lets a secured lender take possession of the charged property and sell it without going to court. Once the account is an NPA, the lender first gives the borrower a 60-day notice. The Act does not apply to agricultural land. A borrower can appeal to the Debt Recovery Tribunal.",
+        "tip": "SARFAESI: secured loans only, no court, 60 days' notice, not for farm land."
+      },
+      {
+        "name": "Insolvency and Bankruptcy Code",
+        "what": "The 2016 law for time-bound resolution of failing companies.",
+        "explain": "For companies, the case is admitted by the National Company Law Tribunal (NCLT). A resolution professional runs the company while a committee of creditors chooses a plan. The process should finish in 180 days, extendable by 90, with an outer limit of 330 days. The minimum default is Rs 1 crore. The regulator is the Insolvency and Bankruptcy Board of India (IBBI).",
+        "tip": "Companies go to the NCLT; individuals and partnership firms go to the DRT. If no plan is approved in time, the company goes into liquidation."
+      },
+      {
+        "name": "Debt Recovery Tribunals",
+        "what": "Special tribunals that decide recovery cases filed by banks.",
+        "explain": "DRTs were set up under the Recovery of Debts Due to Banks and Financial Institutions Act, 1993, now called the Recovery of Debts and Bankruptcy Act, to decide bank recovery cases faster than civil courts. A bank can file a case when the dues are Rs 20 lakh or more. Appeals go to the Debts Recovery Appellate Tribunal (DRAT).",
+        "tip": "DRT: 1993 Act, dues of Rs 20 lakh and above, appeal to DRAT. DRTs also hear borrowers' appeals against SARFAESI action."
+      }
+    ],
+    "example": {
+      "intro": "This example classifies four loans by how long they have been overdue and then finds the gross NPA, net NPA and provision coverage ratios.",
+      "text": "Q. Classify each loan.\n  A: overdue for 25 days\n  B: overdue for 76 days\n  C: overdue for 151 days\n  D: has been an NPA for 20 months\nThen: gross advances Rs 10,000 crore, gross NPA Rs 500\ncrore, provisions on NPAs Rs 300 crore. Find the ratios.\n\nA: 25 is within 1 to 30 days. SMA-0. Still standard.\nB: 76 is within 61 to 90 days. SMA-2. Still standard.\nC: 151 is more than 90 days, so it is an NPA. It has been\n   an NPA for under 12 months. Substandard.\nD: Substandard for the first 12 months, then doubtful.\n   20 - 12 = 8 months as doubtful. Up to 1 year = D1.\n\nStep 1. Gross NPA ratio = 500 / 10,000 x 100 = 5 per cent.\nStep 2. Net NPA = 500 - 300 = Rs 200 crore.\nStep 3. Net advances = 10,000 - 300 = Rs 9,700 crore.\nStep 4. Net NPA ratio = 200 / 9,700 x 100\n        = 2.06 per cent.\nStep 5. PCR = 300 / 500 x 100 = 60 per cent.\n\nAnswer: SMA-0, SMA-2, substandard, doubtful D1;\ngross NPA 5 per cent, net NPA 2.06 per cent, PCR 60."
+    },
+    "table": {
+      "title": "Asset classification ladder",
+      "head": [
+        "Category",
+        "Condition",
+        "Status"
+      ],
+      "rows": [
+        [
+          "SMA-0",
+          "Overdue 1 to 30 days",
+          "Standard"
+        ],
+        [
+          "SMA-1",
+          "Overdue 31 to 60 days",
+          "Standard"
+        ],
+        [
+          "SMA-2",
+          "Overdue 61 to 90 days",
+          "Standard"
+        ],
+        [
+          "Substandard",
+          "NPA for up to 12 months",
+          "NPA"
+        ],
+        [
+          "Doubtful D1",
+          "Doubtful for up to 1 year",
+          "NPA"
+        ],
+        [
+          "Doubtful D2",
+          "Doubtful for more than 1 and up to 3 years",
+          "NPA"
+        ],
+        [
+          "Doubtful D3",
+          "Doubtful for more than 3 years",
+          "NPA"
+        ],
+        [
+          "Loss",
+          "Loss identified, not fully written off",
+          "NPA"
+        ]
+      ]
+    },
+    "shortcuts": [
+      "30, 60, 90: the three SMA steps. After 90 days the loan is an NPA.",
+      "NPA age up to 12 months is substandard. Subtract 12 months to get the time as doubtful, then pick D1, D2 or D3.",
+      "Net NPA = gross NPA - provisions. Net advances = gross advances - provisions. Use net with net.",
+      "Years to pair: DRT 1993, SARFAESI 2002, IBC 2016, Prudential Framework 2019, NARCL 2021.",
+      "Thresholds: DRT Rs 20 lakh, wilful defaulter Rs 25 lakh, IBC Rs 1 crore, CRILC Rs 5 crore."
+    ],
+    "mistakes": [
+      "Dividing net NPA by gross advances. The net NPA ratio uses net advances in the denominator.",
+      "Calling an SMA-2 account an NPA. It is still a standard asset until it crosses 90 days.",
+      "Sending a company's insolvency case to the DRT. Companies go to the NCLT under the IBC; the DRT handles individuals and partnership firms."
+    ],
+    "task": "Write ten loans on paper with made-up overdue periods, such as 12 days, 58 days, 89 days, 95 days, 11 months as NPA, 14 months as NPA, 40 months as NPA and 5 years as NPA, and classify each one. Then make up three sets of gross advances, gross NPA and provisions and work out the gross NPA ratio, net NPA ratio and PCR for each.",
+    "questions": [
+      {
+        "q": "A term loan becomes a non-performing asset when interest or instalment stays overdue for more than how many days?",
+        "options": [
+          "30 days",
+          "60 days",
+          "90 days",
+          "180 days"
+        ],
+        "answer": 2,
+        "why": "The NPA rule for term loans is overdue for more than 90 days."
+      },
+      {
+        "q": "A loan instalment is overdue by 45 days. How is the account labelled?",
+        "options": [
+          "SMA-0",
+          "SMA-1",
+          "SMA-2",
+          "Substandard"
+        ],
+        "answer": 1,
+        "why": "SMA-1 covers accounts overdue for 31 to 60 days. 45 days falls in that range."
+      },
+      {
+        "q": "A bank cannot use the SARFAESI Act to enforce its security over which of these?",
+        "options": [
+          "A factory building",
+          "A commercial shop",
+          "A residential flat",
+          "Agricultural land"
+        ],
+        "answer": 3,
+        "why": "The SARFAESI Act does not apply to security interest created in agricultural land."
+      },
+      {
+        "q": "A bank has gross advances of Rs 20,000 crore, gross NPA of Rs 1,200 crore and provisions of Rs 800 crore. What is its net NPA ratio?",
+        "options": [
+          "2.08 per cent",
+          "2.00 per cent",
+          "6.00 per cent",
+          "4.17 per cent"
+        ],
+        "answer": 0,
+        "why": "Net NPA = 1,200 - 800 = 400. Net advances = 20,000 - 800 = 19,200. 400 / 19,200 x 100 = 2.08 per cent."
+      },
+      {
+        "q": "A loan became an NPA on 1 June 2024 and nothing has been recovered. How is it classified on 1 December 2026?",
+        "options": [
+          "Substandard",
+          "Doubtful D1",
+          "Doubtful D2",
+          "Doubtful D3"
+        ],
+        "answer": 2,
+        "why": "It has been an NPA for 30 months. It was substandard for 12 months and doubtful for 18 months, which is between one and three years, so it is D2."
+      }
+    ],
+    "prompt": "Give me six loan accounts with dates or days overdue and ask me to classify each as SMA-0, SMA-1, SMA-2, substandard, doubtful D1, D2, D3 or loss. Wait for my answers, show where I went wrong, and then give me one sum on gross NPA, net NPA and provision coverage ratio."
+  },
+  {
+    "n": 13,
+    "goal": "explain what each Basel accord added, calculate a capital adequacy ratio from capital and risk-weighted assets, and tell the three main banking risks apart.",
+    "lesson": [
+      "A bank lends other people's money. If many loans fail, the loss must be absorbed by the owners' money, called capital, before it touches depositors. The Basel norms are international standards that say how much capital and liquidity a bank must hold against the risks it takes. The RBI applies them in India, often more strictly. The exam asks the three accords, the ratios and their minimums, and the meaning of each risk.",
+      "Learn one formula first. Capital adequacy ratio = (Tier 1 capital + Tier 2 capital) / risk-weighted assets x 100. To get risk-weighted assets, multiply each asset by its risk weight and add up. Cash and government securities carry zero weight, so they need no capital. A riskier loan carries a higher weight. Then learn the Basel III additions in two groups: capital (CET1, conservation buffer, leverage ratio) and liquidity (LCR for 30 days, NSFR for one year).",
+      "Mains tests the gap between Basel and RBI numbers, and asks you to judge a bank from data. The RBI asks for 9 per cent total capital where Basel asks for 8, and 5.5 per cent CET1 where Basel asks for 4.5. A question may give capital and assets with weights and ask whether the bank meets the norm with the buffer. Work out risk-weighted assets first. Confirm current requirements in the RBI's Basel III Master Circular on rbi.org.in."
+    ],
+    "topics": [
+      {
+        "name": "Basel Committee",
+        "what": "The global body that writes standards for bank regulation.",
+        "explain": "The Basel Committee on Banking Supervision (BCBS) was set up in 1974 by the central bank governors of the Group of Ten countries. It is housed at the Bank for International Settlements (BIS) in Basel, Switzerland. Its standards are not law by themselves; each country's regulator, such as the RBI, puts them into its own rules.",
+        "tip": "BCBS: 1974, Basel, Switzerland, hosted by the BIS, which was set up in 1930. The norms are named after the city."
+      },
+      {
+        "name": "Basel I, II and III",
+        "what": "The three sets of capital rules issued in 1988, 2004 and 2010.",
+        "explain": "Basel I (1988) set minimum capital of 8 per cent of risk-weighted assets and looked mainly at credit risk. Basel II (2004) added three pillars: minimum capital, supervisory review, and market discipline through disclosure. It also brought in operational risk. Basel III (2010), written after the 2008 global financial crisis, raised the quality of capital and added buffers, a leverage ratio and two liquidity ratios.",
+        "tip": "I = credit risk and 8 per cent. II = three pillars. III = better capital plus liquidity, after the 2008 crisis."
+      },
+      {
+        "name": "Capital adequacy ratio",
+        "what": "A bank's capital as a percentage of its risk-weighted assets.",
+        "explain": "It is also called the capital to risk-weighted assets ratio (CRAR). Basel asks for at least 8 per cent. The RBI asks Indian banks for 9 per cent, and 11.5 per cent once the capital conservation buffer is added. A bank with total capital of Rs 120 crore and risk-weighted assets of Rs 1,000 crore has a CRAR of 12 per cent.",
+        "tip": "Basel 8, RBI 9, with buffer 11.5. A higher CRAR means a safer bank, not a more profitable one."
+      },
+      {
+        "name": "Risk-weighted assets",
+        "what": "Assets adjusted for how risky each one is.",
+        "explain": "Each asset is multiplied by a risk weight that reflects how likely it is to lose value. Cash and central government securities carry 0 per cent. Loans carry weights that depend on the type of borrower and its credit rating. A Rs 100 crore loan with a 50 per cent weight adds Rs 50 crore to risk-weighted assets. Capital is needed only against the weighted figure.",
+        "tip": "Two banks with equal total assets can have very different risk-weighted assets. The one holding more government securities needs less capital."
+      },
+      {
+        "name": "Tier 1 and Tier 2 capital",
+        "what": "Core capital that absorbs losses first, and supplementary capital behind it.",
+        "explain": "Tier 1 is going-concern capital: it absorbs losses while the bank keeps running. It is Common Equity Tier 1 plus Additional Tier 1 instruments such as perpetual bonds. Tier 2 is gone-concern capital: it absorbs losses when the bank fails. It includes subordinated debt and, within limits, general provisions and revaluation reserves. Under RBI rules Tier 1 must be at least 7 per cent.",
+        "tip": "Tier 1 = core and permanent. Tier 2 = supplementary. The old Tier 3 capital was removed under Basel III."
+      },
+      {
+        "name": "Common Equity Tier 1",
+        "what": "The highest quality capital: equity shares, reserves and retained profits.",
+        "explain": "CET1 is paid-up equity share capital, share premium, statutory reserves and retained profits. It has no maturity date and no fixed payout, so it can take losses at once. Basel III asks for CET1 of at least 4.5 per cent of risk-weighted assets; the RBI asks for 5.5 per cent. Additional Tier 1 can add 1.5 per cent to reach the Tier 1 minimum of 7.",
+        "tip": "RBI ladder: CET1 5.5, Tier 1 7, total 9, total with buffer 11.5. CET1 with buffer is 5.5 + 2.5 = 8."
+      },
+      {
+        "name": "Capital conservation buffer",
+        "what": "An extra 2.5 per cent of CET1 built in good times.",
+        "explain": "The buffer is 2.5 per cent of risk-weighted assets, held in CET1 over and above the minimum, so that it can absorb losses in bad times. A bank that dips into the buffer faces limits on dividends and bonuses until it rebuilds it. A separate countercyclical capital buffer can be switched on by the regulator when credit grows too fast.",
+        "tip": "The conservation buffer is always on at 2.5 per cent. The countercyclical buffer is switched on only when needed. Do not mix them."
+      },
+      {
+        "name": "Liquidity Coverage Ratio",
+        "what": "A test of whether a bank can survive 30 days of stress.",
+        "explain": "LCR = stock of high quality liquid assets (HQLA) / total net cash outflows over the next 30 days x 100. It must be at least 100 per cent. HQLA are assets that can be sold quickly with little loss, such as cash and government securities. If stressed outflows are Rs 400 crore, HQLA must be at least Rs 400 crore.",
+        "tip": "LCR = short term, 30 days, HQLA, minimum 100 per cent."
+      },
+      {
+        "name": "Net Stable Funding Ratio",
+        "what": "A test of whether long-term assets have stable funding for a year.",
+        "explain": "NSFR = available stable funding / required stable funding x 100, over a one-year horizon. It must be at least 100 per cent. Stable funding means capital and deposits that are likely to stay for a year. The ratio stops a bank from funding 15-year home loans with money that can leave next week.",
+        "tip": "LCR is 30 days, NSFR is one year. Both have a floor of 100 per cent."
+      },
+      {
+        "name": "Leverage ratio",
+        "what": "Tier 1 capital as a percentage of total exposure, without risk weights.",
+        "explain": "Leverage ratio = Tier 1 capital / total exposure x 100. Exposure is not risk-weighted, so the ratio is a simple backstop: it limits how large a bank can grow on thin capital even if its assets look safe. Basel III sets a minimum of 3 per cent. The RBI asks for 4 per cent from domestic systemically important banks and 3.5 per cent from other banks.",
+        "tip": "CRAR uses risk-weighted assets; the leverage ratio uses total exposure with no weights. The numerator is Tier 1 only."
+      },
+      {
+        "name": "Credit risk",
+        "what": "The risk that a borrower does not repay as agreed.",
+        "explain": "Credit risk is the largest risk for most banks. Example: a textile firm in Surat that borrowed Rs 5 crore shuts down and stops paying. Banks manage it through careful appraisal before lending, collateral, limits on exposure to one borrower or one sector, credit ratings and provisions for bad loans.",
+        "tip": "If the loss comes from a borrower's default, it is credit risk. Basel I dealt mainly with this risk."
+      },
+      {
+        "name": "Market risk",
+        "what": "The risk of loss from changes in market prices.",
+        "explain": "The prices are interest rates, exchange rates, share prices and commodity prices. Example: a bank holds government bonds, market interest rates rise, and the price of those bonds falls. Capital for market risk was added to Basel I by an amendment in 1996. Banks manage it with position limits and hedging.",
+        "tip": "Bond prices and interest rates move in opposite directions. A loss from that is market risk, not credit risk."
+      },
+      {
+        "name": "Operational risk",
+        "what": "The risk of loss from failed processes, people, systems or external events.",
+        "explain": "Fraud by an employee, a core banking system crash, a cyber attack, a wrong entry by a clerk and flood damage to a branch are all operational risk. The Basel definition includes legal risk but leaves out strategic and reputational risk. Capital for operational risk came in with Basel II.",
+        "tip": "Four sources: people, process, systems, external events. It entered the capital rules with Basel II."
+      },
+      {
+        "name": "Prompt Corrective Action",
+        "what": "RBI restrictions placed early on a bank that is turning weak.",
+        "explain": "Under PCA the RBI tracks three areas: capital (CRAR and CET1), asset quality (net NPA ratio) and leverage. Crossing a risk threshold brings curbs such as limits on dividends and branch expansion and, at worse levels, on lending. The framework began in 2002 and the current version applies from January 2022.",
+        "tip": "Profitability was a trigger in the older framework and was dropped in the current one. PCA is a corrective step, not a closure of the bank."
+      }
+    ],
+    "example": {
+      "intro": "This example works out risk-weighted assets from a small balance sheet and then tests the bank against the RBI's capital norms.",
+      "text": "Q. A bank has these assets (Rs crore). The risk weights\nare given only for practice.\n  Cash                     1,000   weight 0%\n  Government securities    2,000   weight 0%\n  Home loans               4,000   weight 50%\n  Corporate loans          8,000   weight 100%\nTier 1 capital is Rs 900 crore, of which CET1 is Rs 800\ncrore. Tier 2 capital is Rs 300 crore.\nFind the CRAR. Does it meet the RBI norm with buffer?\n\nStep 1. Risk-weighted assets (RWA):\n        Cash             1,000 x 0   =      0\n        Govt securities  2,000 x 0   =      0\n        Home loans       4,000 x 0.5 =  2,000\n        Corporate loans  8,000 x 1   =  8,000\n        Total RWA                    = 10,000\nStep 2. Total capital = 900 + 300 = 1,200.\nStep 3. CRAR = 1,200 / 10,000 x 100 = 12 per cent.\nStep 4. Tier 1 ratio = 900 / 10,000 x 100 = 9 per cent.\n        CET1 ratio = 800 / 10,000 x 100 = 8 per cent.\nStep 5. RBI norm with buffer: total 11.5, CET1 8.\n        12 is above 11.5. CET1 of 8 just meets 8.\n\nAnswer: CRAR is 12 per cent. The bank meets the norm.\nNote: total assets are 15,000 but RWA is only 10,000."
+    },
+    "table": {
+      "title": "Basel III minimums against RBI minimums",
+      "head": [
+        "Requirement",
+        "Basel III",
+        "RBI"
+      ],
+      "rows": [
+        [
+          "Common Equity Tier 1",
+          "4.5 per cent",
+          "5.5 per cent"
+        ],
+        [
+          "Tier 1 capital",
+          "6 per cent",
+          "7 per cent"
+        ],
+        [
+          "Total capital (CRAR)",
+          "8 per cent",
+          "9 per cent"
+        ],
+        [
+          "Capital conservation buffer",
+          "2.5 per cent",
+          "2.5 per cent"
+        ],
+        [
+          "Total capital with buffer",
+          "10.5 per cent",
+          "11.5 per cent"
+        ],
+        [
+          "Leverage ratio",
+          "3 per cent",
+          "4 per cent for D-SIBs, 3.5 for others"
+        ],
+        [
+          "Liquidity Coverage Ratio",
+          "100 per cent",
+          "100 per cent"
+        ],
+        [
+          "Net Stable Funding Ratio",
+          "100 per cent",
+          "100 per cent"
+        ]
+      ]
+    },
+    "shortcuts": [
+      "CRAR = (Tier 1 + Tier 2) / risk-weighted assets x 100. Always find the risk-weighted assets first.",
+      "RBI is one step stricter than Basel on capital: 5.5 against 4.5, 7 against 6, 9 against 8.",
+      "LCR looks 30 days ahead, NSFR looks one year ahead, and both must be at least 100 per cent.",
+      "Default = credit risk. Price move = market risk. Failure of people, process or systems = operational risk."
+    ],
+    "mistakes": [
+      "Dividing capital by total assets to get CRAR. The denominator is risk-weighted assets, which is usually smaller.",
+      "Giving the Basel figure of 8 per cent when the question asks for the RBI's minimum, which is 9 per cent.",
+      "Mixing up LCR and NSFR. LCR is about liquid assets for 30 days; NSFR is about stable funding for one year."
+    ],
+    "task": "Make up a balance sheet on paper with five assets and give each a risk weight of 0, 20, 50 or 100 per cent. Work out the risk-weighted assets. Then choose Tier 1 and Tier 2 figures and find the CRAR and the Tier 1 ratio. Decide whether your bank meets 9 per cent and 11.5 per cent. Repeat with more government securities and see how the CRAR changes.",
+    "questions": [
+      {
+        "q": "In which city is the Basel Committee on Banking Supervision based?",
+        "options": [
+          "Geneva",
+          "Basel",
+          "Washington DC",
+          "Paris"
+        ],
+        "answer": 1,
+        "why": "The committee is housed at the Bank for International Settlements in Basel, Switzerland."
+      },
+      {
+        "q": "Which accord introduced the Liquidity Coverage Ratio and the Net Stable Funding Ratio?",
+        "options": [
+          "Basel I",
+          "The 1996 amendment to Basel I",
+          "Basel II",
+          "Basel III"
+        ],
+        "answer": 3,
+        "why": "Both liquidity ratios came with Basel III, written after the 2008 global financial crisis."
+      },
+      {
+        "q": "A software failure shuts a bank's ATM network for two days and the bank pays compensation to customers. Which risk caused the loss?",
+        "options": [
+          "Operational risk",
+          "Credit risk",
+          "Market risk",
+          "Exchange rate risk"
+        ],
+        "answer": 0,
+        "why": "The loss came from a failed internal system, which is operational risk. No borrower defaulted and no market price moved."
+      },
+      {
+        "q": "A bank has Tier 1 capital of Rs 560 crore, Tier 2 capital of Rs 160 crore and risk-weighted assets of Rs 6,000 crore. What is its CRAR?",
+        "options": [
+          "9.33 per cent",
+          "2.67 per cent",
+          "12 per cent",
+          "8 per cent"
+        ],
+        "answer": 2,
+        "why": "Total capital = 560 + 160 = 720. CRAR = 720 / 6,000 x 100 = 12 per cent. 9.33 per cent is only the Tier 1 ratio."
+      },
+      {
+        "q": "A bank holds cash of Rs 500 crore and government securities of Rs 1,500 crore (both 0 per cent weight), home loans of Rs 2,000 crore (50 per cent) and other loans of Rs 2,000 crore (100 per cent). Its total capital is Rs 270 crore. Which statement is correct?",
+        "options": [
+          "CRAR is 4.5 per cent, below the RBI minimum",
+          "CRAR is 9 per cent: it meets the 9 per cent minimum but not 11.5 per cent with buffer",
+          "CRAR is 6.75 per cent, below the RBI minimum",
+          "CRAR is 9 per cent: it meets the 11.5 per cent level with buffer"
+        ],
+        "answer": 1,
+        "why": "RWA = 0 + 0 + 1,000 + 2,000 = 3,000. CRAR = 270 / 3,000 x 100 = 9 per cent, which equals the RBI minimum but is below 11.5 per cent. 4.5 per cent wrongly divides by total assets of 6,000."
+      }
+    ],
+    "prompt": "Give me a bank's assets with their risk weights and its Tier 1 and Tier 2 capital. Wait for me to work out risk-weighted assets, CRAR and the Tier 1 ratio, then check each step and tell me whether the bank meets the RBI norms with the buffer."
+  },
+  {
+    "n": 14,
+    "goal": "work out the trade balance and the current account balance from given figures, and explain exchange rate terms, FEMA, letters of credit and SWIFT.",
+    "lesson": [
+      "Foreign trade is the buying and selling of goods and services across borders, and foreign exchange is the money used to pay for it. Banks sit in the middle: they open letters of credit, send payments abroad and hold foreign currency accounts. The exam checks whether you can separate similar terms, such as balance of trade and balance of payments, or depreciation and devaluation, and whether you know the laws and bodies that govern the field.",
+      "Build the balance of payments in layers. Layer one: exports of goods minus imports of goods gives the balance of trade. Layer two: add net services, net income from abroad and net transfers such as remittances to get the current account. Layer three: the capital and financial accounts record investment and loans. A current account deficit must be paid for by capital inflows or by drawing down reserves. For exchange rates, ask who moved the rate: the market or the authorities.",
+      "Mains gives figures and asks for a balance, or gives a rupee move and asks who gains. A weaker rupee helps exporters and families receiving money from abroad. It hurts importers, students paying foreign fees and firms with foreign loans. Reserves, deficits and exchange rates change every week, so learn the structure here and read the latest numbers in the RBI's Weekly Statistical Supplement and its balance of payments press releases on rbi.org.in."
+    ],
+    "topics": [
+      {
+        "name": "Imports and exports",
+        "what": "Goods and services bought from and sold to other countries.",
+        "explain": "Exports are sold to other countries and bring foreign currency in. Imports are bought from other countries and send foreign currency out. Trade in goods is called merchandise or visible trade; trade in services is called invisible trade. India's Foreign Trade Policy is carried out by the Directorate General of Foreign Trade (DGFT) under the Ministry of Commerce and Industry.",
+        "tip": "Goods = visible, services = invisible. Check the latest top export and import items on commerce.gov.in, not in an old book."
+      },
+      {
+        "name": "Balance of Trade",
+        "what": "Exports of goods minus imports of goods.",
+        "explain": "If exports of goods are larger, there is a trade surplus; if imports are larger, a trade deficit. Example: exports of 450 billion dollars and imports of 700 billion dollars give a trade deficit of 250 billion dollars. Services are not counted here. India usually runs a deficit in goods, largely because of crude oil and gold imports.",
+        "tip": "Balance of trade covers goods only. It is one part of the current account."
+      },
+      {
+        "name": "Balance of Payments",
+        "what": "The full record of a country's transactions with the world.",
+        "explain": "The balance of payments records all economic transactions between residents of a country and the rest of the world in a period. It has a current account, a capital account and a financial account. It uses double-entry bookkeeping, so in total it always balances: a gap in one account is matched by the others or by a change in reserves. In India the RBI publishes it.",
+        "tip": "Trade is a part, payments are the whole. Balance of trade sits inside the current account, which sits inside the balance of payments."
+      },
+      {
+        "name": "Current account deficit",
+        "what": "A negative total of trade, services, income and transfers.",
+        "explain": "The current account adds four items: the goods trade balance, net services, net primary income (interest, dividends, wages) and net secondary income, meaning transfers such as remittances sent home by Indians abroad. A negative total is a current account deficit (CAD), usually quoted as a percentage of GDP. Software exports and remittances cover a large part of India's goods deficit.",
+        "tip": "CAD is the country against the world; fiscal deficit is the government against its own income. Together they are called the twin deficits."
+      },
+      {
+        "name": "Capital and financial accounts",
+        "what": "Records of investment, loans and deposits flowing in and out.",
+        "explain": "These accounts record foreign direct investment, portfolio investment, external commercial borrowings, NRI deposits and external assistance. Net inflows here pay for a current account deficit. The rupee has been fully convertible on the current account since August 1994, but it is only partly convertible on the capital account. The Tarapore Committees studied full capital account convertibility.",
+        "tip": "Current account: fully convertible. Capital account: partly convertible. Tarapore = capital account convertibility."
+      },
+      {
+        "name": "Foreign exchange reserves",
+        "what": "External assets held by the RBI in four forms.",
+        "explain": "The four parts are foreign currency assets, gold, Special Drawing Rights (SDRs) of the IMF and the reserve tranche position in the IMF. Foreign currency assets are the largest part. Reserves pay for imports in a crisis and let the RBI steady the rupee by selling or buying dollars. The RBI publishes the figure every week.",
+        "tip": "Four parts: foreign currency assets, gold, SDRs, reserve tranche position. Read the current level in the Weekly Statistical Supplement on rbi.org.in."
+      },
+      {
+        "name": "Exchange rate systems",
+        "what": "Fixed, floating and managed ways of setting a currency's price.",
+        "explain": "In a fixed system the authorities peg the currency to another currency or to gold. In a floating system, demand and supply in the market set the rate. In a managed float the rate is market-determined, but the central bank steps in to curb sharp swings. India has followed a market-determined rate with RBI intervention since March 1993.",
+        "tip": "India = managed float. NEER is an index of the rupee against a basket of currencies; REER is NEER adjusted for inflation differences."
+      },
+      {
+        "name": "Currency appreciation and depreciation",
+        "what": "A rise or fall in a currency's value caused by the market.",
+        "explain": "If the rate moves from Rs 85 to Rs 88 per dollar, the rupee has depreciated: more rupees are needed for one dollar. A move from Rs 85 to Rs 82 is appreciation. Depreciation makes Indian exports cheaper for foreigners and imports costlier at home. Appreciation does the reverse.",
+        "tip": "A bigger number of rupees per dollar means a weaker rupee. Weak rupee: exporters gain, importers lose."
+      },
+      {
+        "name": "Devaluation and revaluation",
+        "what": "An official cut or rise in a currency's value under a fixed rate.",
+        "explain": "Devaluation is a deliberate reduction in the currency's value by the government or central bank under a fixed or pegged system. Revaluation is a deliberate increase. India devalued the rupee in 1949, 1966 and 1991. The 1991 devaluation, done in two steps in July, was part of the response to the balance of payments crisis.",
+        "tip": "The market did it: depreciation. The authorities did it: devaluation. The effect on trade is the same."
+      },
+      {
+        "name": "FDI and FPI",
+        "what": "Long-term foreign ownership against short-term foreign investment in securities.",
+        "explain": "Foreign direct investment is a lasting stake: any investment in an unlisted company, or 10 per cent or more of the equity of a listed company. Foreign portfolio investment is less than 10 per cent of a listed company, made for returns. FDI comes by the automatic route, with no prior approval, or the government route. FDI policy is issued by DPIIT; FPIs register under SEBI rules.",
+        "tip": "The dividing line is 10 per cent. FDI is stable and brings technology; FPI can leave quickly, so it is called hot money."
+      },
+      {
+        "name": "FEMA, 1999",
+        "what": "The law that governs foreign exchange dealings in India.",
+        "explain": "The Foreign Exchange Management Act, 1999 replaced the Foreign Exchange Regulation Act (FERA), 1973 and came into force on 1 June 2000. Its aim is to make external trade and payments easier and to keep the forex market orderly. A FEMA violation is a civil offence, while FERA treated it as a crime. The Enforcement Directorate investigates violations.",
+        "tip": "FERA controlled and punished; FEMA manages. Under the Liberalised Remittance Scheme a resident can send money abroad up to a yearly limit; check the limit on rbi.org.in."
+      },
+      {
+        "name": "Letter of Credit",
+        "what": "A bank's promise to pay an exporter against stated documents.",
+        "explain": "The importer's bank (issuing bank) promises to pay the exporter (beneficiary) if the exporter presents the documents named in the LC, such as the bill of lading and the invoice. Example: a Ludhiana importer asks his bank to open an LC in favour of a German machine maker. Banks deal in documents, not in goods. Most LCs follow the ICC rules called UCP 600.",
+        "tip": "Applicant = importer, beneficiary = exporter, issuing bank = importer's bank. A sight LC pays at once; a usance LC pays after a credit period."
+      },
+      {
+        "name": "SWIFT",
+        "what": "The secure messaging network banks use for cross-border payments.",
+        "explain": "SWIFT is the Society for Worldwide Interbank Financial Telecommunication, a member-owned cooperative founded in 1973, with headquarters at La Hulpe in Belgium. It carries payment instructions between banks but does not move or hold the money. Each member bank has a SWIFT code, also called a Bank Identifier Code (BIC), of 8 or 11 characters.",
+        "tip": "SWIFT sends messages, not money. The money is settled through nostro and vostro accounts that banks keep with each other."
+      },
+      {
+        "name": "WTO and international trade",
+        "what": "The world body that sets trade rules and settles trade disputes.",
+        "explain": "The World Trade Organization began on 1 January 1995 under the Marrakesh Agreement and replaced the General Agreement on Tariffs and Trade (GATT) of 1947. Its headquarters are in Geneva, Switzerland, and India is a founder member. Its top decision-making body is the Ministerial Conference. Under the most-favoured-nation rule, a trade benefit given to one member must be given to all.",
+        "tip": "GATT covered goods; the WTO also covers services (GATS) and intellectual property (TRIPS). Check the current number of members on wto.org."
+      }
+    ],
+    "example": {
+      "intro": "This example builds the current account from its four parts and shows how capital inflows and reserves close the gap.",
+      "text": "Q. A country reports these figures for a year\n(billion US dollars):\n  Exports of goods               450\n  Imports of goods               700\n  Net services                  +160\n  Net primary income             -45\n  Net transfers (remittances)   +105\n  Net capital and financial\n  account inflows                +50\nFind the balance of trade, the current account balance and\nthe change in reserves. Ignore errors and omissions.\n\nStep 1. Balance of trade = 450 - 700 = -250.\n        A trade deficit of 250.\nStep 2. Current account = -250 + 160 - 45 + 105.\n        -250 + 160 = -90\n        -90 - 45   = -135\n        -135 + 105 = -30\n        A current account deficit (CAD) of 30.\nStep 3. Capital inflows of 50 pay for the CAD of 30.\n        50 - 30 = 20 is left over.\nStep 4. Reserves rise by 20.\n\nAnswer: trade deficit 250, CAD 30, reserves up by 20.\nServices and remittances cut the gap from 250 to 30."
+    },
+    "table": {
+      "title": "Dates and places to remember",
+      "head": [
+        "Item",
+        "Fact"
+      ],
+      "rows": [
+        [
+          "FERA",
+          "1973, replaced by FEMA"
+        ],
+        [
+          "FEMA",
+          "Act of 1999, in force from 1 June 2000"
+        ],
+        [
+          "Market-determined exchange rate",
+          "Since March 1993"
+        ],
+        [
+          "Current account convertibility",
+          "August 1994"
+        ],
+        [
+          "Devaluations of the rupee",
+          "1949, 1966, 1991"
+        ],
+        [
+          "GATT",
+          "1947, replaced by the WTO"
+        ],
+        [
+          "WTO",
+          "1 January 1995, Geneva"
+        ],
+        [
+          "SWIFT",
+          "1973, La Hulpe, Belgium"
+        ],
+        [
+          "Letter of credit rules",
+          "UCP 600 of the ICC"
+        ],
+        [
+          "FDI and FPI dividing line",
+          "10 per cent of a listed company's equity"
+        ]
+      ]
+    },
+    "shortcuts": [
+      "Current account = goods balance + net services + net primary income + net transfers.",
+      "Market moves the rate: appreciation or depreciation. Authorities move it: revaluation or devaluation.",
+      "Weak rupee helps those who earn dollars and hurts those who pay dollars.",
+      "Reserves have four parts: foreign currency assets, gold, SDRs and the reserve tranche position.",
+      "In an LC the bank checks papers, not goods."
+    ],
+    "mistakes": [
+      "Counting services in the balance of trade. It covers goods only; services belong to the wider current account.",
+      "Calling a market-driven fall of the rupee a devaluation. Under a floating rate the right word is depreciation.",
+      "Saying SWIFT transfers money. It only carries the payment message; banks settle through their accounts with each other."
+    ],
+    "task": "On paper, make up figures for goods exports, goods imports, net services, net primary income, net transfers and net capital inflows for an imaginary country, and work out its trade balance, current account balance and change in reserves. Then list five people or firms, such as a software exporter, a crude oil importer and a student going abroad, and write whether each gains or loses when the rupee depreciates.",
+    "questions": [
+      {
+        "q": "On which date did the Foreign Exchange Management Act, 1999 come into force?",
+        "options": [
+          "1 January 1995",
+          "1 June 1999",
+          "1 April 2002",
+          "1 June 2000"
+        ],
+        "answer": 3,
+        "why": "FEMA was passed in 1999 and came into force on 1 June 2000, replacing FERA, 1973."
+      },
+      {
+        "q": "Which of these is not a part of India's foreign exchange reserves?",
+        "options": [
+          "External commercial borrowings",
+          "Gold",
+          "Special Drawing Rights",
+          "Foreign currency assets"
+        ],
+        "answer": 0,
+        "why": "Reserves are made of foreign currency assets, gold, SDRs and the reserve tranche position in the IMF. External commercial borrowings are loans taken by Indian firms."
+      },
+      {
+        "q": "Through market forces the exchange rate moves from Rs 84 to Rs 87 per US dollar. What is this called, and who gains?",
+        "options": [
+          "Devaluation; importers gain",
+          "Depreciation; exporters gain",
+          "Appreciation; exporters gain",
+          "Revaluation; importers gain"
+        ],
+        "answer": 1,
+        "why": "More rupees per dollar through the market is depreciation. Exporters get more rupees for each dollar they earn."
+      },
+      {
+        "q": "In a year a country has goods exports of 300, goods imports of 420, net services of +90, net primary income of -30 and net transfers of +40 (all in billion dollars). What is its current account balance?",
+        "options": [
+          "Deficit of 120",
+          "Surplus of 20",
+          "Deficit of 20",
+          "Deficit of 50"
+        ],
+        "answer": 2,
+        "why": "Goods balance = 300 - 420 = -120. Current account = -120 + 90 - 30 + 40 = -20, a deficit of 20."
+      },
+      {
+        "q": "An importer in Pune opens a letter of credit in favour of an exporter in Japan. Which statement is correct?",
+        "options": [
+          "The issuing bank pays only after inspecting the goods at the port",
+          "The exporter is the applicant and the importer is the beneficiary",
+          "SWIFT holds the money until the documents are checked",
+          "The issuing bank pays against documents that comply with the LC, whatever the condition of the goods"
+        ],
+        "answer": 3,
+        "why": "Banks deal in documents, not goods, so payment depends on complying documents. The importer is the applicant, the exporter is the beneficiary, and SWIFT only carries messages."
+      }
+    ],
+    "prompt": "Give me a small balance of payments table for an imaginary country and ask me for the trade balance, the current account balance and the change in reserves. Wait for my working, correct it, and then ask me five quick questions on who gains or loses when the rupee weakens."
+  },
+  {
+    "n": 15,
+    "goal": "move between GDP, GNP, NDP and NNP with the right adjustment each time, and calculate the GDP deflator, real growth and per capita income.",
+    "lesson": [
+      "National income is the money value of all final goods and services a country produces in a year. It tells you the size of the economy and, year on year, how fast it is growing. Bankers watch it because credit demand, tax revenue and interest rates all follow it. The exam asks the family of terms, GDP, GNP, NDP and NNP, the difference between nominal and real figures, and who publishes the estimates in India.",
+      "Three switches turn one measure into another. Domestic to national: add net factor income from abroad (NFIA). Gross to net: subtract depreciation. Market price to factor cost: subtract net indirect taxes, that is indirect taxes minus subsidies. Start from GDP at market prices and flip only the switch the question names. For price change, GDP deflator = nominal GDP / real GDP x 100. Count only final goods, never intermediate ones, or the same value gets counted twice.",
+      "Mains chains two or three switches in one sum, or gives nominal growth and inflation and asks for real growth. Write each step on a new line and keep the signs straight, because NFIA can be negative. Statement questions test what is left out of GDP, such as a homemaker's unpaid work or the sale of a second-hand car. Growth rates, base years and release dates are revised, so read the latest press note of the National Statistics Office on mospi.gov.in."
+    ],
+    "topics": [
+      {
+        "name": "Gross Domestic Product (GDP)",
+        "what": "The value of all final goods and services produced inside a country.",
+        "explain": "GDP is the market value of final goods and services produced within a country's borders in a period, usually a year or a quarter. It does not matter who produces them: the output of a Korean car plant in Chennai is part of India's GDP. Intermediate goods, second-hand sales, transfer payments such as pensions, and unpaid household work are left out.",
+        "tip": "Domestic means inside the border. In India the National Statistics Office (NSO) under MoSPI publishes GDP, and the financial year runs from 1 April to 31 March."
+      },
+      {
+        "name": "Gross National Product (GNP)",
+        "what": "The value of final output produced by a country's residents anywhere.",
+        "explain": "GNP = GDP + net factor income from abroad (NFIA). NFIA is the income residents earn abroad minus the income foreigners earn here: wages, interest, dividends and profits. If GDP is 5,000 and NFIA is -50, GNP is 4,950. When NFIA is negative, GNP is smaller than GDP.",
+        "tip": "Domestic is about place; national is about people. Money sent home as a gift by family abroad is a transfer, not factor income."
+      },
+      {
+        "name": "Net Domestic Product (NDP)",
+        "what": "GDP after subtracting the wear and tear of capital.",
+        "explain": "NDP = GDP - depreciation. Depreciation, also called consumption of fixed capital, is the wear and tear of machines, buildings and vehicles during the year. Part of each year's output only replaces what wore out, so NDP shows what is truly new. If GDP is 5,000 and depreciation is 500, NDP is 4,500.",
+        "tip": "Gross minus depreciation equals net. This works for both pairs: GDP to NDP and GNP to NNP."
+      },
+      {
+        "name": "Net National Product (NNP)",
+        "what": "GNP after subtracting depreciation; at factor cost it is national income.",
+        "explain": "NNP = GNP - depreciation. At market prices it still includes indirect taxes. Take those out and you get NNP at factor cost, which is traditionally called the national income. NNP at factor cost = NNP at market prices - indirect taxes + subsidies. It is the total income earned by the factors of production: wages, rent, interest and profit.",
+        "tip": "National income = NNP at factor cost. Factor cost = market price minus net indirect taxes."
+      },
+      {
+        "name": "Gross Value Added (GVA)",
+        "what": "The value of output minus the value of inputs used up.",
+        "explain": "GVA measures production from the supply side, sector by sector. A baker who buys flour for Rs 60 and sells bread for Rs 100 adds value of Rs 40. Adding up value added avoids counting the flour twice. GDP at market prices = GVA at basic prices + taxes on products - subsidies on products.",
+        "tip": "GVA shows which sectors are producing; GDP adds net product taxes on top. A jump in tax collection can make GDP grow faster than GVA."
+      },
+      {
+        "name": "Per capita income",
+        "what": "National income divided by the population.",
+        "explain": "Per capita income shows the average income per person and is a rough measure of living standards. If national income is Rs 300 lakh crore and the population is 150 crore, per capita income is Rs 2 lakh. It is an average, so it hides inequality: it can rise even when most people's incomes do not.",
+        "tip": "A country can have a large GDP and a low per capita income if its population is large. Check current figures on mospi.gov.in."
+      },
+      {
+        "name": "Nominal and real GDP",
+        "what": "GDP at current prices against GDP at base-year prices.",
+        "explain": "Nominal GDP values this year's output at this year's prices, so it rises with both output and prices. Real GDP values this year's output at the prices of a fixed base year, so it rises only when output rises. Growth rates in the news are real. Rough rule: nominal growth of 11 per cent with inflation of 4 per cent gives real growth of about 7 per cent.",
+        "tip": "Nominal = current prices. Real = constant prices. The base year is revised from time to time; confirm the current one on mospi.gov.in."
+      },
+      {
+        "name": "GDP deflator",
+        "what": "The ratio of nominal GDP to real GDP, times 100.",
+        "explain": "The deflator measures the price change of everything produced in the economy, so it is broader than CPI or WPI, which track a fixed basket. If nominal GDP is 5,000 and real GDP is 4,000, the deflator is 125. Prices are on average 25 per cent above the base year. In the base year itself the deflator is 100.",
+        "tip": "To get real GDP, divide nominal GDP by the deflator and multiply by 100. A deflator above 100 means prices are higher than in the base year."
+      },
+      {
+        "name": "Methods of calculating national income",
+        "what": "Three routes to the same total: production, income and expenditure.",
+        "explain": "Production or value-added method: add the value added by every producer. Income method: add wages, rent, interest and profit. Expenditure method: GDP = C + I + G + (X - M), that is private consumption, investment, government spending, and exports minus imports. In theory all three give the same total. India uses a mix, depending on the data available for each sector.",
+        "tip": "Private consumption is the largest part of India's GDP by expenditure. Imports are subtracted because they were produced elsewhere."
+      },
+      {
+        "name": "Primary, secondary and tertiary sectors",
+        "what": "Nature-based activities, manufacturing and services.",
+        "explain": "The primary sector takes products from nature: farming, forestry, fishing and mining. The secondary sector turns them into goods: manufacturing, construction, and electricity, gas and water supply. The tertiary sector provides services: trade, transport, banking, education and health. In India the tertiary sector gives the largest share of output, while agriculture still employs the largest share of workers.",
+        "tip": "A dairy farm is primary, a cheese factory is secondary, a milk delivery service is tertiary. Banking is tertiary."
+      },
+      {
+        "name": "Economic growth and development",
+        "what": "A rise in output against a wider rise in quality of life.",
+        "explain": "Economic growth is a rise in real output or real per capita income; it is a number. Economic development is wider: growth plus better health, education, jobs and a fairer spread of income. The Human Development Index of the UNDP measures development on three dimensions: a long and healthy life, knowledge, and a decent standard of living measured by income per person.",
+        "tip": "Growth is quantity; development is quality. Do not learn India's rank from a book; check the latest Human Development Report on undp.org."
+      }
+    ],
+    "example": {
+      "intro": "This example starts from GDP at market prices and reaches national income one switch at a time, then finds the GDP deflator.",
+      "text": "Q. For a year an economy reports (Rs thousand crore):\n  GDP at market prices               5,000\n  Net factor income from abroad        -50\n  Depreciation                         500\n  Indirect taxes                       600\n  Subsidies                            200\n  Real GDP (base-year prices)        4,000\nFind GNP, NDP, NNP at market prices, national income and\nthe GDP deflator.\n\nStep 1. GNP = GDP + NFIA = 5,000 + (-50) = 4,950.\nStep 2. NDP = GDP - depreciation = 5,000 - 500 = 4,500.\nStep 3. NNP at market prices = GNP - depreciation\n        = 4,950 - 500 = 4,450.\nStep 4. Net indirect taxes = 600 - 200 = 400.\nStep 5. National income = NNP at factor cost\n        = 4,450 - 400 = 4,050.\nStep 6. GDP deflator = 5,000 / 4,000 x 100 = 125.\n        Prices are 25 per cent above the base year.\n\nAnswer: GNP 4,950; NDP 4,500; NNP 4,450;\nnational income 4,050; deflator 125."
+    },
+    "table": {
+      "title": "How to move from one measure to another",
+      "head": [
+        "From",
+        "To",
+        "Adjustment"
+      ],
+      "rows": [
+        [
+          "GDP",
+          "GNP",
+          "Add net factor income from abroad"
+        ],
+        [
+          "GDP",
+          "NDP",
+          "Subtract depreciation"
+        ],
+        [
+          "GNP",
+          "NNP",
+          "Subtract depreciation"
+        ],
+        [
+          "Market price",
+          "Factor cost",
+          "Subtract indirect taxes, add subsidies"
+        ],
+        [
+          "GVA at basic prices",
+          "GDP at market prices",
+          "Add product taxes, subtract product subsidies"
+        ],
+        [
+          "Nominal GDP",
+          "Real GDP",
+          "Divide by the deflator, multiply by 100"
+        ],
+        [
+          "National income",
+          "Per capita income",
+          "Divide by population"
+        ]
+      ]
+    },
+    "shortcuts": [
+      "National = domestic + NFIA. Net = gross - depreciation. Factor cost = market price - indirect taxes + subsidies.",
+      "National income is NNP at factor cost.",
+      "GDP deflator = nominal GDP / real GDP x 100. In the base year it is 100.",
+      "Real growth is roughly nominal growth minus inflation.",
+      "Expenditure method: GDP = C + I + G + (X - M)."
+    ],
+    "mistakes": [
+      "Adding NFIA when the question only asks for NDP. Domestic measures never include income from abroad.",
+      "Counting intermediate goods, such as flour bought by a bakery, in GDP. Only final goods and services count.",
+      "Treating a rise in nominal GDP as real growth. Part of the rise may be only higher prices."
+    ],
+    "task": "On paper, take GDP at market prices of 8,000, NFIA of -100, depreciation of 700, indirect taxes of 900 and subsidies of 300. Work out GNP, NDP, NNP at market prices and NNP at factor cost, one step per line. Then take nominal GDP of 6,300 and real GDP of 4,500 and find the deflator. Last, open the latest national accounts press note on mospi.gov.in and write the base year and the real growth rate.",
+    "questions": [
+      {
+        "q": "Which measure is traditionally called the national income of a country?",
+        "options": [
+          "NNP at factor cost",
+          "GDP at market prices",
+          "GNP at market prices",
+          "NDP at market prices"
+        ],
+        "answer": 0,
+        "why": "National income is Net National Product at factor cost: the total income earned by the factors of production."
+      },
+      {
+        "q": "Which body publishes India's GDP estimates?",
+        "options": [
+          "Reserve Bank of India",
+          "NITI Aayog",
+          "National Statistics Office",
+          "Ministry of Finance"
+        ],
+        "answer": 2,
+        "why": "The National Statistics Office under the Ministry of Statistics and Programme Implementation compiles and releases the national accounts."
+      },
+      {
+        "q": "Which of these is counted in India's GDP?",
+        "options": [
+          "Pension paid to a retired teacher",
+          "Cars made in Pune by a Japanese company",
+          "Sale of a used motorcycle",
+          "Flour bought by a bakery to make bread"
+        ],
+        "answer": 1,
+        "why": "GDP counts final goods produced inside the country, whoever owns the factory. Pensions are transfers, used goods were counted earlier, and flour is an intermediate good."
+      },
+      {
+        "q": "Nominal GDP is 6,300 and real GDP is 4,500. What is the GDP deflator?",
+        "options": [
+          "71.4",
+          "40",
+          "1,800",
+          "140"
+        ],
+        "answer": 3,
+        "why": "Deflator = 6,300 / 4,500 x 100 = 140. Prices are 40 per cent above the base year."
+      },
+      {
+        "q": "GDP at market prices is 8,000, net factor income from abroad is -100, depreciation is 700, indirect taxes are 900 and subsidies are 300. What is NNP at factor cost?",
+        "options": [
+          "7,200",
+          "6,800",
+          "6,600",
+          "7,800"
+        ],
+        "answer": 2,
+        "why": "GNP = 8,000 - 100 = 7,900. NNP at market prices = 7,900 - 700 = 7,200. Net indirect taxes = 900 - 300 = 600, so NNP at factor cost = 7,200 - 600 = 6,600."
+      }
+    ],
+    "prompt": "Give me GDP at market prices with NFIA, depreciation, indirect taxes and subsidies, and ask me for GNP, NDP, NNP and national income. Wait for my steps, point to the first line where I went wrong, and then give me one sum on the GDP deflator and real growth."
+  },
+  {
+    "n": 16,
+    "goal": "sort budget items into revenue and capital, calculate the fiscal, revenue and primary deficits, and know where to find the latest Budget and Economic Survey figures.",
+    "lesson": [
+      "The Union Budget is the government's statement of what it expects to receive and spend in the coming financial year, from 1 April to 31 March. The Constitution calls it the Annual Financial Statement, under Article 112. It is presented in the Lok Sabha on 1 February. The Economic Survey, a review of the year gone by, is tabled just before it. The exam asks budget terms, the deficits, taxes and the newest Budget's main points.",
+      "Sort every item with two questions. Does it create or reduce an asset or a liability? If yes, it is a capital item; if no, it is a revenue item. Is money coming in or going out? That gives four boxes. Then apply the formulas. Fiscal deficit = total expenditure - receipts other than borrowings. Revenue deficit = revenue expenditure - revenue receipts. Primary deficit = fiscal deficit - interest payments.",
+      "Mains gives a small table of receipts and spending and asks for one deficit, often with an extra figure put in to mislead you, such as borrowings shown as a receipt. Leave borrowings out when you compute the fiscal deficit, because the deficit is the borrowing need itself. Current affairs questions come from the latest Budget and Survey: growth forecast, deficit targets, big allocations and new schemes. Those figures are not in this chapter. Take them from indiabudget.gov.in after 1 February."
+    ],
+    "topics": [
+      {
+        "name": "Types of budgets",
+        "what": "Balanced, surplus and deficit budgets, and special budget formats.",
+        "explain": "A balanced budget has expected receipts equal to expected expenditure. A surplus budget has receipts above expenditure. A deficit budget has expenditure above receipts, which is the normal case in India. Other terms: an interim budget covers part of an election year; zero-based budgeting justifies every item from zero; an outcome budget links spending to results; gender budgeting tracks spending on women.",
+        "tip": "A vote on account only allows spending for a few months until the full budget is passed. It is not a full budget."
+      },
+      {
+        "name": "Revenue receipts and expenditure",
+        "what": "Regular income and day-to-day spending that change no asset or liability.",
+        "explain": "Revenue receipts neither create a liability nor reduce an asset. They are tax revenue (income tax, corporation tax, GST, customs) and non-tax revenue (interest received, dividends from public sector companies and the RBI, fees and fines). Revenue expenditure creates no asset: salaries, pensions, interest payments, subsidies and grants to states.",
+        "tip": "Interest paid is revenue expenditure; repaying the loan itself is a capital item. A dividend received is non-tax revenue."
+      },
+      {
+        "name": "Capital receipts and expenditure",
+        "what": "Money flows that create or reduce assets and liabilities.",
+        "explain": "Capital receipts create a liability or reduce an asset. Borrowings are debt-creating capital receipts. Recovery of loans and disinvestment proceeds are non-debt capital receipts. Capital expenditure creates an asset or reduces a liability: building roads and railways, buying defence equipment and giving loans to states. It is seen as better quality spending because it adds to future output.",
+        "tip": "Selling shares of a public sector company reduces an asset, so the money is a capital receipt, even though no debt is created."
+      },
+      {
+        "name": "Fiscal deficit",
+        "what": "Total expenditure minus all receipts other than borrowings.",
+        "explain": "Fiscal deficit = total expenditure - (revenue receipts + non-debt capital receipts). It equals the government's total borrowing need for the year. If total expenditure is Rs 48 lakh crore and receipts other than borrowings are Rs 32 lakh crore, the fiscal deficit is Rs 16 lakh crore. It is quoted as a percentage of GDP.",
+        "tip": "Fiscal deficit = borrowing need. Never add borrowings to receipts before subtracting. See the current figure in Budget at a Glance on indiabudget.gov.in."
+      },
+      {
+        "name": "Revenue deficit",
+        "what": "Revenue expenditure minus revenue receipts.",
+        "explain": "A revenue deficit shows that the government's regular income does not cover its running costs, so it is borrowing to pay for consumption, not for assets. If revenue expenditure is 37 and revenue receipts are 30, the revenue deficit is 7. Effective revenue deficit = revenue deficit - grants given for the creation of capital assets.",
+        "tip": "A revenue deficit means borrowing to pay salaries and interest. It is judged more harshly than borrowing to build assets."
+      },
+      {
+        "name": "Primary deficit",
+        "what": "Fiscal deficit minus interest payments.",
+        "explain": "Interest is the cost of past borrowing, so the primary deficit shows how much the government is borrowing for this year's own needs. If the fiscal deficit is 16 and interest payments are 12, the primary deficit is 4. A primary deficit of zero means that all new borrowing is going only to pay interest on old debt.",
+        "tip": "Primary = fiscal minus interest. It is always smaller than the fiscal deficit."
+      },
+      {
+        "name": "Direct and indirect taxes",
+        "what": "Taxes borne by the payer against taxes passed on to buyers.",
+        "explain": "A direct tax is borne by the person it is charged on; the burden cannot be passed on. Income tax and corporation tax are direct taxes, run by the Central Board of Direct Taxes (CBDT). An indirect tax is collected from a seller but passed on to the buyer in the price. GST and customs duty are indirect taxes, run by the Central Board of Indirect Taxes and Customs (CBIC).",
+        "tip": "Direct taxes rise with income, so they are progressive. Indirect taxes fall equally on rich and poor buyers, so they are regressive."
+      },
+      {
+        "name": "Goods and Services Tax",
+        "what": "One nationwide indirect tax on the supply of goods and services.",
+        "explain": "GST was launched on 1 July 2017 through the 101st Constitution Amendment Act, 2016. It is destination-based: the tax goes to the state where the item is consumed. CGST and SGST apply on sales within a state, and IGST on sales between states and on imports. The GST Council, under Article 279A, is chaired by the Union Finance Minister.",
+        "tip": "In the Council the Centre has one third of the votes and the states two thirds, and a decision needs three fourths. Rate slabs change; check gstcouncil.gov.in."
+      },
+      {
+        "name": "Fiscal policy",
+        "what": "The government's use of taxes, spending and borrowing to steer the economy.",
+        "explain": "Fiscal policy is made by the Ministry of Finance, while monetary policy is made by the RBI. Expansionary fiscal policy means more spending or lower taxes, to lift demand in a slowdown. Contractionary policy means less spending or higher taxes, to cool inflation. The Union Budget is its main tool.",
+        "tip": "Fiscal = government, taxes and spending. Monetary = RBI, interest rates and money supply."
+      },
+      {
+        "name": "FRBM Act",
+        "what": "The 2003 law that binds the Centre to fiscal discipline.",
+        "explain": "The Fiscal Responsibility and Budget Management Act, 2003 came into force in July 2004. It requires the central government to bring down its deficits and debt and to lay fiscal policy statements before Parliament with the Budget. Its long-standing goal was a fiscal deficit of 3 per cent of GDP. The N.K. Singh Committee reviewed the Act and reported in 2017.",
+        "tip": "FRBM: Act of 2003, in force 2004, goal 3 per cent. Read the target the government now follows in the latest Budget documents on indiabudget.gov.in."
+      },
+      {
+        "name": "Government borrowing",
+        "what": "How the government raises money to fill the fiscal deficit.",
+        "explain": "Most borrowing is from the market: dated government securities for long periods and treasury bills for up to one year, sold through auctions run by the RBI, which is the government's debt manager. Other sources are small savings, provident funds and external loans. For short gaps in cash flow the RBI gives Ways and Means Advances.",
+        "tip": "Heavy government borrowing can leave less money for private firms and push interest rates up. This is called crowding out."
+      },
+      {
+        "name": "Disinvestment",
+        "what": "Sale of the government's shares in public sector undertakings.",
+        "explain": "In a minority stake sale the government keeps control. In strategic disinvestment it sells a large stake and hands management control to the buyer. Methods include an initial public offer, an offer for sale on the stock exchange and exchange traded funds. The Department of Investment and Public Asset Management (DIPAM) in the Ministry of Finance handles it.",
+        "tip": "Disinvestment proceeds are a non-debt capital receipt. They lower the fiscal deficit without adding to debt."
+      },
+      {
+        "name": "Subsidies",
+        "what": "Government payments that keep prices low for users or support producers.",
+        "explain": "The three major central subsidies are food, fertiliser and petroleum. Subsidies are revenue expenditure. Many are now paid straight into bank accounts through Direct Benefit Transfer, which cuts leakage. Example: the gap between what it costs the government to buy and store grain and the price charged at the ration shop is the food subsidy.",
+        "tip": "Food, fertiliser, fuel: three F's. Check the size of each in the Budget documents on indiabudget.gov.in."
+      },
+      {
+        "name": "Latest Union Budget",
+        "what": "What to note from the newest Budget and where to find it.",
+        "explain": "The Budget is presented on 1 February by the Finance Minister. The date was moved from the end of February in 2017, the year the separate Railway Budget was merged into it. From the newest Budget, note the fiscal deficit target as a percentage of GDP, total and capital expenditure, tax changes, the largest allocations and every new scheme with its ministry.",
+        "tip": "Use the Budget at a Glance and Key Features documents on indiabudget.gov.in. Do not learn figures from a book printed before the Budget."
+      },
+      {
+        "name": "Latest Economic Survey",
+        "what": "The yearly review of the economy tabled before the Budget.",
+        "explain": "The Economic Survey reviews the past year and gives the outlook. It is prepared by the Economic Division of the Department of Economic Affairs, Ministry of Finance, under the guidance of the Chief Economic Adviser, and is tabled in Parliament before the Budget. The first Survey was for 1950-51, and it was separated from the Budget documents in 1964.",
+        "tip": "The Survey looks back; the Budget looks ahead. Read the Survey on indiabudget.gov.in and note its growth projection and main theme."
+      }
+    ],
+    "example": {
+      "intro": "This example sorts a government's figures and finds the revenue, fiscal and primary deficits, with borrowings kept out of receipts.",
+      "text": "Q. A government's budget for a year (Rs lakh crore):\n  Revenue receipts                     30\n  Recovery of loans                     0.5\n  Disinvestment proceeds                1.5\n  Borrowings                           16\n  Revenue expenditure                  37\n    of which interest payments         12\n  Capital expenditure                  11\nFind the revenue, fiscal and primary deficits.\n\nStep 1. Total expenditure = 37 + 11 = 48.\nStep 2. Non-debt capital receipts = 0.5 + 1.5 = 2.\n        Borrowings are left out.\nStep 3. Revenue deficit = 37 - 30 = 7.\nStep 4. Fiscal deficit = 48 - (30 + 2) = 16.\n        Check: this equals the borrowings of 16.\nStep 5. Primary deficit = 16 - 12 = 4.\n\nAnswer: revenue deficit 7, fiscal deficit 16,\nprimary deficit 4 (all in Rs lakh crore).\nIf GDP is Rs 400 lakh crore, the fiscal deficit is\n16 / 400 x 100 = 4 per cent of GDP."
+    },
+    "table": {
+      "title": "Which box does each item go in?",
+      "head": [
+        "Item",
+        "Box",
+        "Why"
+      ],
+      "rows": [
+        [
+          "Income tax and GST collected",
+          "Revenue receipt",
+          "Tax revenue"
+        ],
+        [
+          "Dividend from the RBI",
+          "Revenue receipt",
+          "Non-tax revenue"
+        ],
+        [
+          "Market borrowing",
+          "Capital receipt",
+          "Creates a liability"
+        ],
+        [
+          "Disinvestment proceeds",
+          "Capital receipt",
+          "Reduces an asset, no debt"
+        ],
+        [
+          "Recovery of loans from states",
+          "Capital receipt",
+          "Reduces an asset, no debt"
+        ],
+        [
+          "Salaries and pensions",
+          "Revenue expenditure",
+          "No asset created"
+        ],
+        [
+          "Interest payments",
+          "Revenue expenditure",
+          "Cost of past borrowing"
+        ],
+        [
+          "Subsidies",
+          "Revenue expenditure",
+          "No asset created"
+        ],
+        [
+          "Building a highway",
+          "Capital expenditure",
+          "Creates an asset"
+        ],
+        [
+          "Loan given to a state",
+          "Capital expenditure",
+          "Creates an asset"
+        ]
+      ]
+    },
+    "shortcuts": [
+      "Fiscal deficit = total expenditure - revenue receipts - non-debt capital receipts = borrowings.",
+      "Revenue deficit = revenue expenditure - revenue receipts.",
+      "Primary deficit = fiscal deficit - interest payments.",
+      "Article 112 is the Annual Financial Statement; Article 279A is the GST Council.",
+      "Budget on 1 February, Survey just before it, both on indiabudget.gov.in."
+    ],
+    "mistakes": [
+      "Adding borrowings to receipts while finding the fiscal deficit. That always gives zero, because borrowings fill the deficit.",
+      "Putting interest payments under capital expenditure. Interest is revenue expenditure; only repayment of the principal is a capital item.",
+      "Learning last year's Budget figures from a book. Take every number from the newest documents on indiabudget.gov.in."
+    ],
+    "task": "On paper, draw four boxes: revenue receipts, revenue expenditure, capital receipts and capital expenditure. Place these twelve items in them: GST, corporation tax, RBI dividend, treasury bills sold, PSU shares sold, loan repaid by a state, salaries, interest paid, fertiliser subsidy, a new railway line, a loan to a state and defence aircraft. Then open Budget at a Glance on indiabudget.gov.in and copy the three deficits with the year.",
+    "questions": [
+      {
+        "q": "Under which Article of the Constitution is the Union Budget, called the Annual Financial Statement, laid before Parliament?",
+        "options": [
+          "Article 110",
+          "Article 112",
+          "Article 265",
+          "Article 280"
+        ],
+        "answer": 1,
+        "why": "Article 112 provides for the Annual Financial Statement. Article 110 defines a Money Bill and Article 280 is about the Finance Commission."
+      },
+      {
+        "q": "Which of these is a non-debt capital receipt of the government?",
+        "options": [
+          "Market borrowings",
+          "Dividend from public sector banks",
+          "GST collections",
+          "Disinvestment proceeds"
+        ],
+        "answer": 3,
+        "why": "Disinvestment reduces an asset without creating debt. Borrowings create debt, and dividends and GST are revenue receipts."
+      },
+      {
+        "q": "Who chairs the GST Council?",
+        "options": [
+          "The Union Finance Minister",
+          "The Prime Minister",
+          "The Governor of the RBI",
+          "The Chairperson of the CBIC"
+        ],
+        "answer": 0,
+        "why": "Under Article 279A the Union Finance Minister is the chairperson of the GST Council, and state finance ministers are members."
+      },
+      {
+        "q": "A government has a fiscal deficit of 15, a revenue deficit of 6 and interest payments of 11 (Rs lakh crore). What is its primary deficit?",
+        "options": [
+          "9",
+          "5",
+          "4",
+          "26"
+        ],
+        "answer": 2,
+        "why": "Primary deficit = fiscal deficit - interest payments = 15 - 11 = 4. The revenue deficit is extra information."
+      },
+      {
+        "q": "A budget shows (Rs lakh crore): revenue receipts 28, recovery of loans 1, disinvestment 1, borrowings 14, revenue expenditure 34, capital expenditure 10. What is the fiscal deficit?",
+        "options": [
+          "14",
+          "6",
+          "0",
+          "16"
+        ],
+        "answer": 0,
+        "why": "Total expenditure = 34 + 10 = 44. Receipts other than borrowings = 28 + 1 + 1 = 30. Fiscal deficit = 44 - 30 = 14, which matches the borrowings. 6 is the revenue deficit."
+      }
+    ],
+    "prompt": "Give me a government's receipts and spending in a small table, with borrowings included to test me. Ask me for the revenue, fiscal and primary deficits, wait for my working, and show me the first step where I went wrong."
+  }
+]

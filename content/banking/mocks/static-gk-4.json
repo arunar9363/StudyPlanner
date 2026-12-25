@@ -1,0 +1,516 @@
+{
+  "id": "static-gk-4",
+  "title": "Static GK Mock 4",
+  "subject": "Static GK",
+  "level": "Mains",
+  "minutes": 20,
+  "count": 40,
+  "about": "Forty Mains-level questions, eight from each part of the syllabus, where close options and small details in the statements decide the answer.",
+  "groups": [
+    {
+      "topic": "Indian and world geography",
+      "questions": [
+        {
+          "q": "Consider these statements about states and Union Territories. 1. Sikkim became a state of India in 1975. 2. Goa became a state in 1987. 3. Dadra and Nagar Haveli and Daman and Diu were merged into one Union Territory in 2020. Which of them are correct?",
+          "options": [
+            "1 and 3 only",
+            "1 and 2 only",
+            "1, 2 and 3",
+            "2 and 3 only",
+            "2 only"
+          ],
+          "answer": 2,
+          "why": "All three are true. The merger of the two Union Territories took effect on 26 January 2020."
+        },
+        {
+          "q": "What is the capital of Kazakhstan?",
+          "options": [
+            "Astana",
+            "Almaty",
+            "Tashkent",
+            "Bishkek",
+            "Dushanbe"
+          ],
+          "answer": 0,
+          "why": "Astana is the capital. Almaty is the largest city and the old capital. Tashkent is in Uzbekistan, Bishkek in Kyrgyzstan and Dushanbe in Tajikistan."
+        },
+        {
+          "q": "Which dam on the Ravi river is also called the Thein Dam?",
+          "options": [
+            "Salal Dam",
+            "Bhakra Dam",
+            "Baglihar Dam",
+            "Ranjit Sagar Dam",
+            "Pong Dam"
+          ],
+          "answer": 3,
+          "why": "Ranjit Sagar Dam is on the Ravi. Pong is on the Beas, Bhakra on the Satluj, and Salal and Baglihar are on the Chenab."
+        },
+        {
+          "q": "Which pair of city and river is NOT correctly matched?",
+          "options": [
+            "Vijayawada - Krishna",
+            "Cuttack - Godavari",
+            "Ahmedabad - Sabarmati",
+            "Surat - Tapi",
+            "Ayodhya - Sarayu"
+          ],
+          "answer": 1,
+          "why": "Cuttack stands on the Mahanadi, near the start of its delta."
+        },
+        {
+          "q": "Dhupgarh, the highest peak of the Satpura Range, is in which state?",
+          "options": [
+            "Chhattisgarh",
+            "Gujarat",
+            "Rajasthan",
+            "Maharashtra",
+            "Madhya Pradesh"
+          ],
+          "answer": 4,
+          "why": "Dhupgarh is near Pachmarhi in Madhya Pradesh."
+        },
+        {
+          "q": "The 17th Parallel was once the dividing line between two parts of which country?",
+          "options": [
+            "Korea",
+            "Sudan",
+            "Vietnam",
+            "Germany",
+            "Yemen"
+          ],
+          "answer": 2,
+          "why": "The 17th Parallel separated North and South Vietnam from 1954 until the country was reunited. Korea is divided near the 38th Parallel."
+        },
+        {
+          "q": "Consider these statements about Indian geography. 1. Red soil gets its colour from iron. 2. Kudremukh in Karnataka is known for bauxite. 3. Rice is mainly a kharif crop in India. Which of them are correct?",
+          "options": [
+            "2 only",
+            "1 and 2 only",
+            "1, 2 and 3",
+            "1 and 3 only",
+            "2 and 3 only"
+          ],
+          "answer": 3,
+          "why": "Kudremukh is known for iron ore, not bauxite. The other two statements are true."
+        },
+        {
+          "q": "Match the deserts with their continents. Deserts: 1. Gobi, 2. Kalahari, 3. Patagonian. Continents: A. Africa, B. South America, C. Asia.",
+          "options": [
+            "1-A, 2-C, 3-B",
+            "1-C, 2-A, 3-B",
+            "1-A, 2-B, 3-C",
+            "1-B, 2-C, 3-A",
+            "1-B, 2-A, 3-C"
+          ],
+          "answer": 1,
+          "why": "The Gobi is in Mongolia and China, the Kalahari is in southern Africa and the Patagonian Desert is mainly in Argentina."
+        }
+      ]
+    },
+    {
+      "topic": "Indian art and culture",
+      "questions": [
+        {
+          "q": "Match the dancers with their classical dances. Dancers: 1. Kelucharan Mohapatra, 2. Sitara Devi, 3. Raja Reddy. Dances: A. Kathak, B. Odissi, C. Kuchipudi.",
+          "options": [
+            "1-B, 2-A, 3-C",
+            "1-A, 2-B, 3-C",
+            "1-B, 2-C, 3-A",
+            "1-A, 2-C, 3-B",
+            "1-C, 2-A, 3-B"
+          ],
+          "answer": 0,
+          "why": "Kelucharan Mohapatra was a guru of Odissi, Sitara Devi a Kathak dancer, and Raja Reddy performs Kuchipudi with Radha Reddy."
+        },
+        {
+          "q": "Tarangamel is a folk dance of which state?",
+          "options": [
+            "Bihar",
+            "Goa",
+            "Tripura",
+            "Punjab",
+            "Kerala"
+          ],
+          "answer": 1,
+          "why": "Tarangamel is danced in Goa by groups in bright clothes with flags and streamers, mainly at Dussehra and Holi."
+        },
+        {
+          "q": "The marble Dilwara Temples at Mount Abu belong to which religion?",
+          "options": [
+            "Jainism",
+            "Buddhism",
+            "Vaishnavism",
+            "Shaivism",
+            "Sikhism"
+          ],
+          "answer": 0,
+          "why": "The Dilwara Temples are Jain temples in Rajasthan, built between the 11th and 13th centuries and later added to."
+        },
+        {
+          "q": "Consider these statements about festivals. 1. The Sangai Festival is held in Assam. 2. Losar is the new year festival celebrated in Ladakh. 3. The Mahamaham festival is held at Kumbakonam in Tamil Nadu. Which of them are correct?",
+          "options": [
+            "2 and 3 only",
+            "1 and 3 only",
+            "1 only",
+            "1 and 2 only",
+            "1, 2 and 3"
+          ],
+          "answer": 0,
+          "why": "The Sangai Festival is held in Manipur and is named after the state animal, the sangai deer. Mahamaham comes once in 12 years."
+        },
+        {
+          "q": "Which pair of World Heritage Site and state is NOT correctly matched?",
+          "options": [
+            "Rani ki Vav - Gujarat",
+            "Group of Monuments at Hampi - Karnataka",
+            "Manas Wildlife Sanctuary - Meghalaya",
+            "Sundarbans National Park - West Bengal",
+            "Nalanda Mahavihara - Bihar"
+          ],
+          "answer": 2,
+          "why": "Manas is in Assam, at the foot of the Himalaya on the border with Bhutan."
+        },
+        {
+          "q": "The Buland Darwaza at Fatehpur Sikri is linked with the victory of Akbar over which region?",
+          "options": [
+            "Mewar",
+            "Bengal",
+            "Kashmir",
+            "Gujarat",
+            "Malwa"
+          ],
+          "answer": 3,
+          "why": "Akbar built the great gate to mark his victory in Gujarat."
+        },
+        {
+          "q": "Pochampally Ikat, a GI-tagged textile, comes from which state?",
+          "options": [
+            "Karnataka",
+            "Andhra Pradesh",
+            "Telangana",
+            "Tamil Nadu",
+            "Odisha"
+          ],
+          "answer": 2,
+          "why": "Pochampally is a weaving town in Telangana. In Ikat the yarn is tied and dyed before weaving. Many old books show it under undivided Andhra Pradesh."
+        },
+        {
+          "q": "Consider these statements about books. 1. Malgudi Days was written by R. K. Narayan. 2. Long Walk to Freedom is the autobiography of Nelson Mandela. 3. Midnight's Children was written by Vikram Seth. Which of them are correct?",
+          "options": [
+            "1 and 2 only",
+            "3 only",
+            "1, 2 and 3",
+            "1 and 3 only",
+            "2 and 3 only"
+          ],
+          "answer": 0,
+          "why": "Midnight's Children was written by Salman Rushdie. Vikram Seth wrote A Suitable Boy."
+        }
+      ]
+    },
+    {
+      "topic": "Infrastructure and energy",
+      "questions": [
+        {
+          "q": "Which pair of port and state is NOT correctly matched?",
+          "options": [
+            "Krishnapatnam - Andhra Pradesh",
+            "Mundra - Gujarat",
+            "Vizhinjam - Tamil Nadu",
+            "Dighi - Maharashtra",
+            "Gopalpur - Odisha"
+          ],
+          "answer": 2,
+          "why": "Vizhinjam is a deep-water port near Thiruvananthapuram in Kerala."
+        },
+        {
+          "q": "Which city is served by the airport with the IATA code CCU?",
+          "options": [
+            "Kochi",
+            "Kozhikode",
+            "Coimbatore",
+            "Chandigarh",
+            "Kolkata"
+          ],
+          "answer": 4,
+          "why": "CCU is Kolkata. Kochi is COK, Coimbatore is CJB, Kozhikode is CCJ and Chandigarh is IXC."
+        },
+        {
+          "q": "Which stadium hosted the final of the men's Hockey World Cup in 2018?",
+          "options": [
+            "Birsa Munda Hockey Stadium, Rourkela",
+            "Major Dhyan Chand National Stadium, New Delhi",
+            "Mayor Radhakrishnan Stadium, Chennai",
+            "Wankhede Stadium, Mumbai",
+            "Kalinga Stadium, Bhubaneswar"
+          ],
+          "answer": 4,
+          "why": "All matches of the 2018 event were played at Kalinga Stadium. The Rourkela stadium was built later, for the 2023 event."
+        },
+        {
+          "q": "Consider these statements about power stations. 1. Rawatbhata nuclear power plant is close to the Rana Pratap Sagar Dam. 2. Kothagudem thermal power station is in Karnataka. 3. Talcher in Odisha is known for thermal power. Which of them are correct?",
+          "options": [
+            "1 and 2 only",
+            "1 and 3 only",
+            "2 and 3 only",
+            "2 only",
+            "1, 2 and 3"
+          ],
+          "answer": 1,
+          "why": "Kothagudem is in Telangana. Rawatbhata and Talcher are described correctly."
+        },
+        {
+          "q": "The Rail Wheel Factory of Indian Railways at Yelahanka is in which city?",
+          "options": [
+            "Mysuru",
+            "Chennai",
+            "Hubballi",
+            "Secunderabad",
+            "Bengaluru"
+          ],
+          "answer": 4,
+          "why": "Yelahanka is a part of Bengaluru, Karnataka. The factory makes wheels and axles."
+        },
+        {
+          "q": "Consider these statements about mountain railways of India. 1. The Darjeeling Himalayan Railway is in West Bengal. 2. The Nilgiri Mountain Railway is in Tamil Nadu. 3. The Kalka-Shimla Railway ends in Uttarakhand. Which of them are NOT correct?",
+          "options": [
+            "2 and 3 only",
+            "2 only",
+            "1 and 2 only",
+            "3 only",
+            "1 only"
+          ],
+          "answer": 3,
+          "why": "The Kalka-Shimla Railway runs from Haryana to Himachal Pradesh. All three lines together form one World Heritage Site."
+        },
+        {
+          "q": "Match the bridges with the rivers they cross. Bridges: 1. Mahatma Gandhi Setu, 2. Howrah Bridge, 3. Saraighat Bridge. Rivers: A. Brahmaputra, B. Ganga, C. Hooghly.",
+          "options": [
+            "1-C, 2-A, 3-B",
+            "1-A, 2-C, 3-B",
+            "1-A, 2-B, 3-C",
+            "1-B, 2-C, 3-A",
+            "1-B, 2-A, 3-C"
+          ],
+          "answer": 3,
+          "why": "Mahatma Gandhi Setu joins Patna with Hajipur over the Ganga. Howrah Bridge is over the Hooghly and Saraighat Bridge crosses the Brahmaputra at Guwahati."
+        },
+        {
+          "q": "Which expressway links Greater Noida with Agra?",
+          "options": [
+            "Eastern Peripheral Expressway",
+            "Purvanchal Expressway",
+            "Ganga Expressway",
+            "Bundelkhand Expressway",
+            "Yamuna Expressway"
+          ],
+          "answer": 4,
+          "why": "The Yamuna Expressway is about 165 km long and runs from Greater Noida to Agra in Uttar Pradesh."
+        }
+      ]
+    },
+    {
+      "topic": "Sports, awards and defence",
+      "questions": [
+        {
+          "q": "Match the trophies with their sports. Trophies: 1. Deodhar Trophy, 2. Aga Khan Cup, 3. Subroto Cup. Sports: A. Hockey, B. Football, C. Cricket.",
+          "options": [
+            "1-A, 2-B, 3-C",
+            "1-A, 2-C, 3-B",
+            "1-C, 2-A, 3-B",
+            "1-B, 2-A, 3-C",
+            "1-B, 2-C, 3-A"
+          ],
+          "answer": 2,
+          "why": "The Deodhar Trophy is for one-day cricket, the Aga Khan Cup for hockey and the Subroto Cup for school football."
+        },
+        {
+          "q": "Consider these statements about Indian sportspersons. 1. K. D. Jadhav won an Olympic medal in wrestling in 1952. 2. Leander Paes won an Olympic medal in tennis in 1996. 3. Milkha Singh, the Flying Sikh, was a hockey player. Which of them are correct?",
+          "options": [
+            "1, 2 and 3",
+            "1 and 2 only",
+            "1 and 3 only",
+            "2 and 3 only",
+            "3 only"
+          ],
+          "answer": 1,
+          "why": "Milkha Singh was a sprinter in athletics. K. D. Jadhav and Leander Paes both won bronze medals."
+        },
+        {
+          "q": "Which country hosted the first men's Cricket World Cup in 1975?",
+          "options": [
+            "Australia",
+            "India",
+            "England",
+            "West Indies",
+            "South Africa"
+          ],
+          "answer": 2,
+          "why": "England hosted the first three men's World Cups, in 1975, 1979 and 1983. West Indies won the first one."
+        },
+        {
+          "q": "Which pair of award and field is NOT correctly matched?",
+          "options": [
+            "Grammy Award - Music",
+            "Pulitzer Prize - Journalism and letters",
+            "Abel Prize - Mathematics",
+            "Vyas Samman - Sports",
+            "Academy Award - Cinema"
+          ],
+          "answer": 3,
+          "why": "Vyas Samman is a literary award for Hindi works, given by the K. K. Birla Foundation."
+        },
+        {
+          "q": "Mitra Shakti is an army exercise between India and which country?",
+          "options": [
+            "Maldives",
+            "Sri Lanka",
+            "Thailand",
+            "Bangladesh",
+            "Kazakhstan"
+          ],
+          "answer": 1,
+          "why": "Mitra Shakti is held with Sri Lanka. The exercise with the Maldives is Ekuverin, with Bangladesh Sampriti and with Thailand Maitree."
+        },
+        {
+          "q": "The Defence Services Staff College is at which place?",
+          "options": [
+            "Wellington",
+            "Secunderabad",
+            "Mhow",
+            "Dehradun",
+            "Khadakwasla"
+          ],
+          "answer": 0,
+          "why": "It is at Wellington in the Nilgiris, Tamil Nadu. Khadakwasla has the National Defence Academy and Secunderabad the College of Defence Management."
+        },
+        {
+          "q": "Consider these statements about military headquarters. 1. The Southern Naval Command is based at Visakhapatnam. 2. The Central Air Command is based at Prayagraj. 3. The Northern Command of the Army is based at Udhampur. Which of them are correct?",
+          "options": [
+            "1 and 2 only",
+            "1, 2 and 3",
+            "1 only",
+            "1 and 3 only",
+            "2 and 3 only"
+          ],
+          "answer": 4,
+          "why": "The Southern Naval Command is based at Kochi. Visakhapatnam has the Eastern Naval Command."
+        },
+        {
+          "q": "Which was the first Indian space mission sent only to study the Sun?",
+          "options": [
+            "Aditya-L1",
+            "Mangalyaan",
+            "Cartosat-1",
+            "AstroSat",
+            "XPoSat"
+          ],
+          "answer": 0,
+          "why": "Aditya-L1 was launched in September 2023. It studies the Sun from near the Lagrange point L1, about 15 lakh km from the Earth."
+        }
+      ]
+    },
+    {
+      "topic": "Economy, organisations and reports",
+      "questions": [
+        {
+          "q": "Consider these statements about international organisations. 1. The Food and Agriculture Organization has its headquarters in Paris. 2. The International Labour Organization was founded in 1919. 3. The World Bank has its headquarters in Washington DC. Which of them are NOT correct?",
+          "options": [
+            "2 and 3 only",
+            "1 only",
+            "3 only",
+            "1 and 2 only",
+            "2 only"
+          ],
+          "answer": 1,
+          "why": "The Food and Agriculture Organization is in Rome. The statements on the ILO and the World Bank are true."
+        },
+        {
+          "q": "Where is the secretariat of the Shanghai Cooperation Organisation?",
+          "options": [
+            "Astana",
+            "Tashkent",
+            "Moscow",
+            "Beijing",
+            "Shanghai"
+          ],
+          "answer": 3,
+          "why": "The SCO was set up at Shanghai in 2001, but its secretariat is in Beijing. Tashkent has its Regional Anti-Terrorist Structure."
+        },
+        {
+          "q": "Match the taglines with the banks. Taglines: 1. The banker to every Indian, 2. The name you can bank upon, 3. Good people to bank with. Banks: A. Punjab National Bank, B. Union Bank of India, C. State Bank of India.",
+          "options": [
+            "1-A, 2-C, 3-B",
+            "1-B, 2-A, 3-C",
+            "1-A, 2-B, 3-C",
+            "1-B, 2-C, 3-A",
+            "1-C, 2-A, 3-B"
+          ],
+          "answer": 4,
+          "why": "These are long-used lines of State Bank of India, Punjab National Bank and Union Bank of India."
+        },
+        {
+          "q": "The Suresh Tendulkar expert group, which reported in 2009, dealt with which subject?",
+          "options": [
+            "Goods and Services Tax",
+            "Reform of higher education",
+            "Management of public debt",
+            "Capital account convertibility",
+            "Estimation of poverty"
+          ],
+          "answer": 4,
+          "why": "The Tendulkar group revised the way poverty is measured in India. Capital account convertibility was the subject of the Tarapore committees."
+        },
+        {
+          "q": "Which pair of national symbol and name is NOT correctly matched?",
+          "options": [
+            "National tree - Banyan",
+            "National heritage animal - Tiger",
+            "National fruit - Mango",
+            "National bird - Peacock",
+            "National river - Ganga"
+          ],
+          "answer": 1,
+          "why": "The national heritage animal is the elephant, declared in 2010. The tiger is the national animal."
+        },
+        {
+          "q": "Who was the first Indian woman to climb Mount Everest?",
+          "options": [
+            "Malavath Purna",
+            "Arunima Sinha",
+            "Bachendri Pal",
+            "Santosh Yadav",
+            "Premlata Agarwal"
+          ],
+          "answer": 2,
+          "why": "Bachendri Pal climbed Everest in May 1984. Santosh Yadav was the first woman to climb it twice."
+        },
+        {
+          "q": "Consider these statements about world records in geography. 1. Greenland is the largest island in the world. 2. The Gobi is the largest hot desert in the world. 3. The Mariana Trench is the deepest ocean trench in the world. Which of them are correct?",
+          "options": [
+            "2 only",
+            "2 and 3 only",
+            "1 and 2 only",
+            "1 and 3 only",
+            "1, 2 and 3"
+          ],
+          "answer": 3,
+          "why": "The Sahara is the largest hot desert. The Gobi is a cold desert."
+        },
+        {
+          "q": "What is the full form of CRAR, a measure of the strength of a bank?",
+          "options": [
+            "Capital to Risk-weighted Assets Ratio",
+            "Capital Reserve and Advances Ratio",
+            "Credit Risk Assessment Ratio",
+            "Current Ratio of Assets and Reserves",
+            "Cash Reserve Assets Ratio"
+          ],
+          "answer": 0,
+          "why": "CRAR compares the capital of a bank with its risk-weighted assets. It is also called the capital adequacy ratio."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1743 @@
+[
+  {
+    "n": 17,
+    "goal": "tell every money market instrument apart by its issuer, maturity and form, and work out the yield on a treasury bill.",
+    "lesson": [
+      "The money market is the market for short-term funds, which means money lent or borrowed for up to one year. Banks, companies and the government use it to manage cash for a few days or months. The examiner asks about it because every instrument has a fixed issuer, a fixed maturity range and a fixed form. These facts are easy to turn into one-mark questions.",
+      "Learn each instrument with four labels. Who issues it. How long it runs. Whether it is secured, which means backed by an asset. Whether it is sold at a discount or pays interest. Put the ten instruments in one table and revise the table, not the paragraphs. For any question, first find the issuer in the question, then the maturity. These two labels remove most wrong options.",
+      "Mains mixes instruments in statement questions, such as three statements where one swaps the issuer of commercial paper and certificates of deposit. It also asks a small yield calculation on a treasury bill and tests replaced terms, such as CBLO giving way to tri-party repo. Read every statement fully, check issuer and maturity word by word, and skip a statement set if two of the statements are new to you."
+    ],
+    "topics": [
+      {
+        "name": "Call money",
+        "what": "Money lent or borrowed between banks for one day.",
+        "explain": "Call money is an overnight loan without any security. A bank that is short of cash today borrows from a bank that has extra cash and repays the next working day. Banks and primary dealers take part. The interest rate is called the call rate, and its weighted average is the rate RBI tries to keep close to the repo rate.",
+        "tip": "Call means one day, and no collateral is given. If the question says overnight and unsecured, the answer is call money."
+      },
+      {
+        "name": "Notice money",
+        "what": "Unsecured inter-bank money lent for 2 to 14 days.",
+        "explain": "Notice money works like call money but runs longer, from 2 days to 14 days. The lender can ask for the money back by giving a short notice, which is where the name comes from. Like call money, it is unsecured and is used by banks to manage their cash position and their reserve needs for a fortnight.",
+        "tip": "Remember the ladder 1, 2 to 14, 15 and above. Notice money sits in the middle step."
+      },
+      {
+        "name": "Term money",
+        "what": "Unsecured inter-bank money lent for 15 days to one year.",
+        "explain": "Term money is an inter-bank loan with a fixed maturity from 15 days up to one year. It carries no security. Banks use it when they know they will need funds for some weeks or months, for example to meet loan demand in a busy season. The rate is fixed between the two parties at the start.",
+        "tip": "A trap option gives 14 days as the start of term money. Term money starts at 15 days, the day after notice money ends."
+      },
+      {
+        "name": "Treasury bills",
+        "what": "Short-term borrowing papers of the central government, sold at a discount.",
+        "explain": "A treasury bill, or T-bill, is issued by the central government only and is auctioned by RBI. It comes in three maturities: 91 days, 182 days and 364 days. It pays no interest. You buy it below its face value and get the full face value at maturity. A bill of face value Rs 100 bought at Rs 98 earns Rs 2.",
+        "tip": "State governments do not issue treasury bills. T-bills are zero coupon, which means the gain is the discount, not interest."
+      },
+      {
+        "name": "Commercial papers",
+        "what": "Unsecured short-term promissory notes issued mainly by companies.",
+        "explain": "Commercial paper, or CP, came to India in 1990. A company with a good credit rating issues it to borrow directly from the market at a cost lower than a bank loan. It is an unsecured promissory note, sold at a discount, with a maturity from 7 days to one year. Primary dealers and financial institutions can also issue it.",
+        "tip": "CP is for companies, CD is for banks. Examiners swap the two issuers, so link the P in CP with private company."
+      },
+      {
+        "name": "Certificates of deposit",
+        "what": "Negotiable short-term deposit receipts issued by banks at a discount.",
+        "explain": "A certificate of deposit, or CD, came to India in 1989. A bank issues it to raise a large deposit for a fixed period, from 7 days to one year. Select all-India financial institutions can issue it for longer periods. Unlike a fixed deposit, a CD can be sold to another investor before maturity, so it is called negotiable.",
+        "tip": "A bank cannot give a loan against its own CD. The minimum issue size is set by RBI, so check the current figure on rbi.org.in."
+      },
+      {
+        "name": "Commercial bills",
+        "what": "Trade bills that a seller draws on a buyer and discounts with a bank.",
+        "explain": "When Mehta Traders sells goods on credit, it draws a bill of exchange on the buyer for payment after, say, 90 days. Once the buyer accepts it, the seller can take the bill to a bank and get the money at once, less a discount. This is bill discounting. The bank can discount the same bill again with another institution, which is rediscounting.",
+        "tip": "A commercial bill always comes from a real sale of goods. A treasury bill comes from government borrowing. Do not mix the two bills."
+      },
+      {
+        "name": "Repo transactions",
+        "what": "Selling securities now with a promise to buy them back later.",
+        "explain": "Repo means repurchase agreement. The borrower sells government securities today and agrees to buy them back on a fixed date at a higher price. So it is a short-term loan backed by securities. The repo rate is the rate at which RBI lends to banks this way, 6.00% as of December 2026. Tri-party repo, settled through CCIL, replaced CBLO in 2018.",
+        "tip": "Call money has no collateral, repo always has collateral. If CBLO appears in an old book, read it as tri-party repo."
+      },
+      {
+        "name": "Money market mutual funds",
+        "what": "Mutual funds that invest only in short-term money market instruments.",
+        "explain": "A money market mutual fund collects money from many investors and puts it in treasury bills, commercial papers, certificates of deposit and similar papers that mature within one year. It gives small investors a way into a market where single deals are very large. These funds are regulated by SEBI, like all other mutual funds in India.",
+        "tip": "The regulator is SEBI, not RBI. The examiner uses RBI as the trap because the instruments inside the fund are RBI-regulated."
+      },
+      {
+        "name": "Government securities",
+        "what": "Tradable debt papers issued by the central or state governments.",
+        "explain": "Government securities, or G-secs, are loans taken by the government from the market. Short-term ones are treasury bills. Long-term ones are dated securities, which pay interest every six months and belong to the capital market. State governments issue only dated securities, called State Development Loans. RBI manages the issue through its E-Kuber platform. They carry almost no default risk, so they are called gilt-edged.",
+        "tip": "Banks hold G-secs to meet the Statutory Liquidity Ratio. Individuals can buy them through the RBI Retail Direct scheme, started in 2021."
+      }
+    ],
+    "example": {
+      "intro": "This example shows how to find the yield on a treasury bill from its price.",
+      "text": "Question: A 91-day treasury bill of face value Rs 100\nis bought at Rs 98.50. What is the yield per year?\n\nStep 1: Gain = 100 - 98.50 = Rs 1.50\n\nStep 2: Return for 91 days = gain / price paid\n        = 1.50 / 98.50 = 0.015228 (1.5228%)\n\nStep 3: Convert to one year\n        = 0.015228 x 365 / 91\n        = 0.015228 x 4.011 = 0.06108\n\nAnswer: about 6.11% a year.\n\nTrap: divide by the price paid (98.50), not by the\nface value (100). Dividing by 100 gives the discount\nrate (6.02%), which is a different thing."
+    },
+    "table": {
+      "title": "Money market instruments at a glance",
+      "head": [
+        "Instrument",
+        "Issuer",
+        "Maturity",
+        "Key point"
+      ],
+      "rows": [
+        [
+          "Call money",
+          "Banks, primary dealers",
+          "1 day",
+          "Unsecured, overnight"
+        ],
+        [
+          "Notice money",
+          "Banks, primary dealers",
+          "2 to 14 days",
+          "Unsecured"
+        ],
+        [
+          "Term money",
+          "Banks, primary dealers",
+          "15 days to 1 year",
+          "Unsecured"
+        ],
+        [
+          "Treasury bill",
+          "Central government",
+          "91, 182, 364 days",
+          "Sold at discount"
+        ],
+        [
+          "Commercial paper",
+          "Companies, PDs, FIs",
+          "7 days to 1 year",
+          "Unsecured promissory note"
+        ],
+        [
+          "Certificate of deposit",
+          "Banks, select FIs",
+          "7 days to 1 year (banks)",
+          "Negotiable deposit"
+        ],
+        [
+          "Commercial bill",
+          "Seller of goods",
+          "Usually up to 90 days",
+          "Discounted by banks"
+        ],
+        [
+          "Repo",
+          "Holder of securities",
+          "Overnight or short term",
+          "Backed by securities"
+        ]
+      ]
+    },
+    "shortcuts": [
+      "Inter-bank ladder: call 1 day, notice 2 to 14 days, term 15 days to 1 year.",
+      "T-bill maturities are 91, 182 and 364 days. Roughly 3, 6 and 12 months.",
+      "CP is for companies (1990). CD is for banks (1989). D comes before P, and 1989 comes before 1990.",
+      "T-bill yield = (100 - price) / price x 365 / days x 100.",
+      "Money market means up to one year. Anything longer belongs to the capital market."
+    ],
+    "mistakes": [
+      "Writing that state governments issue treasury bills. Only the central government does. States issue State Development Loans.",
+      "Swapping the issuers of commercial paper and certificates of deposit in a statement question.",
+      "Dividing the gain by the face value when the question asks for yield. Yield is always worked on the price paid."
+    ],
+    "task": "Close the book and draw the instruments table from memory with four columns: instrument, issuer, maturity and whether it is secured. Then solve this: a 182-day treasury bill of face value Rs 100 is bought at Rs 97.20. Find the yield per year to two decimal places and check it with the formula in the shortcuts.",
+    "questions": [
+      {
+        "q": "Money lent between banks for one day without any security is called",
+        "options": [
+          "Notice money",
+          "Call money",
+          "Term money",
+          "Repo"
+        ],
+        "answer": 1,
+        "why": "Call money is the overnight, unsecured inter-bank loan. Notice money runs 2 to 14 days and repo needs securities as collateral."
+      },
+      {
+        "q": "Which of these does NOT issue treasury bills?",
+        "options": [
+          "The central government",
+          "The Government of India through RBI auctions",
+          "The Union government for 364 days",
+          "State governments"
+        ],
+        "answer": 3,
+        "why": "Treasury bills are issued only by the central government. State governments borrow through State Development Loans."
+      },
+      {
+        "q": "A commercial paper is issued in the form of",
+        "options": [
+          "An unsecured promissory note",
+          "A secured debenture",
+          "A bill of exchange accepted by a bank",
+          "A fixed deposit receipt"
+        ],
+        "answer": 0,
+        "why": "Commercial paper is an unsecured promissory note sold at a discount, issued mainly by companies with a good credit rating."
+      },
+      {
+        "q": "A 182-day treasury bill of face value Rs 100 is bought at Rs 97. What is the yield per year, to the nearest option?",
+        "options": [
+          "3.09%",
+          "6.00%",
+          "6.20%",
+          "6.38%"
+        ],
+        "answer": 2,
+        "why": "Gain is Rs 3 on Rs 97, which is 3.093% for 182 days. Multiply by 365 / 182 to get about 6.20% a year."
+      },
+      {
+        "q": "Read the statements. A: Certificates of deposit are issued by banks and commercial papers mainly by companies. B: Tri-party repo replaced CBLO. C: Notice money runs from 15 days to one year. Which are correct?",
+        "options": [
+          "A only",
+          "A and B only",
+          "B and C only",
+          "A, B and C"
+        ],
+        "answer": 1,
+        "why": "A and B are correct. C is wrong because notice money runs from 2 to 14 days, and 15 days to one year is term money."
+      }
+    ],
+    "prompt": "Ask me ten quick questions on money market instruments, one at a time, mixing issuer, maturity and one treasury bill yield sum. After each answer tell me if I am right and which label I mixed up."
+  },
+  {
+    "n": 18,
+    "goal": "explain how companies raise long-term money, how shares and funds are traded, and who regulates each part of the capital market.",
+    "lesson": [
+      "The capital market is the market for long-term funds, which means money raised for more than one year through shares, bonds and similar papers. Companies and governments raise money here, and savers invest here. Bank exams ask about it because banks sell mutual funds, open demat accounts and handle IPO applications. Most questions are on terms, founding years, index facts and the regulator SEBI.",
+      "Study it in three layers. First the instruments: shares, bonds, mutual fund units and derivatives. Second the places: the primary market where a paper is first sold, and the secondary market where it is traded later. Third the institutions: SEBI, the stock exchanges and the depositories. For each term, learn one line on what it is and one line on how it differs from its closest pair.",
+      "Mains asks pairs that look alike, such as IPO against FPO, rights against bonus, futures against options, and mutual fund against ETF. It also asks small sums on NAV or on a bonus issue. For pairs, fix the single point that separates them. For sums, write the formula first. Leave questions on the latest index level or newest listing unless you have read the news."
+    ],
+    "topics": [
+      {
+        "name": "Primary and secondary markets",
+        "what": "New securities are sold in the primary market and traded in the secondary.",
+        "explain": "In the primary market a company sells new shares or bonds to investors, and the money goes to the company. An IPO is a primary market deal. In the secondary market, investors buy and sell old securities among themselves on a stock exchange, and the company gets no money. So the primary market creates capital and the secondary market gives liquidity.",
+        "tip": "Ask who receives the money. If the company receives it, it is the primary market. If another investor receives it, it is the secondary market."
+      },
+      {
+        "name": "Equity and preference shares",
+        "what": "Equity holders are owners with votes. Preference holders get dividend first.",
+        "explain": "An equity share is a unit of ownership. Equity holders vote, share the profit as dividend when the company declares one, and are paid last if the company closes. A preference share carries a fixed rate of dividend, and its holder is paid before equity holders both for dividend and at closure. Preference holders normally have no voting rights.",
+        "tip": "Preference means first in line for dividend and repayment, not first in control. Voting stays with equity shareholders."
+      },
+      {
+        "name": "Bonds and debentures",
+        "what": "Debt papers on which the issuer pays interest and repays the principal.",
+        "explain": "A bond or debenture is a loan from the investor to the issuer. The holder is a creditor, not an owner, and gets a fixed interest called the coupon. In India, bonds usually mean papers of governments and public bodies, and debentures mean papers of companies. A convertible debenture can be changed into shares later. Bond prices fall when market interest rates rise.",
+        "tip": "Price and yield of a bond move in opposite directions. This one line answers most Mains questions on bonds."
+      },
+      {
+        "name": "Initial Public Offering (IPO)",
+        "what": "The first sale of a company's shares to the public.",
+        "explain": "Through an IPO an unlisted company sells shares to the public for the first time and gets listed on a stock exchange. It files an offer document with SEBI. In the book building method, investors bid within a price band and the final price is found from the bids. You apply through ASBA, where the money stays blocked in your bank account until shares are allotted.",
+        "tip": "ASBA is Application Supported by Blocked Amount. The money is blocked, not debited, until allotment."
+      },
+      {
+        "name": "Follow-on Public Offer (FPO)",
+        "what": "A fresh sale of shares to the public by an already listed company.",
+        "explain": "When a company that is already listed wants more capital, it can sell new shares to the public again. This is a follow-on public offer. The difference from an IPO is only the status of the company: unlisted for an IPO, listed for an FPO. In an Offer for Sale, existing shareholders such as promoters sell their shares, so the money goes to them.",
+        "tip": "IPO is the first time, FPO is any later time. If the question says the company is already listed, cross out IPO."
+      },
+      {
+        "name": "Rights and bonus issues",
+        "what": "Rights shares are sold to existing holders. Bonus shares are given free.",
+        "explain": "In a rights issue, a company offers new shares to its existing shareholders in a fixed ratio, usually below the market price. Holders pay for them, so the company gets fresh money. In a bonus issue, the company gives free shares out of its reserves. A 1:2 bonus means one free share for every two held. No cash comes in and the share price adjusts downward.",
+        "tip": "Rights bring cash to the company, bonus does not. After a bonus your number of shares rises but your total value stays about the same."
+      },
+      {
+        "name": "Mutual funds",
+        "what": "Pooled money of many investors, managed by a professional fund manager.",
+        "explain": "A mutual fund collects money from many investors and invests it in shares, bonds or both. An Asset Management Company runs the fund and trustees watch over it. Each investor holds units. An open-ended fund can be bought or sold any day, and a close-ended fund only during the offer or on an exchange. SEBI regulates mutual funds, and AMFI is the industry body.",
+        "tip": "Unit Trust of India, set up under an Act of 1963, was India's first mutual fund. AMFI is an association, not a regulator."
+      },
+      {
+        "name": "NAV and SIP",
+        "what": "NAV is the price of one unit. SIP is regular fixed investing.",
+        "explain": "Net Asset Value is the value of one unit of a fund. NAV = (total assets - liabilities) / number of units. It is declared at the end of each business day. A Systematic Investment Plan puts a fixed sum, say Rs 2,000 a month, into a fund. You get more units when the NAV is low and fewer when it is high, which averages your cost.",
+        "tip": "A low NAV does not mean a cheap or better fund. SIP is a method of investing, not a scheme or a product."
+      },
+      {
+        "name": "Stock exchanges",
+        "what": "Organised markets where listed securities are bought and sold.",
+        "explain": "A stock exchange brings buyers and sellers together through registered brokers on an electronic system. A company must be listed on the exchange for its shares to be traded there. A clearing corporation guarantees that the buyer gets shares and the seller gets money. Exchanges in India are recognised under the Securities Contracts (Regulation) Act, 1956 and are regulated by SEBI.",
+        "tip": "Settlement cycles are written as T+1, meaning one working day after the trade. SEBI keeps shortening the cycle, so check sebi.gov.in for the current one."
+      },
+      {
+        "name": "BSE and NSE",
+        "what": "India's two main stock exchanges, both based in Mumbai.",
+        "explain": "BSE, earlier called the Bombay Stock Exchange, was set up in 1875 and is the oldest stock exchange in Asia. It stands on Dalal Street in Mumbai. The National Stock Exchange was incorporated in 1992 and began trading in 1994. NSE brought fully electronic, screen-based trading across the country, which ended the old system of shouting bids on a trading floor.",
+        "tip": "Oldest in Asia means BSE, 1875. For NSE, keep both years ready: incorporated 1992, trading from 1994."
+      },
+      {
+        "name": "Sensex and Nifty",
+        "what": "The main share indices of BSE and NSE.",
+        "explain": "An index is one number that shows how a group of shares is moving. The Sensex tracks 30 large companies on BSE, with 1978-79 as the base year and 100 as the base value. The Nifty 50 tracks 50 large companies on NSE, with 1995 as the base year and 1000 as the base value. Both use the free-float market capitalisation method.",
+        "tip": "Sensex is Sensitive Index: 30 shares, base 100. Nifty is National Fifty: 50 shares, base 1000. Never learn the index level, it changes daily."
+      },
+      {
+        "name": "SEBI",
+        "what": "The regulator of India's securities market, based in Mumbai.",
+        "explain": "The Securities and Exchange Board of India was set up in 1988 and got legal powers through the SEBI Act, 1992. Its three duties are to protect investors, to develop the securities market and to regulate it. It regulates stock exchanges, brokers, mutual funds, depositories and credit rating agencies. Appeals against SEBI orders go to the Securities Appellate Tribunal.",
+        "tip": "Two years are asked: set up in 1988, statutory body in 1992. Investor complaints go on SEBI's SCORES portal."
+      },
+      {
+        "name": "Demat and trading accounts",
+        "what": "A demat account holds securities. A trading account places buy and sell orders.",
+        "explain": "Demat is short for dematerialised, meaning shares are held in electronic form, not as paper. A demat account is opened with a depository participant, such as a bank or broker, and the records are kept by a depository. India has two: NSDL, set up in 1996, and CDSL, set up in 1999. A trading account with a broker is used to send orders to the exchange.",
+        "tip": "Think of three linked accounts: bank account for money, trading account for orders, demat account for holding shares."
+      },
+      {
+        "name": "Futures and options",
+        "what": "Derivative contracts whose value comes from an underlying asset.",
+        "explain": "A derivative gets its value from something else, such as a share or an index. A futures contract binds both sides to buy or sell on a future date at a price fixed today. An option gives its buyer a right without a duty. A call option is the right to buy and a put option is the right to sell. The option buyer pays a premium.",
+        "tip": "Futures are an obligation for both sides. Options are a right for the buyer only. Call to buy, put to sell."
+      },
+      {
+        "name": "Exchange-Traded Funds",
+        "what": "Funds that track an index or asset and trade like shares.",
+        "explain": "An Exchange-Traded Fund, or ETF, is a fund that copies an index such as the Nifty 50, or an asset such as gold. Its units are listed on a stock exchange, so you buy and sell them through a broker during market hours at the live price. You need a demat account. A normal mutual fund is bought from the fund house at the day-end NAV.",
+        "tip": "ETF equals index fund plus share-like trading. If the option says units are traded on the exchange through the day, pick ETF."
+      }
+    ],
+    "example": {
+      "intro": "This example shows a NAV calculation followed by the units a SIP instalment buys.",
+      "text": "Question: A mutual fund scheme has total assets of\nRs 520 crore and liabilities of Rs 20 crore. It has\n25 crore units. Ritu's SIP of Rs 5,000 is invested\ntoday. How many units does she get?\n\nStep 1: Net assets = 520 - 20 = Rs 500 crore\n\nStep 2: NAV = net assets / units\n        = 500 crore / 25 crore = Rs 20 per unit\n\nStep 3: Units = amount / NAV\n        = 5,000 / 20 = 250 units\n\nAnswer: 250 units.\n\nTrap: subtract liabilities first. Using Rs 520 crore\ngives a NAV of Rs 20.80, which is a wrong option the\nexaminer keeps ready."
+    },
+    "table": {
+      "title": "Capital market institutions and years",
+      "head": [
+        "Name",
+        "Year",
+        "Key point"
+      ],
+      "rows": [
+        [
+          "BSE",
+          "1875",
+          "Oldest exchange in Asia, Mumbai"
+        ],
+        [
+          "SEBI",
+          "1988, Act in 1992",
+          "Securities market regulator, Mumbai"
+        ],
+        [
+          "NSE",
+          "1992, trading 1994",
+          "Screen-based trading, Mumbai"
+        ],
+        [
+          "NSDL",
+          "1996",
+          "First depository"
+        ],
+        [
+          "CDSL",
+          "1999",
+          "Second depository"
+        ],
+        [
+          "Sensex",
+          "Base 1978-79",
+          "30 shares of BSE, base value 100"
+        ],
+        [
+          "Nifty 50",
+          "Base 1995",
+          "50 shares of NSE, base value 1000"
+        ],
+        [
+          "Unit Trust of India",
+          "Act of 1963",
+          "First mutual fund of India"
+        ]
+      ]
+    },
+    "shortcuts": [
+      "Primary market: money goes to the company. Secondary market: money goes to another investor.",
+      "Sensex 30, base 100. Nifty 50, base 1000.",
+      "NAV = (assets - liabilities) / units.",
+      "Call is the right to buy, put is the right to sell. The buyer of an option pays the premium.",
+      "SEBI 1988 and 1992, NSDL 1996, CDSL 1999."
+    ],
+    "mistakes": [
+      "Calling AMFI or a stock exchange the regulator of mutual funds. The regulator is SEBI.",
+      "Thinking a bonus issue brings money to the company. Bonus shares are free and come out of reserves.",
+      "Saying an option buyer must buy or sell. Only a futures contract binds both sides."
+    ],
+    "task": "Make a two-column sheet of look-alike pairs: IPO and FPO, rights and bonus, equity and preference, bond and share, futures and options, mutual fund and ETF, demat and trading account, NSDL and CDSL. Against each pair write the single point that separates them in under ten words. Then solve one NAV sum of your own.",
+    "questions": [
+      {
+        "q": "How many companies make up the Sensex?",
+        "options": [
+          "100",
+          "50",
+          "30",
+          "25"
+        ],
+        "answer": 2,
+        "why": "The Sensex tracks 30 large companies listed on BSE. The Nifty 50 tracks 50 companies on NSE."
+      },
+      {
+        "q": "SEBI became a statutory body in which year?",
+        "options": [
+          "1992",
+          "1988",
+          "1996",
+          "1956"
+        ],
+        "answer": 0,
+        "why": "SEBI was set up in 1988 and got statutory powers through the SEBI Act, 1992."
+      },
+      {
+        "q": "A contract that gives its buyer the right, but not the duty, to sell a share at a fixed price is a",
+        "options": [
+          "Futures contract",
+          "Call option",
+          "Rights issue",
+          "Put option"
+        ],
+        "answer": 3,
+        "why": "A put option is the right to sell. A call option is the right to buy, and a futures contract is binding on both sides."
+      },
+      {
+        "q": "A fund has assets of Rs 840 crore, liabilities of Rs 40 crore and 16 crore units. How many units does an investment of Rs 2,000 buy?",
+        "options": [
+          "38",
+          "40",
+          "42",
+          "50"
+        ],
+        "answer": 1,
+        "why": "Net assets are Rs 800 crore, so NAV = 800 / 16 = Rs 50. Rs 2,000 / 50 = 40 units."
+      },
+      {
+        "q": "Anil holds 200 shares priced at Rs 500 each. The company gives a 1:4 bonus. Ignoring other market moves, what does he hold after the bonus?",
+        "options": [
+          "250 shares at about Rs 400 each",
+          "250 shares at about Rs 500 each",
+          "240 shares at about Rs 400 each",
+          "200 shares at about Rs 625 each"
+        ],
+        "answer": 0,
+        "why": "He gets 1 free share for every 4, so 50 more, making 250. Total value stays Rs 1,00,000, so the price adjusts to about Rs 400."
+      }
+    ],
+    "prompt": "Give me five pairs of capital market terms that students confuse, one pair at a time. Wait for me to state the difference in one line, then correct me and add one exam fact I should remember."
+  },
+  {
+    "n": 19,
+    "goal": "identify a promissory note, a bill of exchange and a cheque, name the parties to each, and apply the rules on crossing, validity and dishonour.",
+    "lesson": [
+      "A negotiable instrument is a written paper that promises or orders payment of money and can be passed from one person to another. The Negotiable Instruments Act, 1881 covers three of them: the promissory note, the bill of exchange and the cheque. Every bank clerk and officer handles cheques daily, so the exam asks about parties, crossings, validity, endorsement and the law on bounced cheques.",
+      "For any question, first decide which instrument it is. A promise by the debtor is a promissory note. An order by the creditor is a bill of exchange. An order on a bank, payable on demand, is a cheque. Then count the parties and name them. For cheque questions, check three things in order: the date, the crossing and the endorsement. Most answers come from one of these three.",
+      "Mains asks section numbers, the time limits under Section 138, and statement questions that mix the three instruments. It also asks newer items such as the Cheque Truncation System and the Positive Pay System. Learn the Section 138 timeline as a chain of three numbers. In statement questions, test each statement against one instrument only. A statement true for a bill is often false for a cheque."
+    ],
+    "topics": [
+      {
+        "name": "Promissory note",
+        "what": "A written, unconditional promise by one person to pay another.",
+        "explain": "Section 4 of the Act defines a promissory note. The maker, who is the debtor, signs a written and unconditional promise to pay a certain sum to the payee. There are only two parties. Example: Ramesh writes, I promise to pay Sunita Rs 20,000 on demand, and signs it. A bank note or currency note is not a promissory note under this Act.",
+        "tip": "Promise means promissory note, and it has two parties. Words like I will pay if I can make it conditional, so it is not valid."
+      },
+      {
+        "name": "Bill of exchange",
+        "what": "A written, unconditional order by a creditor telling the debtor to pay.",
+        "explain": "Section 5 defines a bill of exchange. The drawer, who is the seller or creditor, orders the drawee, who is the buyer or debtor, to pay a certain sum to the payee. So there are three parties, though drawer and payee can be the same person. The drawee must accept the bill by signing it before he becomes liable to pay.",
+        "tip": "Order plus acceptance means bill of exchange. A promissory note needs no acceptance because the debtor himself wrote it."
+      },
+      {
+        "name": "Cheque",
+        "what": "A bill of exchange drawn on a bank and payable on demand.",
+        "explain": "Section 6 defines a cheque as a bill of exchange drawn on a specified banker and payable only on demand. The account holder orders his bank to pay a sum from his account. No acceptance is needed. The definition also covers the electronic image of a truncated cheque and a cheque in electronic form. A cheque with the date, payee or amount missing is incomplete.",
+        "tip": "Every cheque is a bill of exchange, but every bill of exchange is not a cheque. This line is a favourite one-mark question."
+      },
+      {
+        "name": "Drawer, drawee and payee",
+        "what": "The three parties to a cheque or bill.",
+        "explain": "The drawer is the person who writes and signs the cheque. The drawee is the one ordered to pay, which for a cheque is always the bank where the drawer has the account. The payee is the person named to receive the money. If Kavita gives Mohan a cheque on her account at Canara Bank, Kavita is drawer, Canara Bank is drawee and Mohan is payee.",
+        "tip": "The drawee of a cheque is always a bank. In a self cheque, the drawer and the payee are the same person."
+      },
+      {
+        "name": "Bearer and order cheques",
+        "what": "A bearer cheque pays the holder. An order cheque pays the named person.",
+        "explain": "A bearer cheque is payable to whoever presents it at the counter. It passes from hand to hand by simple delivery, so it is risky if lost. An order cheque is payable only to the person named on it or to someone he directs. To pass it on, the payee must sign on the back, which is endorsement, and then deliver it.",
+        "tip": "Bearer is transferred by delivery alone. Order needs endorsement plus delivery. Striking off the word bearer makes a cheque an order cheque."
+      },
+      {
+        "name": "Crossed cheques",
+        "what": "Cheques with two parallel lines that cannot be paid in cash.",
+        "explain": "Crossing tells the bank not to pay cash over the counter but only through a bank account. Two parallel lines across the face, with or without words like and Co, make a general crossing under Section 123. Adding the name of a bank makes a special crossing under Section 124, payable only through that bank. Account payee crossing means credit only the named payee's account.",
+        "tip": "General crossing has no bank name. Special crossing has a bank name. A crossed cheque is never paid in cash at the counter."
+      },
+      {
+        "name": "Post-dated and stale cheques",
+        "what": "A post-dated cheque has a future date. A stale cheque has expired.",
+        "explain": "A post-dated cheque carries a date later than today and cannot be paid before that date. An ante-dated cheque carries an earlier date. A cheque is valid for three months from its date. RBI cut this from six months with effect from 1 April 2012. After three months it becomes a stale cheque and the bank will return it unpaid.",
+        "tip": "Validity is three months, not 90 days and not six months. Count from the date written on the cheque, not from the day it was handed over."
+      },
+      {
+        "name": "Endorsement",
+        "what": "Signing on an instrument to transfer it to another person.",
+        "explain": "Section 15 covers endorsement. The holder signs, usually on the back, to pass his right to another person. The signer is the endorser and the receiver is the endorsee. A blank endorsement is only a signature. A full endorsement names the endorsee. A restrictive endorsement stops further transfer, as in pay Arun only. Sans recourse means the endorser takes no liability.",
+        "tip": "If the back is full, a slip of paper attached for more endorsements is called an allonge."
+      },
+      {
+        "name": "Dishonour of cheque",
+        "what": "A bank's refusal to pay a cheque, punishable when funds are short.",
+        "explain": "Under Section 138 it is an offence when a cheque given to clear a debt bounces for lack of funds. The payee must send a written notice within 30 days of the return. The drawer then gets 15 days to pay. After that, a complaint can be filed within one month. Punishment is jail up to two years, a fine up to twice the cheque amount, or both.",
+        "tip": "Remember 30, 15, 30: notice in 30 days, payment in 15 days, complaint in one month. The cheque must have been given for a legal debt, not as a gift."
+      },
+      {
+        "name": "Cheque Truncation System",
+        "what": "Clearing cheques by sending their images, not the paper.",
+        "explain": "Truncation means stopping the physical movement of a cheque. Under the Cheque Truncation System, or CTS, the bank where you deposit the cheque scans it and sends the image and the MICR data electronically to the paying bank. This makes clearing faster and cheaper. CTS began in New Delhi in 2008. In October 2025 RBI moved it to continuous clearing through the day.",
+        "tip": "Cheques must follow the CTS-2010 standard. Clearing hours and credit timings are revised by RBI, so check rbi.org.in for the current ones."
+      },
+      {
+        "name": "Demand draft",
+        "what": "A prepaid order by a bank to pay a named person.",
+        "explain": "A demand draft, or DD, is issued by a bank after it has already taken the money from the buyer. So it cannot bounce for want of funds, which is why colleges and offices prefer it. It is always payable to a named person or to order, never to bearer. Like a cheque, it is valid for three months from its date.",
+        "tip": "A DD is drawn by a bank on a bank, and the buyer pays first. A cheque is drawn by a customer, and payment depends on his balance."
+      },
+      {
+        "name": "Positive Pay System",
+        "what": "Re-confirming the details of a high-value cheque with the bank.",
+        "explain": "Positive Pay was started on 1 January 2021 to stop cheque fraud. After issuing a large cheque, the drawer gives the bank its key details, such as cheque number, date, payee name and amount, through net banking, the app or the branch. When the cheque comes for clearing, the bank matches it with these details and flags any mismatch. NPCI developed the system.",
+        "tip": "It applies to cheques above a set amount, and banks may make it compulsory for larger ones. Check your bank or rbi.org.in for the current amounts."
+      }
+    ],
+    "example": {
+      "intro": "This example applies the three-month validity rule and the Section 138 time limits to one cheque.",
+      "text": "Question: Meena gets a cheque dated 10 January 2027\nfrom Ravi for a loan he owes. She deposits it on\n20 March 2027. On 22 March her bank tells her it has\nbounced for insufficient funds.\n(a) Was the cheque valid on 20 March?\n(b) What must she do next, and by when?\n\n(a) A cheque is valid for 3 months from its date.\n    10 January + 3 months = 10 April 2027.\n    20 March is before that. The cheque was valid.\n    Had she deposited it on 20 April, it would be\n    stale and Section 138 would not apply.\n\n(b) Step 1: Send Ravi a written notice within\n    30 days of 22 March, that is by 21 April.\n    Step 2: Ravi has 15 days from the day he\n    receives the notice to pay.\n    Step 3: If he does not pay, Meena can file a\n    complaint within one month after those 15 days.\n\nAnswer: Valid. Notice within 30 days, wait 15 days,\nthen complain within one month."
+    },
+    "table": {
+      "title": "Promissory note, bill of exchange and cheque",
+      "head": [
+        "Point",
+        "Promissory note",
+        "Bill of exchange",
+        "Cheque"
+      ],
+      "rows": [
+        [
+          "Section",
+          "4",
+          "5",
+          "6"
+        ],
+        [
+          "Nature",
+          "Promise to pay",
+          "Order to pay",
+          "Order to pay"
+        ],
+        [
+          "Parties",
+          "2: maker, payee",
+          "3: drawer, drawee, payee",
+          "3: drawer, drawee, payee"
+        ],
+        [
+          "Who writes it",
+          "Debtor",
+          "Creditor",
+          "Account holder"
+        ],
+        [
+          "Drawee",
+          "None",
+          "Any person",
+          "Always a bank"
+        ],
+        [
+          "Acceptance",
+          "Not needed",
+          "Needed",
+          "Not needed"
+        ],
+        [
+          "Payable",
+          "On demand or later",
+          "On demand or later",
+          "Only on demand"
+        ],
+        [
+          "Crossing",
+          "Not possible",
+          "Not possible",
+          "Possible"
+        ]
+      ]
+    },
+    "shortcuts": [
+      "Sections 4, 5, 6: promissory note, bill of exchange, cheque, in that order.",
+      "Section 138 chain: 30 days to send notice, 15 days to pay, one month to complain.",
+      "Cheque and demand draft validity: three months from the date on the instrument.",
+      "General crossing is Section 123, special crossing is Section 124.",
+      "Bearer moves by delivery. Order moves by endorsement and delivery."
+    ],
+    "mistakes": [
+      "Saying a cheque needs acceptance by the bank. Only a bill of exchange needs acceptance by the drawee.",
+      "Writing cheque validity as six months. It has been three months since 1 April 2012.",
+      "Naming the account holder as the drawee. The account holder is the drawer and the bank is the drawee."
+    ],
+    "task": "Take a blank sheet and draw a sample cheque. Label the drawer, drawee, payee, date, MICR band and the place for crossing. Next to it write the Section 138 timeline as three boxes with the number of days in each. Then list four kinds of endorsement with a four-word example for each.",
+    "questions": [
+      {
+        "q": "How many parties are there to a promissory note?",
+        "options": [
+          "One",
+          "Two",
+          "Three",
+          "Four"
+        ],
+        "answer": 1,
+        "why": "A promissory note has two parties: the maker, who promises to pay, and the payee, who receives the money."
+      },
+      {
+        "q": "For how long is a cheque valid from the date written on it?",
+        "options": [
+          "One month",
+          "Six months",
+          "One year",
+          "Three months"
+        ],
+        "answer": 3,
+        "why": "A cheque is valid for three months from its date. RBI reduced this from six months with effect from 1 April 2012."
+      },
+      {
+        "q": "A cheque has two parallel lines across its face with the words State Bank of India written between them. This is a",
+        "options": [
+          "Special crossing",
+          "General crossing",
+          "Blank endorsement",
+          "Restrictive endorsement"
+        ],
+        "answer": 0,
+        "why": "A crossing that names a bank is a special crossing under Section 124. The cheque can be collected only through that bank."
+      },
+      {
+        "q": "Under Section 138, within how many days of learning that the cheque has bounced must the payee send a written notice to the drawer?",
+        "options": [
+          "7 days",
+          "15 days",
+          "30 days",
+          "60 days"
+        ],
+        "answer": 2,
+        "why": "The payee must send the notice within 30 days of getting the bank's return information. The drawer then has 15 days to pay."
+      },
+      {
+        "q": "Which of these statements is NOT correct?",
+        "options": [
+          "The drawee of a cheque is always a bank",
+          "A cheque must be accepted by the drawee bank before it is paid",
+          "A promissory note is written by the debtor",
+          "A demand draft cannot be made payable to bearer"
+        ],
+        "answer": 1,
+        "why": "A cheque needs no acceptance. Acceptance by the drawee is a feature of a bill of exchange, so the second statement is wrong."
+      }
+    ],
+    "prompt": "Describe six short situations with a cheque, promissory note or bill of exchange, one at a time. Ask me to name the instrument, the parties and any rule that applies, then tell me exactly which point I got wrong."
+  },
+  {
+    "n": 20,
+    "goal": "classify ATMs by owner and label, compare debit, credit and prepaid cards, and explain how contactless payment and tokenisation keep a card safe.",
+    "lesson": [
+      "An ATM, or Automated Teller Machine, lets you use your bank account without a teller. Cards let you pay without cash. Together they are the most used banking channel in India, so exams ask who owns each kind of ATM, which body runs which card network, and what the newer safety terms mean. The questions are factual, and most can be answered in one line.",
+      "Sort every ATM question by two labels: who owns the machine and whose name is on it. Sort every card question by whose money is being spent: your own balance, the bank's credit, or money loaded earlier. For a network question, separate the issuer, which is the bank that gives the card, from the network, such as RuPay or Visa, that carries the transaction.",
+      "Mains turns these into statement sets and adds the rules, such as who may set up white-label ATMs and under which Act, or what a merchant can store after tokenisation. Free transaction counts, cash limits and charges are revised often, so do not learn old numbers from books. Learn the structure and read the latest RBI circular summary before the exam."
+    ],
+    "topics": [
+      {
+        "name": "Types of ATMs",
+        "what": "ATMs are grouped by location, by owner and by label.",
+        "explain": "An onsite ATM stands inside or next to a bank branch. An offsite ATM stands elsewhere, such as a market or a station. By owner, a machine can belong to the bank, to a service provider or to a non-bank company. Books also list colour labels, such as green label for agriculture and pink label for women. NPCI's National Financial Switch links the ATMs of different banks.",
+        "tip": "HSBC set up India's first ATM, in Mumbai in 1987. The National Financial Switch is why your card works at another bank's ATM."
+      },
+      {
+        "name": "White-label and brown-label ATMs",
+        "what": "White-label ATMs belong to non-banks. Brown-label ATMs are outsourced by banks.",
+        "explain": "A white-label ATM is owned and run by a non-bank company that RBI has authorised under the Payment and Settlement Systems Act, 2007. It carries no bank's logo, and cards of any bank work on it. In a brown-label ATM, a service provider owns the machine and the site, while the sponsor bank supplies cash and network links. It carries that bank's logo.",
+        "tip": "White means no bank brand. Brown means the bank's brand on someone else's machine. Check the logo in the question first."
+      },
+      {
+        "name": "Micro ATMs",
+        "what": "Small handheld devices used by bank agents in villages.",
+        "explain": "A micro ATM is a portable device carried by a business correspondent, who is an agent of a bank. The customer proves identity with a card and PIN or with Aadhaar and a fingerprint. The agent then pays out or accepts cash from his own cash box, and the customer's account is updated at once. It brings basic banking to places with no branch.",
+        "tip": "A micro ATM does not store or dispense notes itself. The business correspondent hands over the cash."
+      },
+      {
+        "name": "Cash deposit machines",
+        "what": "Machines that accept cash and credit your account at once.",
+        "explain": "A cash deposit machine, or CDM, lets you put notes into your account without filling a slip or standing in a queue. It counts the notes, checks them and credits the account immediately. A cash recycler machine does both jobs: it accepts deposits and also pays out the same notes to people withdrawing. Many machines allow deposit with only the account number.",
+        "tip": "CDM only takes cash. A recycler takes and gives cash. Deposit limits and charges differ by bank, so check your bank's site."
+      },
+      {
+        "name": "Debit cards",
+        "what": "Cards that spend money directly from your own bank account.",
+        "explain": "A debit card is linked to your savings or current account. When you withdraw cash or pay at a shop, the money leaves your account at once. You cannot spend more than your balance, and there is no interest because nothing is borrowed. Cards now carry an EMV chip and need a PIN, which is much harder to copy than the old magnetic stripe.",
+        "tip": "Debit means your money, pay now. The number of free ATM transactions each month is set by RBI and revised, so check rbi.org.in."
+      },
+      {
+        "name": "Credit cards",
+        "what": "Cards that let you spend the bank's money up to a limit.",
+        "explain": "With a credit card the issuer pays the shop and you repay later. Each card has a credit limit. If you pay the full bill by the due date, no interest is charged for that interest-free period. If you pay only the minimum amount due, interest is charged on the rest at a high rate. Late or missed payments lower your credit score.",
+        "tip": "Credit means the bank's money, pay later. Paying only the minimum due avoids a late fee but not the interest."
+      },
+      {
+        "name": "Prepaid cards",
+        "what": "Cards loaded with money in advance and spent up to that amount.",
+        "explain": "A prepaid card is a Prepaid Payment Instrument, or PPI. You or your employer load money first and then spend only up to that value. It need not be linked to a bank account. Gift cards, travel forex cards, meal cards and metro cards are examples. Banks and RBI-authorised non-bank companies can issue them. The balance earns no interest.",
+        "tip": "Prepaid means pay first, spend later. Loading and balance limits depend on the level of KYC and are revised, so check rbi.org.in."
+      },
+      {
+        "name": "RuPay, Visa and Mastercard",
+        "what": "Card networks that carry a transaction between the two banks.",
+        "explain": "A card network connects the shop's bank with the card holder's bank and sets the rules. RuPay is India's own network, launched by NPCI in 2012. Its name joins rupee and payment. Visa and Mastercard are American networks used worldwide. The network does not issue the card or lend money. Your bank is the issuer. RuPay credit cards can also be linked to UPI.",
+        "tip": "RuPay belongs to NPCI, not to RBI or the government. Issuer and network are different: SBI issues, RuPay carries."
+      },
+      {
+        "name": "Contactless payments",
+        "what": "Paying by tapping a card or phone near the machine.",
+        "explain": "A contactless card has a small antenna and a wave symbol printed on it. It uses Near Field Communication, or NFC, a radio link that works over a few centimetres. You tap the card on the terminal and the payment goes through. For small amounts no PIN is needed. Above the limit set by RBI, you must still enter the PIN.",
+        "tip": "The technology asked is NFC. The no-PIN limit has been raised in the past, so check the current figure on rbi.org.in."
+      },
+      {
+        "name": "POS machines",
+        "what": "Terminals at shops that accept card payments.",
+        "explain": "POS means Point of Sale. The shopkeeper gets the terminal from an acquirer bank. When you swipe, dip or tap your card, the terminal sends the request through the card network to your bank, which approves or rejects it. The fee the shopkeeper pays on each card sale is called the Merchant Discount Rate, or MDR. Some shops also give cash from a POS terminal.",
+        "tip": "The issuer is the customer's bank and the acquirer is the merchant's bank. MDR is paid by the merchant, not by the customer."
+      },
+      {
+        "name": "Card tokenisation",
+        "what": "Replacing the real card number with a code called a token.",
+        "explain": "When you save a card on a shopping site, the site now stores a token in place of your 16-digit card number. The token is unique for that card and that merchant, so it is useless if stolen. Card networks create the token with your consent. Since 1 October 2022, merchants and payment aggregators in India cannot store actual card details.",
+        "tip": "Tokenisation is free for the customer and is done only with consent. Only the card network and the issuing bank can keep the real card number."
+      }
+    ],
+    "example": {
+      "intro": "This example shows how to solve a statement question on ATM labels by checking owner and logo.",
+      "text": "Question: Which statements are correct?\n1. A white-label ATM is owned by a non-bank company.\n2. A brown-label ATM shows the logo of the sponsor\n   bank.\n3. A micro ATM is a large machine kept in a bank\n   branch.\n(a) 1 only   (b) 1 and 2   (c) 2 and 3   (d) All\n\nStep 1: Test owner. White-label = non-bank owner,\n        authorised by RBI. Statement 1 is correct.\n\nStep 2: Test logo. Brown-label = machine of a service\n        provider, but cash and brand of the bank.\n        Statement 2 is correct.\n\nStep 3: Test the third. A micro ATM is a handheld\n        device with a business correspondent, used\n        where there is no branch. Statement 3 is wrong.\n\nAnswer: (b) 1 and 2.\n\nMethod: one wrong statement removes two options at\nonce. Here statement 3 removes (c) and (d)."
+    },
+    "table": {
+      "title": "Debit, credit and prepaid cards",
+      "head": [
+        "Point",
+        "Debit card",
+        "Credit card",
+        "Prepaid card"
+      ],
+      "rows": [
+        [
+          "Whose money",
+          "Your account balance",
+          "Issuer's money",
+          "Money loaded earlier"
+        ],
+        [
+          "Timing",
+          "Pay now",
+          "Pay later",
+          "Pay before"
+        ],
+        [
+          "Bank account link",
+          "Needed",
+          "Not needed",
+          "Not needed"
+        ],
+        [
+          "Spending limit",
+          "Account balance",
+          "Credit limit",
+          "Loaded amount"
+        ],
+        [
+          "Interest",
+          "None",
+          "On unpaid dues",
+          "None"
+        ],
+        [
+          "Effect on credit score",
+          "None",
+          "Yes",
+          "None"
+        ],
+        [
+          "Example",
+          "ATM cum debit card",
+          "RuPay credit card",
+          "Gift or travel card"
+        ]
+      ]
+    },
+    "shortcuts": [
+      "White label: non-bank owner, no bank logo. Brown label: outsourced machine, bank's logo.",
+      "Debit is pay now, credit is pay later, prepaid is pay before.",
+      "RuPay = NPCI, 2012. Contactless = NFC. Shop fee = MDR.",
+      "Issuer is the card holder's bank. Acquirer is the merchant's bank. The network sits between them.",
+      "Tokenisation: merchants store a token, never the real card number."
+    ],
+    "mistakes": [
+      "Saying RBI owns or runs white-label ATMs. RBI only authorises the non-bank operators.",
+      "Calling RuPay a product of RBI or SBI. It is the card network of NPCI.",
+      "Learning old numbers for free ATM transactions or tap-and-pay limits. These are revised, so check the latest RBI rule."
+    ],
+    "task": "Take any debit or credit card at home and write down, without noting the card number, which bank issued it, which network logo it carries, and whether it has the contactless wave symbol. Then write one line each on what would happen if you used it at a white-label ATM, a POS terminal and a shopping site that saves cards.",
+    "questions": [
+      {
+        "q": "RuPay, India's own card network, was launched by",
+        "options": [
+          "Reserve Bank of India",
+          "State Bank of India",
+          "National Payments Corporation of India",
+          "Indian Banks' Association"
+        ],
+        "answer": 2,
+        "why": "RuPay was launched by NPCI in 2012 as India's domestic card network."
+      },
+      {
+        "q": "An ATM that is owned and operated by a non-bank company and carries no bank's logo is a",
+        "options": [
+          "White-label ATM",
+          "Brown-label ATM",
+          "Micro ATM",
+          "Onsite ATM"
+        ],
+        "answer": 0,
+        "why": "White-label ATMs are set up by non-bank companies authorised by RBI. A brown-label ATM carries the sponsor bank's logo."
+      },
+      {
+        "q": "Which technology lets you pay by tapping a card on a terminal?",
+        "options": [
+          "MICR",
+          "OCR",
+          "USSD",
+          "NFC"
+        ],
+        "answer": 3,
+        "why": "Contactless cards use Near Field Communication, a radio link that works over a few centimetres."
+      },
+      {
+        "q": "After card tokenisation, what does an online merchant store for a saved card?",
+        "options": [
+          "The full card number and expiry date",
+          "A token that stands in place of the card number",
+          "The card PIN in coded form",
+          "The CVV printed on the back"
+        ],
+        "answer": 1,
+        "why": "The merchant keeps only a token unique to that card and merchant. Actual card details stay with the card network and the issuer."
+      },
+      {
+        "q": "Read the statements. A: Non-bank companies set up white-label ATMs with authorisation under the Payment and Settlement Systems Act, 2007. B: The Merchant Discount Rate is paid by the card holder. C: A prepaid card must be linked to a savings account. Which are correct?",
+        "options": [
+          "A only",
+          "A and B only",
+          "B and C only",
+          "A, B and C"
+        ],
+        "answer": 0,
+        "why": "Only A is correct. MDR is paid by the merchant, and a prepaid card works on loaded money without a bank account link."
+      }
+    ],
+    "prompt": "Quiz me on ATM and card banking with eight statement questions, one at a time, each with three statements. After my answer, mark each statement true or false and give the one fact that decides it."
+  },
+  {
+    "n": 21,
+    "goal": "pick the right payment system for a given need and state who runs it, how it settles and which code it uses.",
+    "lesson": [
+      "A payment system is the set of rules, institutions and technology that moves money from the payer to the payee. India has many: NEFT, RTGS, IMPS, UPI, NACH and more. Exams ask about them every year because they are a banker's daily tools and change often. Questions cover the operator, the launch year, the settlement method, the full form and the code needed.",
+      "Fix four labels for each system. Who runs it: RBI or NPCI. How it settles: one by one in real time, or in batches. Who uses it: a person, a company making bulk payments, or a bank agent. What it needs: an IFSC, a mobile number, a UPI ID or Aadhaar. Draw one table with these labels and most questions become a lookup.",
+      "Mains combines systems in statement sets, asks which system fits a situation, and tests replaced systems, such as ECS giving way to NACH. Limits, timings and charges are revised from time to time by RBI and NPCI. Learn only the long-standing ones, such as the RTGS minimum, and check the rest on rbi.org.in and npci.org.in in the last month before your exam."
+    ],
+    "topics": [
+      {
+        "name": "NEFT",
+        "what": "RBI's system that moves money between banks in half-hourly batches.",
+        "explain": "National Electronic Funds Transfer began in 2005 and is run by RBI. Requests are collected and settled together in batches every half hour, so the money arrives after a short wait, not instantly. This is called deferred net settlement. RBI sets no minimum or maximum amount. NEFT has worked round the clock on all days since 16 December 2019. You need the payee's account number and IFSC.",
+        "tip": "NEFT is batch and net. If the question says half-hourly batches, the answer is NEFT."
+      },
+      {
+        "name": "RTGS",
+        "what": "RBI's system for large payments settled one by one at once.",
+        "explain": "Real Time Gross Settlement began in 2004 and is run by RBI. Real time means the payment is processed at once. Gross means each payment is settled separately, not bundled with others. It is meant for large payments: the minimum is Rs 2 lakh and there is no upper limit. RTGS has been open round the clock on all days since 14 December 2020.",
+        "tip": "Rs 2 lakh is the minimum for RTGS, not the maximum. For an amount below Rs 2 lakh, RTGS is never the answer."
+      },
+      {
+        "name": "IMPS",
+        "what": "NPCI's instant, round-the-clock transfer service for small payments.",
+        "explain": "Immediate Payment Service was launched by NPCI in November 2010. It moves money between bank accounts instantly at any hour of any day, through mobile banking, net banking or an ATM. You can send to an account number with IFSC, or to a mobile number with an MMID, which is a seven-digit Mobile Money Identifier. UPI is built on the IMPS network.",
+        "tip": "IMPS was the first instant 24x7 system. Its per-transaction limit is set by NPCI and has been raised before, so check npci.org.in."
+      },
+      {
+        "name": "UPI",
+        "what": "NPCI's mobile system that pays instantly using a simple UPI ID.",
+        "explain": "Unified Payments Interface was launched by NPCI on 11 April 2016. It links one or more bank accounts to a mobile app. You pay with a Virtual Payment Address, or UPI ID, such as ravi@bank, so the payee never sees your account number. Each payment is approved with a UPI PIN. It works all day, every day, and can also collect money on request.",
+        "tip": "UPI needs no IFSC and no account number from the payer's side. Transaction limits differ by category, so check npci.org.in."
+      },
+      {
+        "name": "UPI Lite and UPI 123PAY",
+        "what": "UPI Lite is for small quick payments. UPI 123PAY is for feature phones.",
+        "explain": "UPI Lite, launched in 2022, keeps a small balance on your phone app. Small payments are made from it without entering the UPI PIN, which makes them faster and reduces the load on bank servers. UPI 123PAY, also launched in 2022, lets people with basic feature phones use UPI without internet, for example through a phone call to an IVR number or a missed call.",
+        "tip": "Lite means low value without PIN. 123PAY means feature phone without internet. The UPI Lite limits are revised, so check npci.org.in."
+      },
+      {
+        "name": "BHIM",
+        "what": "NPCI's own UPI app, named after Dr Bhimrao Ambedkar.",
+        "explain": "BHIM stands for Bharat Interface for Money. It was launched on 30 December 2016 as a simple app for sending and receiving money through UPI. Any customer of a bank that is live on UPI can use it. BHIM is an app, while UPI is the system behind it. Other apps, such as those of banks and private companies, use the same UPI system.",
+        "tip": "UPI is the platform and BHIM is one app on it. Examiners test this by calling BHIM a payment system of RBI, which is wrong."
+      },
+      {
+        "name": "Aadhaar Enabled Payment System",
+        "what": "Banking through a bank agent using Aadhaar number and fingerprint.",
+        "explain": "AePS is run by NPCI. A customer whose account is linked with Aadhaar goes to a business correspondent, names the bank, gives the Aadhaar number and puts a finger on the scanner. No card, PIN or signature is needed. The services are cash withdrawal, cash deposit, balance enquiry, mini statement and Aadhaar to Aadhaar fund transfer.",
+        "tip": "AePS needs three things: Aadhaar number, bank name and biometric. It works on a micro ATM with a business correspondent."
+      },
+      {
+        "name": "NACH",
+        "what": "NPCI's system for bulk, repeated payments between banks.",
+        "explain": "The National Automated Clearing House handles payments that are many in number and repeat on a schedule. NACH Credit is used by one payer to pay many people, such as salary, pension, dividend and subsidy. NACH Debit is used by one collector to take money from many accounts, such as loan instalments, insurance premiums and SIPs. It has run on all days since 1 August 2021.",
+        "tip": "One to many or many to one, repeated and in bulk, means NACH. The customer's standing permission for a debit is called a mandate."
+      },
+      {
+        "name": "ECS",
+        "what": "RBI's older bulk payment system, now replaced by NACH.",
+        "explain": "Electronic Clearing Service was started by RBI in the 1990s for bulk payments. ECS Credit paid salaries and dividends, and ECS Debit collected bills and loan instalments. It ran through many local clearing houses, which made it slow and uneven. ECS has been discontinued and its work has moved to NACH, which is one central system run by NPCI.",
+        "tip": "If an old book says ECS mandate, read it as NACH mandate. A question asking what replaced ECS has NACH as the answer."
+      },
+      {
+        "name": "Bharat Bill Payment System",
+        "what": "One common platform for paying all kinds of bills.",
+        "explain": "The Bharat Bill Payment System, or BBPS, was planned by RBI and is run by NPCI Bharat BillPay Limited, a subsidiary of NPCI. It lets you pay electricity, water, gas, phone, insurance, loan and school fee bills through any bank, app or agent, with an instant receipt. The central unit sets the standards and operating units handle billers and customers. It is now branded as Bharat Connect.",
+        "tip": "BBPS is for bills only, not for person to person transfers. The idea came from RBI and the operator is an NPCI subsidiary."
+      },
+      {
+        "name": "FASTag",
+        "what": "A windscreen tag that pays highway toll without stopping.",
+        "explain": "FASTag is a sticker fixed on the windscreen of a vehicle. It uses Radio Frequency Identification, or RFID. A reader at the toll plaza scans the tag and the toll is cut from the linked prepaid or bank account. It works under the National Electronic Toll Collection programme, built by NPCI for the highways authority. One tag is meant for one vehicle only.",
+        "tip": "FASTag technology is RFID, not NFC and not QR. The programme name asked is NETC."
+      },
+      {
+        "name": "QR code payments",
+        "what": "Paying by scanning a square code with a phone camera.",
+        "explain": "QR means Quick Response. The square pattern holds the payee's details. A static QR, like the printed one at a tea stall, stays the same and you type the amount. A dynamic QR is created for each bill and already holds the amount. Bharat QR is a common code that works across card networks and UPI, so a shop needs only one code.",
+        "tip": "Scanning a QR code is only for paying. You never need to scan a code or enter your PIN to receive money."
+      },
+      {
+        "name": "Mobile wallets",
+        "what": "Phone apps that hold money loaded in advance.",
+        "explain": "A mobile wallet is a prepaid payment instrument on your phone. You load money from a bank account or card and then pay shops or other users from that balance. Banks and RBI-authorised non-bank companies issue wallets. The balance earns no interest and is not a bank deposit. Wallets with full KYC can send and receive money through UPI.",
+        "tip": "Wallet money is loaded first, so it is prepaid. UPI moves money straight from the bank account with nothing loaded."
+      },
+      {
+        "name": "Internet and mobile banking",
+        "what": "Using bank services through a website or a phone app.",
+        "explain": "Internet banking works through the bank's website with a user ID and password. Mobile banking works through the bank's app. Both let you check balances, transfer money, open deposits and pay bills. Each payment needs a second check, such as an OTP. People without internet can dial *99# from a basic phone, a service of NPCI based on USSD.",
+        "tip": "The code *99# is asked often. It works on USSD, which needs a mobile signal but not an internet connection."
+      },
+      {
+        "name": "Central Bank Digital Currency (Digital Rupee)",
+        "what": "Digital form of the rupee, issued by RBI itself.",
+        "explain": "The Digital Rupee, written e-rupee, is legal tender issued by RBI in digital form. It is a liability of RBI, just like a paper note, and not of any bank. RBI began a wholesale pilot for banks on 1 November 2022 and a retail pilot for the public on 1 December 2022. It is kept in a digital wallet and earns no interest.",
+        "tip": "The e-rupee is not a cryptocurrency and not a bank deposit. UPI moves bank money, while the e-rupee is central bank money."
+      },
+      {
+        "name": "IFSC, MICR and SWIFT codes",
+        "what": "Codes that identify a bank branch for different kinds of payments.",
+        "explain": "IFSC, the Indian Financial System Code, has 11 characters. The first four letters show the bank, the fifth is zero and the last six show the branch. It is used in NEFT, RTGS and IMPS. MICR is a nine-digit code printed on cheques: three digits each for city, bank and branch. A SWIFT code has 8 or 11 characters and is used for international transfers.",
+        "tip": "IFSC is 11 and alphanumeric, MICR is 9 and only digits. MICR stands for Magnetic Ink Character Recognition."
+      }
+    ],
+    "example": {
+      "intro": "This example shows how to choose a payment system by testing each one against the facts in the question.",
+      "text": "Question: Suresh must send Rs 1,50,000 from his\naccount in Patna to a supplier's account in Surat\nat 10 pm on a Sunday. Which of these cannot be used?\n(a) NEFT  (b) RTGS  (c) IMPS  (d) None, all can be used\n\nStep 1: Note the facts. Amount Rs 1.5 lakh. Time is\n        late night on a holiday.\n\nStep 2: Test the time. NEFT, RTGS and IMPS all run\n        24 hours on all days. Time removes nothing.\n\nStep 3: Test the amount.\n        NEFT: no minimum set by RBI. Allowed.\n        RTGS: minimum Rs 2 lakh. Rs 1.5 lakh is\n        below it. Not allowed.\n        IMPS: meant for small instant payments.\n        Allowed.\n\nAnswer: (b) RTGS.\n\nExtra: the supplier's IFSC is SBIN0001234.\nSBIN = bank, 0 = fixed fifth character,\n001234 = branch. Total 11 characters."
+    },
+    "table": {
+      "title": "Main payment systems compared",
+      "head": [
+        "System",
+        "Run by",
+        "Settlement",
+        "Remember"
+      ],
+      "rows": [
+        [
+          "NEFT",
+          "RBI",
+          "Half-hourly batches, net",
+          "2005, no minimum amount"
+        ],
+        [
+          "RTGS",
+          "RBI",
+          "Real time, one by one",
+          "2004, minimum Rs 2 lakh"
+        ],
+        [
+          "IMPS",
+          "NPCI",
+          "Instant",
+          "2010, uses MMID or IFSC"
+        ],
+        [
+          "UPI",
+          "NPCI",
+          "Instant",
+          "2016, UPI ID and UPI PIN"
+        ],
+        [
+          "NACH",
+          "NPCI",
+          "Bulk, in cycles",
+          "Replaced ECS"
+        ],
+        [
+          "AePS",
+          "NPCI",
+          "Instant",
+          "Aadhaar and fingerprint"
+        ],
+        [
+          "BBPS",
+          "NPCI subsidiary",
+          "Bill by bill",
+          "Bills only"
+        ],
+        [
+          "FASTag (NETC)",
+          "NPCI",
+          "Per toll crossing",
+          "RFID tag"
+        ]
+      ]
+    },
+    "shortcuts": [
+      "RBI runs only two of the big retail and large-value systems: NEFT and RTGS. Almost everything else is NPCI.",
+      "RTGS before NEFT: 2004 then 2005. IMPS 2010, UPI 2016.",
+      "IFSC 11 characters, MICR 9 digits, SWIFT 8 or 11 characters.",
+      "FASTag is RFID, contactless cards are NFC, phone banking without internet is USSD.",
+      "ECS is gone. Bulk and repeated payments now go through NACH."
+    ],
+    "mistakes": [
+      "Saying NEFT is real time. NEFT settles in half-hourly batches, and only RTGS settles each payment at once.",
+      "Calling the Digital Rupee a cryptocurrency or a product of NPCI. It is legal tender issued by RBI.",
+      "Treating Rs 2 lakh as the upper limit of RTGS. It is the minimum, and there is no upper limit."
+    ],
+    "task": "Write ten everyday situations, such as paying a tea stall, receiving a pension, paying toll, paying an electricity bill, sending Rs 5 lakh to a builder, and withdrawing cash in a village with no ATM. Against each write the best payment system and the one feature that makes it fit. Then write the IFSC of your own branch and split it into its three parts.",
+    "questions": [
+      {
+        "q": "Which organisation developed and runs UPI?",
+        "options": [
+          "Reserve Bank of India",
+          "National Payments Corporation of India",
+          "Indian Banks' Association",
+          "State Bank of India"
+        ],
+        "answer": 1,
+        "why": "UPI was launched by NPCI in April 2016. RBI regulates it but does not run it."
+      },
+      {
+        "q": "How many characters does an IFSC have?",
+        "options": [
+          "11",
+          "9",
+          "8",
+          "16"
+        ],
+        "answer": 0,
+        "why": "IFSC has 11 characters: four letters for the bank, a zero, and six characters for the branch. MICR has 9 digits."
+      },
+      {
+        "q": "What is the minimum amount that can be sent through RTGS?",
+        "options": [
+          "Rs 1 lakh",
+          "Rs 50,000",
+          "No minimum",
+          "Rs 2 lakh"
+        ],
+        "answer": 3,
+        "why": "RTGS is for large payments with a minimum of Rs 2 lakh and no upper limit. NEFT has no minimum."
+      },
+      {
+        "q": "A company pays monthly salary to 4,000 employees who have accounts in many banks. Which system, which replaced ECS, is built for this?",
+        "options": [
+          "AePS",
+          "BBPS",
+          "NACH",
+          "UPI Lite"
+        ],
+        "answer": 2,
+        "why": "NACH Credit handles bulk, repeated payments such as salaries, pensions and dividends. It took over this work from ECS."
+      },
+      {
+        "q": "Read the statements. A: NEFT settles payments in half-hourly batches. B: The Digital Rupee is a liability of the commercial bank that gives the wallet. C: UPI 123PAY is meant for feature phone users. Which are correct?",
+        "options": [
+          "A only",
+          "B and C only",
+          "A and C only",
+          "A, B and C"
+        ],
+        "answer": 2,
+        "why": "A and C are correct. B is wrong because the Digital Rupee is issued by RBI and is a liability of RBI, like a bank note."
+      }
+    ],
+    "prompt": "Give me a payment situation with an amount, a time and what the payer has, such as only Aadhaar or only a feature phone. Ask me which system fits and why. Do eight rounds and correct the label I got wrong each time."
+  },
+  {
+    "n": 22,
+    "goal": "match each banking law to its year and purpose, and explain how KYC, AML and credit reporting work in a bank.",
+    "lesson": [
+      "Banks in India work inside a frame of laws. One law creates the regulator, one licenses banks, others deal with foreign exchange, money laundering, loan recovery and payments. Compliance means following these laws and the rules made under them. The exam asks the year of each Act, what it does, which body enforces it and a few well-known section numbers.",
+      "Learn each Act as a row with four cells: name, year, what problem it solves, and who enforces it. Arrange the rows by year, from 1881 to 2016, so the order itself becomes a memory aid. For KYC and AML, learn the flow: identify the customer, verify the documents, rate the risk, watch the transactions and report anything suspicious to the Financial Intelligence Unit.",
+      "Mains goes beyond years. It asks which Act an authority draws a power from, such as RBI licensing banks under the Banking Regulation Act, or which tribunal hears a case. It also pairs Acts that share a year, like PMLA and SARFAESI in 2002. Read the question for the action being described, then match the Act. Skip questions on very recent amendments you have not read."
+    ],
+    "topics": [
+      {
+        "name": "Banking Regulation Act, 1949",
+        "what": "The main law that licenses and regulates banks in India.",
+        "explain": "This Act came into force on 16 March 1949 as the Banking Companies Act and got its present name in 1966, when it was extended to cooperative banks. Section 5(b) defines banking as accepting deposits from the public for lending or investment. Section 22 requires a licence from RBI. Section 24 deals with the Statutory Liquidity Ratio. Section 35A lets RBI give directions to banks.",
+        "tip": "SLR comes from this Act, while CRR for scheduled banks comes from the RBI Act. That split is a regular Mains trap."
+      },
+      {
+        "name": "RBI Act, 1934",
+        "what": "The law that set up the Reserve Bank and gives it its powers.",
+        "explain": "The Reserve Bank of India Act was passed in 1934, and RBI began work on 1 April 1935. The Act gives RBI the sole right to issue bank notes, makes it banker to the government and lets it hold the cash reserves of banks. Section 42 covers the Cash Reserve Ratio. Banks listed in its Second Schedule are called scheduled banks. A 2016 amendment created the Monetary Policy Committee.",
+        "tip": "Act in 1934, started in 1935, nationalised in 1949. Keep the three years in a line."
+      },
+      {
+        "name": "SBI Act, 1955",
+        "what": "The law that turned the Imperial Bank into State Bank of India.",
+        "explain": "The State Bank of India Act, 1955 created SBI on 1 July 1955 by taking over the Imperial Bank of India. The aim was to carry banking to rural areas, as advised by the All India Rural Credit Survey Committee. A separate Act of 1959 made several state-linked banks its subsidiaries. SBI is governed by its own Act and has its central office in Mumbai.",
+        "tip": "1 July is celebrated as SBI Day. Nationalised banks came through the Acts of 1970 and 1980, not through the SBI Act."
+      },
+      {
+        "name": "FEMA, 1999",
+        "what": "The law that manages foreign exchange dealings in India.",
+        "explain": "The Foreign Exchange Management Act, 1999 replaced the Foreign Exchange Regulation Act, 1973, known as FERA, and came into force on 1 June 2000. FERA aimed to conserve scarce foreign exchange and treated a breach as a crime. FEMA aims to manage foreign exchange and help trade, and treats a breach as a civil offence. RBI frames the rules and the Enforcement Directorate investigates violations.",
+        "tip": "R became M: regulation became management. Passed in 1999, in force from 2000."
+      },
+      {
+        "name": "Prevention of Money Laundering Act, 2002",
+        "what": "The law that punishes turning crime money into clean-looking money.",
+        "explain": "Money laundering means hiding the criminal source of money so it looks legal. PMLA was passed in 2002 and came into force on 1 July 2005. It makes laundering a crime, lets the authorities attach property bought with such money, and makes banks keep records and report certain transactions. The Enforcement Directorate investigates cases. Banks send their reports to the Financial Intelligence Unit - India.",
+        "tip": "Enforcement Directorate investigates, FIU-IND receives reports. Both work under the Ministry of Finance."
+      },
+      {
+        "name": "SARFAESI Act, 2002",
+        "what": "The law that lets banks recover secured bad loans without a court.",
+        "explain": "The full name is Securitisation and Reconstruction of Financial Assets and Enforcement of Security Interest Act, 2002. When a secured loan turns into a non-performing asset, the bank gives the borrower a 60-day notice to repay. If he fails, the bank can take possession of the security and sell it without going to court. Agricultural land is kept outside the Act. Appeals go to the Debts Recovery Tribunal.",
+        "tip": "Sixty days notice, no court, not for farm land. The Act also governs Asset Reconstruction Companies and the CERSAI registry."
+      },
+      {
+        "name": "Payment and Settlement Systems Act, 2007",
+        "what": "The law that makes RBI the regulator of all payment systems.",
+        "explain": "This Act came into force in 2008. It names RBI as the authority to regulate and supervise payment systems in India. No one can start or run a payment system without authorisation from RBI. So NPCI, card networks, wallet companies and white-label ATM operators all work under this Act. It also gives legal backing to netting and makes a completed settlement final.",
+        "tip": "If the question asks under which Act a payment company or white-label ATM operator is authorised, the answer is this Act."
+      },
+      {
+        "name": "Insolvency and Bankruptcy Code, 2016",
+        "what": "One law to resolve failed companies and individuals in fixed time.",
+        "explain": "Insolvency means a borrower cannot repay his debts. The Code brings all such cases under one law with strict time limits. For a company, creditors form a committee, a resolution professional runs the company and a revival plan is sought. If none is approved, the company is liquidated. The National Company Law Tribunal hears company cases. The Insolvency and Bankruptcy Board of India is the regulator.",
+        "tip": "NCLT for companies, Debts Recovery Tribunal for individuals and partnership firms. The minimum default amount has been revised, so check ibbi.gov.in."
+      },
+      {
+        "name": "Know Your Customer (KYC)",
+        "what": "Checking the identity and address of a customer before serving him.",
+        "explain": "Under KYC, a bank collects proof of identity and address before opening an account and updates it at intervals. Officially Valid Documents include the passport, driving licence, voter identity card, proof of possessing Aadhaar and the NREGA job card. PAN or Form 60 is also taken. Records are stored in the Central KYC Registry, which gives each customer a 14-digit KYC identifier. KYC can be done by video too.",
+        "tip": "Periodic update is every 2 years for high-risk, 8 years for medium-risk and 10 years for low-risk customers. Remember 2, 8, 10."
+      },
+      {
+        "name": "Anti-Money Laundering (AML)",
+        "what": "The steps a bank takes to detect and stop money laundering.",
+        "explain": "Laundering has three stages. Placement puts crime money into the bank. Layering moves it through many transactions to hide the trail. Integration brings it back as clean money. Under AML rules a bank watches for odd patterns, such as many cash deposits just below a reporting limit, and files Suspicious Transaction Reports and Cash Transaction Reports with FIU-IND. Globally, the Financial Action Task Force sets the standards.",
+        "tip": "Order of stages: placement, layering, integration. Breaking a large sum into small deposits to avoid reporting is called smurfing or structuring."
+      },
+      {
+        "name": "Customer Due Diligence",
+        "what": "Identifying and verifying a customer and the real owner behind him.",
+        "explain": "Customer Due Diligence, or CDD, is the working part of KYC. The bank identifies the customer, verifies the documents and finds the beneficial owner, which means the real person who owns or controls the account. Customers are rated low, medium or high risk. High-risk customers, such as politically exposed persons, get Enhanced Due Diligence with more checks. Monitoring continues for as long as the account runs.",
+        "tip": "CDD is not a one-time step at account opening. It is ongoing, and the level of checking rises with the risk."
+      },
+      {
+        "name": "Credit information companies and CIBIL",
+        "what": "Companies that keep the loan repayment history of borrowers.",
+        "explain": "A credit information company, or CIC, collects data from lenders on every borrower's loans and repayments and gives a credit report and score. CICs are licensed by RBI under the Credit Information Companies (Regulation) Act, 2005. India has four: TransUnion CIBIL, Experian, Equifax and CRIF High Mark. CIBIL, set up in 2000, was the first. Its score runs from 300 to 900, and higher is better.",
+        "tip": "CIBIL is one company, not the regulator. You are entitled to one free full credit report a year from each CIC."
+      }
+    ],
+    "example": {
+      "intro": "This example shows how to match a described action to the right Act by finding the action word.",
+      "text": "Question: A bank has given a secured loan to a\nfactory in Kanpur. The loan has become an NPA. The\nbank wants to take over the mortgaged building and\nsell it without filing a court case. Under which\nAct can it do so, and what is the first step?\n(a) IBC, 2016        (b) PMLA, 2002\n(c) SARFAESI, 2002   (d) FEMA, 1999\n\nStep 1: Find the action. Enforce security on a\n        secured NPA, without a court.\n\nStep 2: Match the Acts.\n        IBC: resolution through NCLT. A tribunal\n        is involved, so not this.\n        PMLA: crime money. Not this.\n        FEMA: foreign exchange. Not this.\n        SARFAESI: enforcement of security interest\n        without court. This fits.\n\nStep 3: First step is a 60-day notice asking the\n        borrower to repay in full.\n\nAnswer: (c) SARFAESI Act, 2002, with a 60-day notice.\n\nNote: PMLA and SARFAESI are both of 2002. The year\nalone cannot answer the question. Read the action."
+    },
+    "table": {
+      "title": "Banking Acts and their years",
+      "head": [
+        "Act",
+        "Year",
+        "What it does"
+      ],
+      "rows": [
+        [
+          "Negotiable Instruments Act",
+          "1881",
+          "Cheques, bills, promissory notes"
+        ],
+        [
+          "RBI Act",
+          "1934",
+          "Sets up RBI, note issue, CRR"
+        ],
+        [
+          "Banking Regulation Act",
+          "1949",
+          "Licensing and regulation of banks, SLR"
+        ],
+        [
+          "SBI Act",
+          "1955",
+          "Creates State Bank of India"
+        ],
+        [
+          "DICGC Act",
+          "1961",
+          "Deposit insurance"
+        ],
+        [
+          "Regional Rural Banks Act",
+          "1976",
+          "Regional Rural Banks"
+        ],
+        [
+          "NABARD Act",
+          "1981",
+          "Sets up NABARD"
+        ],
+        [
+          "FEMA",
+          "1999",
+          "Foreign exchange management"
+        ],
+        [
+          "PMLA",
+          "2002",
+          "Money laundering offence"
+        ],
+        [
+          "SARFAESI Act",
+          "2002",
+          "Recovery of secured NPAs"
+        ],
+        [
+          "Credit Information Companies Act",
+          "2005",
+          "Regulates credit bureaus"
+        ],
+        [
+          "Payment and Settlement Systems Act",
+          "2007",
+          "RBI regulates payment systems"
+        ],
+        [
+          "Insolvency and Bankruptcy Code",
+          "2016",
+          "Time-bound insolvency resolution"
+        ]
+      ]
+    },
+    "shortcuts": [
+      "Year ladder: 1881, 1934, 1949, 1955, 1999, 2002, 2002, 2005, 2007, 2016.",
+      "SLR is in the Banking Regulation Act (Section 24). CRR is in the RBI Act (Section 42).",
+      "FERA 1973 was replaced by FEMA 1999. Criminal became civil.",
+      "Laundering stages in order: placement, layering, integration.",
+      "KYC update cycle: 2, 8 and 10 years for high, medium and low risk."
+    ],
+    "mistakes": [
+      "Mixing PMLA and SARFAESI because both are of 2002. One is about crime money, the other about loan recovery.",
+      "Saying SARFAESI needs a court order. Its whole point is recovery without going to court.",
+      "Calling CIBIL a government body or regulator. It is one of four credit information companies licensed by RBI."
+    ],
+    "task": "Write the Acts table from memory in year order with three columns: Act, year and purpose in five words. Then add a fourth column naming the body or tribunal linked to each, such as RBI, Enforcement Directorate, Debts Recovery Tribunal or NCLT. Check it against this chapter and rewrite only the rows you got wrong.",
+    "questions": [
+      {
+        "q": "FEMA, 1999 replaced which earlier Act?",
+        "options": [
+          "FERA, 1973",
+          "PMLA, 2002",
+          "Banking Companies Act, 1949",
+          "Foreign Trade Act, 1992"
+        ],
+        "answer": 0,
+        "why": "The Foreign Exchange Management Act, 1999 replaced the Foreign Exchange Regulation Act, 1973 and came into force on 1 June 2000."
+      },
+      {
+        "q": "To which body do banks send Suspicious Transaction Reports?",
+        "options": [
+          "Enforcement Directorate",
+          "Central Bureau of Investigation",
+          "Financial Intelligence Unit - India",
+          "SEBI"
+        ],
+        "answer": 2,
+        "why": "Banks file Suspicious and Cash Transaction Reports with FIU-IND. The Enforcement Directorate investigates laundering cases."
+      },
+      {
+        "q": "Under the SARFAESI Act, how much notice must a bank give the borrower before it takes possession of the security?",
+        "options": [
+          "15 days",
+          "30 days",
+          "90 days",
+          "60 days"
+        ],
+        "answer": 3,
+        "why": "The bank must give a 60-day demand notice. If the borrower does not repay, the bank can take possession without a court order."
+      },
+      {
+        "q": "Which authority hears insolvency cases of companies under the Insolvency and Bankruptcy Code, 2016?",
+        "options": [
+          "Debts Recovery Tribunal",
+          "National Company Law Tribunal",
+          "Securities Appellate Tribunal",
+          "Banking Ombudsman"
+        ],
+        "answer": 1,
+        "why": "NCLT is the adjudicating authority for companies and LLPs. The Debts Recovery Tribunal handles individuals and partnership firms."
+      },
+      {
+        "q": "Read the statements. A: RBI licenses banks under the Banking Regulation Act, 1949. B: Credit information companies are regulated under an Act of 2005. C: The Payment and Settlement Systems Act makes NPCI the regulator of payment systems. Which are correct?",
+        "options": [
+          "A only",
+          "A and B only",
+          "B and C only",
+          "A, B and C"
+        ],
+        "answer": 1,
+        "why": "A and B are correct. C is wrong because the Act makes RBI the regulator. NPCI is an operator that RBI has authorised."
+      }
+    ],
+    "prompt": "Describe a banking action in one line, such as a bank selling a mortgaged house or a customer hiding the source of cash. Ask me which Act applies, its year and who enforces it. Do ten rounds and keep a count of my errors."
+  },
+  {
+    "n": 23,
+    "goal": "classify any loan by its security, purpose and repayment style, name the charge a bank creates on each kind of asset, and split an EMI into interest and principal.",
+    "lesson": [
+      "Lending is the main business of a bank. A loan or advance is money given to a borrower who must repay it with interest. Exams ask how loans are classified, what security is taken, how the interest rate is fixed and how an EMI works. These questions test whether you can talk to a customer at the loan desk from your first day.",
+      "Read every loan through four questions. Is there security, which means an asset the bank can sell if the borrower fails. What is the purpose: a house, a crop, a business. How is it drawn and repaid: in one lump with instalments, or as a running limit. How is the rate set: fixed or floating, and linked to which benchmark. Then name the charge by asking who holds the asset.",
+      "Mains asks the fine differences: cash credit against overdraft, pledge against hypothecation, MCLR against an external benchmark. It also sets small sums on loan-to-value or on the interest part of an EMI. Draw the charge table once and revise it. For sums, work month by month on the outstanding balance. Do not quote interest rates or scheme limits from memory, because they change."
+    ],
+    "topics": [
+      {
+        "name": "Secured and unsecured loans",
+        "what": "A secured loan is backed by an asset. An unsecured loan is not.",
+        "explain": "In a secured loan the borrower offers an asset, called collateral or security, such as a house, gold or a fixed deposit. If he does not repay, the bank can sell it. Home, vehicle and gold loans are secured. An unsecured loan rests only on the borrower's income and record. Personal loans and credit card dues are unsecured, so their interest rates are higher.",
+        "tip": "More risk for the bank means a higher rate. In any pair, the unsecured loan will carry the higher interest."
+      },
+      {
+        "name": "Personal loans",
+        "what": "Unsecured loans to individuals for any personal need.",
+        "explain": "A personal loan can be used for a wedding, travel, medical bills or any other need, and the bank does not ask for the purpose in detail. No security is taken. The bank decides on the basis of income, job stability and credit score. The amount is paid in one lump and repaid through EMIs over a few years.",
+        "tip": "No collateral and no fixed end use are the two marks of a personal loan. In RBI's wider use, personal loans also cover home, vehicle and education loans to individuals."
+      },
+      {
+        "name": "Home loans",
+        "what": "Long-term loans to buy or build a house, secured by that house.",
+        "explain": "A home loan runs for many years and is secured by a mortgage on the house. The bank does not lend the full price. The loan-to-value ratio, or LTV, is the share of the property value that the bank may lend. If the LTV is 80% on a house worth Rs 40 lakh, the loan can be at most Rs 32 lakh. The buyer brings the rest as margin.",
+        "tip": "RBI sets LTV ceilings by loan size, so check rbi.org.in for the current slabs. Banks cannot charge a penalty when an individual prepays a floating-rate home loan."
+      },
+      {
+        "name": "Education loans",
+        "what": "Loans to students for course fees and study costs.",
+        "explain": "An education loan pays for tuition, hostel, books and travel for study in India or abroad. A parent or guardian usually signs as co-borrower. Repayment does not start at once. There is a moratorium, or repayment holiday, covering the course period and some months after it. Smaller loans are given without collateral. Students can apply to many banks through the Vidya Lakshmi portal.",
+        "tip": "Moratorium is the key word for education loans. Interest keeps adding during the moratorium, even though no instalment is due."
+      },
+      {
+        "name": "Vehicle loans",
+        "what": "Loans to buy a two-wheeler, car or commercial vehicle.",
+        "explain": "The vehicle itself is the security for a vehicle loan. The borrower keeps and uses the vehicle, and the bank has a charge on it by hypothecation. The bank's name is noted on the registration certificate. When the loan is fully repaid, the bank gives a no objection certificate and the entry is removed. The term is shorter than a home loan because a vehicle loses value fast.",
+        "tip": "Vehicle with the borrower means hypothecation, never pledge. This is the most common example asked for hypothecation."
+      },
+      {
+        "name": "Agricultural loans",
+        "what": "Loans to farmers for crops, equipment and allied activities.",
+        "explain": "A short-term crop loan pays for seed, fertiliser and labour and is repaid after harvest. A term loan pays for a tractor, a pump set or land improvement. Allied activities include dairy, poultry and fisheries. The Kisan Credit Card, started in 1998, gives the farmer a running credit limit. Farm loans count under priority sector lending, and the government gives interest subvention on some crop loans.",
+        "tip": "A crop loan turns NPA by crop seasons, not by 90 days: two seasons for short-duration crops and one season for long-duration crops."
+      },
+      {
+        "name": "Cash credit",
+        "what": "A running loan limit for a business against stock and receivables.",
+        "explain": "Cash credit is a working capital facility. The bank fixes a limit against the hypothecation of the firm's stock and the money owed by its buyers. The firm draws and repays as often as it likes within the limit. Interest is charged only on the amount actually used, for the days it is used. The drawing power moves up and down with the value of stock.",
+        "tip": "Cash credit has a separate account and is secured by stock. Interest is on the used amount, not on the full limit."
+      },
+      {
+        "name": "Overdraft",
+        "what": "Permission to draw more than the balance in an account.",
+        "explain": "In an overdraft the bank lets a customer take out more money than his account holds, up to a fixed limit. It is usually given on a current account, and also against a fixed deposit, a salary or other security. Interest is charged daily on the overdrawn amount only. Jan Dhan accounts also offer a small overdraft to eligible holders.",
+        "tip": "Overdraft rides on an existing account. Cash credit is a separate account for business against stock. Both charge interest only on the amount used."
+      },
+      {
+        "name": "Term loans",
+        "what": "Loans given for a fixed period and repaid in instalments.",
+        "explain": "A term loan is paid out in one or a few parts and repaid over a fixed schedule. Businesses take it to buy fixed assets such as land, a building or machines. Individuals take it as home, car or personal loans. Loans are often grouped as short term, up to about one year, medium term and long term. Interest is charged on the outstanding balance.",
+        "tip": "Term loan is for fixed assets and has a repayment schedule. Cash credit is for current assets and has a running limit."
+      },
+      {
+        "name": "Working capital",
+        "what": "Money a business needs to run its day-to-day operations.",
+        "explain": "Working capital pays for raw material, wages and stock until customers pay. Net working capital = current assets - current liabilities. Banks meet it through fund-based limits, such as cash credit, overdraft and bill discounting, where money is actually lent. They also give non-fund-based limits, such as a letter of credit or bank guarantee, where the bank only gives a promise to pay.",
+        "tip": "Fund-based means money leaves the bank. Non-fund-based means only a commitment. A bank guarantee is the standard example of the second."
+      },
+      {
+        "name": "Mortgage, pledge and hypothecation",
+        "what": "Three ways a bank takes a charge on a borrower's asset.",
+        "explain": "A mortgage is a charge on immovable property, such as land or a house, under the Transfer of Property Act, 1882. A pledge is on movable goods that are handed to the bank, as in a gold loan. Hypothecation is on movable goods that stay with the borrower, such as a car or stock. In all three the borrower remains the owner.",
+        "tip": "Ask whether the asset can move and who holds it. Immovable is mortgage, movable with the bank is pledge, and movable with the borrower is hypothecation."
+      },
+      {
+        "name": "MCLR and external benchmark lending",
+        "what": "Two systems for fixing the floating interest rate on bank loans.",
+        "explain": "The Marginal Cost of Funds based Lending Rate, or MCLR, began on 1 April 2016 and replaced the base rate. It is an internal rate worked out from the bank's own cost of funds. From 1 October 2019, new floating-rate retail loans and loans to small businesses must be linked to an external benchmark, such as the RBI repo rate. The loan rate is the benchmark plus a spread.",
+        "tip": "Order of systems: BPLR, base rate in 2010, MCLR in 2016, external benchmark in 2019. Repo-linked loans change faster when RBI changes the repo rate."
+      },
+      {
+        "name": "Credit scores",
+        "what": "A three-digit number that shows how safely a person repays loans.",
+        "explain": "A credit score is worked out by a credit information company from your loan and card history. The CIBIL score runs from 300 to 900, and a higher score means lower risk. It rises with on-time payments and a long clean record. It falls with missed EMIs, heavy use of credit card limits and many loan applications in a short time.",
+        "tip": "Checking your own score does not lower it. Many applications to lenders in a short time do."
+      },
+      {
+        "name": "EMI and interest rates",
+        "what": "A fixed monthly payment that covers interest and part of the principal.",
+        "explain": "EMI means Equated Monthly Instalment. The amount stays the same each month, but its make-up changes. In the early months most of it is interest. Later most of it is principal. Under the reducing balance method, interest is charged only on the amount still owed. Under the flat rate method, interest is charged on the full loan for the whole term, which costs more.",
+        "tip": "A flat rate looks lower but costs more than the same reducing rate. A fixed rate stays the same, and a floating rate moves with the benchmark."
+      }
+    ],
+    "example": {
+      "intro": "This example compares the cost of the same loan under the reducing balance and flat rate methods.",
+      "text": "Question: Asha borrows Rs 1,00,000 for 12 months at\n12% a year. Compare reducing balance and flat rate.\n\nReducing balance\nMonthly rate r = 12% / 12 = 1% = 0.01, n = 12\nEMI = P x r x (1 + r)^n / ((1 + r)^n - 1)\n(1.01)^12 = 1.126825\nEMI = 1,00,000 x 0.01 x 1.126825 / 0.126825\n    = Rs 8,884.88\nTotal paid = 8,884.88 x 12 = Rs 1,06,618.56\nInterest   = about Rs 6,619\n\nFirst EMI split:\nInterest  = 1% of 1,00,000 = Rs 1,000\nPrincipal = 8,884.88 - 1,000 = Rs 7,884.88\n\nFlat rate\nInterest = 1,00,000 x 12% x 1 year = Rs 12,000\nEMI = (1,00,000 + 12,000) / 12 = Rs 9,333.33\n\nAnswer: the flat rate costs Rs 12,000 in interest\nagainst about Rs 6,619. Same 12%, but nearly double\nthe cost. Always ask which method the lender uses."
+    },
+    "table": {
+      "title": "Types of charge on security",
+      "head": [
+        "Charge",
+        "Asset",
+        "Who holds it",
+        "Example"
+      ],
+      "rows": [
+        [
+          "Mortgage",
+          "Immovable property",
+          "Borrower",
+          "Home loan"
+        ],
+        [
+          "Equitable mortgage",
+          "Immovable property",
+          "Borrower, bank keeps title deeds",
+          "Loan against property"
+        ],
+        [
+          "Pledge",
+          "Movable goods",
+          "Bank",
+          "Gold loan"
+        ],
+        [
+          "Hypothecation",
+          "Movable goods",
+          "Borrower",
+          "Car loan, stock"
+        ],
+        [
+          "Lien",
+          "Deposits or goods already with bank",
+          "Bank",
+          "Loan against fixed deposit"
+        ],
+        [
+          "Assignment",
+          "Rights and claims",
+          "Right passes to bank",
+          "Life insurance policy, book debts"
+        ]
+      ]
+    },
+    "shortcuts": [
+      "Immovable: mortgage. Movable with bank: pledge. Movable with borrower: hypothecation.",
+      "Cash credit and overdraft: interest only on the amount used. Term loan: interest on the outstanding balance.",
+      "Rate systems in order: BPLR, base rate (2010), MCLR (2016), external benchmark (2019).",
+      "EMI interest part for a month = outstanding balance x monthly rate.",
+      "Loan amount = property value x LTV. Margin = value - loan."
+    ],
+    "mistakes": [
+      "Calling a car loan a pledge. The car stays with the borrower, so the charge is hypothecation.",
+      "Treating a flat rate and a reducing balance rate of the same percentage as equal in cost.",
+      "Saying interest on cash credit is charged on the whole sanctioned limit. It is charged only on the amount drawn."
+    ],
+    "task": "List twelve loans you can think of, such as gold loan, tractor loan, loan against fixed deposit and credit card dues. For each write secured or unsecured, the type of charge, and whether it is a term loan or a running limit. Then take a loan of Rs 2,00,000 at 12% a year with an EMI of Rs 10,000 and write the interest and principal split for the first three months.",
+    "questions": [
+      {
+        "q": "In a gold loan the borrower hands the ornaments to the bank until the loan is repaid. This charge is called",
+        "options": [
+          "Hypothecation",
+          "Mortgage",
+          "Pledge",
+          "Assignment"
+        ],
+        "answer": 2,
+        "why": "Movable goods in the possession of the lender make a pledge. Hypothecation leaves the goods with the borrower."
+      },
+      {
+        "q": "MCLR, introduced on 1 April 2016, replaced which system?",
+        "options": [
+          "Base rate",
+          "Repo-linked lending rate",
+          "Bank Rate",
+          "Call money rate"
+        ],
+        "answer": 0,
+        "why": "MCLR replaced the base rate system of 2010. The external benchmark system came later, in October 2019."
+      },
+      {
+        "q": "A trader has a cash credit limit of Rs 10 lakh and uses Rs 4 lakh for a month. On what amount is interest charged?",
+        "options": [
+          "Rs 10 lakh",
+          "Rs 6 lakh",
+          "Rs 14 lakh",
+          "Rs 4 lakh"
+        ],
+        "answer": 3,
+        "why": "In cash credit, interest is charged only on the amount actually drawn, here Rs 4 lakh, for the period it is used."
+      },
+      {
+        "q": "A bank's loan-to-value ratio for a house worth Rs 50 lakh is 75%. How much must the buyer bring from his own funds?",
+        "options": [
+          "Rs 37.5 lakh",
+          "Rs 12.5 lakh",
+          "Rs 25 lakh",
+          "Rs 7.5 lakh"
+        ],
+        "answer": 1,
+        "why": "The bank lends 75% of Rs 50 lakh, which is Rs 37.5 lakh. The buyer brings the remaining Rs 12.5 lakh as margin."
+      },
+      {
+        "q": "Vikram takes a loan of Rs 6,00,000 at 12% a year on reducing balance. His EMI is Rs 20,000. What is the interest part of his second EMI?",
+        "options": [
+          "Rs 6,000",
+          "Rs 5,860",
+          "Rs 5,800",
+          "Rs 5,720"
+        ],
+        "answer": 1,
+        "why": "Month 1 interest is 1% of 6,00,000 = 6,000, so principal repaid is 14,000. Month 2 interest is 1% of 5,86,000 = Rs 5,860."
+      }
+    ],
+    "prompt": "Act as a loan customer and describe what you want to borrow for and what asset you can offer. Ask me to name the loan type, the charge and how interest will be charged. After five customers, give me one EMI split sum and check my working."
+  },
+  {
+    "n": 24,
+    "goal": "explain the technology behind modern banking, recognise the common digital frauds, and state what a customer must do when money is taken without consent.",
+    "lesson": [
+      "Banking now runs on software, mobile apps and shared data. The same technology that makes banking quick also opens the door to fraud. Exams ask the meaning and full forms of terms like CBS, FinTech and Account Aggregator, the names of fraud methods, and the rules that protect customers. Banks want recruits who can guide a customer and spot a scam.",
+      "Split the chapter in two halves. In the technology half, learn each term with its full form, what it does and who regulates it. In the security half, learn each fraud by its channel: email, phone call, SMS or fake website. Then learn the defence that answers it, such as two-factor authentication, and the action to take after a fraud: report at once to the bank and to helpline 1930.",
+      "Mains frames these as short cases, such as a caller asking for an OTP, and asks you to name the fraud or the correct response. It also asks statement sets on RBI rules for digital lending and customer liability. New technology items come from recent news, so read RBI press releases of the last six months. Skip questions on brand-new terms you have never read about."
+    ],
+    "topics": [
+      {
+        "name": "Core Banking Solutions",
+        "what": "Central software that links all branches of a bank in real time.",
+        "explain": "CBS stands for Core Banking Solution, and CORE itself means Centralised Online Real-time Exchange. All branches work on one central database, so a deposit made in Jaipur shows at once in Kochi. You become a customer of the bank, not of one branch. ATMs, net banking, NEFT and UPI all depend on it. Finacle, BaNCS and Flexcube are well-known CBS software.",
+        "tip": "With CBS you are a customer of the bank, not the branch. Finacle is from Infosys and BaNCS is from TCS."
+      },
+      {
+        "name": "FinTech",
+        "what": "Companies that use technology to deliver financial services.",
+        "explain": "FinTech joins the words financial and technology. FinTech firms offer payments, lending, insurance and investment through apps, often in partnership with banks. A neobank, for example, is an app-only brand that works through a licensed partner bank and holds no banking licence itself. RBI lets firms test new products with real customers under limits in its regulatory sandbox, and runs the Reserve Bank Innovation Hub in Bengaluru.",
+        "tip": "A regulatory sandbox is a controlled test area with relaxed rules. A neobank is not a licensed bank in India."
+      },
+      {
+        "name": "Digital lending",
+        "what": "Giving and recovering loans fully through apps and websites.",
+        "explain": "In digital lending the borrower applies, gets approval, receives money and repays online. RBI rules say the loan must go straight from the regulated lender to the borrower's bank account, and repayments must go straight back, not through the app company's account. The borrower must get a Key Fact Statement showing the Annual Percentage Rate, which is the all-in yearly cost. A cooling-off period lets the borrower exit early.",
+        "tip": "Only a bank or NBFC can lend. The app is a Lending Service Provider, an agent of the lender. Fake loan apps skip all these rules."
+      },
+      {
+        "name": "Account Aggregator framework",
+        "what": "A consent-based system for sharing your financial data between institutions.",
+        "explain": "An Account Aggregator, or AA, is a type of NBFC licensed by RBI. With your consent it carries your data, such as bank statements, from a Financial Information Provider to a Financial Information User, such as a lender checking your loan request. The AA cannot read, store or sell the data. You can give or withdraw consent at any time. The framework went live in 2021.",
+        "tip": "The AA is data blind: it moves data but cannot see it. No consent, no data."
+      },
+      {
+        "name": "Artificial intelligence in banking",
+        "what": "Software that learns from data to do tasks that need judgement.",
+        "explain": "Banks use artificial intelligence, or AI, in chatbots that answer customers, in models that judge loan requests, and in systems that catch odd transactions and mule accounts. A mule account is one used to pass on stolen money. The Reserve Bank Innovation Hub has built an AI tool named MuleHunter.AI for this. The risks are biased decisions, weak data privacy and results that are hard to explain.",
+        "tip": "Typical exam pair: chatbot for customer service, machine learning for fraud detection and credit scoring. Know one use and one risk."
+      },
+      {
+        "name": "Blockchain fundamentals",
+        "what": "A shared digital ledger where records are linked and hard to change.",
+        "explain": "A blockchain stores transactions in blocks. Each block carries a code, called a hash, of the block before it, so changing one old record would break the whole chain. Copies of the ledger sit on many computers, and they agree on new entries by a set method called consensus. This is distributed ledger technology. Bitcoin, started in 2009, was its first major use. Banks test it for trade finance.",
+        "tip": "Key words are distributed, immutable and no single central owner. Cryptocurrencies are not legal tender in India, while the Digital Rupee is."
+      },
+      {
+        "name": "Banking frauds",
+        "what": "Dishonest acts that take money from a bank or its customers.",
+        "explain": "Common digital frauds include fake KYC update messages, SIM swap, where the cheat gets a duplicate SIM to receive your OTPs, card skimming, where a hidden device copies card data at an ATM, fake loan apps and digital arrest calls from people posing as police. Stolen money is moved through mule accounts. Victims should call the cybercrime helpline 1930 or report on cybercrime.gov.in at once.",
+        "tip": "Helpline 1930 and the portal cybercrime.gov.in are asked directly. There is no such thing as a digital arrest in Indian law."
+      },
+      {
+        "name": "Phishing and vishing",
+        "what": "Tricking people into giving secret details by fake messages or calls.",
+        "explain": "Phishing uses a fake email or website that looks like your bank's to make you type your password or card details. Vishing is voice phishing: a caller poses as a bank officer and asks for your OTP or PIN. Smishing does the same by SMS. Pharming silently redirects you from the real website address to a fake one.",
+        "tip": "Match by channel: phishing is email, vishing is voice, smishing is SMS, pharming is a redirected site. No bank ever asks for an OTP or PIN."
+      },
+      {
+        "name": "OTP and authentication",
+        "what": "Proving that the person making a transaction is the real customer.",
+        "explain": "Authentication means proving who you are. There are three kinds of proof: something you know, such as a PIN, something you have, such as a card or phone, and something you are, such as a fingerprint. Two-factor authentication uses any two of them. An OTP, or One Time Password, is a code valid for one transaction and a few minutes, sent to your registered mobile.",
+        "tip": "Card plus PIN is two factors. Password plus PIN is only one, because both are things you know."
+      },
+      {
+        "name": "Digital transaction security",
+        "what": "Tools and habits that keep online payments safe.",
+        "explain": "Encryption scrambles data so that only the intended receiver can read it. A website address starting with https shows that the link is encrypted. A firewall blocks unwanted traffic into a network. Banks also use tokenisation, transaction alerts by SMS and daily limits. Indian banks are moving their websites to the bank.in domain so that customers can tell real sites from fake ones. CERT-In handles cyber incidents nationally.",
+        "tip": "The s in https stands for secure. CERT-In is the Indian Computer Emergency Response Team, set up under the Information Technology Act, 2000."
+      },
+      {
+        "name": "Customer protection guidelines",
+        "what": "RBI rules that limit a customer's loss in unauthorised electronic transactions.",
+        "explain": "New RBI rules cover transactions from 1 January 2027. You bear no loss if the bank is at fault. You also bear no loss if a third party is at fault and you report within five calendar days. If you shared the OTP or PIN yourself, you bear the loss until you report. Unsettled complaints go to the RBI Ombudsman.",
+        "tip": "Older books give three working days, from the 2017 rules. For one year from 1 January 2027, small losses up to Rs 50,000 can also get one-time compensation. Read the conditions on rbi.org.in."
+      }
+    ],
+    "example": {
+      "intro": "This example shows how to name the fraud in a case and decide who bears the loss.",
+      "text": "Question: Farida gets a call from a man who says he\nis from her bank. He says her KYC has expired and\nasks for the OTP she has just received. She gives it.\nRs 40,000 leaves her account. She tells the bank the\nsame evening. A second debit of Rs 15,000 happens\nthe next day.\n(a) What is this fraud called?\n(b) Who bears each loss under RBI's rules?\n\n(a) Channel = phone call, so it is vishing.\n    Email would be phishing, SMS would be smishing.\n\n(b) Step 1: Who was careless? Farida shared the OTP.\n    This is customer negligence.\n    Step 2: Loss before reporting = Rs 40,000.\n    The customer bears it.\n    Step 3: Loss after reporting = Rs 15,000.\n    The bank bears it, because it was told in time\n    to block the account.\n\nAnswer: Vishing. Farida bears Rs 40,000 and the bank\nbears Rs 15,000.\n\nNext steps for her: call 1930, file a report on\ncybercrime.gov.in and give the bank a written\ncomplaint."
+    },
+    "table": {
+      "title": "Fraud methods and how to spot them",
+      "head": [
+        "Fraud",
+        "Channel",
+        "What the cheat does"
+      ],
+      "rows": [
+        [
+          "Phishing",
+          "Email or fake website",
+          "Collects passwords and card details"
+        ],
+        [
+          "Vishing",
+          "Phone call",
+          "Poses as bank staff and asks for OTP"
+        ],
+        [
+          "Smishing",
+          "SMS",
+          "Sends a link or number to trap you"
+        ],
+        [
+          "Pharming",
+          "Redirected website",
+          "Sends you to a fake site silently"
+        ],
+        [
+          "Skimming",
+          "ATM or POS device",
+          "Copies card data with a hidden reader"
+        ],
+        [
+          "SIM swap",
+          "Mobile operator",
+          "Gets a duplicate SIM to receive OTPs"
+        ],
+        [
+          "Mule account",
+          "Bank account",
+          "Passes on stolen money for a fee"
+        ]
+      ]
+    },
+    "shortcuts": [
+      "Phishing is email, vishing is voice, smishing is SMS.",
+      "Three factors: know, have, are. Two-factor needs two different kinds.",
+      "Cyber fraud: call 1930 and report on cybercrime.gov.in.",
+      "Account Aggregator: an NBFC licensed by RBI, works only with consent and cannot see the data.",
+      "CBS: customer of the bank, not of the branch."
+    ],
+    "mistakes": [
+      "Calling a phone-call fraud phishing. The channel decides the name, and a call is vishing.",
+      "Thinking the lending app gives the loan. Only the bank or NBFC behind it lends, and money must move directly between lender and borrower.",
+      "Believing the bank always refunds a fraud loss. If the customer shared the OTP or PIN, the loss before reporting falls on the customer."
+    ],
+    "task": "Write five short fraud messages or call scripts of the kind people really receive, such as an electricity cut warning or a KYC expiry link. Under each write the name of the fraud, the warning sign in it, and the correct response in one line. Then write the three kinds of authentication factor with two examples of each.",
+    "questions": [
+      {
+        "q": "A fraud in which a caller pretends to be a bank officer and asks for your OTP is called",
+        "options": [
+          "Phishing",
+          "Vishing",
+          "Skimming",
+          "Pharming"
+        ],
+        "answer": 1,
+        "why": "Vishing is voice phishing, done over a phone call. Phishing uses email or fake websites and skimming copies card data."
+      },
+      {
+        "q": "Because of Core Banking Solutions, a person is a customer of",
+        "options": [
+          "Only the branch where the account was opened",
+          "The clearing house",
+          "The Reserve Bank of India",
+          "The bank as a whole"
+        ],
+        "answer": 3,
+        "why": "CBS keeps all accounts on one central database, so the customer can be served from any branch of the bank."
+      },
+      {
+        "q": "An Account Aggregator in India is licensed by RBI as a",
+        "options": [
+          "Non-Banking Financial Company",
+          "Payments bank",
+          "Credit information company",
+          "Small finance bank"
+        ],
+        "answer": 0,
+        "why": "An Account Aggregator is a category of NBFC licensed by RBI. It moves financial data with the customer's consent."
+      },
+      {
+        "q": "Which number is the national helpline for reporting cyber financial fraud in India?",
+        "options": [
+          "100",
+          "1098",
+          "1930",
+          "1947"
+        ],
+        "answer": 2,
+        "why": "1930 is the national cybercrime helpline. Complaints can also be filed on cybercrime.gov.in."
+      },
+      {
+        "q": "Read the statements on digital lending. A: The loan amount must be credited directly to the borrower's bank account. B: The Key Fact Statement shows the Annual Percentage Rate. C: A lending app with no bank or NBFC behind it may lend from its own funds. Which are correct?",
+        "options": [
+          "A and B only",
+          "A only",
+          "B and C only",
+          "A, B and C"
+        ],
+        "answer": 0,
+        "why": "A and B follow RBI's digital lending rules. C is wrong because only regulated lenders such as banks and NBFCs can lend."
+      }
+    ],
+    "prompt": "Give me short fraud cases, one at a time, each with a channel, what the victim did and when it was reported. Ask me to name the fraud, the mistake and the correct next step. After six cases, list the fraud names I confused."
+  }
+]

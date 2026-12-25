@@ -4,7 +4,7 @@ import { PageHeading, TrackPicker } from './ui'
 import { practice } from '../lib/practice'
 import {
   AI_TRACK, BACKEND_TRACK, BUSINESS_ANALYSIS_TRACK, DATA_ANALYSIS_TRACK,
-  DATA_ENGINEERING_TRACK, DEVOPS_TRACK, DIGITAL_MARKETING_TRACK, FRONTEND_TRACK, QA_TRACK, SOFTWARE_TRACK,
+  DATA_ENGINEERING_TRACK, DEVOPS_TRACK, BANKING_TRACK, DIGITAL_MARKETING_TRACK, FRONTEND_TRACK, QA_TRACK, SOFTWARE_TRACK,
 } from '../lib/tracks'
 import { requestStudy } from '../services/studyApi'
 
@@ -77,6 +77,12 @@ const examples = {
     cards: 'E.g. CPA, ROAS and contribution margin',
     doubt: 'E.g. Why do my ad platforms report more orders than my store?',
     notes: 'Paste your campaign notes, customer research, or test results.',
+  },
+  [BANKING_TRACK]: {
+    quiz: 'E.g. Repo rate, CRR and SLR',
+    cards: 'E.g. National parks and their states',
+    doubt: 'E.g. How do I solve a syllogism with "only a few"?',
+    notes: 'Paste your current affairs notes or your list of mock test mistakes.',
   },
 }
 

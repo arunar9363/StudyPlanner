@@ -1,0 +1,516 @@
+{
+  "id": "awareness-7",
+  "title": "Banking Awareness Mock 7",
+  "subject": "Banking awareness",
+  "level": "Mains",
+  "minutes": 20,
+  "count": 40,
+  "about": "Forty Mains-style banking awareness questions, with eight from each part of the syllabus, on banking rules, short calculations, everyday cases and statements to judge.",
+  "groups": [
+    {
+      "topic": "Banking fundamentals",
+      "questions": [
+        {
+          "q": "Which was the first Regional Rural Bank of India, opened on 2 October 1975?",
+          "options": [
+            "Prathama Bank",
+            "Karnataka Grameena Bank",
+            "Bharatiya Mahila Bank",
+            "Kerala Gramin Bank",
+            "Syndicate Bank"
+          ],
+          "answer": 0,
+          "why": "Prathama Bank, sponsored by Syndicate Bank, was the first RRB. The other four RRBs of the first group opened on the same date."
+        },
+        {
+          "q": "On 1 April 2017, five associate banks merged with the State Bank of India. Which other bank, set up in 2013, merged with it on the same day?",
+          "options": [
+            "New Bank of India",
+            "IDBI Bank",
+            "Dena Bank",
+            "State Bank of Indore",
+            "Bharatiya Mahila Bank"
+          ],
+          "answer": 4,
+          "why": "Bharatiya Mahila Bank merged with SBI along with the last five associates. State Bank of Indore had already merged in 2010."
+        },
+        {
+          "q": "Under the Minimum Reserve System, the RBI must hold gold and foreign securities of at least Rs 200 crore. Out of this, gold must be worth at least",
+          "options": [
+            "Rs 100 crore",
+            "Rs 115 crore",
+            "Rs 150 crore",
+            "Rs 85 crore",
+            "Rs 40 crore"
+          ],
+          "answer": 1,
+          "why": "The minimum is Rs 200 crore, of which at least Rs 115 crore must be in gold. The trap is Rs 85 crore, which is the balance."
+        },
+        {
+          "q": "Rohan complains to his bank in August 2026 about a wrong charge. The bank gives no reply for 30 days. Under the Reserve Bank - Integrated Ombudsman Scheme, 2026, within how many days from the end of this waiting period should he go to the Ombudsman?",
+          "options": [
+            "45 days",
+            "180 days",
+            "365 days",
+            "90 days",
+            "15 days"
+          ],
+          "answer": 3,
+          "why": "The 2026 scheme, in force from 1 July 2026, gives 90 days after the 30-day waiting period. The 2021 scheme allowed one year, which is the trap."
+        },
+        {
+          "q": "Priya works in London. She wants to keep her savings with an Indian bank in pounds for three years, so that a fall in the rupee does not hurt her. Which account should she open?",
+          "options": [
+            "NRO fixed deposit",
+            "NRE fixed deposit",
+            "FCNR(B) deposit",
+            "Resident savings account",
+            "NRE savings account"
+          ],
+          "answer": 2,
+          "why": "An FCNR(B) deposit is a term deposit of 1 to 5 years held in foreign currency, so the depositor bears no exchange rate risk. NRE and NRO accounts are held in rupees."
+        },
+        {
+          "q": "A company plans to sell shares to the public. It hires an institution registered with SEBI to manage the issue and advise on its price. The institution earns a fee and takes no deposits. What is the institution called?",
+          "options": [
+            "Credit information company",
+            "Asset reconstruction company",
+            "Small finance bank",
+            "Merchant banker",
+            "Correspondent bank"
+          ],
+          "answer": 3,
+          "why": "A merchant banker manages public issues, underwrites shares and advises on mergers for a fee. A correspondent bank acts for another bank where that bank has no branch."
+        },
+        {
+          "q": "Read these statements on private sector banking in India. 1. The RBI issued guidelines in 1993 that allowed new private sector banks. 2. ICICI, a development finance institution, merged with ICICI Bank in 2002. 3. IDBI Bank was put in the private sector category in 2019 after LIC took a majority stake. Which of the statements is/are correct?",
+          "options": [
+            "Only 1 and 2",
+            "Only 2 and 3",
+            "Only 1",
+            "Only 1 and 3",
+            "1, 2 and 3"
+          ],
+          "answer": 4,
+          "why": "All the statements are correct. The change of category of IDBI Bank was for regulatory purposes and came from its change of ownership."
+        },
+        {
+          "q": "Read these statements on RBI publications. 1. The Monetary Policy Report comes out twice a year. 2. The Report on Trend and Progress of Banking in India is required under the Banking Regulation Act. 3. The RBI Bulletin comes out every week. Which of the statements is/are correct?",
+          "options": [
+            "1, 2 and 3",
+            "Only 1 and 2",
+            "Only 1 and 3",
+            "Only 2 and 3",
+            "Only 2"
+          ],
+          "answer": 1,
+          "why": "The RBI Bulletin is monthly. The weekly publication is the Weekly Statistical Supplement."
+        }
+      ]
+    },
+    {
+      "topic": "Monetary policy and banking regulation",
+      "questions": [
+        {
+          "q": "In March 2026 the Central Government kept the inflation target at 4 per cent, with a band of 2 to 6 per cent. Up to which date does this decision apply?",
+          "options": [
+            "31 March 2027",
+            "31 March 2036",
+            "31 March 2031",
+            "31 March 2030",
+            "31 March 2028"
+          ],
+          "answer": 2,
+          "why": "The target is set once every five years under the RBI Act. The present period runs from 1 April 2026 to 31 March 2031."
+        },
+        {
+          "q": "Under the RBI's rules, the tag of wilful defaulter applies when the amount outstanding is at least",
+          "options": [
+            "Rs 25 lakh",
+            "Rs 10 lakh",
+            "Rs 5 crore",
+            "Rs 1 lakh",
+            "Rs 5 lakh"
+          ],
+          "answer": 0,
+          "why": "The limit is Rs 25 lakh. The tag is for a borrower who can pay but does not, or who has misused the loan."
+        },
+        {
+          "q": "The leverage ratio under Basel III compares which two items?",
+          "options": [
+            "Liquid assets and 30-day cash outflows",
+            "Loans and deposits",
+            "Tier 1 capital and total exposure",
+            "Total capital and risk-weighted assets",
+            "Gross NPA and gross advances"
+          ],
+          "answer": 2,
+          "why": "Leverage ratio = Tier 1 capital / total exposure x 100. The exposure is not risk-weighted, so the ratio works as a simple backstop to the capital ratio."
+        },
+        {
+          "q": "As of December 2026, the Standing Deposit Facility rate is 5.75 per cent, the repo rate is 6.00 per cent and the Marginal Standing Facility rate is 6.25 per cent. What is the width of the Liquidity Adjustment Facility corridor?",
+          "options": [
+            "50 basis points",
+            "600 basis points",
+            "100 basis points",
+            "25 basis points",
+            "75 basis points"
+          ],
+          "answer": 0,
+          "why": "The corridor runs from the SDF at the bottom to the MSF at the top. 6.25 - 5.75 = 0.50 percentage points, which is 50 basis points."
+        },
+        {
+          "q": "A bank has net demand and time liabilities of Rs 40,000 crore. The RBI cuts the Cash Reserve Ratio by 50 basis points. How much cash is released to this bank?",
+          "options": [
+            "Rs 20 crore",
+            "Rs 200 crore",
+            "Rs 80 crore",
+            "Rs 400 crore",
+            "Rs 2,000 crore"
+          ],
+          "answer": 1,
+          "why": "50 basis points is 0.50 per cent. 0.50 per cent of Rs 40,000 crore is Rs 200 crore."
+        },
+        {
+          "q": "A supplier has not been paid Rs 60 lakh by a company. He asks the NCLT to start insolvency proceedings against it under the Insolvency and Bankruptcy Code. As the rule stood in 2026, why does the case fail?",
+          "options": [
+            "Only banks can start a case against a company",
+            "A supplier must first get an order from SEBI",
+            "The default must be at least Rs 10 crore",
+            "Company cases go to the Debts Recovery Tribunal",
+            "The default is below the minimum of Rs 1 crore"
+          ],
+          "answer": 4,
+          "why": "The minimum default for a company case is Rs 1 crore. A supplier is an operational creditor and can file a case when the default is large enough."
+        },
+        {
+          "q": "Read these statements on the Wholesale Price Index. 1. The RBI's inflation target is set on this index. 2. It does not include services. 3. The new series released in June 2026 has 2022-23 as its base year. Which of the statements is/are correct?",
+          "options": [
+            "1, 2 and 3",
+            "Only 2",
+            "Only 1 and 3",
+            "Only 2 and 3",
+            "Only 1 and 2"
+          ],
+          "answer": 3,
+          "why": "The inflation target is set on the consumer price index. The wholesale index covers goods only, and its base year moved from 2011-12 to 2022-23."
+        },
+        {
+          "q": "Read these statements on the expected credit loss rules of the RBI for commercial banks other than small finance and payments banks. 1. They apply from 1 April 2027. 2. A bank sets money aside only after the borrower has defaulted. 3. The 90-day overdue rule for NPAs stays. Which of the statements is/are correct?",
+          "options": [
+            "Only 1 and 3",
+            "Only 1 and 2",
+            "Only 2 and 3",
+            "1, 2 and 3",
+            "Only 1"
+          ],
+          "answer": 0,
+          "why": "Under the expected loss method a bank provides for likely losses in advance, even on loans that are being repaid. The 90-day rule for calling a loan an NPA does not change."
+        }
+      ]
+    },
+    {
+      "topic": "Indian economy and financial markets",
+      "questions": [
+        {
+          "q": "Which is the highest decision-making body of the World Trade Organization?",
+          "options": [
+            "General Council",
+            "Dispute Settlement Body",
+            "Ministerial Conference",
+            "Appellate Body",
+            "Board of Governors"
+          ],
+          "answer": 2,
+          "why": "The Ministerial Conference of all members is at the top and usually meets every two years. The General Council runs the work between its meetings."
+        },
+        {
+          "q": "State governments in India borrow from the market by issuing dated securities called",
+          "options": [
+            "Certificates of deposit",
+            "Treasury bills",
+            "Commercial papers",
+            "State Development Loans",
+            "Cash Management Bills"
+          ],
+          "answer": 3,
+          "why": "State governments issue only dated securities, known as State Development Loans. Treasury bills and Cash Management Bills are issued by the central government."
+        },
+        {
+          "q": "An investor does not agree with an order passed by SEBI. Where does he file an appeal first?",
+          "options": [
+            "National Company Law Tribunal",
+            "Securities Appellate Tribunal",
+            "Debts Recovery Tribunal",
+            "Supreme Court",
+            "Reserve Bank of India"
+          ],
+          "answer": 1,
+          "why": "Appeals against SEBI orders go to the Securities Appellate Tribunal, which sits in Mumbai. A further appeal lies to the Supreme Court on a question of law."
+        },
+        {
+          "q": "A commercial bank wants to raise a large sum by issuing certificates of deposit. Which of these maturities is allowed for it?",
+          "options": [
+            "2 years",
+            "3 days",
+            "18 months",
+            "3 years",
+            "270 days"
+          ],
+          "answer": 4,
+          "why": "A bank can issue certificates of deposit for 7 days to one year. Only select all-India financial institutions can issue them for longer periods."
+        },
+        {
+          "q": "Which of these firms works in the secondary sector of the economy?",
+          "options": [
+            "A private hospital chain",
+            "A firm that builds metro tunnels",
+            "A firm that breeds fish in ponds",
+            "A coal mining company",
+            "A company that moves goods by truck"
+          ],
+          "answer": 1,
+          "why": "Construction is part of the secondary sector. Mining and fishing are primary, and transport and health care are tertiary."
+        },
+        {
+          "q": "Asha invests Rs 1,000 every month in a mutual fund through an SIP. The NAV is Rs 20, Rs 25 and Rs 40 in the first three months. Ignoring charges, how many units does she hold after three months?",
+          "options": [
+            "106",
+            "85",
+            "150",
+            "120",
+            "115"
+          ],
+          "answer": 4,
+          "why": "She gets 1,000 / 20 = 50, 1,000 / 25 = 40 and 1,000 / 40 = 25 units. The total is 115. Dividing Rs 3,000 by an average NAV gives a wrong answer."
+        },
+        {
+          "q": "Read these statements on shares. 1. A bonus issue brings fresh cash to the company. 2. Preference shareholders normally vote on all matters just like equity shareholders. 3. When a company closes, equity shareholders are paid last. Which of the statements is/are correct?",
+          "options": [
+            "Only 2",
+            "Only 1",
+            "Only 3",
+            "Only 1 and 3",
+            "Only 2 and 3"
+          ],
+          "answer": 2,
+          "why": "Bonus shares are free and come out of reserves. Preference shareholders are paid before equity shareholders but normally have no general voting right."
+        },
+        {
+          "q": "Read these statements on the Union Budget. 1. Dividends received from public sector companies are non-tax revenue. 2. Interest paid on government debt is revenue expenditure. 3. Money raised through market loans is a revenue receipt. Which of the statements is/are correct?",
+          "options": [
+            "Only 1 and 2",
+            "Only 1",
+            "1, 2 and 3",
+            "Only 1 and 3",
+            "Only 2 and 3"
+          ],
+          "answer": 0,
+          "why": "A loan has to be repaid, so it creates a liability and is a capital receipt. Dividends and interest payments are both on the revenue side."
+        }
+      ]
+    },
+    {
+      "topic": "Banking laws and digital banking",
+      "questions": [
+        {
+          "q": "Which code can a person dial on a basic phone, without internet, to use mobile banking services set up by NPCI?",
+          "options": [
+            "*1930#",
+            "*139#",
+            "*121#",
+            "*99#",
+            "*123#"
+          ],
+          "answer": 3,
+          "why": "*99# is a service based on USSD that works without internet. 1930 is the helpline for cyber fraud, not a banking code."
+        },
+        {
+          "q": "From which date did the RBI require banks to link new floating-rate retail loans to an external benchmark such as the repo rate?",
+          "options": [
+            "1 April 2016",
+            "1 April 2022",
+            "1 October 2019",
+            "1 January 2021",
+            "1 July 2010"
+          ],
+          "answer": 2,
+          "why": "The external benchmark system began on 1 October 2019. MCLR had started on 1 April 2016 and the base rate on 1 July 2010."
+        },
+        {
+          "q": "How many characters can a SWIFT code have?",
+          "options": [
+            "9 or 12",
+            "8 or 11",
+            "10 or 16",
+            "6 or 9",
+            "15 or 18"
+          ],
+          "answer": 1,
+          "why": "A SWIFT code has 8 characters, or 11 when the branch is also shown."
+        },
+        {
+          "q": "Joseph has an account with Canara Bank. He writes a cheque in favour of Lata, who deposits it in her account with the State Bank of India. Who is the drawee of this cheque?",
+          "options": [
+            "The Reserve Bank of India",
+            "State Bank of India",
+            "Joseph",
+            "Canara Bank",
+            "Lata"
+          ],
+          "answer": 3,
+          "why": "The drawee is the bank that is ordered to pay, which is the bank of the person who writes the cheque. Joseph is the drawer, Lata is the payee and SBI is the collecting bank."
+        },
+        {
+          "q": "In February 2027, money is stolen from Neha's account through a data breach at an outside company. Neither she nor her bank is at fault. Under the RBI rules that apply from 1 January 2027, within how many days must she report it to have zero liability?",
+          "options": [
+            "30 calendar days",
+            "3 working days",
+            "7 working days",
+            "10 calendar days",
+            "5 calendar days"
+          ],
+          "answer": 4,
+          "why": "For transactions from 1 January 2027, a third-party breach must be reported within 5 calendar days of the transaction. The earlier rule was 3 working days."
+        },
+        {
+          "q": "A builder must assure a city corporation that his bank will pay Rs 10 lakh if he does not finish the work. The bank gives this promise in writing and lends no money now. Which facility is this?",
+          "options": [
+            "Bank guarantee",
+            "Working capital term loan",
+            "Bill discounting",
+            "Cash credit",
+            "Overdraft"
+          ],
+          "answer": 0,
+          "why": "A bank guarantee is a non-fund-based facility: the bank only promises to pay. In the other facilities the bank lends money."
+        },
+        {
+          "q": "Read these statements on cheques. 1. Under the Cheque Truncation System, an image of the cheque goes to the paying bank and the paper does not. 2. Under Positive Pay, the payee gives the cheque details to the bank in advance. 3. Under Positive Pay, a mismatch in the details is flagged at the time of clearing. Which of the statements is/are correct?",
+          "options": [
+            "Only 3",
+            "Only 1 and 3",
+            "1, 2 and 3",
+            "Only 1 and 2",
+            "Only 2 and 3"
+          ],
+          "answer": 1,
+          "why": "In Positive Pay the drawer, who issued the cheque, gives the date, amount, payee name and number to the bank."
+        },
+        {
+          "q": "Read these statements on loan repayment by EMI. 1. Under the reducing balance method, the interest part of the EMI falls month by month. 2. The principal part of the EMI rises month by month. 3. At the same quoted rate, amount and period, a flat rate loan costs more than a reducing balance loan. Which of the statements is/are correct?",
+          "options": [
+            "Only 1 and 2",
+            "Only 2 and 3",
+            "Only 1 and 3",
+            "Only 1",
+            "1, 2 and 3"
+          ],
+          "answer": 4,
+          "why": "All the statements are correct. A flat rate charges interest on the full loan for the whole term, even on the part already repaid."
+        }
+      ]
+    },
+    {
+      "topic": "Government policies and economic development",
+      "questions": [
+        {
+          "q": "The Employees' Pension Scheme, 1995, which covers workers in the organised sector, is run by",
+          "options": [
+            "Employees' Provident Fund Organisation",
+            "Pension Fund Regulatory and Development Authority",
+            "Life Insurance Corporation of India",
+            "Employees' State Insurance Corporation",
+            "National Health Authority"
+          ],
+          "answer": 0,
+          "why": "The EPFO runs it and works under the Ministry of Labour and Employment. PFRDA looks after the National Pension System and Atal Pension Yojana."
+        },
+        {
+          "q": "How many traditional trades did the PM Vishwakarma scheme cover when it was launched in September 2023?",
+          "options": [
+            "15",
+            "12",
+            "18",
+            "25",
+            "21"
+          ],
+          "answer": 2,
+          "why": "The scheme started with 18 trades, such as carpenter, blacksmith, potter, cobbler and tailor."
+        },
+        {
+          "q": "Under which section of the Banking Regulation Act, 1949 does the RBI fine a bank for not following its directions?",
+          "options": [
+            "Section 44A",
+            "Section 24",
+            "Section 22",
+            "Section 47A",
+            "Section 5(b)"
+          ],
+          "answer": 3,
+          "why": "Section 47A gives the power to impose penalties. Section 22 is on licences, Section 24 on SLR and Section 44A on voluntary mergers."
+        },
+        {
+          "q": "Ritu wants to start a pension account for her son, who is 12 years old. She will pay into it now, and he will take it over when he turns 18. Which scheme is made for this?",
+          "options": [
+            "PM Shram Yogi Maan-dhan",
+            "NPS Vatsalya",
+            "Senior Citizens Savings Scheme",
+            "Atal Pension Yojana",
+            "Employees' Pension Scheme, 1995"
+          ],
+          "answer": 1,
+          "why": "NPS Vatsalya, launched in 2024, is for minors. Atal Pension Yojana and PM Shram Yogi Maan-dhan both need a minimum age of 18."
+        },
+        {
+          "q": "Mohan tries to buy a life insurance policy on a film star he has never met. The insurer refuses, because Mohan would lose nothing if the star died. Which principle of insurance is missing?",
+          "options": [
+            "Subrogation",
+            "Contribution",
+            "Indemnity",
+            "Proximate cause",
+            "Insurable interest"
+          ],
+          "answer": 4,
+          "why": "Insurable interest means the buyer must stand to lose if the insured event happens. Subrogation and contribution matter only after a claim is paid."
+        },
+        {
+          "q": "A metro project is useful for the public, but its fares will not cover its cost. The government gives a one-time grant so that private firms find it worth building. What is this support called?",
+          "options": [
+            "Direct Benefit Transfer",
+            "Interest subvention",
+            "Viability Gap Funding",
+            "Strategic disinvestment",
+            "Reinsurance"
+          ],
+          "answer": 2,
+          "why": "Viability Gap Funding is a grant for projects that are useful but not profitable by themselves. Interest subvention only lowers the interest on a loan."
+        },
+        {
+          "q": "Read these statements on international reports. 1. The Global Financial Stability Report is published by the IMF. 2. The World Bank replaced its Ease of Doing Business report with Business Ready (B-READY). 3. The World Development Report is published by the IMF. Which of the statements is/are correct?",
+          "options": [
+            "Only 1 and 2",
+            "1, 2 and 3",
+            "Only 2 and 3",
+            "Only 1",
+            "Only 1 and 3"
+          ],
+          "answer": 0,
+          "why": "The World Development Report is a World Bank publication. The IMF brings out the World Economic Outlook, the Global Financial Stability Report and the Fiscal Monitor."
+        },
+        {
+          "q": "Read these statements on NITI Aayog. 1. It gives plan funds to the states, as the Planning Commission did. 2. Its Vice-Chairperson is appointed by the Prime Minister. 3. Its Chief Executive Officer has the rank of Secretary to the Government of India. Which of the statements is/are correct?",
+          "options": [
+            "Only 2",
+            "Only 1 and 2",
+            "1, 2 and 3",
+            "Only 2 and 3",
+            "Only 1 and 3"
+          ],
+          "answer": 3,
+          "why": "NITI Aayog is a policy think tank and does not give out plan funds. That work is done by the Ministry of Finance."
+        }
+      ]
+    }
+  ]
+}

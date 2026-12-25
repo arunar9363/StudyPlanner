@@ -1,0 +1,516 @@
+{
+  "id": "awareness-3",
+  "title": "Banking Awareness Mock 3",
+  "subject": "Banking awareness",
+  "level": "Mains",
+  "minutes": 20,
+  "count": 40,
+  "about": "Forty stand-alone Mains level questions, eight from each part of the syllabus, mixing direct facts, small calculations and statement-based questions.",
+  "groups": [
+    {
+      "topic": "Banking fundamentals",
+      "questions": [
+        {
+          "q": "Modern banking in India is usually dated to 1770, when a European agency house in Calcutta opened a bank. What was its name?",
+          "options": [
+            "Oudh Commercial Bank",
+            "Bank of Calcutta",
+            "General Bank of India",
+            "Bank of Hindustan",
+            "Bank of Bengal"
+          ],
+          "answer": 3,
+          "why": "The Bank of Hindustan was opened in Calcutta in 1770 and later failed. The Bank of Calcutta came in 1806 and became the Bank of Bengal in 1809."
+        },
+        {
+          "q": "In June 2026 Kavita nominates three people for her bank locker, one after the other: first her husband, next her daughter, then her son. Her husband dies in 2027. Kavita dies in 2028 without changing the nomination. Who can claim access to the locker as nominee?",
+          "options": [
+            "Her daughter and her son in equal shares",
+            "Her son",
+            "Her daughter",
+            "Her husband's legal heirs",
+            "No one, because the nomination lapses"
+          ],
+          "answer": 2,
+          "why": "Lockers allow only successive nomination. The next living person in the order takes the place, so the daughter comes in. Sharing by percentage is possible only in simultaneous nomination, which is allowed for deposits."
+        },
+        {
+          "q": "Who holds the entire share capital of the Export-Import Bank of India (EXIM Bank)?",
+          "options": [
+            "NABARD and SIDBI jointly",
+            "The Government of India",
+            "Export houses recognised by the Government",
+            "The Reserve Bank of India",
+            "The State Bank of India"
+          ],
+          "answer": 1,
+          "why": "EXIM Bank was set up under an Act of 1981 and is fully owned by the Government of India. The RBI regulates it but does not own it."
+        },
+        {
+          "q": "Read these statements about the Basic Savings Bank Deposit Account (BSBDA). I. The bank cannot insist on a minimum balance. II. A customer can keep a BSBDA and an ordinary savings account in the same bank for as long as he likes. III. The bank gives an ATM or debit card without an annual fee. Which of the statements is/are correct?",
+          "options": [
+            "Only I",
+            "Only I and II",
+            "Only I and III",
+            "Only II and III",
+            "I, II and III"
+          ],
+          "answer": 2,
+          "why": "A BSBDA needs no minimum balance and carries a free basic card. A holder cannot keep another savings account in the same bank, and an existing one must be closed after the BSBDA is opened."
+        },
+        {
+          "q": "A banking system keeps a reserve ratio of 10 per cent and all money lent comes back as deposits. A customer puts in a fresh cash deposit of Rs 8,000. How much extra deposit money, apart from this first deposit, can the system create at most?",
+          "options": [
+            "Rs 7,200",
+            "Rs 80,000",
+            "Rs 88,000",
+            "Rs 64,000",
+            "Rs 72,000"
+          ],
+          "answer": 4,
+          "why": "Total deposits = 8,000 / 0.10 = Rs 80,000. The first deposit of Rs 8,000 is part of this, so new deposits created are Rs 72,000. The trap is to stop at the total."
+        },
+        {
+          "q": "For many years the accounting year of the Reserve Bank of India was different from that of the Government. What was that old accounting year, given up in 2020-21?",
+          "options": [
+            "September to August",
+            "October to September",
+            "January to December",
+            "July to June",
+            "April to March"
+          ],
+          "answer": 3,
+          "why": "The RBI followed July to June. It moved to April to March from 2020-21, so that year's accounts covered only nine months."
+        },
+        {
+          "q": "Mohan has Rs 3.5 lakh in a savings account at the Thane branch and Rs 2.5 lakh in a fixed deposit at the Pune branch of the same bank, both in his own name. The amounts include interest. If the deposit insurance limit is Rs 5 lakh and the bank is closed, how much is insured?",
+          "options": [
+            "Rs 5 lakh",
+            "Rs 10 lakh",
+            "Rs 3.5 lakh",
+            "Rs 6 lakh",
+            "Rs 2.5 lakh"
+          ],
+          "answer": 0,
+          "why": "All deposits of one person in the same bank and in the same right are added across branches. The total is Rs 6 lakh, but the cover stops at Rs 5 lakh. Separate cover is given only for deposits in different banks or held in a different right."
+        },
+        {
+          "q": "Read these statements about the consolidation of public sector banks. I. The merger of ten public sector banks into four took effect on 1 April 2020. II. Indian Bank was merged into Allahabad Bank. III. Andhra Bank and Corporation Bank were merged into Canara Bank. Which of the statements is/are correct?",
+          "options": [
+            "Only I",
+            "Only II and III",
+            "Only I and II",
+            "I, II and III",
+            "Only I and III"
+          ],
+          "answer": 0,
+          "why": "The ten-into-four merger took effect on 1 April 2020. Andhra Bank and Corporation Bank went into Union Bank of India, and Syndicate Bank went into Canara Bank. Allahabad Bank was merged into Indian Bank, not the other way round."
+        }
+      ]
+    },
+    {
+      "topic": "Monetary policy and banking regulation",
+      "questions": [
+        {
+          "q": "A bank fails to keep the required Cash Reserve Ratio. The penal interest it pays to the RBI is fixed by adding a margin to which rate?",
+          "options": [
+            "Repo rate",
+            "Standing Deposit Facility rate",
+            "Weighted average call rate",
+            "Marginal cost of funds based lending rate",
+            "Bank Rate"
+          ],
+          "answer": 4,
+          "why": "Penal interest on a shortfall in CRR or SLR is linked to the Bank Rate. This is the main use of the Bank Rate today."
+        },
+        {
+          "q": "A bank has net demand and time liabilities of Rs 2,00,000 crore. Suppose the Statutory Liquidity Ratio is 18 per cent. The bank holds approved government securities of Rs 45,000 crore and counts nothing else. By how much is it above the requirement?",
+          "options": [
+            "Rs 8,100 crore",
+            "Rs 18,000 crore",
+            "Rs 9,000 crore",
+            "Rs 4,500 crore",
+            "Rs 36,000 crore"
+          ],
+          "answer": 2,
+          "why": "Required SLR = 18 per cent of 2,00,000 = Rs 36,000 crore. Excess = 45,000 - 36,000 = Rs 9,000 crore."
+        },
+        {
+          "q": "Under the RBI's Priority Sector Lending Directions of 2025, what total priority sector target, as a share of adjusted net bank credit or the credit equivalent of off-balance sheet exposure, applies to a Regional Rural Bank?",
+          "options": [
+            "40 per cent",
+            "75 per cent",
+            "18 per cent",
+            "50 per cent",
+            "60 per cent"
+          ],
+          "answer": 1,
+          "why": "Regional Rural Banks must lend 75 per cent to the priority sector. The 40 per cent target is for commercial banks, and 18 per cent is the agriculture sub-target."
+        },
+        {
+          "q": "Read these statements about Asset Reconstruction Companies (ARCs). I. They are registered with the RBI under the SARFAESI Act, 2002. II. They can accept savings deposits from the public to fund the purchase of bad loans. III. Their security receipts are sold to small savers through post offices. Which of the statements is/are correct?",
+          "options": [
+            "Only II and III",
+            "I, II and III",
+            "Only I",
+            "Only I and II",
+            "Only I and III"
+          ],
+          "answer": 2,
+          "why": "ARCs are registered with and regulated by the RBI. Their security receipts, backed by the bad loans they buy, go only to qualified buyers such as banks and large funds. ARCs are not banks and cannot take public deposits."
+        },
+        {
+          "q": "A fully secured term loan of Rs 40 lakh turned NPA eight months ago. Under the provisioning norms in force in December 2026, how much provision must a commercial bank make on it?",
+          "options": [
+            "Rs 4 lakh",
+            "Rs 6 lakh",
+            "Rs 10 lakh",
+            "Rs 40 lakh",
+            "Rs 16 lakh"
+          ],
+          "answer": 1,
+          "why": "An account that has been an NPA for up to 12 months is substandard. The provision on a secured substandard asset is 15 per cent, so 15 per cent of 40 lakh = Rs 6 lakh. The 25 per cent rate is for exposure that was unsecured from the start."
+        },
+        {
+          "q": "The Net Stable Funding Ratio under Basel III pushes a bank to have stable funds for its assets over a time horizon of",
+          "options": [
+            "one year",
+            "five years",
+            "three years",
+            "90 days",
+            "30 days"
+          ],
+          "answer": 0,
+          "why": "The NSFR looks at a one-year horizon and must be at least 100 per cent. The Liquidity Coverage Ratio is the short-term test of 30 days."
+        },
+        {
+          "q": "Average inflation stays above the upper tolerance level of the inflation target for three quarters in a row. What does the RBI Act require the RBI to do?",
+          "options": [
+            "Dissolve the Monetary Policy Committee and form a new one",
+            "Hand over rate decisions to the Finance Ministry",
+            "Raise the repo rate at once by the size of the gap",
+            "Ask Parliament to fix a new inflation target",
+            "Send a report to the Central Government with the reasons, the remedies and the expected time to return to target"
+          ],
+          "answer": 4,
+          "why": "Missing the band for three quarters in a row counts as a failure to meet the target. Section 45ZN then asks the RBI for a report to the Government. No automatic rate change follows."
+        },
+        {
+          "q": "Think about the money available with banks. I. When the RBI sells US dollars to banks for rupees, rupee liquidity rises. II. When the RBI buys government securities in the open market, rupee liquidity rises. III. When the RBI raises the Cash Reserve Ratio, banks have less to lend. Which of the statements is/are correct?",
+          "options": [
+            "Only I and II",
+            "Only I",
+            "I, II and III",
+            "Only I and III",
+            "Only II and III"
+          ],
+          "answer": 4,
+          "why": "Buying securities puts rupees into the system, and a higher CRR locks up more money with the RBI. When the RBI sells dollars it takes in rupees, so liquidity falls."
+        }
+      ]
+    },
+    {
+      "topic": "Indian economy and financial markets",
+      "questions": [
+        {
+          "q": "What does the SWIFT network do in an international payment?",
+          "options": [
+            "It insures the sender against loss of the money",
+            "It gives the exporter short-term credit",
+            "It holds accounts of all member banks and settles their dues",
+            "It carries secure payment messages between banks but does not hold or move the money itself",
+            "It fixes the exchange rate used for the payment"
+          ],
+          "answer": 3,
+          "why": "SWIFT is a messaging network. The money moves through accounts that banks hold with each other, called nostro and vostro accounts."
+        },
+        {
+          "q": "In a year, the Gross Value Added of a country at basic prices is Rs 250 lakh crore. Taxes on products are Rs 30 lakh crore and subsidies on products are Rs 8 lakh crore. What is its GDP at market prices?",
+          "options": [
+            "Rs 212 lakh crore",
+            "Rs 272 lakh crore",
+            "Rs 228 lakh crore",
+            "Rs 280 lakh crore",
+            "Rs 288 lakh crore"
+          ],
+          "answer": 1,
+          "why": "GDP at market prices = GVA at basic prices + product taxes - product subsidies = 250 + 30 - 8 = 272."
+        },
+        {
+          "q": "Under the RBI Directions of 2024, commercial paper is issued in a minimum denomination of",
+          "options": [
+            "Rs 1 lakh",
+            "Rs 25 lakh",
+            "Rs 1 crore",
+            "Rs 5 lakh",
+            "Rs 10,000"
+          ],
+          "answer": 3,
+          "why": "Commercial paper is issued in a minimum of Rs 5 lakh and in multiples of Rs 5 lakh, for 7 days to one year."
+        },
+        {
+          "q": "Read these statements about bonds and debentures. I. A debenture holder gets voting rights like an equity shareholder. II. When market interest rates rise, the price of an existing fixed-rate bond falls. III. A zero coupon bond is sold below its face value and pays no regular interest. Which of the statements is/are correct?",
+          "options": [
+            "I, II and III",
+            "Only I and III",
+            "Only II and III",
+            "Only I and II",
+            "Only I"
+          ],
+          "answer": 2,
+          "why": "Debenture holders are lenders, so they do not vote like shareholders. Bond prices and yields move in opposite directions, and the return on a zero coupon bond is the gap between issue price and face value."
+        },
+        {
+          "q": "Sagar Textiles is already listed on a stock exchange. It now sells a fresh lot of shares to the general public, not only to its present shareholders. What is this issue called?",
+          "options": [
+            "Follow-on Public Offer",
+            "Rights issue",
+            "Initial Public Offering",
+            "Bonus issue",
+            "Private placement"
+          ],
+          "answer": 0,
+          "why": "A public issue by a company that is already listed is a Follow-on Public Offer. The first public issue is an IPO, and a rights issue goes only to existing shareholders."
+        },
+        {
+          "q": "The Economic Survey is prepared in the Ministry of Finance by a team guided by the",
+          "options": [
+            "Chairperson of the Finance Commission",
+            "Comptroller and Auditor General",
+            "Chief Economic Adviser",
+            "Vice Chairperson of NITI Aayog",
+            "Finance Secretary"
+          ],
+          "answer": 2,
+          "why": "The Economic Division of the Department of Economic Affairs prepares the Survey under the Chief Economic Adviser. It is placed before Parliament ahead of the Union Budget."
+        },
+        {
+          "q": "A country fixes its currency at 50 per US dollar. One night the government officially announces a new fixed rate of 60 per US dollar. What has happened to the currency?",
+          "options": [
+            "Devaluation",
+            "Demonetisation",
+            "Revaluation",
+            "Appreciation",
+            "Depreciation"
+          ],
+          "answer": 0,
+          "why": "More units are now needed for one dollar, so the value has been cut. As the authorities did it by an announcement under a fixed rate, it is devaluation. A fall caused by the market is depreciation."
+        },
+        {
+          "q": "Read these statements about taxes in India. I. Basic customs duty has been merged into the Goods and Services Tax. II. Corporation tax is a direct tax. III. The Income-tax Act, 2025 replaced the Act of 1961 from 1 April 2026. Which of the statements is/are correct?",
+          "options": [
+            "Only I",
+            "Only II and III",
+            "Only I and III",
+            "I, II and III",
+            "Only I and II"
+          ],
+          "answer": 1,
+          "why": "Corporation tax falls directly on company profit, and the new Income-tax Act came into force on 1 April 2026. Basic customs duty on imports is still charged separately and is outside GST."
+        }
+      ]
+    },
+    {
+      "topic": "Banking laws and digital banking",
+      "questions": [
+        {
+          "q": "A demand draft for a certain amount or more must be issued by banks only with an account payee crossing. What is that amount?",
+          "options": [
+            "Rs 2 lakh",
+            "Rs 10,000",
+            "Rs 20,000",
+            "Rs 5 lakh",
+            "Rs 2,000"
+          ],
+          "answer": 2,
+          "why": "RBI asks banks to issue drafts and similar instruments of Rs 20,000 and above only with an account payee crossing, so the money goes into a bank account and can be traced."
+        },
+        {
+          "q": "A cheque shows \"Rupees seventeen thousand only\" in words and \"Rs 71,000\" in figures. Under the Negotiable Instruments Act, 1881, which amount is treated as the amount of the cheque?",
+          "options": [
+            "Rs 71,000",
+            "The average of the two amounts",
+            "Zero, because the cheque becomes void",
+            "Any amount the paying bank chooses",
+            "Rs 17,000"
+          ],
+          "answer": 4,
+          "why": "Section 18 says that when words and figures differ, the amount in words is the amount payable. In practice a bank may still return such a cheque for correction."
+        },
+        {
+          "q": "FASTag, used to pay toll without stopping the vehicle, works on which technology?",
+          "options": [
+            "Radio Frequency Identification",
+            "Magnetic Ink Character Recognition",
+            "Near Field Communication",
+            "Optical Character Recognition",
+            "Global Positioning System"
+          ],
+          "answer": 0,
+          "why": "The tag on the windscreen is read by radio waves (RFID) as the vehicle passes. NFC works only within a few centimetres, as in tap-and-pay cards."
+        },
+        {
+          "q": "Read these statements about the Digital Rupee issued by the RBI. I. It is a liability of the RBI and is legal tender. II. A person can use the retail e-rupee app to pay by scanning a UPI QR code. III. The balance in a retail e-rupee wallet earns interest like a savings account. Which of the statements is/are correct?",
+          "options": [
+            "Only I",
+            "Only II and III",
+            "Only I and III",
+            "I, II and III",
+            "Only I and II"
+          ],
+          "answer": 4,
+          "why": "The e-rupee is digital cash issued by the RBI, and its app works with UPI QR codes. Like a note in your purse, the retail e-rupee earns no interest."
+        },
+        {
+          "q": "In March 2027 a fault in her bank's own system lets a fraudster take Rs 60,000 from Farah's account. She shared nothing with anyone and reports it 20 days later. Under the RBI rules that apply from 1 January 2027, how much of the loss must she bear?",
+          "options": [
+            "Rs 50,000",
+            "Rs 60,000",
+            "Rs 10,000",
+            "Nothing",
+            "Rs 25,000"
+          ],
+          "answer": 3,
+          "why": "When the bank is at fault, the customer bears no loss, whether or not she reports it quickly. A reporting window matters when the fault lies with a third party. If a customer shares the OTP or PIN, she bears the loss until she reports it."
+        },
+        {
+          "q": "By what name was the Banking Regulation Act, 1949 first passed?",
+          "options": [
+            "Companies (Banking) Regulation Act",
+            "Imperial Bank of India Act",
+            "Reserve Bank of India Act",
+            "Negotiable Instruments Act",
+            "Banking Companies Act"
+          ],
+          "answer": 4,
+          "why": "It was passed as the Banking Companies Act, 1949. The name was changed when the law was widened to cover cooperative banks with effect from 1 March 1966."
+        },
+        {
+          "q": "Asha takes a loan against her house. She keeps ownership and lives there. She only deposits the title deeds of the house with the bank to create the security. What is this type of charge called?",
+          "options": [
+            "Pledge",
+            "Hypothecation",
+            "Equitable mortgage",
+            "Lien",
+            "Assignment"
+          ],
+          "answer": 2,
+          "why": "A mortgage made by deposit of title deeds is called an equitable mortgage. Pledge and hypothecation are used for movable goods, not for a house."
+        },
+        {
+          "q": "Read these statements about the Prevention of Money Laundering Act, 2002. I. The Enforcement Directorate investigates offences under the Act. II. Banks report cash transactions above Rs 10 lakh to the Financial Intelligence Unit - India. III. Banks must keep transaction records for at least five years. Which of the statements is/are correct?",
+          "options": [
+            "I, II and III",
+            "Only I and II",
+            "Only I and III",
+            "Only I",
+            "Only II and III"
+          ],
+          "answer": 0,
+          "why": "All three are right. Series of linked cash transactions that together cross Rs 10 lakh in a month are also reported."
+        }
+      ]
+    },
+    {
+      "topic": "Government policies and economic development",
+      "questions": [
+        {
+          "q": "What share of the divisible pool of central taxes did the Sixteenth Finance Commission recommend for the states for 2026-31?",
+          "options": [
+            "38 per cent",
+            "42 per cent",
+            "32 per cent",
+            "50 per cent",
+            "41 per cent"
+          ],
+          "answer": 4,
+          "why": "The Sixteenth Commission kept the share at 41 per cent, the same as the Fifteenth. The Fourteenth Commission had given 42 per cent."
+        },
+        {
+          "q": "Four of these five people cannot join Atal Pension Yojana. All of them have a savings account. Who can join?",
+          "options": [
+            "A shopkeeper aged 42 who pays income tax",
+            "A tailor aged 45 who does not pay income tax",
+            "An engineer aged 30 who pays income tax",
+            "A street vendor aged 28 who does not pay income tax",
+            "A student aged 17 who does not pay income tax"
+          ],
+          "answer": 3,
+          "why": "The entry age is 18 to 40 years. Since 1 October 2022, a person who is or has been an income-tax payer cannot join."
+        },
+        {
+          "q": "Which age group can join Pradhan Mantri Jeevan Jyoti Bima Yojana?",
+          "options": [
+            "10 to 50 years",
+            "18 to 50 years",
+            "21 to 60 years",
+            "18 to 70 years",
+            "18 to 40 years"
+          ],
+          "answer": 1,
+          "why": "PMJJBY is life cover and can be joined between 18 and 50 years. The range of 18 to 70 belongs to PMSBY, the accident cover, and 18 to 40 to Atal Pension Yojana."
+        },
+        {
+          "q": "Read these statements about the PM-KISAN scheme. I. The benefit is paid in equal instalments, three times a year. II. The money goes straight to the bank accounts of landholding farmer families. III. The Centre and the states share the cost in the ratio 60:40. Which of the statements is/are correct?",
+          "options": [
+            "Only II and III",
+            "Only I and II",
+            "Only I and III",
+            "I, II and III",
+            "Only I"
+          ],
+          "answer": 1,
+          "why": "PM-KISAN pays three equal instalments by Direct Benefit Transfer. It is a central sector scheme, so the Centre bears the full cost."
+        },
+        {
+          "q": "In a year a country's insurance companies collect total premium of Rs 12 lakh crore. Its GDP is Rs 300 lakh crore and its population is 140 crore. What is its insurance penetration?",
+          "options": [
+            "4 per cent",
+            "12 per cent",
+            "0.4 per cent",
+            "25 per cent",
+            "8.6 per cent"
+          ],
+          "answer": 0,
+          "why": "Penetration = premium / GDP = 12 / 300 = 4 per cent. The population figure is the trap: it is needed for insurance density, which is premium per person."
+        },
+        {
+          "q": "The value of the Special Drawing Right (SDR) of the IMF depends on a basket of currencies. Which of these was NOT in the basket fixed in the 2022 review?",
+          "options": [
+            "Euro",
+            "Swiss franc",
+            "Chinese renminbi",
+            "Pound sterling",
+            "Japanese yen"
+          ],
+          "answer": 1,
+          "why": "The 2022 basket has five currencies: the US dollar, euro, Chinese renminbi, Japanese yen and pound sterling."
+        },
+        {
+          "q": "A district project lays pipes for safe drinking water and builds toilets in villages. Which Sustainable Development Goal does it serve most directly?",
+          "options": [
+            "Goal 7",
+            "Goal 2",
+            "Goal 13",
+            "Goal 6",
+            "Goal 4"
+          ],
+          "answer": 3,
+          "why": "Goal 6 is clean water and sanitation. Goal 2 is zero hunger, Goal 4 is quality education, Goal 7 is affordable and clean energy and Goal 13 is climate action."
+        },
+        {
+          "q": "Read these statements about farm support prices as of December 2026. I. An Act of Parliament gives every farmer a legal right to sell at the Minimum Support Price. II. The Cabinet Committee on Economic Affairs approves the Minimum Support Prices. III. Sugarcane is covered by a separate price and not by the Minimum Support Price. Which of the statements is/are correct?",
+          "options": [
+            "Only I and III",
+            "Only I",
+            "Only I and II",
+            "Only II and III",
+            "I, II and III"
+          ],
+          "answer": 3,
+          "why": "MSP is a policy of the Government, not a legal right under an Act. The Cabinet committee approves it, and sugarcane has the Fair and Remunerative Price."
+        }
+      ]
+    }
+  ]
+}

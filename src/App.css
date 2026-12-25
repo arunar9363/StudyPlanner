@@ -694,7 +694,13 @@ progress::-moz-progress-bar { background: var(--accent-mid); }
 .handbook-card[data-book="frontend-engineer"] { --cover: #694357; }
 .handbook-card[data-book="backend-engineer"] { --cover: #375652; }
 .handbook-card[data-book="business-analyst"] { --cover: #68512f; }
+.handbook-card[data-book="course-ai-engineering"] { --cover: #1f4a5e; }
+.handbook-card[data-book="course-ai-full-stack"] { --cover: #5a2f4d; }
+.handbook-card[data-book="course-java"] { --cover: #7a3f22; }
 .handbook-card[data-book="digital-marketing"] { --cover: #45315f; }
+.handbook-card[data-book="bank-reasoning"] { --cover: #1f4d45; }
+.handbook-card[data-book="bank-awareness"] { --cover: #243f6b; }
+.handbook-card[data-book="bank-static-gk"] { --cover: #7a4a1e; }
 .library-heading { margin: 0 0 12px; font: 400 32px/1.1 var(--serif); }
 .course-grid { display: grid; gap: 15px; margin-bottom: 30px; }
 .course-badge { display: inline-flex; align-items: center; gap: 7px; font-size: 13px; font-weight: 650; }

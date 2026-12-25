@@ -1,6 +1,6 @@
 # StudyDesk
 
-StudyDesk is a learning workspace for software engineering, AI engineering, data analysis, data engineering, software quality assurance, DevOps and digital marketing, built with React and Vite.
+StudyDesk is a learning workspace for software engineering, AI engineering, data analysis, data engineering, software quality assurance, DevOps, digital marketing and bank exams, built with React and Vite.
 
 - **Roadmaps** read the 21-day and 7-day study schedules from each interview handbook. Pick a start date and add study days to the planner. Completing a linked task updates the roadmap.
 - **Study tools** have built-in quizzes and flashcards on data structures, backend development, testing, machine learning, retrieval, and evaluation. Built-in practice works without an API key.
@@ -31,6 +31,32 @@ The Digital Marketing course is a practical course and not interview preparation
 The Chai Theory capstone uses a downloadable brief and synthetic campaign data with control totals. Dated platform, market and legal facts were checked in December 2026.
 
 `src/course-reader.css` styles the course in the reader. `public/handbooks/digital-marketing.html` contains a copy of those rules for standalone viewing, so update both together.
+
+## Engineering courses
+
+AI Engineering, AI Full Stack Developer and Java Software Engineering are courses, not interview preparation. Each has 24 chapters over four levels, with lessons, code, labs, assignments, questions and four projects. Versions and APIs were checked against official documentation in December 2026.
+
+Edit `content/engineering`, following `content/engineering/AUTHORING.md`. Then check and rebuild:
+
+```sh
+node scripts/engineering/validate.mjs
+node scripts/engineering/build.mjs
+```
+
+The build writes `public/handbooks/course-*.html` and `src/lib/engineeringPrompts.js`, so do not edit those by hand.
+
+## Bank exam courses
+
+Reasoning Ability (20 chapters), Banking Awareness (30) and Static GK and Current Affairs (48) prepare for the 2027 IBPS and SBI PO and Clerk exams. They use the Banking Exams track and appear in their own Library section. Facts and exam patterns were checked against secondary sources in December 2026; confirm them on ibps.in, sbi.bank.in and rbi.org.in.
+
+Edit the lessons in `content/banking/chapters` and the timed mock tests in `content/banking/mocks`, following `content/banking/AUTHORING.md`. Then check and rebuild:
+
+```sh
+node scripts/banking/validate.mjs
+node scripts/banking/build.mjs
+```
+
+The build writes `public/handbooks/bank-*.html` and `src/lib/bankingPrompts.js`, so do not edit those by hand. The mock tests run in the mobile app, which reads them through its `npm run handbooks` command.
 
 ## Reading tools
 

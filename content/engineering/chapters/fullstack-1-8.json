@@ -1,0 +1,1653 @@
+[
+  {
+    "n": 1,
+    "goal": "explain what happens when a page opens, run a small web server of your own and look inside its traffic.",
+    "lesson": [
+      "Think of a tiffin service. You look at a menu card and place an order. The kitchen receives it, checks its stock register and sends food back. A web app works the same way. The browser is where you order. The server is the kitchen. The database is the register that remembers everything, even after the kitchen closes for the night.",
+      "When you type an address, the browser first finds out which machine owns that name. It then sends a request, which is a short message asking for something. The server reads the request, does its work and sends back a response. The first response is usually a page. That page often sends more requests for styles, pictures and data. Each request is separate, and each gets its own response.",
+      "You need three tools to build this. An editor is where you write code. A terminal is a window where you type commands. Node.js is a program that runs JavaScript outside the browser, so you can write the server in the same language as the page. All three are free and run on an ordinary laptop.",
+      "Professionals do not guess when something breaks. They follow one request from the browser to the server and back, and find the exact step that failed. Beginners often change code at random because they cannot see that journey. The browser has built-in tools that show it. Learn to open them now, and every later chapter becomes easier."
+    ],
+    "topics": [
+      {
+        "name": "Browser, server and database",
+        "what": "The browser shows the app, the server does the work, and the database remembers.",
+        "explain": "The browser runs on the user's phone or laptop and shows the page. A server is a program that waits for requests and answers them. A database stores data safely so it can be found again. Suppose you check a train booking. The browser asks for booking 4521, the server checks that you may see it, the database returns the row, and the server sends it back.",
+        "tip": "Anyone can change what runs in their own browser. Always do important checks, such as price and permission, on the server."
+      },
+      {
+        "name": "URLs, DNS and HTTP",
+        "what": "A URL is an address, DNS finds the machine, and HTTP carries the messages.",
+        "explain": "In https://tiffin.example/menu?day=monday, https is the protocol, tiffin.example is the domain, /menu is the path and day=monday is a query. DNS works like a phone book: it turns the domain into a number called an IP address. HTTP is the set of rules for requests and responses. A request has a method, such as GET to read or POST to send. A response has a status code, such as 200 for success or 404 for not found.",
+        "tip": "Read the status code first when something fails. Codes from 400 to 499 mean the request had a problem. Codes from 500 mean the server failed."
+      },
+      {
+        "name": "Frontend, backend and full stack",
+        "what": "Frontend is what users see. Backend is what runs on the server. Full stack is both.",
+        "explain": "The frontend is the part in the browser: text, buttons, forms and layout. The backend is the part on the server: rules, data, logins and payments. A full stack developer can build a feature through both parts. For a college fee page, the frontend shows the amount and a Pay button. The backend works out the real amount, records the payment and creates the receipt.",
+        "tip": "Teams often describe a feature as one line through the whole stack: screen, API, database. An API is the agreed way for one program to ask another for something."
+      },
+      {
+        "name": "Where AI fits in a web app",
+        "what": "An AI model is another service that your server calls and then checks.",
+        "explain": "Most apps do not run an AI model themselves. The server sends text to a model over the internet and receives text back, much like calling a payment service. In a tiffin app, a customer could type: something light, no onion. The server sends that sentence and the menu to the model, checks the suggestion against the real menu, and returns it to the browser.",
+        "tip": "The key for an AI service stays on the server, never in the page. Treat the model's answer as a suggestion that your code must check, because it can be wrong."
+      },
+      {
+        "name": "Editor, terminal and Node.js",
+        "what": "You write code in an editor and run it from a terminal with Node.js.",
+        "explain": "Install a code editor such as Visual Studio Code, and the LTS version of Node.js from nodejs.org. LTS means long-term support, so it gets fixes for longer. In the terminal, a command runs inside one folder at a time. Type node --version to check the installation. Type cd my-app to enter a folder. Type node hello.mjs to run a file. Press Ctrl and C together to stop a running program.",
+        "tip": "Most editors have a terminal inside them. Use it, because it opens in your project folder and saves many wrong-folder mistakes."
+      },
+      {
+        "name": "Browser developer tools",
+        "what": "Built-in browser panels that show the page, its messages and its requests.",
+        "explain": "Press F12, or right-click a page and choose Inspect. Elements shows the page structure and styles. Console shows errors and messages from code. Network lists every request with its status and time. Say your menu page stays on Loading. Open Network, reload, and click the menu request. A 404 means the address is wrong. A 500 means the server code failed.",
+        "tip": "Keep the Network panel open before you reload, because it records only while it is open. Click a request to see exactly what was sent and what came back."
+      }
+    ],
+    "examples": [
+      {
+        "title": "url.mjs: take an address apart",
+        "lang": "javascript",
+        "code": "// File: url.mjs\nconst address = \"https://tiffin.example/menu?day=monday&type=veg\";\nconst url = new URL(address);\n\nconsole.log(\"Protocol:\", url.protocol);\nconsole.log(\"Domain:\", url.hostname);\nconsole.log(\"Path:\", url.pathname);\nconsole.log(\"Day:\", url.searchParams.get(\"day\"));\nconsole.log(\"Type:\", url.searchParams.get(\"type\"));",
+        "output": "Protocol: https:\nDomain: tiffin.example\nPath: /menu\nDay: monday\nType: veg",
+        "explain": "Save this as url.mjs and run node url.mjs. URL is a tool built into JavaScript that splits an address into its parts. console.log prints text in the terminal. The part after the question mark holds small named values, joined by the & sign. You will learn the JavaScript itself in chapter 4."
+      },
+      {
+        "title": "server.mjs: a complete tiny web app",
+        "lang": "javascript",
+        "code": "// File: server.mjs\nimport { createServer } from \"node:http\";\n\n// Backend data. Later this will come from a database.\nconst menu = [\n  { id: 1, name: \"Veg thali\", price: 90 },\n  { id: 2, name: \"Curd rice\", price: 60 },\n];\n\n// Frontend: the page that the browser will show.\nconst page = `<!doctype html>\n<html lang=\"en\">\n  <title>Tiffin menu</title>\n  <h1>Today's menu</h1>\n  <p id=\"menu\">Loading...</p>\n  <script type=\"module\">\n    const response = await fetch(\"/api/menu\");\n    const dishes = await response.json();\n    document.querySelector(\"#menu\").textContent = dishes\n      .map((dish) => dish.name + \" Rs \" + dish.price)\n      .join(\", \");\n  </script>\n</html>`;\n\nfunction send(res, status, type, body) {\n  res.writeHead(status, { \"Content-Type\": type });\n  res.end(body);\n}\n\nconst server = createServer((req, res) => {\n  if (req.url === \"/\") {\n    send(res, 200, \"text/html; charset=utf-8\", page);\n  } else if (req.url === \"/api/menu\") {\n    send(res, 200, \"application/json\", JSON.stringify(menu));\n  } else {\n    send(res, 404, \"text/plain\", \"Page not found\");\n  }\n});\n\nserver.listen(3000, () => console.log(\"Open http://localhost:3000\"));",
+        "output": "Open http://localhost:3000",
+        "explain": "This one file holds a backend and a frontend. The address / returns a page. The address /api/menu returns data as JSON, a text format for sharing data. The page then asks for that data and shows it. localhost means your own computer, and 3000 is the port, a numbered door on it. You do not need to understand every line yet."
+      },
+      {
+        "title": "check.mjs: ask the server from the terminal",
+        "lang": "javascript",
+        "code": "// File: check.mjs\n// Keep server.mjs running in another terminal.\nconst base = \"http://localhost:3000\";\n\nfor (const path of [\"/\", \"/api/menu\", \"/offers\"]) {\n  const response = await fetch(base + path);\n  const type = response.headers.get(\"content-type\");\n  console.log(path, response.status, type);\n}\n\nconst response = await fetch(base + \"/api/menu\");\nconst dishes = await response.json();\nfor (const dish of dishes) console.log(dish.name, dish.price);",
+        "output": "/ 200 text/html; charset=utf-8\n/api/menu 200 application/json\n/offers 404 text/plain\nVeg thali 90\nCurd rice 60",
+        "explain": "A browser is not the only program that can send requests. This script asks for three addresses and prints each status and content type. The content type tells the receiver what kind of data arrived. The /offers address does not exist, so our server answers 404. Leave server.mjs running in one terminal and use a second one here."
+      }
+    ],
+    "table": {
+      "title": "Which part does the job?",
+      "head": [
+        "Job",
+        "Where",
+        "Reason"
+      ],
+      "rows": [
+        [
+          "Show the menu",
+          "Browser",
+          "It draws the page for the user"
+        ],
+        [
+          "Warn about an empty field",
+          "Browser and server",
+          "Fast help first, a safe check after"
+        ],
+        [
+          "Decide the final price",
+          "Server",
+          "Users can change browser code"
+        ],
+        [
+          "Keep past orders",
+          "Database",
+          "Data must survive a restart"
+        ],
+        [
+          "Hold an AI or payment key",
+          "Server",
+          "Anything in the page is public"
+        ]
+      ]
+    },
+    "lab": {
+      "title": "Run a web app and watch its requests",
+      "steps": [
+        "Install the LTS version of Node.js from nodejs.org and a code editor. Open a terminal and type node --version.",
+        "Make a folder called tiffin-web, open it in the editor and save the second example as server.mjs.",
+        "In the terminal, run node server.mjs. Open http://localhost:3000 in the browser.",
+        "Press F12, open the Network panel and reload the page. Click the first request, then the menu request. Compare their Response tabs.",
+        "Open http://localhost:3000/offers and find its status code in the Network panel.",
+        "Add a third dish to the menu in server.mjs. Stop the server with Ctrl and C, start it again and reload the page."
+      ],
+      "result": "The page shows three dishes. The Network panel shows status 200 for the page and for /api/menu, and 404 for /offers."
+    },
+    "remember": [
+      "Every action on the web is a request followed by a response.",
+      "The browser shows, the server decides, the database remembers.",
+      "Read the status code before you change any code.",
+      "Secrets and final checks belong on the server."
+    ],
+    "mistakes": [
+      "Changing server.mjs and seeing the old page. Node read the file when it started. Stop the server and start it again.",
+      "Getting the error EADDRINUSE. Another program is using port 3000, often your own older server. Stop that one, or change the port number.",
+      "Opening http://localhost without the port number and seeing a connection error. This server listens on port 3000, so type http://localhost:3000."
+    ],
+    "task": "Add a new address /api/hours to your server that returns the opening and closing time as JSON. Extend check.mjs to test it. Then draw the full journey of that request on paper, from your script to the server and back.",
+    "questions": [
+      {
+        "q": "Which part should remember yesterday's orders after the server restarts?",
+        "options": [
+          "The browser tab",
+          "The database",
+          "The terminal",
+          "The URL"
+        ],
+        "answer": 1,
+        "why": "A database stores data for the long term. A server's memory is cleared when it stops."
+      },
+      {
+        "q": "What does DNS do?",
+        "options": [
+          "It encrypts the page",
+          "It stores your files",
+          "It runs JavaScript",
+          "It finds the IP address for a domain name"
+        ],
+        "answer": 3,
+        "why": "DNS turns a name such as tiffin.example into the IP address of a machine."
+      },
+      {
+        "q": "A page loads, but the menu request shows status 500. Where do you look first?",
+        "options": [
+          "In the server code and its terminal messages",
+          "In the colours of the page",
+          "In the spelling of the domain name",
+          "In the user's internet connection"
+        ],
+        "answer": 0,
+        "why": "A 500 means the request reached the server and the server failed while handling it."
+      },
+      {
+        "q": "Why must the server calculate the final bill, even if the page already shows it?",
+        "options": [
+          "Browsers cannot add numbers",
+          "The server has a better screen",
+          "A user can change what the browser sends",
+          "HTTP does not allow numbers"
+        ],
+        "answer": 2,
+        "why": "Code and values in the browser are under the user's control, so the server must check them."
+      },
+      {
+        "q": "An app asks an AI model for a dish suggestion. What is the safest order of steps?",
+        "options": [
+          "Page calls the model with a key written in the page",
+          "Server calls the model, checks the dish exists, then answers the page",
+          "Model writes straight to the database",
+          "Server sends the model's answer to the page without reading it"
+        ],
+        "answer": 1,
+        "why": "The key stays on the server, and the server checks the answer before anyone relies on it."
+      }
+    ],
+    "prompt": "I am a beginner learning how the web works. Ask me to explain, step by step, what happens when I open a train booking page. After each step, tell me what I missed in simple words, then give me one broken example with a status code and let me find where it failed.",
+    "links": [
+      {
+        "name": "MDN: How the web works",
+        "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Web_standards/How_the_web_works"
+      },
+      {
+        "name": "MDN: Overview of HTTP",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Overview"
+      },
+      {
+        "name": "Node.js: Introduction to Node.js",
+        "url": "https://nodejs.org/learn/getting-started/introduction-to-nodejs"
+      },
+      {
+        "name": "Chrome DevTools: Overview",
+        "url": "https://developer.chrome.com/docs/devtools/overview"
+      }
+    ]
+  },
+  {
+    "n": 2,
+    "goal": "write a clear page with a working form that people can use with a mouse, a keyboard or a screen reader.",
+    "lesson": [
+      "Look at a printed fee receipt. The college name is at the top, there are headings, rows and a signature line. You understand it because each part has a job. HTML gives a web page the same kind of parts. It says this is a heading, this is a list, this is a button. Without it, the browser has only a pile of words.",
+      "HTML is written with tags. A tag such as <h1> opens an element and </h1> closes it, and the content sits between them. Tags can carry extra details called attributes, such as href, which holds the address of a link. The browser reads the file from top to bottom and builds a tree of elements. CSS will style that tree, and JavaScript will change it.",
+      "The same tree is read by software too. A screen reader speaks the page aloud for a person who cannot see it. A search engine reads it to learn what the page is about. Both depend on the right element. A real <button> is announced as a button and works with the keyboard. A coloured <div> that only looks like a button does neither.",
+      "Good developers choose elements by meaning first and think about looks later. They test with the keyboard before they ship. The usual mistakes are small: a field without a label, a picture without a description, headings chosen for their size. Each takes a minute to fix while you write the page, and much longer after a hundred pages copy it."
+    ],
+    "topics": [
+      {
+        "name": "Page structure",
+        "what": "Every page has a doctype, an html element, a head and a body.",
+        "explain": "The line <!doctype html> tells the browser to use modern rules. The <html lang=\"en\"> element wraps everything and names the language, so a screen reader can choose the right voice. For a Hindi page, write lang=\"hi\". The head holds information about the page, such as its title. The body holds everything the user sees. Elements sit inside each other like boxes, and an inner box must close before the outer one.",
+        "tip": "Indent each inner element by two spaces. When the page looks broken, a missing closing tag is much easier to spot."
+      },
+      {
+        "name": "Text, links and images",
+        "what": "Headings, paragraphs, lists, links and images carry the content of the page.",
+        "explain": "Use h1 for the main title, h2 for sections and h3 for parts inside a section. Use p for a paragraph and ul with li for a list. A link is <a href=\"/menu\">See the menu</a>. An image is <img src=\"thali.jpg\" alt=\"Steel plate with dal and rice\">. The alt text replaces the image for people who cannot see it, and appears if the file fails to load.",
+        "tip": "Write link text that makes sense alone, such as See the menu, not Click here. If an image is only decoration, use alt=\"\" so screen readers skip it."
+      },
+      {
+        "name": "Forms and labels",
+        "what": "A form collects answers, and a label tells everyone what each field needs.",
+        "explain": "A form groups fields and a submit button. Connect each label to its field with matching values: <label for=\"phone\">Mobile number</label> and <input id=\"phone\" name=\"phone\">. Now tapping the label moves to the field. The name attribute is the key sent to the server. The type attribute helps too: type=\"tel\" shows a number keypad on a phone. Add required when the field cannot be empty.",
+        "tip": "Placeholder text is not a label, because it disappears when the user types. Browser checks help the user, but the server must check the data again."
+      },
+      {
+        "name": "Semantic elements",
+        "what": "Elements whose names say what the content means, not how it looks.",
+        "explain": "Header, nav, main, section, article and footer name the areas of a page. Main holds the main content and appears once. Nav holds important links. Article is content that makes sense alone, such as one news story. A div has no meaning and is only a box for styling. For example, screen reader users can jump straight to main and skip ten menu links.",
+        "tip": "Use a button for an action on this page and a link to go to another address. This one rule prevents many keyboard problems."
+      },
+      {
+        "name": "Accessibility basics",
+        "what": "Building pages that people with different abilities can use.",
+        "explain": "Some users cannot see the screen, some cannot use a mouse, and some read in bright sunlight. Start with four checks. Everything works with the keyboard alone. You can always see which item is focused, which means ready for the next key press. Normal text has a contrast of at least 4.5 to 1 with its background. Colour is never the only signal, so an error has words as well as red.",
+        "tip": "Put the mouse aside for two minutes and complete your main task with the keyboard. Do this for every new screen before you call it finished."
+      },
+      {
+        "name": "Metadata and SEO basics",
+        "what": "Hidden page details that help browsers, search engines and shared links.",
+        "explain": "Metadata is information about the page, kept in the head. The title appears in the browser tab and often in search results. The description is a short summary that a search engine may show. The viewport line makes the page fit a phone. SEO means helping search engines understand your page. For example, Veg tiffin in Indore is a far better title than Home.",
+        "tip": "Give every page its own honest title and description. Useful content, clear headings and working links matter more than repeating keywords."
+      }
+    ],
+    "examples": [
+      {
+        "title": "index.html: a page with clear structure",
+        "lang": "html",
+        "code": "<!doctype html>\n<html lang=\"en\">\n  <head>\n    <meta charset=\"utf-8\">\n    <meta name=\"viewport\"\n      content=\"width=device-width, initial-scale=1\">\n    <title>Home-style tiffin in Indore | Asha Tiffin</title>\n    <meta name=\"description\"\n      content=\"Fresh veg tiffin in Indore. See the menu and order.\">\n  </head>\n  <body>\n    <header>\n      <p>Asha Tiffin</p>\n      <nav aria-label=\"Main\">\n        <a href=\"#menu\">Menu</a>\n        <a href=\"#order\">Order</a>\n      </nav>\n    </header>\n    <main>\n      <h1>Home-style tiffin in Indore</h1>\n      <section id=\"menu\">\n        <h2>Today's menu</h2>\n        <img src=\"thali.jpg\" width=\"640\" height=\"400\"\n          alt=\"Steel plate with dal, rice, two rotis and salad\">\n        <ul>\n          <li>Veg thali - Rs 90</li>\n          <li>Curd rice - Rs 60</li>\n        </ul>\n      </section>\n      <!-- The order form goes here. -->\n    </main>\n    <footer>\n      <p>Call us: <a href=\"tel:+910000000000\">+91 00000 00000</a></p>\n    </footer>\n  </body>\n</html>",
+        "explain": "Save this as index.html and double-click it. The head holds the title, description and phone setting. The body has a header, one main area and a footer. Links that begin with # jump to the element with that id. Put any photo named thali.jpg beside the file, or remove it and see the alt text appear. The Order link starts to work after the next example."
+      },
+      {
+        "title": "The order form, placed inside main",
+        "lang": "html",
+        "code": "<section id=\"order\">\n  <h2>Order for tomorrow</h2>\n  <form action=\"/orders\" method=\"post\">\n    <p>\n      <label for=\"name\">Your name</label>\n      <input id=\"name\" name=\"name\" autocomplete=\"name\" required>\n    </p>\n    <p>\n      <label for=\"phone\">Mobile number</label>\n      <input id=\"phone\" name=\"phone\" type=\"tel\"\n        autocomplete=\"tel\" pattern=\"[0-9]{10}\"\n        aria-describedby=\"phone-help\" required>\n      <small id=\"phone-help\">10 digits, without +91</small>\n    </p>\n    <fieldset>\n      <legend>Meal</legend>\n      <label>\n        <input type=\"radio\" name=\"meal\" value=\"thali\" checked>\n        Veg thali\n      </label>\n      <label>\n        <input type=\"radio\" name=\"meal\" value=\"curd-rice\">\n        Curd rice\n      </label>\n    </fieldset>\n    <button type=\"submit\">Place order</button>\n  </form>\n</section>",
+        "explain": "Paste this where the comment is. Every field has a label. The fieldset groups the two meal choices, and its legend names the question. The pattern asks for exactly ten digits. aria-describedby connects the help text to the field, so a screen reader speaks it too. On submit, the browser would send the answers to /orders. No server is listening yet, so an error page is normal."
+      }
+    ],
+    "table": {
+      "title": "Choose the element by its job",
+      "head": [
+        "You need",
+        "Use",
+        "Avoid"
+      ],
+      "rows": [
+        [
+          "An action on this page",
+          "button",
+          "div with a click"
+        ],
+        [
+          "A way to another page",
+          "a with href",
+          "button that changes the address"
+        ],
+        [
+          "The main title",
+          "h1",
+          "p with large text"
+        ],
+        [
+          "A group of similar items",
+          "ul and li",
+          "lines split with br"
+        ],
+        [
+          "One choice out of a few",
+          "fieldset with radio inputs",
+          "a free text field"
+        ],
+        [
+          "Rows and columns of data",
+          "table",
+          "text lined up with spaces"
+        ]
+      ]
+    },
+    "lab": {
+      "title": "Build and test an order page",
+      "steps": [
+        "Save the first example as index.html in a new folder and open it in your browser.",
+        "Paste the order form in place of the comment inside main, then reload the page.",
+        "Change the shop name, city, dishes and description to a business you know.",
+        "Put the mouse aside. Use Tab to move, the arrow keys to change the meal, and Enter on the button.",
+        "Press the button with an empty name, then with a 9-digit phone number. Read what the browser says each time.",
+        "In Chrome, open developer tools, choose the Lighthouse panel and run only the Accessibility check. Fix what it reports."
+      ],
+      "result": "You can fill in the whole form without a mouse. The browser stops an empty name and a wrong phone number, and points to the field that needs attention."
+    },
+    "remember": [
+      "Choose an element for its meaning. Change its looks with CSS.",
+      "Every field needs a label that stays visible.",
+      "Every image needs alt text, or an empty alt if it is decoration.",
+      "Test each page with only the keyboard."
+    ],
+    "mistakes": [
+      "Using a div as a button. It cannot be reached with the Tab key. Use a button element.",
+      "Picking h4 because the text looks small. Follow the outline of the page, h1 then h2 then h3, and set the size with CSS.",
+      "Leaving out the name attribute on an input. The answer is then not sent with the form. Give every field a name."
+    ],
+    "task": "Build a page for a college event with a title, a schedule in a table and a registration form. Ask for name, email, year and one choice of workshop. A friend should be able to register using only the keyboard, without asking you any question.",
+    "questions": [
+      {
+        "q": "Where does the page title that appears in the browser tab belong?",
+        "options": [
+          "In the head",
+          "In the footer",
+          "In the first paragraph",
+          "In the image alt text"
+        ],
+        "answer": 0,
+        "why": "The title element is information about the page, so it goes in the head."
+      },
+      {
+        "q": "What connects a label with for=\"phone\" to its input?",
+        "options": [
+          "A placeholder with the same words",
+          "The order of the tags",
+          "An input with id=\"phone\"",
+          "An input with type=\"label\""
+        ],
+        "answer": 2,
+        "why": "The for value of a label must match the id of the field."
+      },
+      {
+        "q": "A picture of a border is only decoration. What should its alt be?",
+        "options": [
+          "The file name",
+          "An empty value",
+          "The word image",
+          "A long description"
+        ],
+        "answer": 1,
+        "why": "An empty alt tells a screen reader to skip a picture that adds no information."
+      },
+      {
+        "q": "Why is a real button better than a styled div for Place order?",
+        "options": [
+          "It downloads faster",
+          "It always looks modern",
+          "It hides errors",
+          "It works with the keyboard and is announced as a button"
+        ],
+        "answer": 3,
+        "why": "The browser gives a button focus, key presses and a role. A div has none of these."
+      },
+      {
+        "q": "A form uses required and pattern. What must the server still do?",
+        "options": [
+          "Nothing, the browser has checked",
+          "Check all the data again",
+          "Add the labels",
+          "Remove the name attributes"
+        ],
+        "answer": 1,
+        "why": "Requests can be sent without your page, so browser checks can be skipped completely."
+      }
+    ],
+    "prompt": "Act as a patient HTML teacher. I will paste a page I wrote. Point out one problem at a time with structure, labels, headings or alt text. Do not give me the fixed code at once. First ask me what a keyboard or screen reader user would experience, then guide me to the fix.",
+    "links": [
+      {
+        "name": "MDN: Structuring content with HTML",
+        "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Structuring_content"
+      },
+      {
+        "name": "W3C WAI: Labeling controls in forms",
+        "url": "https://www.w3.org/WAI/tutorials/forms/labels/"
+      },
+      {
+        "name": "W3C WAI: An alt decision tree",
+        "url": "https://www.w3.org/WAI/tutorials/images/decision-tree/"
+      },
+      {
+        "name": "Google Search Central: SEO starter guide",
+        "url": "https://developers.google.com/search/docs/fundamentals/seo-starter-guide"
+      }
+    ]
+  },
+  {
+    "n": 3,
+    "goal": "style a page that looks tidy on a phone and a laptop, with plain CSS or Tailwind, in light and dark themes.",
+    "lesson": [
+      "Think of setting up a small shop. HTML brought in the goods. CSS decides the shelves, the paint and the space between things. Customers find what they need because related items sit together and nothing is squeezed. A page needs the same care. Good spacing and alignment do more for a design than fancy effects do.",
+      "A CSS rule has two parts. The selector says which elements to change. The declarations say what to change, such as color or padding. The browser treats every element as a box, and then arranges the boxes. Flexbox arranges them along one line. Grid arranges them in rows and columns. A media query applies rules only when the screen is wide enough.",
+      "Tailwind CSS gives you many small ready-made classes, called utilities. Instead of writing a rule for a card in another file, you write class=\"rounded-xl p-4\" on the element itself. It is still CSS, with shorter names and a fixed set of sizes. Learn plain CSS first, because each Tailwind class is easy once you know the property behind it.",
+      "Professionals design for a narrow phone first, then add columns as the screen grows. They keep colours and spacing in one place, so a change of brand is one edit. Things go wrong when people set fixed widths, add random gaps, or test only on their own large screen. Check a narrow width early and often."
+    ],
+    "topics": [
+      {
+        "name": "Selectors and the box model",
+        "what": "Selectors pick elements. The box model describes the space each one takes.",
+        "explain": "The selector p picks every paragraph, .card picks every element with class card, and #menu picks the one with that id. Each box has content, then padding inside the border, then the border, then margin outside. With box-sizing: border-box, the width includes padding and border. So a 300px card with 16px padding stays 300px wide, instead of growing.",
+        "tip": "Style with classes. Selectors that use an id are hard to override later. In developer tools, the Elements panel draws the box of any element you select."
+      },
+      {
+        "name": "Flexbox",
+        "what": "Flexbox arranges items along one line, either a row or a column.",
+        "explain": "Set display: flex on the parent, and its children stand in a row. justify-content places them along the row. align-items places them across it. gap adds space between them. A header with a shop name on the left and a button on the right needs only display: flex, justify-content: space-between and align-items: center. Add flex-wrap: wrap so items can move to a new line when space runs out.",
+        "tip": "Use gap instead of margins on each child. You then have no extra space to remove after the last item."
+      },
+      {
+        "name": "Grid",
+        "what": "Grid arranges items in rows and columns at the same time.",
+        "explain": "Set display: grid on the parent and describe the columns. The line grid-template-columns: repeat(3, 1fr) makes three equal columns, where 1fr means one share of the free space. For product cards that fit any screen, use repeat(auto-fit, minmax(200px, 1fr)). It creates as many columns of at least 200px as will fit. Rows are added on their own as more items arrive.",
+        "tip": "Use grid for page areas and card lists, and flexbox for the small rows inside them. Mixing both on one page is normal."
+      },
+      {
+        "name": "Responsive design",
+        "what": "One page that adjusts to phones, tablets and laptops.",
+        "explain": "Write the phone layout first, without any media query. Then add more for wider screens: @media (min-width: 640px) applies only when the page is at least 640px wide. Use flexible sizes such as 100% and 1fr, not width: 900px. For images, set max-width: 100% and height: auto so they never push out of the page. The viewport line from chapter 2 must be present, or phones show a tiny desktop page.",
+        "tip": "Drag the browser window slowly from narrow to wide. Add a new layout at the width where the content starts to look wrong, not for one phone model."
+      },
+      {
+        "name": "Tailwind utility classes",
+        "what": "Small ready-made classes that you combine directly in your HTML.",
+        "explain": "Each class usually sets one thing. p-4 adds padding, flex sets display: flex, and gap-4 adds a gap. A prefix adds a condition: hover:underline applies on hover, and sm:grid-cols-2 applies at 640px and wider. A class without a prefix applies at every width, so it is your phone style. For example, class=\"grid gap-4 sm:grid-cols-2\" is one column on phones and two on wider screens.",
+        "tip": "Write full class names in your code. Tailwind reads your files as plain text, so a name joined from pieces, such as \"p-\" + size, will not be found."
+      },
+      {
+        "name": "Themes and dark mode",
+        "what": "Named colours in one place, with a second set of styles for dark screens.",
+        "explain": "In Tailwind 4 you set up the design in CSS. Inside @theme, the line --color-brand: #b45309 creates classes such as bg-brand and text-brand. The dark: prefix applies a style in dark mode, as in bg-white dark:bg-gray-900. By default it follows the setting of the user's device. To use your own switch, redefine the dark variant, as the third example does, and add the class dark to the html element.",
+        "tip": "Check text contrast in both themes. A grey that reads well on white can be too faint on dark blue."
+      }
+    ],
+    "examples": [
+      {
+        "title": "style.css: a header row and a card",
+        "lang": "css",
+        "code": "/* File: style.css */\n* {\n  box-sizing: border-box; /* width includes padding and border */\n}\n\nbody {\n  margin: 0;\n  font-family: system-ui, sans-serif;\n  line-height: 1.5;\n}\n\nheader {\n  display: flex;\n  justify-content: space-between; /* along the row */\n  align-items: center; /* across the row */\n  gap: 16px;\n  padding: 16px;\n}\n\n.card {\n  padding: 16px; /* space inside the border */\n  border: 1px solid #767676;\n  border-radius: 12px;\n}\n\n.card h2 {\n  margin: 0 0 8px; /* space outside: top, sides, bottom */\n}",
+        "explain": "Save this beside index.html from chapter 2 and add <link rel=\"stylesheet\" href=\"style.css\"> inside the head. The first rule makes widths easy to predict. The header becomes a flex row with the name on the left and links on the right. A card gets space inside its border. To see it, put class=\"card\" on any element."
+      },
+      {
+        "title": "style.css: a menu grid that grows with the screen",
+        "lang": "css",
+        "code": "/* Add below the earlier rules in style.css */\n\n/* Phone first: one column */\n.menu {\n  display: grid;\n  grid-template-columns: 1fr;\n  gap: 16px;\n  padding: 16px;\n}\n\n/* 640px and wider: two equal columns */\n@media (min-width: 640px) {\n  .menu {\n    grid-template-columns: repeat(2, 1fr);\n  }\n}\n\n/* 1024px and wider: four columns, centred */\n@media (min-width: 1024px) {\n  .menu {\n    grid-template-columns: repeat(4, 1fr);\n    max-width: 1100px;\n    margin: 0 auto;\n  }\n}",
+        "explain": "Put class=\"menu\" on the element that holds your cards. On a phone the cards stand in one column. From 640px there are two columns, and from 1024px there are four. Each wider rule changes only what is different. The setting margin: 0 auto shares the free space on both sides, so the grid sits in the centre."
+      },
+      {
+        "title": "tailwind.html: the same ideas with Tailwind 4",
+        "lang": "html",
+        "code": "<!doctype html>\n<html lang=\"en\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\"\n    content=\"width=device-width, initial-scale=1\">\n  <title>Tiffin menu</title>\n  <!-- For learning only. Real apps build their CSS. -->\n  <script\n    src=\"https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4\">\n  </script>\n  <style type=\"text/tailwindcss\">\n    @custom-variant dark (&:where(.dark, .dark *));\n    @theme {\n      --color-brand: #b45309;\n    }\n  </style>\n</head>\n<body class=\"bg-white text-gray-900 dark:bg-gray-900 dark:text-white\">\n  <header class=\"flex items-center justify-between p-4\">\n    <h1 class=\"text-2xl font-bold\">Today's menu</h1>\n    <button id=\"theme\" type=\"button\"\n      class=\"rounded-lg bg-brand px-4 py-2 text-white\">\n      Change theme\n    </button>\n  </header>\n  <main class=\"grid gap-4 p-4 sm:grid-cols-2 lg:grid-cols-4\">\n    <article class=\"rounded-xl border border-gray-500 p-4\">\n      <h2 class=\"font-semibold\">Veg thali</h2>\n      <p>Rs 90</p>\n    </article>\n  </main>\n  <script>\n    document.querySelector(\"#theme\").onclick = () =>\n      document.documentElement.classList.toggle(\"dark\");\n  </script>\n</body>\n</html>",
+        "explain": "This page needs internet, because it loads Tailwind in the browser. That is fine for learning, but not for a live site. There, a build tool creates a small CSS file from @import \"tailwindcss\". Notice the brand colour in @theme and the custom dark rule. The button adds or removes the class dark on the html element, and every dark: style follows."
+      }
+    ],
+    "table": {
+      "title": "The same style in CSS and Tailwind",
+      "head": [
+        "Purpose",
+        "CSS",
+        "Tailwind"
+      ],
+      "rows": [
+        [
+          "Space inside",
+          "padding: 1rem",
+          "p-4"
+        ],
+        [
+          "Items in a row",
+          "display: flex",
+          "flex"
+        ],
+        [
+          "Space between items",
+          "gap: 1rem",
+          "gap-4"
+        ],
+        [
+          "Three equal columns",
+          "grid-template-columns: repeat(3, minmax(0, 1fr))",
+          "grid-cols-3"
+        ],
+        [
+          "Only at 640px and wider",
+          "@media (min-width: 640px)",
+          "sm:"
+        ],
+        [
+          "Dark theme only",
+          "@media (prefers-color-scheme: dark)",
+          "dark:"
+        ]
+      ]
+    },
+    "lab": {
+      "title": "One menu page for every screen",
+      "steps": [
+        "Save the third example as tailwind.html and open it with the internet on.",
+        "Copy the article five times. Give each one a different dish and price.",
+        "Press F12, turn on the device toolbar and set the width to 360. The cards should be in one column.",
+        "Increase the width slowly. Note the widths at which two and then four columns appear.",
+        "Click Change theme. Check that every heading and price is easy to read in both themes.",
+        "Change --color-brand to another dark colour and reload. Then add hover:underline to the button."
+      ],
+      "result": "The page shows one column at 360px, two from 640px and four from 1024px. The button switches the theme, and one edit changes the brand colour."
+    },
+    "remember": [
+      "Start with the phone layout, then add rules for wider screens.",
+      "Flexbox is for one line. Grid is for rows and columns.",
+      "Padding is inside the border. Margin is outside it.",
+      "Keep brand colours in one place."
+    ],
+    "mistakes": [
+      "Reading sm: as small screens only. It means 640px and wider. Put the phone style first, without a prefix.",
+      "Giving a card width: 900px, so phones scroll sideways. Use max-width with a flexible width instead.",
+      "Following an old guide that starts with a tailwind.config.js file. Tailwind 4 is set up in CSS with @import and @theme. Read the version 4 pages."
+    ],
+    "task": "Style the college event page from chapter 2. It must work at 360px and at 1280px, show the workshops as cards in a grid, and have a dark theme. First write it with plain CSS. Then rebuild only the cards with Tailwind and note which version was easier to change.",
+    "questions": [
+      {
+        "q": "Which property adds space between the text and the border of a card?",
+        "options": [
+          "margin",
+          "gap",
+          "padding",
+          "outline"
+        ],
+        "answer": 2,
+        "why": "Padding is the space inside the border. Margin is the space outside."
+      },
+      {
+        "q": "You need a logo on the left and a button on the right of one row. What is the simplest choice?",
+        "options": [
+          "Flexbox with justify-content: space-between",
+          "A table with two rows",
+          "Many space characters",
+          "A grid with ten columns"
+        ],
+        "answer": 0,
+        "why": "This is one line of items, and space-between pushes the two items to the ends."
+      },
+      {
+        "q": "What does class=\"grid sm:grid-cols-2\" show on a 400px wide phone?",
+        "options": [
+          "Two columns",
+          "Nothing",
+          "Four columns",
+          "One column"
+        ],
+        "answer": 3,
+        "why": "The sm: rule begins at 640px. Below that, the grid has a single column."
+      },
+      {
+        "q": "With box-sizing: border-box, a card has width 300px and padding 20px. How wide is it on screen?",
+        "options": [
+          "340px",
+          "300px",
+          "320px",
+          "260px"
+        ],
+        "answer": 1,
+        "why": "With border-box, padding and border are counted inside the given width."
+      },
+      {
+        "q": "A developer builds class names as \"bg-\" + colour and some colours have no style. Why?",
+        "options": [
+          "Tailwind does not support colours",
+          "The browser blocks joined text",
+          "Tailwind finds only complete class names in the source",
+          "Dark mode is turned on"
+        ],
+        "answer": 2,
+        "why": "The build scans source files as text. It never sees the finished name, so it does not create that CSS."
+      }
+    ],
+    "prompt": "Help me practise CSS layout. Describe a small screen in words, such as a train list or a fee summary. Let me write the CSS first, using flexbox or grid. Then ask what happens at 360px and at 1024px, and correct my idea before you show any code.",
+    "links": [
+      {
+        "name": "MDN: CSS layout",
+        "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/CSS_layout"
+      },
+      {
+        "name": "Tailwind CSS: Responsive design",
+        "url": "https://tailwindcss.com/docs/responsive-design"
+      },
+      {
+        "name": "Tailwind CSS: Dark mode",
+        "url": "https://tailwindcss.com/docs/dark-mode"
+      },
+      {
+        "name": "Tailwind CSS: Play CDN",
+        "url": "https://tailwindcss.com/docs/installation/play-cdn"
+      }
+    ]
+  },
+  {
+    "n": 4,
+    "goal": "write small JavaScript programs that store data, make decisions, repeat work and stay organised in separate files.",
+    "lesson": [
+      "Watch a kirana shopkeeper make a bill. He writes each item, multiplies price by quantity, adds the lines, and gives free delivery above a certain amount. A program does exactly this. It keeps values, repeats steps for every item and makes a choice at the end. JavaScript is the language for giving these steps to a browser or to Node.js.",
+      "A program runs from top to bottom, one statement at a time. Variables give names to values. Functions give a name to a group of steps, so you can use them again with different inputs. Conditions choose a path, and loops repeat one. Arrays and objects hold the real data: a list of items, where every item has a name and a price.",
+      "In real apps, you mostly turn one shape of data into another. A server sends a list of products. You keep those in stock, sort them by price and pick out the names to show. JavaScript has array methods for each of these jobs. Once you know five or six of them, most screens become short, readable code.",
+      "Working developers keep functions small, give them clear names and put related functions in one file. They run the code after every few lines instead of writing a hundred and hoping. Trouble usually comes from data that is not what you expected: a number that arrived as text, or a value that is missing. Print the value and look at it before you change the logic."
+    ],
+    "topics": [
+      {
+        "name": "Variables and types",
+        "what": "A variable is a name for a value, and every value has a type.",
+        "explain": "Use const for a name that will always point to the same value, and let when you will assign a new one. The common types are string for text, number, boolean for true or false, undefined for not set, and null for empty on purpose. Types change what an operator does: 5 + 5 is 10, but \"5\" + 5 is the text \"55\". Convert text with Number(\"5\") before doing sums.",
+        "tip": "Start with const and change to let only when you must. Store money as whole paise in real apps, because decimals are not exact: 0.1 + 0.2 is not quite 0.3."
+      },
+      {
+        "name": "Functions",
+        "what": "A function is a named set of steps that takes inputs and can return a result.",
+        "explain": "The inputs in the definition are called parameters. The word return sends a result back and ends the function. For example, function double(n) { return n * 2; } gives 8 when you call double(4). An arrow function is a shorter form: const double = (n) => n * 2. Without a return, the result is undefined. Variables made inside a function cannot be seen outside it.",
+        "tip": "Prefer functions that take values and return a value, without changing anything else. They are easy to test and safe to reuse."
+      },
+      {
+        "name": "Arrays and objects",
+        "what": "An array is an ordered list. An object groups named values.",
+        "explain": "An array uses square brackets: const days = [\"Mon\", \"Tue\"]. Counting starts at 0, so days[0] is \"Mon\". An object uses curly brackets with names: const dish = { name: \"Dal\", price: 140 }. Read a value with dish.price. To make a changed copy, use the spread syntax: { ...dish, price: 150 }. The original stays as it was. Most app data is an array of objects.",
+        "tip": "const does not freeze an array or object. You can still change what is inside. Make a copy when other code uses the same data."
+      },
+      {
+        "name": "Conditions and loops",
+        "what": "Conditions choose what to do. Loops repeat work for each item.",
+        "explain": "if runs a block when a test is true, and else runs the other block. Compare with === for equal and !== for not equal. Join tests with && for and, || for or. A for...of loop visits each item: for (const day of days) { console.log(day); }. Empty text, 0, null, undefined and NaN count as false in a test. NaN is what you get from a sum that failed.",
+        "tip": "Use ?? for a fallback only when a value is null or undefined. With ||, a real value of 0 would also be replaced, which breaks things like zero stock."
+      },
+      {
+        "name": "Array methods",
+        "what": "Built-in tools to filter, change, find, sort and total a list.",
+        "explain": "filter keeps items that pass a test. map turns each item into something new. find returns the first match, or undefined. reduce combines all items into one value, such as a total. toSorted returns a sorted copy. You give each one a small function. For example, prices.filter((p) => p < 100) keeps prices under 100. The original array is not changed by any of these.",
+        "tip": "Numbers need a comparing function: toSorted((a, b) => a - b). Without it, values are compared as text, so 100 comes before 20. The older sort method changes the original array."
+      },
+      {
+        "name": "Modules",
+        "what": "A module is a file that shares chosen functions or values with other files.",
+        "explain": "Write export before a function to share it. In another file, write import { addGst } from \"./money.mjs\" to use it. Anything without export stays private to its file. The ./ means the same folder. The .mjs ending tells Node.js that the file uses import and export. Later, project tools set this up for you and you will use normal .js or .ts names.",
+        "tip": "Put code that changes for the same reason in the same file. A file named money.mjs is easier to find than one named utils.mjs that holds everything."
+      }
+    ],
+    "examples": [
+      {
+        "title": "bill.mjs: variables, a function, a loop and a condition",
+        "lang": "javascript",
+        "code": "// File: bill.mjs\nconst shopName = \"Gupta Kirana\";\nconst freeDeliveryFrom = 500;\n\nfunction deliveryCharge(total) {\n  if (total >= freeDeliveryFrom) {\n    return 0;\n  }\n  return 30;\n}\n\nconst items = [\n  { name: \"Atta\", price: 280, quantity: 1 },\n  { name: \"Dal\", price: 140, quantity: 2 },\n  { name: \"Soap\", price: 35, quantity: 3 },\n];\n\nlet total = 0;\nfor (const item of items) {\n  const lineTotal = item.price * item.quantity;\n  console.log(`${item.name}: Rs ${lineTotal}`);\n  total += lineTotal;\n}\n\nconst delivery = deliveryCharge(total);\nconsole.log(`${shopName} total: Rs ${total + delivery}`);",
+        "output": "Atta: Rs 280\nDal: Rs 280\nSoap: Rs 105\nGupta Kirana total: Rs 665",
+        "explain": "Run it with node bill.mjs. The loop visits each item, prints its amount and adds it to total. The sign += means add to the current value. The text inside backtick marks can include values with ${ }. The items total 665, which is above 500, so deliveryCharge returns 0. Raise the limit to 700 and the final total becomes 695."
+      },
+      {
+        "title": "stock.mjs: ask questions about a list",
+        "lang": "javascript",
+        "code": "// File: stock.mjs\nconst products = [\n  { name: \"Atta\", price: 280, stock: 12 },\n  { name: \"Dal\", price: 140, stock: 0 },\n  { name: \"Soap\", price: 35, stock: 40 },\n  { name: \"Tea\", price: 120, stock: 5 },\n];\n\nconst available = products.filter((product) => product.stock > 0);\nconst names = available.map((product) => product.name);\nconst tea = products.find((product) => product.name === \"Tea\");\nconst stockValue = products.reduce(\n  (sum, product) => sum + product.price * product.stock,\n  0,\n);\nconst cheapestFirst = products.toSorted((a, b) => a.price - b.price);\n\nconsole.log(\"Available:\", names.join(\", \"));\nconsole.log(\"Tea costs:\", tea?.price ?? \"not sold here\");\nconsole.log(\"Stock value:\", stockValue);\nconsole.log(\"Cheapest:\", cheapestFirst[0].name);\nconsole.log(\"Original first:\", products[0].name);",
+        "output": "Available: Atta, Soap, Tea\nTea costs: 120\nStock value: 5360\nCheapest: Soap\nOriginal first: Atta",
+        "explain": "Each method answers one question about the list. reduce starts from 0 and adds the value of each product. find may return undefined, so tea?.price reads the price only if tea exists, and ?? gives a fallback. toSorted makes a new list, which is why the original still starts with Atta."
+      },
+      {
+        "title": "money.mjs and main.mjs: share code between files",
+        "lang": "javascript",
+        "code": "// File: money.mjs\nexport function addGst(amount, percent) {\n  return amount + (amount * percent) / 100;\n}\n\nexport function formatRupees(amount) {\n  return new Intl.NumberFormat(\"en-IN\", {\n    style: \"currency\",\n    currency: \"INR\",\n  }).format(amount);\n}\n\n// File: main.mjs\nimport { addGst, formatRupees } from \"./money.mjs\";\n\nconst price = 125000;\nconsole.log(\"Before tax:\", formatRupees(price));\nconsole.log(\"With 18% tax:\", formatRupees(addGst(price, 18)));",
+        "output": "Before tax: ₹1,25,000.00\nWith 18% tax: ₹1,47,500.00",
+        "explain": "Make two files in one folder and run node main.mjs. The first file exports two functions and the second imports them. Intl.NumberFormat is built into JavaScript. With the en-IN setting it writes amounts in the Indian style, with lakh commas and the rupee sign. If the rule for tax changes, you edit one file."
+      }
+    ],
+    "table": {
+      "title": "Pick the right array method",
+      "head": [
+        "Question",
+        "Method",
+        "You get"
+      ],
+      "rows": [
+        [
+          "Which items match?",
+          "filter",
+          "A new array"
+        ],
+        [
+          "What is each item turned into?",
+          "map",
+          "A new array of the same length"
+        ],
+        [
+          "Which is the first match?",
+          "find",
+          "One item or undefined"
+        ],
+        [
+          "Is there at least one match?",
+          "some",
+          "true or false"
+        ],
+        [
+          "Do all of them match?",
+          "every",
+          "true or false"
+        ],
+        [
+          "What is the total?",
+          "reduce",
+          "One value"
+        ],
+        [
+          "What is the order?",
+          "toSorted",
+          "A sorted copy"
+        ]
+      ]
+    },
+    "lab": {
+      "title": "Make a mess bill calculator",
+      "steps": [
+        "Create a folder with two files, mess.mjs and main.mjs.",
+        "In main.mjs, make an array of five students. Each has a name, the number of meals and an amount already paid.",
+        "In mess.mjs, export a function billFor(meals) that charges Rs 60 a meal, with a minimum bill of Rs 600.",
+        "Import billFor and use map to make a new list with the bill and the balance for each student.",
+        "Use filter to find the students who still owe money, then print each name and balance.",
+        "Use reduce to print the total balance. Test with 0 meals and with a student who has paid everything."
+      ],
+      "result": "The terminal lists only the students who owe money, followed by one total. A student with 0 meals gets a bill of Rs 600, and your original array is unchanged."
+    },
+    "remember": [
+      "Use const first, and let only when the name needs a new value.",
+      "Compare with ===, not ==.",
+      "Most app data is an array of objects.",
+      "Print a value and check it before you change the logic."
+    ],
+    "mistakes": [
+      "Adding numbers that arrived as text, so \"90\" + 10 gives \"9010\". Convert with Number() and check that the result is not NaN.",
+      "Forgetting return in a function with curly brackets, so it gives undefined. Write return before the result.",
+      "Writing if (name = \"Ravi\"), which sets the value instead of comparing it. Use === inside conditions."
+    ],
+    "task": "Write a program for a bus trip. Keep passengers in an array with name, age and seat. Children under 12 pay half fare and people of 60 or more get 30 percent off. Print each fare, the total, and the names in alphabetical order. Put the fare rules in their own module.",
+    "questions": [
+      {
+        "q": "What does \"20\" + 5 give in JavaScript?",
+        "options": [
+          "25",
+          "\"205\"",
+          "An error",
+          "NaN"
+        ],
+        "answer": 1,
+        "why": "When one side is text, + joins the two as text. Convert with Number first."
+      },
+      {
+        "q": "Which method gives a new array with only the products in stock?",
+        "options": [
+          "map",
+          "reduce",
+          "find",
+          "filter"
+        ],
+        "answer": 3,
+        "why": "filter keeps every item that passes the test. find would stop at the first one."
+      },
+      {
+        "q": "A function calculates a total but the caller gets undefined. What is the likely reason?",
+        "options": [
+          "The function has no return",
+          "The numbers are too large",
+          "const was used",
+          "The array is sorted"
+        ],
+        "answer": 0,
+        "why": "A function with a body in curly brackets returns undefined unless it reaches a return with a value."
+      },
+      {
+        "q": "Stock can be 0. Which line shows 0 correctly and uses \"unknown\" only when stock is missing?",
+        "options": [
+          "stock || \"unknown\"",
+          "stock && \"unknown\"",
+          "stock ?? \"unknown\"",
+          "stock === \"unknown\""
+        ],
+        "answer": 2,
+        "why": "?? replaces only null and undefined. || would also replace 0."
+      },
+      {
+        "q": "const cart = [1, 2]; What happens with cart.push(3)?",
+        "options": [
+          "An error, because cart is const",
+          "A new array is made and cart stays the same",
+          "Nothing at all",
+          "The same array now holds 1, 2, 3"
+        ],
+        "answer": 3,
+        "why": "const stops you from giving the name a new value. The array inside can still change."
+      }
+    ],
+    "prompt": "Be my JavaScript practice partner. Give me one small problem at a time using shop, train or college data. Wait for my code. Ask me to predict its output before I run it. If I am wrong, give a hint about the exact line, and give the solution only after two tries.",
+    "links": [
+      {
+        "name": "MDN: JavaScript guide",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide"
+      },
+      {
+        "name": "MDN: Dynamic scripting with JavaScript",
+        "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Scripting"
+      },
+      {
+        "name": "MDN: Array reference",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array"
+      }
+    ]
+  },
+  {
+    "n": 5,
+    "goal": "make a page that reacts to people, loads data from a server and stays calm when something fails.",
+    "lesson": [
+      "Think of ordering at a busy dosa counter. You give your order, take a token and find a seat. You do not stand frozen at the counter. When your number is called, you collect the food. JavaScript in the browser works like this. It starts slow work, such as asking a server for data, and carries on. When the answer is ready, your code continues.",
+      "The browser turns your HTML into a tree of objects called the DOM. Your code can find an element in it, listen for an event such as a click, and change the text or the list. A request to a server returns a promise, which is the token. The word await means wait here for this token, while the rest of the page stays alive.",
+      "This matters because the network is slow and unreliable. A phone in a moving train may lose its signal in the middle of a request. A good page shows that it is loading, then shows the data or a clear message with a way to try again. A poor page shows nothing, and the user presses the button five times.",
+      "Professionals plan for failure while writing the success path. They check the status of every response, set a time limit and keep technical details in the console, not on the screen. The most common beginner error is to forget await, or to believe that fetch fails by itself when the server answers 404. It does not."
+    ],
+    "topics": [
+      {
+        "name": "The DOM and events",
+        "what": "The DOM is the live page as objects. Events tell your code what happened.",
+        "explain": "document.querySelector(\"#total\") finds the element with id total. Set its textContent to change the words. To react to a person, add a listener: button.addEventListener(\"click\", save) runs save on each click. Pass the function name without brackets, because the browser calls it later. A form fires submit, and event.preventDefault() stops the page from reloading.",
+        "tip": "Put user text on the page with textContent, never innerHTML. innerHTML would treat the text as code, which lets an attacker run a script on your page."
+      },
+      {
+        "name": "Promises",
+        "what": "A promise is an object for a result that will arrive later.",
+        "explain": "A promise has three states. It is pending while the work goes on, fulfilled when a value arrives, and rejected when it fails. Think of a railway waiting list: pending now, then confirmed or cancelled. You can write promise.then(show).catch(report) to say what happens in each case. Promise.all([a, b]) waits for several at once and rejects if any one of them rejects.",
+        "tip": "If one failure should not cancel the others, use Promise.allSettled. It reports the result of every promise, for example three widgets on one dashboard."
+      },
+      {
+        "name": "Async and await",
+        "what": "A clearer way to write code that waits for promises.",
+        "explain": "Put async before a function to allow await inside it. The line const user = await getUser() pauses that function until the promise finishes, then gives you the value. Other code keeps running meanwhile. An async function always returns a promise, so the caller also uses await to get the value. Two awaits in a row run one after the other, even when the second does not need the first.",
+        "tip": "When tasks do not depend on each other, start them together with Promise.all. Two requests of 300 ms then take about 300 ms, not 600."
+      },
+      {
+        "name": "Fetching data",
+        "what": "fetch sends an HTTP request from JavaScript and gives you the response.",
+        "explain": "const response = await fetch(\"/api/menu\") sends a GET request. Then await response.json() reads the body and turns the JSON into arrays and objects. To send data, add options: method \"POST\", a Content-Type header of \"application/json\", and a body made with JSON.stringify(order). A browser may block a page from reading data of another site unless that site allows it. This rule is called CORS.",
+        "tip": "If you see a CORS error, the fix is on the server that owns the data, not in your page. For your own app, keep the page and its API on the same address."
+      },
+      {
+        "name": "Handling errors",
+        "what": "Catch failures, tell the user in plain words and keep the details for yourself.",
+        "explain": "Put risky code in try and the recovery in catch. finally runs in both cases, which is a good place to hide a loading message. fetch rejects when no response arrives, for example when the internet is off. A 404 or 500 is still a response, so check response.ok yourself and throw an Error. AbortSignal.timeout(5000) stops a request that takes over five seconds.",
+        "tip": "Tell users what happened and what to do next: Could not load the menu. Please try again. Never leave a catch block empty, because it hides real bugs."
+      },
+      {
+        "name": "Browser storage",
+        "what": "localStorage keeps small pieces of text on the user's own device.",
+        "explain": "localStorage.setItem(\"city\", \"Indore\") saves a value, and getItem(\"city\") reads it, even after the browser is closed. It returns null if nothing was saved. It holds only text, so use JSON.stringify to save an array and JSON.parse to read it back. sessionStorage is similar but is cleared when the tab closes. The data belongs to one site on one browser, so another phone will not see it.",
+        "tip": "Use it for small things such as a theme or an unfinished form. Do not store passwords or login tokens there, because any script on the page can read them."
+      }
+    ],
+    "examples": [
+      {
+        "title": "index.html: a shopping list that remembers",
+        "lang": "html",
+        "code": "<!doctype html>\n<html lang=\"en\">\n<meta charset=\"utf-8\">\n<title>Shopping list</title>\n<h1>Shopping list</h1>\n<form id=\"add-form\">\n  <label for=\"item\">Item</label>\n  <input id=\"item\" name=\"item\" required>\n  <button type=\"submit\">Add</button>\n</form>\n<ul id=\"list\"></ul>\n<script type=\"module\">\n  const form = document.querySelector(\"#add-form\");\n  const list = document.querySelector(\"#list\");\n  const items = JSON.parse(localStorage.getItem(\"items\") ?? \"[]\");\n\n  function show() {\n    list.replaceChildren(\n      ...items.map((name) => {\n        const row = document.createElement(\"li\");\n        row.textContent = name;\n        return row;\n      }),\n    );\n  }\n\n  form.addEventListener(\"submit\", (event) => {\n    event.preventDefault(); // stop the page from reloading\n    const name = new FormData(form).get(\"item\").trim();\n    if (name === \"\") return;\n    items.push(name);\n    localStorage.setItem(\"items\", JSON.stringify(items));\n    form.reset();\n    show();\n  });\n\n  show();\n</script>\n</html>",
+        "explain": "Open the file, add two items and reload. The list is still there. show rebuilds the whole list from the items array, so the page always matches the data. The three dots before items.map pass each row as a separate value. If someone types HTML tags as an item, textContent shows them as plain words."
+      },
+      {
+        "title": "kitchen.mjs: waiting in turn and waiting together",
+        "lang": "javascript",
+        "code": "// File: kitchen.mjs\nfunction cook(dish, milliseconds) {\n  return new Promise((resolve) => {\n    setTimeout(() => resolve(dish + \" is ready\"), milliseconds);\n  });\n}\n\nasync function main() {\n  console.log(\"Order taken\");\n\n  // One after the other: about 500 ms in total\n  console.log(await cook(\"Rice\", 300));\n  console.log(await cook(\"Dal\", 200));\n\n  // Started together: about 300 ms in total\n  const results = await Promise.all([\n    cook(\"Roti\", 300),\n    cook(\"Sabzi\", 200),\n  ]);\n  console.log(results.join(\", \"));\n}\n\nmain();\nconsole.log(\"This line does not wait\");",
+        "output": "Order taken\nThis line does not wait\nRice is ready\nDal is ready\nRoti is ready, Sabzi is ready",
+        "explain": "Run it with node kitchen.mjs. The function cook imitates slow work with a timer. The last line of the file prints second, because main pauses at its first await and the rest of the program carries on. Promise.all returns results in the order you listed them, even though Sabzi finished before Roti."
+      },
+      {
+        "title": "menu.mjs: load data and handle failure",
+        "lang": "javascript",
+        "code": "// File: menu.mjs\nasync function loadMenu(address) {\n  const response = await fetch(address, {\n    signal: AbortSignal.timeout(5000), // give up after 5 seconds\n  });\n  if (!response.ok) {\n    throw new Error(\"Server answered \" + response.status);\n  }\n  return response.json();\n}\n\nasync function showMenu(address) {\n  console.log(\"Loading menu...\");\n  try {\n    const dishes = await loadMenu(address);\n    for (const dish of dishes) {\n      console.log(`${dish.name}: Rs ${dish.price}`);\n    }\n  } catch (error) {\n    console.error(\"For the developer:\", error.message);\n    console.log(\"Could not load the menu. Please try again.\");\n  } finally {\n    console.log(\"Finished\");\n  }\n}\n\nawait showMenu(\"http://localhost:3000/api/menu\");\nawait showMenu(\"http://localhost:3000/api/wrong\");",
+        "output": "Loading menu...\nVeg thali: Rs 90\nCurd rice: Rs 60\nFinished\nLoading menu...\nFor the developer: Server answered 404\nCould not load the menu. Please try again.\nFinished",
+        "explain": "Start server.mjs from chapter 1 first, then run this in a second terminal. The first address works. The second does not exist, so loadMenu notices that ok is false and throws an error. showMenu catches it and prints two messages, one for the developer and one for the user. The same loadMenu function works in a browser page."
+      }
+    ],
+    "table": {
+      "title": "What went wrong with the request?",
+      "head": [
+        "What you see",
+        "What it means",
+        "What to do"
+      ],
+      "rows": [
+        [
+          "fetch throws a TypeError",
+          "No usable response: offline, wrong host or CORS",
+          "Offer to try again, check the console"
+        ],
+        [
+          "Status 404",
+          "The address does not exist",
+          "Check the path"
+        ],
+        [
+          "Status 500",
+          "The server code failed",
+          "Read the server's messages"
+        ],
+        [
+          "TimeoutError",
+          "Your time limit passed",
+          "Offer to try again"
+        ],
+        [
+          "SyntaxError from json()",
+          "The body is not JSON, often an HTML page",
+          "Look at the raw response in Network"
+        ]
+      ]
+    },
+    "lab": {
+      "title": "Connect your shopping list to a server",
+      "steps": [
+        "Copy server.mjs from chapter 1 into a new folder. Save the shopping list example beside it as index.html.",
+        "In server.mjs, add import { readFile } from \"node:fs/promises\"; and replace the whole const page = ... statement with const page = await readFile(\"index.html\", \"utf8\");",
+        "Start the server and open http://localhost:3000. Restart it whenever you edit index.html, because the file is read once at the start.",
+        "In index.html, add <p id=\"status\" role=\"status\"></p> under the heading. Screen readers announce changes in it.",
+        "Copy loadMenu from the third example into the page script. Show Loading, then the dish names from /api/menu, inside that paragraph.",
+        "Add try and catch, so a failure shows a friendly sentence. Add a Try again button that calls the same function.",
+        "Change the address to /api/wrong and test. Put it back, then choose Offline in the Network panel and press Try again."
+      ],
+      "result": "The page shows Loading, then the dishes. With a wrong address or no network, it shows a friendly sentence, and the shopping list itself keeps working."
+    },
+    "remember": [
+      "fetch does not fail on 404 or 500. Check response.ok.",
+      "Every slow action needs a loading, a success and an error message.",
+      "Use textContent for anything a user typed.",
+      "Start independent work together with Promise.all."
+    ],
+    "mistakes": [
+      "Forgetting await, so the page shows [object Promise]. Put await before the call, inside an async function or a module script.",
+      "Writing addEventListener(\"click\", save()), which runs save at once. Pass the function itself: addEventListener(\"click\", save).",
+      "Saving an array straight into localStorage, which turns it into plain text. Use JSON.stringify to save and JSON.parse to read."
+    ],
+    "task": "Build a page that shows a list of train stations from a JSON address on your own server. Add a search box that filters the list while the user types. Remember the last search after a reload. Show separate messages for loading, no match and network failure.",
+    "questions": [
+      {
+        "q": "What does event.preventDefault() do in a form's submit listener?",
+        "options": [
+          "It deletes the form",
+          "It checks all the fields",
+          "It stops the browser from sending the form and leaving the page",
+          "It saves the form to localStorage"
+        ],
+        "answer": 2,
+        "why": "The browser normally sends the form and loads a new page. This call stops that, so your code can handle it."
+      },
+      {
+        "q": "The server answers 404. What does await fetch(...) do?",
+        "options": [
+          "Gives a response with ok set to false",
+          "Throws an error at once",
+          "Returns null",
+          "Tries again by itself"
+        ],
+        "answer": 0,
+        "why": "A 404 is a real response. fetch rejects only when it cannot get one, so you check ok."
+      },
+      {
+        "q": "Three independent requests take 1 second each. How do you finish in about 1 second?",
+        "options": [
+          "Use await on each, one after the other",
+          "Use Promise.all with the three calls",
+          "Put them in localStorage",
+          "Remove await and ignore the results"
+        ],
+        "answer": 1,
+        "why": "Promise.all lets all three run at the same time and waits for the slowest."
+      },
+      {
+        "q": "Why is innerHTML dangerous for a name typed by a user?",
+        "options": [
+          "It is slower",
+          "It cannot show Hindi",
+          "It removes the event listeners of the whole browser",
+          "Tags in the name become part of the page and can run code"
+        ],
+        "answer": 3,
+        "why": "innerHTML reads the text as HTML. An attacker can send tags that run scripts for other users."
+      },
+      {
+        "q": "What is printed first? async function f() { await g(); console.log(\"A\"); } f(); console.log(\"B\");",
+        "options": [
+          "A, because f is called first",
+          "Both at the same time",
+          "B, because f pauses at await",
+          "Nothing"
+        ],
+        "answer": 2,
+        "why": "At await, f steps aside and the next line runs. A comes only after the promise finishes."
+      }
+    ],
+    "prompt": "Teach me asynchronous JavaScript by prediction. Show me a short piece of code with fetch, promises or await, and ask what prints and in which order. After I answer, explain the timeline step by step. Then give me a version with one hidden error-handling bug to find.",
+    "links": [
+      {
+        "name": "MDN: How to use promises",
+        "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Extensions/Async_JS/Promises"
+      },
+      {
+        "name": "MDN: Using the Fetch API",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch"
+      },
+      {
+        "name": "MDN: Web Storage API",
+        "url": "https://developer.mozilla.org/en-US/docs/Web/API/Web_Storage_API"
+      }
+    ]
+  },
+  {
+    "n": 6,
+    "goal": "describe your data with types, catch mistakes before the code runs and check data that comes from outside.",
+    "lesson": [
+      "A bank form has a box for the account number and a box for the date. If you write your name in the date box, the clerk returns the form before any money moves. TypeScript is that clerk for your code. You say what kind of value belongs in each place, and it reports a wrong one while you are still typing.",
+      "TypeScript is JavaScript with types added. A tool called tsc reads your files and reports problems. This step is called type checking. The types are then removed, and plain JavaScript runs. Recent versions of Node.js can run a .ts file directly by removing the types, but they do not check them. So you need both steps: check with tsc, then run.",
+      "Because types disappear, they cannot protect you from data that arrives while the program is running. An API may send a price as text, or forget a field. For that you need a check that runs. Zod is a library for this. You describe the shape once. Zod checks real data against it and gives you a matching TypeScript type.",
+      "Teams use types as a map of the code. When a field is renamed, the checker lists every place to update. The mistakes to avoid are shortcuts. Using the type any switches checking off, and writing as Order is only a promise from you, not a check. Fix the shape or test the value instead."
+    ],
+    "topics": [
+      {
+        "name": "Basic types",
+        "what": "Labels such as string, number and boolean that say what a value can be.",
+        "explain": "Write the type after a colon: const city: string = \"Pune\". Arrays use brackets, as in number[]. For a function, mark the inputs and the result: function add(a: number, b: number): number. TypeScript can often work out the type by itself, which is called inference, so const count = 5 needs no label. If you call add(\"2\", 3), the checker reports an error before you run anything.",
+        "tip": "Add types to function inputs and to shared data. Let TypeScript infer the small variables inside. Too many labels make code harder to read."
+      },
+      {
+        "name": "Objects and interfaces",
+        "what": "An interface names the fields of an object and the type of each one.",
+        "explain": "interface Student { name: string; roll: number; phone?: string } says that name and roll are needed, while the question mark makes phone optional. Now student.nmae is reported as a mistake, and your editor suggests the right fields. You can also write type Student = { ... }. Both work for objects. type can name other things as well, such as unions.",
+        "tip": "Pick one style for objects in a project and keep to it. When a field is optional, the checker makes you handle the missing case, so mark a field optional only if it truly can be missing."
+      },
+      {
+        "name": "Unions and narrowing",
+        "what": "A union allows a few choices. Narrowing finds out which one you have.",
+        "explain": "type Status = \"pending\" | \"paid\" allows only those two words. A value can also be string | number. Before you use it, test it: after if (typeof value === \"string\"), TypeScript knows that it is text inside that block. For objects, give each choice a shared field, such as method: \"upi\" or method: \"cash\", and test that field. This is called a discriminated union.",
+        "tip": "Use a union instead of several optional fields. A payment that is either cash or UPI then cannot be both, or neither, by mistake."
+      },
+      {
+        "name": "Generics",
+        "what": "A generic keeps the type of a value open and fills it in later.",
+        "explain": "Think of a steel tiffin box: the same box holds rice or roti, and you know what you packed. function first<T>(list: T[]): T | undefined { return list[0]; } uses T as a blank. Call it with number[] and it gives number | undefined. Call it with Student[] and it gives Student | undefined. You write one function and lose no type information. You have already used one: Array<string> is the same as string[].",
+        "tip": "Write a generic only when the same code truly works for several types. If T appears only once in a function, you probably do not need it."
+      },
+      {
+        "name": "Types for API data",
+        "what": "Give data from outside the type unknown until your code has checked it.",
+        "explain": "response.json() gives the type any, so TypeScript will accept every use of it, right or wrong. Label it yourself: const data: unknown = await response.json(). The type unknown means it could be anything, so the checker stops you from using data.price until you test it. Writing data as Order only silences the checker. If the server sends price as \"90\", the program still goes wrong later.",
+        "tip": "Check data where it enters your app: API responses, form input, files and AI answers. Inside the app you can then trust the types."
+      },
+      {
+        "name": "Runtime validation with Zod",
+        "what": "Zod checks real data against a schema while the program runs.",
+        "explain": "A schema describes the shape you expect: const Dish = z.object({ name: z.string(), price: z.number() }). Dish.parse(data) returns clean data or throws an error. Dish.safeParse(data) never throws for bad data. It returns success true with data, or success false with error. z.infer<typeof Dish> gives you the TypeScript type, so the shape is written only once. Extra fields are removed by default.",
+        "tip": "Use safeParse for anything a user can send, because wrong input is normal and needs a helpful message. In Zod 4, write z.email(). The older z.string().email() is deprecated, which means it will be removed later."
+      }
+    ],
+    "examples": [
+      {
+        "title": "order.ts: describe an order",
+        "lang": "typescript",
+        "code": "// File: order.ts\ninterface OrderItem {\n  name: string;\n  price: number;\n  quantity: number;\n}\n\ntype Payment =\n  | { method: \"cash\" }\n  | { method: \"upi\"; upiId: string };\n\ninterface Order {\n  id: number;\n  items: OrderItem[];\n  payment: Payment;\n  note?: string; // may be missing\n}\n\nfunction describePayment(payment: Payment): string {\n  if (payment.method === \"upi\") {\n    return \"UPI from \" + payment.upiId; // safe: upi only\n  }\n  return \"Cash on delivery\";\n}\n\nconst order: Order = {\n  id: 101,\n  items: [{ name: \"Veg thali\", price: 90, quantity: 2 }],\n  payment: { method: \"upi\", upiId: \"ravi@examplebank\" },\n};\n\nconst total = order.items.reduce(\n  (sum, item) => sum + item.price * item.quantity,\n  0,\n);\nconsole.log(\"Total: Rs \" + total);\nconsole.log(describePayment(order.payment));\nconsole.log(\"Note: \" + (order.note?.toUpperCase() ?? \"none\"));",
+        "output": "Total: Rs 180\nUPI from ravi@examplebank\nNote: none",
+        "explain": "Run it with node order.ts, using Node.js 24 or later. Payment has two shapes, and method tells them apart. Inside the if, TypeScript knows that upiId exists. Move that line outside the if, and tsc reports that upiId does not exist on the cash shape. The ?. after note is needed because note can be missing."
+      },
+      {
+        "title": "result.ts: one search function for every list",
+        "lang": "typescript",
+        "code": "// File: result.ts\ntype Result<T> =\n  | { ok: true; data: T }\n  | { ok: false; message: string };\n\nfunction findById<T extends { id: number }>(\n  list: T[],\n  id: number,\n): Result<T> {\n  const found = list.find((item) => item.id === id);\n  if (found === undefined) {\n    return { ok: false, message: \"Nothing with id \" + id };\n  }\n  return { ok: true, data: found };\n}\n\nconst students = [{ id: 1, name: \"Meera\" }];\nconst trains = [{ id: 7, route: \"Pune to Nagpur\", seats: 42 }];\n\nconst student = findById(students, 1);\nif (student.ok) console.log(student.data.name);\n\nconst train = findById(trains, 7);\nif (train.ok) console.log(train.data.route, train.data.seats);\n\nconst missing = findById(trains, 9);\nif (!missing.ok) console.log(missing.message);",
+        "output": "Meera\nPune to Nagpur 42\nNothing with id 9",
+        "explain": "Result<T> is either a success with data or a failure with a message. findById works for any object that has a numeric id. That limit is written as T extends { id: number }. Because T is filled in from the list, student.data has a name and train.data has seats. You must test ok before you can read data."
+      },
+      {
+        "title": "fees.ts: check data with Zod",
+        "lang": "typescript",
+        "code": "// File: fees.ts\nimport { z } from \"zod\";\n\nconst Payment = z.object({\n  studentName: z.string().trim().min(1, \"Name is needed\"),\n  amount: z.number().positive(\"Amount must be more than 0\"),\n  method: z.enum([\"upi\", \"card\", \"cash\"]),\n});\n\n// The TypeScript type comes from the schema.\ntype Payment = z.infer<typeof Payment>;\n\nfunction printReceipt(payment: Payment) {\n  console.log(`${payment.studentName} paid Rs ${payment.amount}`);\n}\n\nfunction readPayment(text: string) {\n  const data: unknown = JSON.parse(text);\n  const result = Payment.safeParse(data);\n  if (result.success) {\n    printReceipt(result.data);\n  } else {\n    console.log(z.prettifyError(result.error));\n  }\n}\n\nreadPayment(\n  '{\"studentName\":\" Meera \",\"amount\":4500,\"method\":\"upi\"}',\n);\nreadPayment('{\"studentName\":\"Ravi\",\"amount\":\"4500\",\"method\":\"upi\"}');",
+        "output": "Meera paid Rs 4500\n✖ Invalid input: expected number, received string\n  → at amount",
+        "explain": "Install Zod first with npm install zod. The schema and the type can share the name Payment, because types and values are kept apart. The first payment passes, and trim removes the extra spaces. The second has the amount as text, so safeParse reports it. z.prettifyError turns the problem into readable lines. JSON.parse itself can still throw if the text is not valid JSON."
+      }
+    ],
+    "table": {
+      "title": "Which tool should you use?",
+      "head": [
+        "Situation",
+        "Use",
+        "Reason"
+      ],
+      "rows": [
+        [
+          "Input of your own function",
+          "A type label",
+          "Callers are checked by tsc"
+        ],
+        [
+          "A small local variable",
+          "Nothing",
+          "TypeScript infers it"
+        ],
+        [
+          "A few allowed words",
+          "A union of strings",
+          "Typing mistakes are caught"
+        ],
+        [
+          "Data from an API or form",
+          "unknown and a Zod schema",
+          "Types cannot check live data"
+        ],
+        [
+          "Same logic for many types",
+          "A generic",
+          "The exact type is kept"
+        ],
+        [
+          "You feel like using any",
+          "unknown, then a test",
+          "any turns checking off"
+        ]
+      ]
+    },
+    "lab": {
+      "title": "Check fee payments safely",
+      "steps": [
+        "Make a folder named fees and open a terminal in it. Run npm init -y, then npm pkg set type=module.",
+        "Run npm install zod, then npm install -D typescript @types/node. The -D means the tool is needed only during development.",
+        "Create tsconfig.json with { \"compilerOptions\": { \"strict\": true, \"module\": \"nodenext\", \"types\": [\"node\"], \"noEmit\": true } }",
+        "Save the third example as fees.ts. Check it with npx tsc, then run it with node fees.ts.",
+        "Rename amount to total inside printReceipt only. Run npx tsc again and read the file name, line and message. Then undo the change.",
+        "Add a field paidOn to the schema with z.iso.date(). It accepts dates such as 2026-12-25. Update both test payments.",
+        "Try an empty name, a negative amount and a method of \"cheque\". Read the message for each."
+      ],
+      "result": "npx tsc prints nothing when the code is correct and points to the line when it is not. The program accepts the good payment and explains what is wrong with each bad one."
+    },
+    "remember": [
+      "tsc checks types. Running a file does not.",
+      "Types disappear at run time, so check outside data with a schema.",
+      "Prefer unknown to any.",
+      "Write the shape once and use z.infer for the type."
+    ],
+    "mistakes": [
+      "Writing data as Order to remove an error. It checks nothing. Parse the data with a schema instead.",
+      "Running node app.ts and thinking the types were checked. Node only removes them. Run npx tsc as well, and later do it in CI, the automatic checks of your project.",
+      "Following older settings such as moduleResolution node, which TypeScript 7 rejects. Use module nodenext for Node.js, or the settings that your framework creates."
+    ],
+    "task": "Write types and Zod schemas for a train ticket: PNR as ten digits, a list of 1 to 6 passengers, a class chosen from a few allowed words, and a status that is confirmed with a seat or waiting with a position. Read five sample tickets as JSON text and print a clear message for each bad one.",
+    "questions": [
+      {
+        "q": "What does the question mark mean in phone?: string",
+        "options": [
+          "The type is not known",
+          "The field may be missing",
+          "The phone is wrong",
+          "The value is private"
+        ],
+        "answer": 1,
+        "why": "A question mark after a field name makes that field optional."
+      },
+      {
+        "q": "You run node app.ts and a type error is present. What happens?",
+        "options": [
+          "Node reports the type error and stops",
+          "Node fixes the type",
+          "The file is deleted",
+          "Node removes the types and runs the code without checking them"
+        ],
+        "answer": 3,
+        "why": "Node only removes types. Type checking is the job of tsc or your editor."
+      },
+      {
+        "q": "value has the type string | number. How can you safely call value.toUpperCase()?",
+        "options": [
+          "Test typeof value === \"string\" first",
+          "Write value as any",
+          "Rename the variable",
+          "Add a question mark after its type"
+        ],
+        "answer": 0,
+        "why": "The test narrows the union, so inside the block TypeScript knows that value is text."
+      },
+      {
+        "q": "An API sends price as \"90\", but your code says data as Dish. What does the as part do at run time?",
+        "options": [
+          "Converts the text to a number",
+          "Throws an error",
+          "Nothing",
+          "Asks the API again"
+        ],
+        "answer": 2,
+        "why": "as exists only for the type checker. It is removed before the program runs, so the text stays text."
+      },
+      {
+        "q": "Which is the best way to handle form data sent by users?",
+        "options": [
+          "Schema.parse without catching errors",
+          "Schema.safeParse, then show the messages when success is false",
+          "The type any",
+          "An interface alone"
+        ],
+        "answer": 1,
+        "why": "Wrong input is normal. safeParse gives you a result you can turn into helpful messages."
+      }
+    ],
+    "prompt": "Coach me in TypeScript. Give me a small piece of untyped JavaScript about bookings or payments and ask me to add types. Check my answer, point out every any and every unsafe as, and ask how bad API data would get through. Then help me write a Zod 4 schema for it.",
+    "links": [
+      {
+        "name": "TypeScript: The handbook",
+        "url": "https://www.typescriptlang.org/docs/handbook/intro.html"
+      },
+      {
+        "name": "TypeScript: Narrowing",
+        "url": "https://www.typescriptlang.org/docs/handbook/2/narrowing.html"
+      },
+      {
+        "name": "Zod: Basic usage",
+        "url": "https://zod.dev/basics"
+      },
+      {
+        "name": "Node.js: Running TypeScript natively",
+        "url": "https://nodejs.org/learn/typescript/run-natively"
+      }
+    ]
+  },
+  {
+    "n": 7,
+    "goal": "save your work in safe steps with Git, join changes with others and use an AI assistant without losing control of the code.",
+    "lesson": [
+      "A shopkeeper keeps a daily account book. Each entry says what changed, who changed it and why. If the total looks wrong on Friday, he turns back page by page. Git is that book for code. It saves snapshots of your project, so you can see any earlier state, compare two of them and recover from a bad day.",
+      "You edit files, choose the changes that belong together and save them as a commit. For new work you make a branch, which is a separate line of commits. When it is ready, you open a pull request on a site such as GitHub. Teammates read the changes and comment. After approval, the branch is merged into main, the shared line that everyone trusts.",
+      "An AI coding assistant fits into this same flow. It can explain code, write a first version, add tests and find bugs. Treat it like a very fast new teammate who has not met your customers and rarely says that it is unsure. It needs clear instructions and limits. It can also write code that looks right and is wrong.",
+      "So small steps matter even more with an assistant. Commit before you ask, so you can return to a clean state. Ask for one change, read the difference line by line, run it, then commit. You are responsible for what you merge, whoever typed it. People get into trouble when they accept a thousand lines they cannot explain."
+    ],
+    "topics": [
+      {
+        "name": "Commits and history",
+        "what": "A commit is a saved snapshot with a message that explains the change.",
+        "explain": "git status shows what changed. git diff shows the exact lines. git add price.txt chooses a file for the next commit, and git commit -m \"Raise thali price\" saves it. git log --oneline lists the history. To drop an edit that you have not staged with git add, use git restore price.txt. To cancel an old commit that others already have, use git revert, which adds a new commit doing the opposite.",
+        "tip": "Write the message as an instruction: Fix total when cart is empty. Keep one idea in each commit, so it is easy to review and easy to undo."
+      },
+      {
+        "name": "Branches and pull requests",
+        "what": "A branch keeps new work separate. A pull request asks the team to accept it.",
+        "explain": "Start with git switch -c upi-payment, which creates a branch and moves to it. Commit there, then run git push -u origin upi-payment to send it to the shared copy, called the remote. On the site, open a pull request. Say what changed, why, and how you tested it. Others can comment on single lines. After it is merged, run git switch main and git pull to get the new state.",
+        "tip": "Keep a pull request small enough to read in about ten minutes. Large ones wait for days and get weaker reviews."
+      },
+      {
+        "name": "Resolving conflicts",
+        "what": "A conflict means two branches changed the same lines and Git needs your decision.",
+        "explain": "Git marks the place in the file. Your current branch is between <<<<<<< and =======. The incoming branch is between ======= and >>>>>>>. Edit the text to the correct final version and delete all three marker lines. Then run git add on the file and git commit. Say one branch sets the price to 95 and the other to 100. Ask which is right. Do not just pick the newer one.",
+        "tip": "If you feel lost, git merge --abort takes you back to the time before the merge. Bring main into your branch often, so conflicts stay small."
+      },
+      {
+        "name": "Giving an assistant good context",
+        "what": "Tell the assistant the goal, the limits, the relevant files and how to check success.",
+        "explain": "An assistant knows only what it can see: your words and the files it can read. Fix the bug is weak. A better request is: in cart.mjs, the total ignores quantity, here is the failing output, change only this function and add a test. Ask for a short plan before a large change. Many tools also read an instructions file in the project, where you keep your commands and coding rules.",
+        "tip": "If two attempts fail, stop adding corrections to a long chat. Start fresh with a clearer request that includes what you learned from the failures."
+      },
+      {
+        "name": "Reviewing AI-written code",
+        "what": "Read every changed line, run it and test the cases it may have missed.",
+        "explain": "Check in this order. Does it do what was asked, and nothing extra? What happens with empty, very large or wrong input? Is there a permission check? Do the tests check real results, or only repeat the code? Does each new package really exist, and is it the one you meant? Assistants can invent a package name, and attackers can register that name with harmful code.",
+        "tip": "If you cannot explain a line, ask what it does and confirm in the official documentation. Open the npm page of a new package and check its source before you install it."
+      },
+      {
+        "name": "What not to share",
+        "what": "Keep secrets, personal data and private code out of prompts and out of Git.",
+        "explain": "Never paste passwords, API keys, customer records or private company files into a tool that your organisation has not approved. Replace real values with made-up ones: phone 9000000000, key YOUR_KEY. Keep secrets in a file named .env and list it in .gitignore, so Git skips it. Deleting a key in a later commit is not enough, because it stays in the history.",
+        "tip": "If a key leaks, cancel it at once and make a new one. Only then clean the code. Read the rules of your college or company on which AI tools and data are allowed."
+      }
+    ],
+    "examples": [
+      {
+        "title": "Make commits, a branch and a real conflict",
+        "lang": "bash",
+        "code": "mkdir tiffin-notes\ncd tiffin-notes\ngit init -b main\nprintf \".env\\nnode_modules/\\n\" > .gitignore\necho \"Thali: Rs 90\" > price.txt\ngit add .gitignore price.txt\ngit commit -m \"Add thali price\"\n\n# Work on a branch\ngit switch -c new-price\necho \"Thali: Rs 100\" > price.txt\ngit commit -am \"Raise thali price to 100\"\n\n# Someone changes the same line on main\ngit switch main\necho \"Thali: Rs 95\" > price.txt\ngit commit -am \"Raise thali price to 95\"\n\n# Git cannot choose, so it marks a conflict\ngit merge new-price\ncat price.txt",
+        "output": "Auto-merging price.txt\nCONFLICT (content): Merge conflict in price.txt\nAutomatic merge failed; fix conflicts and then commit the result.\n<<<<<<< HEAD\nThali: Rs 95\n=======\nThali: Rs 100\n>>>>>>> new-price",
+        "explain": "Type these lines one at a time. On Windows, use Git Bash, which comes with Git. The output shows only the last two commands. Both branches changed the same line, so Git asks you to decide. HEAD is the branch you are on, here main. The -am option adds changed files and commits them in one step, but it skips new files."
+      },
+      {
+        "title": "A request that gives an assistant enough context",
+        "lang": "text",
+        "code": "Goal\nCustomers can apply one discount code to an order.\n\nWhere to work\n- src/discount.mjs holds the price rules. Change this file.\n- src/cart.mjs calls it. Do not change this file.\n\nRules\n- Amounts are whole paise. Never return decimals.\n- Percent must be from 0 to 100. Otherwise throw RangeError.\n- Do not add any package.\n\nExamples\n- 20000 paise with 10 percent gives 18000\n- 999 paise with 15 percent gives 849\n\nHow to check\n- Add tests for the examples, for 0 percent and for 150.\n- Run: node --test\n\nFirst show me a short plan. Wait for my reply before editing.",
+        "explain": "This works with any assistant, because it is simply a clear task. It names the files, the limits, real examples and the way to prove success. The last line gives you a chance to correct a wrong idea before any code exists. It contains no customer data and no secret. A human teammate would find the same note useful."
+      },
+      {
+        "title": "discount.mjs: review a draft and test the edges",
+        "lang": "javascript",
+        "code": "// File: discount.mjs\nimport assert from \"node:assert/strict\";\n\n// Written by an assistant. It looks fine at first.\nfunction draftDiscount(total, percent) {\n  return total - total * (percent / 100);\n}\n\n// After review: the rules are now in the code.\nfunction applyDiscount(total, percent) {\n  if (!Number.isInteger(total) || total < 0) {\n    throw new RangeError(\"total must be whole paise, 0 or more\");\n  }\n  if (!(percent >= 0 && percent <= 100)) {\n    throw new RangeError(\"percent must be from 0 to 100\");\n  }\n  return Math.round(total - (total * percent) / 100);\n}\n\nconsole.log(\"Draft, 150%:\", draftDiscount(20000, 150));\nconsole.log(\"Draft, 15%:\", draftDiscount(999, 15));\n\nassert.equal(applyDiscount(20000, 10), 18000);\nassert.equal(applyDiscount(999, 15), 849);\nassert.equal(applyDiscount(20000, 0), 20000);\nassert.throws(() => applyDiscount(20000, 150), RangeError);\nassert.throws(() => applyDiscount(20000, NaN), RangeError);\nconsole.log(\"All checks passed\");",
+        "output": "Draft, 150%: -10000\nDraft, 15%: 849.15\nAll checks passed",
+        "explain": "The draft gives the right answer for a normal case, so a quick look would accept it. Two edge cases show the problems: a negative bill, and a part of a paisa. The reviewed version refuses bad input and rounds the result. assert.equal stops the program if a value is wrong. NaN is refused too, because every comparison with NaN is false."
+      }
+    ],
+    "table": {
+      "title": "Undo the right way",
+      "head": [
+        "Situation",
+        "Command",
+        "Effect"
+      ],
+      "rows": [
+        [
+          "Edited a file, not added yet",
+          "git restore file",
+          "The edit is lost for good"
+        ],
+        [
+          "Added a file by mistake",
+          "git restore --staged file",
+          "The edit stays, but is not chosen"
+        ],
+        [
+          "In the middle of a bad merge",
+          "git merge --abort",
+          "Back to before the merge"
+        ],
+        [
+          "Bad commit already shared",
+          "git revert <commit>",
+          "A new commit cancels it"
+        ],
+        [
+          "Need to pause unfinished work",
+          "git stash, later git stash pop",
+          "Work is put aside, then returned"
+        ]
+      ]
+    },
+    "lab": {
+      "title": "Conflict, review and pull request",
+      "steps": [
+        "Install Git from git-scm.com. Once only, run git config --global user.name \"Your Name\" and git config --global user.email \"you@example.com\" with your own details.",
+        "Run the first example line by line until the conflict appears. Warnings about LF and CRLF line endings on Windows are harmless.",
+        "Open price.txt, leave only Thali: Rs 100 and remove the marker lines. Run git add price.txt, then git commit -m \"Merge new thali price\".",
+        "Run git switch -c discount. Ask any assistant you may use for a discount function. Use the request in the second example without the line about cart.mjs. You can also write the draft yourself.",
+        "Read it line by line. Save it as discount.mjs with the checks from the third example, run it with Node.js and note one thing you changed or questioned.",
+        "Run git status and check that no .env file is listed. Run git add discount.mjs, read git diff --staged, then commit.",
+        "Create an empty repository on GitHub and follow its steps to add it as origin. Push main and then discount, and open a pull request that says how you tested."
+      ],
+      "result": "git log --oneline --graph shows two lines joining at your merge commit. Your pull request shows only the discount work, with a clear note on testing."
+    },
+    "remember": [
+      "Commit small, working steps with clear messages.",
+      "Commit before you ask an assistant to change files.",
+      "You are responsible for every line you merge.",
+      "A leaked key must be cancelled, not just deleted."
+    ],
+    "mistakes": [
+      "Committing a .env file because .gitignore was added later. Git keeps tracking it. Run git rm --cached .env, commit, and replace every key in it.",
+      "Accepting all changes because the tests pass. The assistant may have written weak tests too. Read the tests first and add your own edge cases.",
+      "Asking for a whole app in one message. The result is too large to review. Ask for one small, testable change at a time."
+    ],
+    "task": "Take your mess bill program from chapter 4 and put it in a Git repository. Ask an assistant for one new feature, such as a holiday discount, on its own branch. Write a review with at least three questions or problems, fix them in separate commits, and merge through a pull request.",
+    "questions": [
+      {
+        "q": "What is the best reason to make small commits?",
+        "options": [
+          "Git allows only small ones",
+          "They make the app run faster",
+          "They hide mistakes",
+          "Each one is easy to review and to undo"
+        ],
+        "answer": 3,
+        "why": "One idea in each commit lets others understand it, and lets you cancel it without losing other work."
+      },
+      {
+        "q": "After fixing a conflict in price.txt, what do you do next?",
+        "options": [
+          "Delete the repository",
+          "git add price.txt, then git commit",
+          "git init again",
+          "Nothing, Git notices by itself"
+        ],
+        "answer": 1,
+        "why": "git add tells Git that the file is resolved. The commit then completes the merge."
+      },
+      {
+        "q": "Which request is most likely to give a useful result?",
+        "options": [
+          "Make checkout better",
+          "Rewrite everything in a modern way",
+          "In cart.mjs, include quantity in the total, change nothing else, and add a test for quantity 3",
+          "Fix it, it is urgent"
+        ],
+        "answer": 2,
+        "why": "It names the file, the change, the limit and the proof of success."
+      },
+      {
+        "q": "An API key was pushed to a public repository an hour ago. What comes first?",
+        "options": [
+          "Cancel the key and create a new one",
+          "Delete the line in a new commit",
+          "Rename the repository",
+          "Add .env to .gitignore"
+        ],
+        "answer": 0,
+        "why": "Someone may have copied the key already, and it stays in the history. Only cancelling it makes it useless."
+      },
+      {
+        "q": "An assistant adds a package you have never heard of. What should you do before installing?",
+        "options": [
+          "Install it, because assistants know every package",
+          "Check its npm page and source, and whether you need it at all",
+          "Rename it in package.json",
+          "Install it on a friend's laptop"
+        ],
+        "answer": 1,
+        "why": "The name may be invented, and an attacker may have registered it. Check that it is real, trusted and needed."
+      }
+    ],
+    "prompt": "Help me practise code review. Write a short JavaScript function for a shop or booking app that looks correct but has two hidden problems, such as a missing edge case or an unsafe input. Do not tell me what they are. Let me review it, then score my findings and show a test for each problem.",
+    "links": [
+      {
+        "name": "Pro Git book",
+        "url": "https://git-scm.com/book/en/v2"
+      },
+      {
+        "name": "Git: git-merge",
+        "url": "https://git-scm.com/docs/git-merge"
+      },
+      {
+        "name": "GitHub Docs: Pull requests",
+        "url": "https://docs.github.com/en/pull-requests"
+      },
+      {
+        "name": "GitHub Docs: Remediating a leaked secret",
+        "url": "https://docs.github.com/en/code-security/tutorials/remediate-leaked-secrets/remediating-a-leaked-secret"
+      }
+    ]
+  },
+  {
+    "n": 8,
+    "goal": "build a small interactive React screen from components, with props, state, a form and a list.",
+    "lesson": [
+      "Look at a wedding card printer. He does not design each card from zero. He has one design with blanks for the names, date and place, and fills them in for every family. A React component is such a design. You describe a piece of the screen once, then use it many times with different data.",
+      "In chapter 5 you changed the page by hand: find the list, make a row, set the text. That becomes hard when ten parts of a screen depend on the same data. In React you describe how the screen should look for the current data. When the data changes, React calls your component again, compares the results and updates only the parts of the page that differ.",
+      "Two kinds of data feed a component. Props come from its parent, like the names given to the printer. State is its own memory, such as the text in a field or the number of items in a cart. Data goes down through props. News of what the user did comes back up when a child calls a function that its parent passed to it.",
+      "In real projects, people build a screen as a tree of small components and keep state in few places. The common trouble is changing state directly, or storing a value that could be calculated. If you have the cart and the prices, you do not need to store the total. Work it out each time, and it can never be out of date."
+    ],
+    "topics": [
+      {
+        "name": "Components and JSX",
+        "what": "A component is a function that returns part of the screen, written in JSX.",
+        "explain": "JSX looks like HTML inside JavaScript. function Welcome() { return <h1>Namaste</h1>; } is a component, and you use it as <Welcome />. Its name must start with a capital letter. Curly brackets put a value in: <p>Rs {price}</p>. A few names differ from HTML: className instead of class, and htmlFor instead of for. Return one outer element, or wrap several in an empty pair, <> and </>.",
+        "tip": "Split a component when part of it repeats or has its own job. Do not define one component inside another, because its state would be reset each time the outer one renders."
+      },
+      {
+        "name": "Props",
+        "what": "Props are the inputs that a parent component gives to a child.",
+        "explain": "You pass props like attributes: <Price amount={90} label=\"Veg thali\" />. The child receives one object, usually unpacked at once: function Price({ amount, label }: PriceProps). The type PriceProps lists the names and types, so a missing prop is reported by TypeScript. Use curly brackets for anything that is not plain text. A child must treat its props as read-only. It can never change them.",
+        "tip": "Pass a function as a prop when the child must report something, and name it after the event: onAdd, onClose. The child calls it, and the parent decides what happens."
+      },
+      {
+        "name": "State",
+        "what": "State is a component's memory. Changing it makes React update the screen.",
+        "explain": "const [count, setCount] = useState(0) gives the current value and a function to change it. Calling setCount(count + 1) asks React to render again, which means to call your component with the new value. The variable count does not change in the current run. For objects and arrays, make a new one: setCart({ ...cart, tea: 2 }). Do not write cart.tea = 2.",
+        "tip": "When the new value depends on the old one, pass a function: setCount((old) => old + 1). It is safe even when several updates happen together. Call useState only at the top of a component, never inside an if or a loop."
+      },
+      {
+        "name": "Events and forms",
+        "what": "Event props such as onClick and onSubmit run your code when the user acts.",
+        "explain": "Write <button onClick={save}>Save</button>. Pass the function and do not call it. To send a value, wrap it: onClick={() => remove(id)}. A controlled input takes its text from state: value={name} together with onChange={(event) => setName(event.target.value)}. The state then always holds what the user sees. For a form, use onSubmit and call event.preventDefault(), so the page does not reload.",
+        "tip": "Put the logic on the form's onSubmit, not on the button's onClick. Pressing Enter in a field then works too."
+      },
+      {
+        "name": "Lists and keys",
+        "what": "Use map to turn data into elements, and give each one a stable key.",
+        "explain": "Write {dishes.map((dish) => <li key={dish.id}>{dish.name}</li>)}. The key tells React which item is which between two renders. If a new dish appears at the top, React then moves the existing rows and keeps what belongs to each one, such as half-typed text. A key must be unique among its siblings and must not change. Use an id from your data.",
+        "tip": "Do not use the array position as a key when items can be added, removed or sorted. Do not use Math.random() either, because every render would build all the rows again."
+      },
+      {
+        "name": "Conditional rendering",
+        "what": "Show different elements depending on the data.",
+        "explain": "You can use a plain if with an early return, as in if (loading) return <p>Loading...</p>. Inside JSX, use a condition with two results: {paid ? <Receipt /> : <PayButton />}. To show something or nothing, use {error !== \"\" && <p>{error}</p>}. Return null to show nothing at all. React shows no output for false, null and undefined, but it does show the number 0.",
+        "tip": "Write {count > 0 && <Badge />}, not {count && <Badge />}. The second one prints a stray 0 on the screen when the count is zero."
+      }
+    ],
+    "examples": [
+      {
+        "title": "src/MenuCard.tsx: props, an event and conditions",
+        "lang": "tsx",
+        "code": "// File: src/MenuCard.tsx\nexport type Dish = {\n  id: number;\n  name: string;\n  price: number;\n  soldOut: boolean;\n};\n\ntype MenuCardProps = {\n  dish: Dish;\n  quantity: number;\n  onAdd: (id: number) => void;\n};\n\nexport function MenuCard({ dish, quantity, onAdd }: MenuCardProps) {\n  return (\n    <li>\n      <h2>{dish.name}</h2>\n      <p>Rs {dish.price}</p>\n      {dish.soldOut ? (\n        <p>Sold out today</p>\n      ) : (\n        <button type=\"button\" onClick={() => onAdd(dish.id)}>\n          Add {dish.name}\n        </button>\n      )}\n      {quantity > 0 && <p>In your order: {quantity}</p>}\n    </li>\n  );\n}",
+        "explain": "MenuCard has no state. It shows what its parent gives it. A dish that is sold out shows a sentence, and any other dish shows a button. Each button includes the dish name, so a screen reader user knows which one it is. On a click, the card calls onAdd with its id and lets the parent decide what to do."
+      },
+      {
+        "title": "src/OrderForm.tsx: a controlled form",
+        "lang": "tsx",
+        "code": "// File: src/OrderForm.tsx\nimport { useState, type SubmitEvent } from \"react\";\n\ntype OrderFormProps = {\n  total: number;\n  onOrder: (name: string) => void;\n};\n\nexport function OrderForm({ total, onOrder }: OrderFormProps) {\n  const [name, setName] = useState(\"\");\n  const [error, setError] = useState(\"\");\n\n  function handleSubmit(event: SubmitEvent<HTMLFormElement>) {\n    event.preventDefault();\n    if (name.trim() === \"\") {\n      setError(\"Please enter your name\");\n      return;\n    }\n    setError(\"\");\n    onOrder(name.trim());\n  }\n\n  return (\n    <form onSubmit={handleSubmit}>\n      <label htmlFor=\"name\">Your name</label>\n      <input\n        id=\"name\"\n        value={name}\n        onChange={(event) => setName(event.target.value)}\n      />\n      {error !== \"\" && <p role=\"alert\">{error}</p>}\n      <button type=\"submit\" disabled={total === 0}>\n        Order for Rs {total}\n      </button>\n    </form>\n  );\n}",
+        "explain": "The state name always holds the text in the input. On submit, the form checks it and either shows an error or passes the clean name to its parent. role=\"alert\" makes screen readers announce the error. SubmitEvent is React's type for this event. Older guides use FormEvent, which is now marked as deprecated. The button stays disabled until the order has a total."
+      },
+      {
+        "title": "src/App.tsx: state shared by both components",
+        "lang": "tsx",
+        "code": "// File: src/App.tsx\nimport { useState } from \"react\";\nimport { MenuCard, type Dish } from \"./MenuCard\";\nimport { OrderForm } from \"./OrderForm\";\n\nconst dishes: Dish[] = [\n  { id: 1, name: \"Veg thali\", price: 90, soldOut: false },\n  { id: 2, name: \"Curd rice\", price: 60, soldOut: false },\n  { id: 3, name: \"Poha\", price: 40, soldOut: true },\n];\n\nexport default function App() {\n  const [cart, setCart] = useState<Record<number, number>>({});\n  const [customer, setCustomer] = useState(\"\");\n  const count = (id: number) => cart[id] ?? 0;\n  const total = dishes.reduce(\n    (sum, dish) => sum + dish.price * count(dish.id),\n    0,\n  );\n\n  function addDish(id: number) {\n    setCart((old) => ({ ...old, [id]: (old[id] ?? 0) + 1 }));\n  }\n\n  if (customer !== \"\") return <h1>Thank you, {customer}!</h1>;\n\n  return (\n    <main>\n      <h1>Today's menu</h1>\n      <ul>\n        {dishes.map((dish) => (\n          <MenuCard key={dish.id} dish={dish}\n            quantity={count(dish.id)} onAdd={addDish} />\n        ))}\n      </ul>\n      <OrderForm total={total} onOrder={setCustomer} />\n    </main>\n  );\n}",
+        "explain": "App keeps the cart, because both the cards and the form need it. The type Record<number, number> means an object with number keys and number values: a dish id and its quantity. The total is calculated, not stored. addDish makes a new object, so React sees the change. The part [id] uses the value of id as the field name."
+      }
+    ],
+    "table": {
+      "title": "Props or state?",
+      "head": [
+        "Question",
+        "Props",
+        "State"
+      ],
+      "rows": [
+        [
+          "Who owns the value?",
+          "The parent",
+          "The component itself"
+        ],
+        [
+          "Can the component change it?",
+          "No",
+          "Yes, with its set function"
+        ],
+        [
+          "Does a change update the screen?",
+          "Yes, when the parent passes a new value",
+          "Yes"
+        ],
+        [
+          "Typical example",
+          "The dish to show",
+          "Text typed in a field"
+        ],
+        [
+          "What about a cart total?",
+          "Pass it down after calculating",
+          "Do not store it"
+        ]
+      ]
+    },
+    "lab": {
+      "title": "Build the tiffin order screen",
+      "steps": [
+        "Run npm create vite@latest tiffin-app -- --template react-ts in a terminal. If it asks questions, choose React and TypeScript.",
+        "Go into the folder with cd tiffin-app, run npm install and then npm run dev. Open the address it prints. Vite is the tool that runs and builds the project.",
+        "Create MenuCard.tsx and OrderForm.tsx in the src folder from the examples. Replace everything in App.tsx with the third example.",
+        "Add two veg thalis and one curd rice. Check the total, then submit with an empty name and with your own name.",
+        "Add a Remove one button to MenuCard, shown only when the quantity is above 0. Pass a new onRemove function from App.",
+        "Stop the dev server with Ctrl and C. Run npm run build, which checks the types as well. Fix any error it reports."
+      ],
+      "result": "Two thalis and one curd rice show Order for Rs 240. An empty name shows an error, and a real name shows the thank you message. Poha has no button because it is sold out."
+    },
+    "remember": [
+      "Data goes down through props. Events come up through functions.",
+      "Never change state directly. Pass a new value to the set function.",
+      "If you can calculate a value, do not store it.",
+      "Give list items a stable id as the key."
+    ],
+    "mistakes": [
+      "Writing onClick={addDish(dish.id)}, which calls the function during rendering. Write onClick={() => addDish(dish.id)}.",
+      "Reading state just after setting it and getting the old value. The new value comes with the next render. Keep it in a normal variable if you need it now.",
+      "Using items.push(x) and then setItems(items). React sees the same array and may skip the update. Use setItems([...items, x])."
+    ],
+    "task": "Build a college fee splitter. The user adds expenses with a title, an amount and who paid, sees them in a list and can delete any of them. Show the total and the share of each person. Refuse empty titles and amounts of 0 or less. Show a friendly message when the list is empty.",
+    "questions": [
+      {
+        "q": "How does a parent give a value to a child component?",
+        "options": [
+          "Through props",
+          "Through localStorage",
+          "By changing the child's state directly",
+          "Through the page title"
+        ],
+        "answer": 0,
+        "why": "Props are the inputs that a parent passes, written like attributes in JSX."
+      },
+      {
+        "q": "Which line correctly adds an item to an array in state?",
+        "options": [
+          "items.push(item)",
+          "items = [...items, item]",
+          "setItems([...items, item])",
+          "setItems(items.push(item))"
+        ],
+        "answer": 2,
+        "why": "It makes a new array and gives it to React. push changes the old array and returns its length."
+      },
+      {
+        "q": "unread is 0. What does {unread && <Badge />} show?",
+        "options": [
+          "Nothing",
+          "The badge",
+          "An error",
+          "The number 0"
+        ],
+        "answer": 3,
+        "why": "0 && anything gives 0, and React shows numbers. Compare with unread > 0 instead."
+      },
+      {
+        "q": "Rows of a list can be deleted. Why is the array position a poor key?",
+        "options": [
+          "Positions are too short",
+          "After a delete, positions belong to different rows, so state can stick to the wrong one",
+          "React accepts only text keys",
+          "It makes the file larger"
+        ],
+        "answer": 1,
+        "why": "React matches old and new rows by key. When positions shift, it joins a row with another row's state."
+      },
+      {
+        "q": "count is 0 and one click runs setCount(count + 1) twice. What is the new count?",
+        "options": [
+          "2",
+          "0",
+          "1",
+          "NaN"
+        ],
+        "answer": 2,
+        "why": "Both calls see count as 0 and ask for 1. With setCount((old) => old + 1) twice, it would be 2."
+      }
+    ],
+    "prompt": "Be my React teacher. Give me a small screen to build, such as a train seat picker or a fee list. First ask me to name the components, the props of each and where the state should live. Correct my plan with questions. Only after the plan is good, let me write the code and review it.",
+    "links": [
+      {
+        "name": "React: Quick start",
+        "url": "https://react.dev/learn"
+      },
+      {
+        "name": "React: State, a component's memory",
+        "url": "https://react.dev/learn/state-a-components-memory"
+      },
+      {
+        "name": "React: Rendering lists",
+        "url": "https://react.dev/learn/rendering-lists"
+      },
+      {
+        "name": "Vite: Getting started",
+        "url": "https://vite.dev/guide/"
+      }
+    ]
+  }
+]

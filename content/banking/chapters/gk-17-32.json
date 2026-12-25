@@ -1,0 +1,3415 @@
+[
+  {
+    "n": 17,
+    "goal": "sort India's World Heritage Sites into cultural, natural and mixed, and match each well-known site to its state.",
+    "lesson": [
+      "UNESCO is the United Nations body for education, science and culture, with headquarters in Paris. Under its World Heritage Convention of 1972 it lists places of outstanding value to all humanity. Bank exams ask this area when a new Indian site is added, when the World Heritage Committee meets, or around World Heritage Day on 18 April. The usual question gives a site and asks its state or its category.",
+      "Learn every site as three linked facts: name, state, category. First sort the list into cultural, natural and mixed, because the natural list is short and the mixed list has only one Indian entry. Then group the cultural sites by state. Add the year only for the four sites of 1983 and for the newest few. After each yearly committee session, add the new site to your list with its state.",
+      "Mains questions join the static fact to the news. A statement set may call a site natural when it is cultural, or place it in the neighbouring state. Some ask which city was India's first World Heritage City, or which pair of sites was listed in the same year. The total number of Indian sites changes almost every year, so never trust an old book. Check the current count on whc.unesco.org before the exam."
+    ],
+    "topics": [
+      {
+        "name": "Cultural heritage sites",
+        "what": "Man-made places such as temples, forts, caves, cities and monuments.",
+        "explain": "Most Indian sites are cultural. The first four, all listed in 1983, are Agra Fort, Ajanta Caves, Ellora Caves and the Taj Mahal. Later well-known entries include Hampi in Karnataka, Khajuraho and Sanchi in Madhya Pradesh, Rani-ki-Vav and Dholavira in Gujarat, and Santiniketan in West Bengal.",
+        "tip": "Ajanta and Ellora are both in Maharashtra, and Agra Fort and the Taj Mahal are both in Uttar Pradesh. So the 1983 list is two states, two sites each."
+      },
+      {
+        "name": "Natural heritage sites",
+        "what": "Places listed for wildlife, forests, mountains or other natural value.",
+        "explain": "India's natural sites are few, so learn them all: Kaziranga and Manas in Assam, Keoladeo in Rajasthan, Sundarbans in West Bengal, Nanda Devi and Valley of Flowers in Uttarakhand, the Western Ghats across several states, and the Great Himalayan National Park in Himachal Pradesh.",
+        "tip": "Kaziranga, Manas and Keoladeo were all listed in 1985. If an option shows a temple or fort as a natural site, it is wrong at once."
+      },
+      {
+        "name": "Mixed heritage sites",
+        "what": "Places listed for both cultural and natural value together.",
+        "explain": "A mixed site meets at least one cultural test and one natural test. India has only one well-established mixed site: Khangchendzonga National Park in Sikkim, listed in 2016. It holds the world's third highest peak and is sacred to the people of Sikkim. Check whc.unesco.org in case a second mixed site is added.",
+        "tip": "Mixed means one site with both values. It does not mean a site spread over two states, such as the Western Ghats, which is natural."
+      }
+    ],
+    "example": {
+      "intro": "This solved question shows how to remove options by category before you think about the state.",
+      "text": "Q. Which of these is listed by UNESCO as a mixed World\nHeritage Site in India?\n(a) Kaziranga National Park\n(b) Hampi\n(c) Khangchendzonga National Park\n(d) Western Ghats\n\nStep 1: Mixed = cultural value + natural value together.\nStep 2: Hampi is a ruined city of temples. It is cultural\n        only. Remove (b).\nStep 3: Kaziranga is listed for the one-horned rhino. It is\n        natural only. Remove (a).\nStep 4: Western Ghats covers many states, but that does not\n        make it mixed. It is natural. Remove (d).\nStep 5: Khangchendzonga in Sikkim has a sacred mountain and\n        rich nature. It is India's mixed site.\n\nAnswer: (c)"
+    },
+    "table": {
+      "title": "World Heritage Sites of India to remember",
+      "head": [
+        "Site",
+        "State",
+        "Type and year"
+      ],
+      "rows": [
+        [
+          "Ajanta Caves",
+          "Maharashtra",
+          "Cultural, 1983"
+        ],
+        [
+          "Ellora Caves",
+          "Maharashtra",
+          "Cultural, 1983"
+        ],
+        [
+          "Agra Fort",
+          "Uttar Pradesh",
+          "Cultural, 1983"
+        ],
+        [
+          "Taj Mahal",
+          "Uttar Pradesh",
+          "Cultural, 1983"
+        ],
+        [
+          "Sun Temple, Konark",
+          "Odisha",
+          "Cultural, 1984"
+        ],
+        [
+          "Kaziranga National Park",
+          "Assam",
+          "Natural, 1985"
+        ],
+        [
+          "Manas Wildlife Sanctuary",
+          "Assam",
+          "Natural, 1985"
+        ],
+        [
+          "Keoladeo National Park",
+          "Rajasthan",
+          "Natural, 1985"
+        ],
+        [
+          "Monuments at Hampi",
+          "Karnataka",
+          "Cultural, 1986"
+        ],
+        [
+          "Khajuraho monuments",
+          "Madhya Pradesh",
+          "Cultural, 1986"
+        ],
+        [
+          "Sundarbans National Park",
+          "West Bengal",
+          "Natural, 1987"
+        ],
+        [
+          "Great Himalayan National Park",
+          "Himachal Pradesh",
+          "Natural, 2014"
+        ],
+        [
+          "Rani-ki-Vav, Patan",
+          "Gujarat",
+          "Cultural, 2014"
+        ],
+        [
+          "Khangchendzonga National Park",
+          "Sikkim",
+          "Mixed, 2016"
+        ],
+        [
+          "Historic City of Ahmadabad",
+          "Gujarat",
+          "Cultural, 2017"
+        ],
+        [
+          "Ramappa Temple",
+          "Telangana",
+          "Cultural, 2021"
+        ],
+        [
+          "Dholavira",
+          "Gujarat",
+          "Cultural, 2021"
+        ],
+        [
+          "Santiniketan",
+          "West Bengal",
+          "Cultural, 2023"
+        ],
+        [
+          "Moidams of Charaideo",
+          "Assam",
+          "Cultural, 2024"
+        ]
+      ]
+    },
+    "shortcuts": [
+      "1983 first four: Ajanta, Ellora, Agra Fort, Taj Mahal. Two in Maharashtra, two in Uttar Pradesh.",
+      "Assam's natural pair of 1985 is Kaziranga and Manas. Assam's cultural site is the Moidams of Charaideo, the burial mounds of the Ahom kings.",
+      "Only one mixed site to remember: Khangchendzonga, Sikkim, 2016.",
+      "Ahmedabad was India's first World Heritage City (2017). Jaipur followed in 2019.",
+      "UNESCO headquarters is in Paris. World Heritage Day is 18 April."
+    ],
+    "mistakes": [
+      "Quoting a total number of Indian sites from an old book. The count rises often, so check whc.unesco.org.",
+      "Mixing the World Heritage list with the Intangible Cultural Heritage list. Yoga, Kumbh Mela, Durga Puja in Kolkata and Garba are intangible heritage, not sites.",
+      "Placing Khajuraho in Uttar Pradesh or Hampi in Andhra Pradesh. Khajuraho is in Madhya Pradesh and Hampi is in Karnataka."
+    ],
+    "task": "Draw three columns on paper: cultural, natural, mixed. Without looking, write every Indian site you remember in the right column with its state. Then open whc.unesco.org, correct your list, add any site listed after 2024 and write the current total at the top.",
+    "questions": [
+      {
+        "q": "In which city is the headquarters of UNESCO?",
+        "options": [
+          "Geneva",
+          "Paris",
+          "New York",
+          "Vienna"
+        ],
+        "answer": 1,
+        "why": "UNESCO has its headquarters in Paris, France. Geneva, New York and Vienna host other UN bodies."
+      },
+      {
+        "q": "Which of these was NOT among the first four Indian sites listed by UNESCO in 1983?",
+        "options": [
+          "Ajanta Caves",
+          "Agra Fort",
+          "Taj Mahal",
+          "Sun Temple, Konark"
+        ],
+        "answer": 3,
+        "why": "The 1983 sites were Ajanta Caves, Ellora Caves, Agra Fort and the Taj Mahal. The Sun Temple at Konark was listed in 1984."
+      },
+      {
+        "q": "The Great Himalayan National Park, a natural World Heritage Site, is in which state?",
+        "options": [
+          "Himachal Pradesh",
+          "Uttarakhand",
+          "Sikkim",
+          "Arunachal Pradesh"
+        ],
+        "answer": 0,
+        "why": "The Great Himalayan National Park is in the Kullu region of Himachal Pradesh and was listed in 2014. Uttarakhand's natural site is Nanda Devi and Valley of Flowers."
+      },
+      {
+        "q": "The Moidams, listed as a World Heritage Site in 2024, are the burial mounds of which dynasty?",
+        "options": [
+          "Chola",
+          "Kakatiya",
+          "Ahom",
+          "Hoysala"
+        ],
+        "answer": 2,
+        "why": "The Moidams of Charaideo in Assam are the mound burial system of the Ahom dynasty. Ramappa Temple is the Kakatiya site and the Hoysala temples are in Karnataka."
+      },
+      {
+        "q": "Consider the statements. 1. Dholavira is a Harappan city in Gujarat. 2. Ramappa Temple is in Telangana. 3. Kaziranga is a mixed heritage site. Which are correct?",
+        "options": [
+          "1 and 3 only",
+          "1 and 2 only",
+          "2 and 3 only",
+          "1, 2 and 3"
+        ],
+        "answer": 1,
+        "why": "Statements 1 and 2 are correct. Kaziranga is a natural site, and India's mixed site is Khangchendzonga National Park in Sikkim."
+      }
+    ],
+    "prompt": "Quiz me on India's UNESCO World Heritage Sites. Name one site at a time and ask me its state and whether it is cultural, natural or mixed. After ten sites, list the ones I got wrong and give me a memory aid for each."
+  },
+  {
+    "n": 18,
+    "goal": "name the builder and the place of India's most asked forts, palaces and monuments.",
+    "lesson": [
+      "A monument question gives you a structure and asks who built it, where it stands, or why it was built. Bank exams ask it when a monument is in the news: a festival held there, a new heritage tag, a restoration project or a visit by a foreign leader. The facts themselves do not change, so this is one of the safest scoring areas of static GK.",
+      "Fix each monument as a chain of three links: monument, builder, city. Say the chain aloud, for example Charminar, Muhammad Quli Qutb Shah, Hyderabad. Then group monuments by builder. Shah Jahan gives you the Taj Mahal, the Red Fort and the Jama Masjid of Delhi. Rana Kumbha gives you Kumbhalgarh and the Vijay Stambha. Groups are easier to hold than single facts.",
+      "In Mains the examiner tests the confusing pairs. A structure started by one ruler and finished by another, such as the Qutub Minar, is a favourite. So are two forts with similar names, or a tomb named after one person and built by another. Statement questions may change only the city. Read every statement fully and check builder and place separately before you mark."
+    ],
+    "topics": [
+      {
+        "name": "Forts",
+        "what": "Walled military strongholds built by rulers to defend a city or region.",
+        "explain": "Learn the fort with its city and builder. The Red Fort in Delhi was built by Shah Jahan and Agra Fort by Akbar. Mehrangarh in Jodhpur was founded by Rao Jodha. Kumbhalgarh in Rajasthan was built by Rana Kumbha. Golconda Fort is in Hyderabad and Gwalior Fort is in Madhya Pradesh.",
+        "tip": "Red Fort is Shah Jahan, Agra Fort is Akbar. Both are of red sandstone, so the examiner swaps them often."
+      },
+      {
+        "name": "Palaces",
+        "what": "Royal homes, now often museums or hotels, linked to a ruling family.",
+        "explain": "Hawa Mahal in Jaipur was built by Sawai Pratap Singh in 1799 and has many small windows for royal women to watch the street. Mysore Palace was the seat of the Wodeyar rulers. Umaid Bhawan Palace is in Jodhpur. The Lake Palace stands in Lake Pichola at Udaipur.",
+        "tip": "Hawa Mahal is Pratap Singh, but the Jantar Mantar of Jaipur is Sawai Jai Singh II. Do not give both to the same king."
+      },
+      {
+        "name": "Monuments",
+        "what": "Tombs, towers, gates and memorials built to mark a person or event.",
+        "explain": "Each monument has a reason. The Taj Mahal is the tomb of Mumtaz Mahal. The Buland Darwaza at Fatehpur Sikri marks Akbar's victory in Gujarat. The Gateway of India in Mumbai marks the 1911 visit of King George V. India Gate in Delhi is a war memorial designed by Edwin Lutyens.",
+        "tip": "Gateway of India is in Mumbai and faces the sea. India Gate is in New Delhi. One word differs, the city changes."
+      },
+      {
+        "name": "Builders and locations",
+        "what": "Matching each structure to the ruler who built it and its city.",
+        "explain": "Some structures have two builders. Qutbuddin Aibak started the Qutub Minar and Iltutmish completed it. Humayun's Tomb in Delhi was built by his widow, Haji Begum. The Gol Gumbaz at Vijayapura in Karnataka is the tomb of Muhammad Adil Shah. The Sanchi Stupa in Madhya Pradesh was first built by Ashoka.",
+        "tip": "When a question says 'started by', think Aibak for the Qutub Minar. When it says 'completed by', think Iltutmish."
+      }
+    ],
+    "example": {
+      "intro": "This solved question shows how to test the builder and the city one at a time.",
+      "text": "Q. Which pair of monument and builder is NOT correct?\n(a) Charminar - Muhammad Quli Qutb Shah\n(b) Hawa Mahal - Sawai Jai Singh II\n(c) Buland Darwaza - Akbar\n(d) Red Fort, Delhi - Shah Jahan\n\nStep 1: Charminar, Hyderabad, 1591, was built by Muhammad\n        Quli Qutb Shah. Pair (a) is right.\nStep 2: Buland Darwaza is at Fatehpur Sikri, Akbar's city.\n        Pair (c) is right.\nStep 3: Red Fort of Delhi is Shah Jahan's. Pair (d) is\n        right.\nStep 4: Hawa Mahal was built in 1799 by Sawai Pratap Singh.\n        Jai Singh II built the city of Jaipur and its\n        Jantar Mantar, not the Hawa Mahal.\n\nAnswer: (b)"
+    },
+    "table": {
+      "title": "Monuments, builders and places",
+      "head": [
+        "Monument",
+        "Built by",
+        "Place"
+      ],
+      "rows": [
+        [
+          "Taj Mahal",
+          "Shah Jahan",
+          "Agra, Uttar Pradesh"
+        ],
+        [
+          "Red Fort",
+          "Shah Jahan",
+          "Delhi"
+        ],
+        [
+          "Agra Fort",
+          "Akbar",
+          "Agra, Uttar Pradesh"
+        ],
+        [
+          "Buland Darwaza",
+          "Akbar",
+          "Fatehpur Sikri, Uttar Pradesh"
+        ],
+        [
+          "Qutub Minar",
+          "Aibak began, Iltutmish completed",
+          "Delhi"
+        ],
+        [
+          "Humayun's Tomb",
+          "Haji Begum",
+          "Delhi"
+        ],
+        [
+          "Charminar",
+          "Muhammad Quli Qutb Shah",
+          "Hyderabad, Telangana"
+        ],
+        [
+          "Gol Gumbaz",
+          "Muhammad Adil Shah",
+          "Vijayapura, Karnataka"
+        ],
+        [
+          "Hawa Mahal",
+          "Sawai Pratap Singh",
+          "Jaipur, Rajasthan"
+        ],
+        [
+          "Jantar Mantar, Jaipur",
+          "Sawai Jai Singh II",
+          "Jaipur, Rajasthan"
+        ],
+        [
+          "Vijay Stambha",
+          "Rana Kumbha",
+          "Chittorgarh, Rajasthan"
+        ],
+        [
+          "Mehrangarh Fort",
+          "Rao Jodha",
+          "Jodhpur, Rajasthan"
+        ],
+        [
+          "Sun Temple",
+          "Narasimhadeva I",
+          "Konark, Odisha"
+        ],
+        [
+          "Brihadeeswara Temple",
+          "Rajaraja Chola I",
+          "Thanjavur, Tamil Nadu"
+        ],
+        [
+          "Kailasa Temple",
+          "Krishna I (Rashtrakuta)",
+          "Ellora, Maharashtra"
+        ],
+        [
+          "Sanchi Stupa",
+          "Ashoka",
+          "Sanchi, Madhya Pradesh"
+        ],
+        [
+          "Bara Imambara",
+          "Asaf-ud-Daula",
+          "Lucknow, Uttar Pradesh"
+        ],
+        [
+          "Gateway of India",
+          "British India, for the 1911 royal visit",
+          "Mumbai, Maharashtra"
+        ],
+        [
+          "India Gate",
+          "Designed by Edwin Lutyens",
+          "New Delhi"
+        ]
+      ]
+    },
+    "shortcuts": [
+      "Shah Jahan's three: Taj Mahal, Red Fort, Jama Masjid of Delhi.",
+      "Akbar's three: Agra Fort, Fatehpur Sikri, Buland Darwaza.",
+      "Rana Kumbha's two: Kumbhalgarh Fort and the Vijay Stambha at Chittorgarh.",
+      "Gol Gumbaz is in Vijayapura (old name Bijapur), Karnataka. Charminar and Golconda are in Hyderabad.",
+      "Gateway is Mumbai, Gate is Delhi."
+    ],
+    "mistakes": [
+      "Writing that Humayun built Humayun's Tomb. It was built after his death by his widow, Haji Begum.",
+      "Giving the whole Qutub Minar to Qutbuddin Aibak. He began it and Iltutmish completed it.",
+      "Placing the Sun Temple of Konark in Andhra Pradesh, or Khajuraho in Uttar Pradesh. Konark is in Odisha and Khajuraho is in Madhya Pradesh."
+    ],
+    "task": "Make 20 small paper slips. Write a monument on the front and its builder and city on the back, using the table. Shuffle and test yourself until you get all 20 right twice in a row. Keep the slips you miss in a separate pile for the next day.",
+    "questions": [
+      {
+        "q": "The Charminar is located in which city?",
+        "options": [
+          "Lucknow",
+          "Aurangabad",
+          "Hyderabad",
+          "Bhopal"
+        ],
+        "answer": 2,
+        "why": "The Charminar was built in 1591 by Muhammad Quli Qutb Shah in Hyderabad."
+      },
+      {
+        "q": "Who built the Red Fort of Delhi?",
+        "options": [
+          "Shah Jahan",
+          "Akbar",
+          "Aurangzeb",
+          "Humayun"
+        ],
+        "answer": 0,
+        "why": "Shah Jahan built the Red Fort when he moved his capital to Delhi. Akbar built the fort at Agra."
+      },
+      {
+        "q": "The Vijay Stambha (Tower of Victory) at Chittorgarh was built by which ruler?",
+        "options": [
+          "Rana Sanga",
+          "Rana Kumbha",
+          "Maharana Pratap",
+          "Rao Jodha"
+        ],
+        "answer": 1,
+        "why": "Rana Kumbha of Mewar built the Vijay Stambha at Chittorgarh. Rao Jodha founded Mehrangarh Fort at Jodhpur."
+      },
+      {
+        "q": "The Gol Gumbaz, known for its large dome and whispering gallery, is the tomb of which ruler?",
+        "options": [
+          "Ibrahim Lodi",
+          "Sher Shah Suri",
+          "Tipu Sultan",
+          "Muhammad Adil Shah"
+        ],
+        "answer": 3,
+        "why": "The Gol Gumbaz at Vijayapura in Karnataka is the tomb of Muhammad Adil Shah of the Adil Shahi dynasty."
+      },
+      {
+        "q": "Consider the statements. 1. The Qutub Minar was completed by Iltutmish. 2. Humayun's Tomb was built by Akbar's son Jahangir. 3. The Sanchi Stupa was first built by Ashoka. Which are correct?",
+        "options": [
+          "1 and 2 only",
+          "2 and 3 only",
+          "1 and 3 only",
+          "1, 2 and 3"
+        ],
+        "answer": 2,
+        "why": "Statements 1 and 3 are correct. Humayun's Tomb was built by his widow Haji Begum, not by Jahangir."
+      }
+    ],
+    "prompt": "Give me ten match-the-pair questions on Indian monuments, their builders and their cities, one at a time. Mix in the confusing pairs such as Red Fort and Agra Fort. Wait for each answer and correct me with a one-line memory aid."
+  },
+  {
+    "n": 19,
+    "goal": "match well-known GI-tagged products to their states and answer the law and registry questions on GI tags.",
+    "lesson": [
+      "A Geographical Indication, or GI tag, is a sign used on a product that comes from a specific place and gets its quality or name from that place. Darjeeling Tea is the classic example. Bank exams ask GI tags often, because new tags are granted through the year and each one becomes a current affairs line. The question is nearly always product to state.",
+      "First learn the law, because it never changes: the Geographical Indications of Goods (Registration and Protection) Act, 1999 came into force on 15 September 2003, the GI Registry is in Chennai, and a tag is valid for ten years and can be renewed. Then learn products in four boxes: farm goods, handicrafts, textiles and food items. Inside each box, group by state.",
+      "Mains questions pick products with a misleading name or a shared claim. Rasagola has separate tags for West Bengal and Odisha. Kolhapuri Chappal belongs to both Maharashtra and Karnataka. Statement questions also mix the law with the product. The total number of tags and the state with the most tags change every year, so read the newest list on ipindia.gov.in in your last month."
+    ],
+    "topics": [
+      {
+        "name": "Agricultural products",
+        "what": "Crops, fruits and spices whose quality comes from the local soil and climate.",
+        "explain": "Darjeeling Tea of West Bengal was the first product in India to get a GI tag, in 2004-05. Other well-known farm tags are Alphonso mango and Nagpur Orange of Maharashtra, Kashmir Saffron, Naga Mircha of Nagaland, Malabar Pepper of Kerala, Shahi Litchi and Mithila Makhana of Bihar, and Araku Valley Arabica coffee of Andhra Pradesh.",
+        "tip": "The place is usually inside the name. Read the name slowly: Nagpur Orange, Coorg Orange, Tezpur Litchi. The trap is the product whose name hides the state, such as Shahi Litchi."
+      },
+      {
+        "name": "Handicrafts",
+        "what": "Hand-made craft items tied to the skill of one town or region.",
+        "explain": "Handicrafts form the largest group of tags. Learn Madhubani paintings of Bihar, Channapatna toys and Bidriware of Karnataka, Blue Pottery of Jaipur, Aranmula Kannadi (a metal mirror) of Kerala, Kondapalli toys of Andhra Pradesh, Nirmal toys of Telangana, Warli painting of Maharashtra and Bastar Dhokra of Chhattisgarh.",
+        "tip": "Three toy tags from three states: Channapatna is Karnataka, Kondapalli is Andhra Pradesh, Nirmal is Telangana."
+      },
+      {
+        "name": "Textiles",
+        "what": "Sarees, shawls, silks and embroidery named after their weaving centre.",
+        "explain": "Know the weave and its state: Kancheepuram Silk of Tamil Nadu, Mysore Silk of Karnataka, Pochampally Ikat of Telangana, Chanderi of Madhya Pradesh, Banaras brocades and Lucknow Chikan of Uttar Pradesh, Paithani of Maharashtra, Patan Patola of Gujarat, Kota Doria of Rajasthan, Muga Silk of Assam and Kullu Shawl of Himachal Pradesh.",
+        "tip": "Pochampally is in Telangana, not Andhra Pradesh. Chanderi and Maheshwari are both in Madhya Pradesh."
+      },
+      {
+        "name": "Regional products",
+        "what": "Local food items and manufactured goods that carry a place's name.",
+        "explain": "Food tags are asked most in this box. Tirupati Laddu is from Andhra Pradesh, Bikaneri Bhujia from Rajasthan, Dharwad Pedha from Karnataka, Hyderabad Haleem from Telangana, Ratlami Sev from Madhya Pradesh and Silao Khaja from Bihar. West Bengal holds Banglar Rasogolla and Odisha holds Odisha Rasagola as two separate tags.",
+        "tip": "If a question asks which state has the GI tag for Rasagola and both West Bengal and Odisha are options, look for an option that says both."
+      }
+    ],
+    "example": {
+      "intro": "This solved question shows how to use the place hidden in a product name and how to treat a shared tag.",
+      "text": "Q. Which product is correctly matched with its state?\n(a) Pochampally Ikat - Andhra Pradesh\n(b) Channapatna toys - Tamil Nadu\n(c) Madhubani paintings - Bihar\n(d) Kadaknath chicken - Chhattisgarh\n\nStep 1: Pochampally is a town in Telangana. After the state\n        was divided in 2014 the tag stayed with Telangana.\n        Remove (a).\nStep 2: Channapatna is near Bengaluru in Karnataka.\n        Remove (b).\nStep 3: Kadaknath is the black chicken of Jhabua in Madhya\n        Pradesh. Remove (d).\nStep 4: Madhubani is a district of the Mithila region in\n        Bihar. The pair is right.\n\nAnswer: (c)"
+    },
+    "table": {
+      "title": "GI tags asked most often",
+      "head": [
+        "Product",
+        "State",
+        "Type"
+      ],
+      "rows": [
+        [
+          "Darjeeling Tea",
+          "West Bengal",
+          "Farm (first GI in India)"
+        ],
+        [
+          "Kashmir Saffron",
+          "Jammu and Kashmir",
+          "Farm"
+        ],
+        [
+          "Alphonso mango",
+          "Maharashtra",
+          "Farm"
+        ],
+        [
+          "Naga Mircha",
+          "Nagaland",
+          "Farm"
+        ],
+        [
+          "Shahi Litchi",
+          "Bihar",
+          "Farm"
+        ],
+        [
+          "Mithila Makhana",
+          "Bihar",
+          "Farm"
+        ],
+        [
+          "Kadaknath chicken",
+          "Madhya Pradesh",
+          "Farm"
+        ],
+        [
+          "Madhubani paintings",
+          "Bihar",
+          "Handicraft"
+        ],
+        [
+          "Channapatna toys",
+          "Karnataka",
+          "Handicraft"
+        ],
+        [
+          "Bidriware",
+          "Karnataka",
+          "Handicraft"
+        ],
+        [
+          "Aranmula Kannadi",
+          "Kerala",
+          "Handicraft"
+        ],
+        [
+          "Kancheepuram Silk",
+          "Tamil Nadu",
+          "Textile"
+        ],
+        [
+          "Pochampally Ikat",
+          "Telangana",
+          "Textile"
+        ],
+        [
+          "Chanderi sarees",
+          "Madhya Pradesh",
+          "Textile"
+        ],
+        [
+          "Muga Silk",
+          "Assam",
+          "Textile"
+        ],
+        [
+          "Patan Patola",
+          "Gujarat",
+          "Textile"
+        ],
+        [
+          "Tirupati Laddu",
+          "Andhra Pradesh",
+          "Food"
+        ],
+        [
+          "Bikaneri Bhujia",
+          "Rajasthan",
+          "Food"
+        ],
+        [
+          "Kolhapuri Chappal",
+          "Maharashtra and Karnataka",
+          "Leather goods"
+        ]
+      ]
+    },
+    "shortcuts": [
+      "Law in one line: GI Act 1999, in force 15 September 2003, Registry at Chennai, valid 10 years, renewable.",
+      "First GI of India: Darjeeling Tea, 2004-05.",
+      "GI tags fall under the Department for Promotion of Industry and Internal Trade, Ministry of Commerce and Industry.",
+      "A GI belongs to a community of producers of a region, not to one company. That is how it differs from a trademark.",
+      "For a new tag in the news, note three things: product, state, type of good."
+    ],
+    "mistakes": [
+      "Saying the GI Registry is in New Delhi or Mumbai. It is in Chennai.",
+      "Giving Kolhapuri Chappal to Maharashtra alone. The tag covers districts of both Maharashtra and Karnataka.",
+      "Quoting the total number of GI tags or the top state from memory. Both change through the year, so check ipindia.gov.in."
+    ],
+    "task": "Take a blank outline map of India. From the table, write each product inside its state. Then open the GI registry list on ipindia.gov.in, find five tags granted in the last twelve months and add them to the map in a different colour.",
+    "questions": [
+      {
+        "q": "Which was the first product in India to receive a GI tag?",
+        "options": [
+          "Basmati rice",
+          "Darjeeling Tea",
+          "Kancheepuram Silk",
+          "Alphonso mango"
+        ],
+        "answer": 1,
+        "why": "Darjeeling Tea of West Bengal became India's first GI-tagged product in 2004-05."
+      },
+      {
+        "q": "The Geographical Indications Registry of India is located in which city?",
+        "options": [
+          "Chennai",
+          "New Delhi",
+          "Mumbai",
+          "Kolkata"
+        ],
+        "answer": 0,
+        "why": "The GI Registry is in Chennai. It works under the Controller General of Patents, Designs and Trade Marks."
+      },
+      {
+        "q": "For how many years is a GI registration valid before it must be renewed?",
+        "options": [
+          "5 years",
+          "7 years",
+          "20 years",
+          "10 years"
+        ],
+        "answer": 3,
+        "why": "A GI registration is valid for 10 years and can be renewed for further periods of 10 years each."
+      },
+      {
+        "q": "Aranmula Kannadi, a GI-tagged handmade metal mirror, comes from which state?",
+        "options": [
+          "Tamil Nadu",
+          "Karnataka",
+          "Kerala",
+          "Odisha"
+        ],
+        "answer": 2,
+        "why": "Aranmula Kannadi is made at Aranmula in Kerala. It is a mirror made of a metal alloy, not glass."
+      },
+      {
+        "q": "Consider the statements. 1. The GI Act of 1999 came into force in 2003. 2. A GI tag is owned by a single company. 3. Kolhapuri Chappal is tagged for both Maharashtra and Karnataka. Which are correct?",
+        "options": [
+          "1 and 2 only",
+          "2 and 3 only",
+          "1, 2 and 3",
+          "1 and 3 only"
+        ],
+        "answer": 3,
+        "why": "Statements 1 and 3 are correct. A GI is a collective right of the producers of a region, not the property of one company."
+      }
+    ],
+    "prompt": "Ask me product-to-state questions on GI tags, ten in a row, mixing farm goods, handicrafts, textiles and food items. After my answers, show my score by category and re-test me only on the category where I was weakest."
+  },
+  {
+    "n": 20,
+    "goal": "match the books bank exams ask most to their authors and track new books the right way.",
+    "lesson": [
+      "A books and authors question gives a title and asks who wrote it, or the reverse. Bank exams ask it because new books by leaders, bankers, economists and sportspersons are released every month, and book prizes are announced every year. In the Mains general awareness section most book questions come from the last six months, with a few classic titles mixed in.",
+      "Build two lists. The static list holds classics and famous autobiographies that never change, such as Wings of Fire by A. P. J. Abdul Kalam. The moving list holds new releases. For every new book write four things: title, author, what the author is known for, and the subject. Linking the book to the author's job, for example a former RBI Governor, makes recall easy.",
+      "Mains adds two twists. First, the question hides the author behind a role, such as 'a book by a former Governor of the Reserve Bank of India'. Second, it asks for the odd one out among four titles by the same person. Prize questions ask the language and the translator of a winning book. Do not learn any winner as 'the latest'. Check the prize's own website for the current year."
+    ],
+    "topics": [
+      {
+        "name": "Famous books",
+        "what": "Classic titles from India and the world that exams repeat.",
+        "explain": "Old texts are asked with their authors: Arthashastra by Kautilya, Indica by Megasthenes, Rajatarangini by Kalhana, Harshacharita by Banabhatta and Akbarnama by Abul Fazl. From modern times, learn The Discovery of India by Jawaharlal Nehru, Anandamath by Bankim Chandra Chatterjee, Godan by Premchand and Gitanjali by Rabindranath Tagore.",
+        "tip": "Anandamath contains the song Vande Mataram. Gitanjali won Tagore the Nobel Prize in Literature in 1913. Both links are asked."
+      },
+      {
+        "name": "Autobiographies",
+        "what": "Life stories written by the person, asked as title to author.",
+        "explain": "Learn the title with the person: The Story of My Experiments with Truth by Mahatma Gandhi, Wings of Fire by A. P. J. Abdul Kalam, Long Walk to Freedom by Nelson Mandela, Playing It My Way by Sachin Tendulkar, Unbreakable by M. C. Mary Kom and The Race of My Life by Milkha Singh.",
+        "tip": "India Wins Freedom is by Maulana Abul Kalam Azad, not by Nehru or Gandhi. This is the most common wrong guess."
+      },
+      {
+        "name": "Literary works",
+        "what": "Novels and poems that won major prizes, with their authors.",
+        "explain": "Booker Prize winners of Indian origin are a fixed list: Midnight's Children by Salman Rushdie, The God of Small Things by Arundhati Roy, The Inheritance of Loss by Kiran Desai and The White Tiger by Aravind Adiga. Tomb of Sand by Geetanjali Shree won the International Booker Prize in 2022, the first Hindi novel to do so.",
+        "tip": "The Booker Prize is for novels written in English. The International Booker Prize is for books translated into English, and the translator shares it."
+      },
+      {
+        "name": "Recent publications",
+        "what": "New books released in the last year by people in the news.",
+        "explain": "New titles change every month, so learn a method, not a list. From a monthly current affairs digest note the title, the author and the author's post. Books by former RBI Governors are a model: I Do What I Do by Raghuram Rajan and Who Moved My Interest Rate? by D. Subbarao.",
+        "tip": "Revise only the last six to eight months of book releases before Mains. Books by bankers, economists and sportspersons are asked most."
+      }
+    ],
+    "example": {
+      "intro": "This solved question shows how to use the author's field to remove options.",
+      "text": "Q. 'Who Moved My Interest Rate?' is a book written by which\nformer Governor of the Reserve Bank of India?\n(a) Raghuram Rajan\n(b) Y. V. Reddy\n(c) D. Subbarao\n(d) Urjit Patel\n\nStep 1: All four were RBI Governors, so the field does not\n        help. Use the titles you know.\nStep 2: Raghuram Rajan wrote 'I Do What I Do'. Remove (a).\nStep 3: Y. V. Reddy wrote 'Advice and Dissent'. Remove (b).\nStep 4: Urjit Patel wrote 'Overdraft: Saving the Indian\n        Saver'. Remove (d).\nStep 5: D. Subbarao's memoir of his RBI years is\n        'Who Moved My Interest Rate?'.\n\nAnswer: (c)"
+    },
+    "table": {
+      "title": "Books and authors to remember",
+      "head": [
+        "Book",
+        "Author"
+      ],
+      "rows": [
+        [
+          "Arthashastra",
+          "Kautilya (Chanakya)"
+        ],
+        [
+          "Indica",
+          "Megasthenes"
+        ],
+        [
+          "Rajatarangini",
+          "Kalhana"
+        ],
+        [
+          "Akbarnama and Ain-i-Akbari",
+          "Abul Fazl"
+        ],
+        [
+          "Gitanjali",
+          "Rabindranath Tagore"
+        ],
+        [
+          "Anandamath",
+          "Bankim Chandra Chatterjee"
+        ],
+        [
+          "Godan",
+          "Munshi Premchand"
+        ],
+        [
+          "The Discovery of India",
+          "Jawaharlal Nehru"
+        ],
+        [
+          "The Story of My Experiments with Truth",
+          "Mahatma Gandhi"
+        ],
+        [
+          "India Wins Freedom",
+          "Maulana Abul Kalam Azad"
+        ],
+        [
+          "Wings of Fire",
+          "A. P. J. Abdul Kalam"
+        ],
+        [
+          "Long Walk to Freedom",
+          "Nelson Mandela"
+        ],
+        [
+          "Playing It My Way",
+          "Sachin Tendulkar"
+        ],
+        [
+          "Midnight's Children",
+          "Salman Rushdie"
+        ],
+        [
+          "The God of Small Things",
+          "Arundhati Roy"
+        ],
+        [
+          "The White Tiger",
+          "Aravind Adiga"
+        ],
+        [
+          "Tomb of Sand (Ret Samadhi)",
+          "Geetanjali Shree"
+        ],
+        [
+          "The Argumentative Indian",
+          "Amartya Sen"
+        ],
+        [
+          "I Do What I Do",
+          "Raghuram Rajan"
+        ],
+        [
+          "Who Moved My Interest Rate?",
+          "D. Subbarao"
+        ]
+      ]
+    },
+    "shortcuts": [
+      "Booker winners of Indian origin in time order: Rushdie, Roy, Desai, Adiga.",
+      "Abul Fazl wrote about Akbar. Babur wrote his own memoir, the Baburnama.",
+      "Kalam's two most asked books: Wings of Fire (his life story) and Ignited Minds.",
+      "For a new book, always note the author's post. The question often gives the post, not the name.",
+      "Prize books: learn title, author, original language and translator together."
+    ],
+    "mistakes": [
+      "Giving India Wins Freedom to Nehru. It is by Maulana Abul Kalam Azad. Nehru wrote The Discovery of India.",
+      "Mixing The Inheritance of Loss by Kiran Desai with works of her mother, Anita Desai.",
+      "Learning a prize winner as the latest and never updating it. Check thebookerprizes.com and sahitya-akademi.gov.in for the current year."
+    ],
+    "task": "Open a notebook page with four columns: title, author, author's post, subject. Fill ten rows from the table above. Then take the last six monthly current affairs digests and add every new book you find. Revise this page once a week until the exam.",
+    "questions": [
+      {
+        "q": "Who wrote 'Wings of Fire'?",
+        "options": [
+          "A. P. J. Abdul Kalam",
+          "Vikram Sarabhai",
+          "Homi Bhabha",
+          "Manmohan Singh"
+        ],
+        "answer": 0,
+        "why": "Wings of Fire is the autobiography of A. P. J. Abdul Kalam, former President of India."
+      },
+      {
+        "q": "The ancient text 'Arthashastra', on statecraft and economy, is attributed to whom?",
+        "options": [
+          "Kalidasa",
+          "Banabhatta",
+          "Kautilya",
+          "Megasthenes"
+        ],
+        "answer": 2,
+        "why": "Arthashastra is attributed to Kautilya, also called Chanakya. Megasthenes wrote Indica."
+      },
+      {
+        "q": "'India Wins Freedom' is the work of which leader?",
+        "options": [
+          "Jawaharlal Nehru",
+          "Maulana Abul Kalam Azad",
+          "Sardar Vallabhbhai Patel",
+          "Rajendra Prasad"
+        ],
+        "answer": 1,
+        "why": "India Wins Freedom was written by Maulana Abul Kalam Azad. Nehru's well-known book is The Discovery of India."
+      },
+      {
+        "q": "Which of these books did NOT win the Booker Prize?",
+        "options": [
+          "The White Tiger",
+          "The God of Small Things",
+          "Midnight's Children",
+          "Train to Pakistan"
+        ],
+        "answer": 3,
+        "why": "Train to Pakistan by Khushwant Singh did not win the Booker Prize. The other three are Booker winners by Adiga, Roy and Rushdie."
+      },
+      {
+        "q": "Consider the statements. 1. Tomb of Sand was first written in Hindi. 2. The International Booker Prize is given for books translated into English. 3. Tomb of Sand was written by Arundhati Roy. Which are correct?",
+        "options": [
+          "1 only",
+          "1 and 2 only",
+          "2 and 3 only",
+          "1, 2 and 3"
+        ],
+        "answer": 1,
+        "why": "Statements 1 and 2 are correct. Tomb of Sand (Ret Samadhi) is by Geetanjali Shree and was translated by Daisy Rockwell."
+      }
+    ],
+    "prompt": "Give me fifteen book titles one by one, mixing ancient texts, autobiographies and prize winners, and ask me the author. Keep a count of my mistakes and at the end group them so I can see which type of book I forget."
+  },
+  {
+    "n": 21,
+    "goal": "match India's main musical instruments to their famous players, their type and their region.",
+    "lesson": [
+      "A musical instrument question gives a famous artist and asks the instrument, or gives an instrument and asks its type or region. Bank exams ask it when a maestro wins a national award, is remembered on an anniversary, or passes away. The pairs are fixed for life, so once you learn an artist with an instrument the fact never goes stale.",
+      "Start with the four classes of Indian instruments. Tata are string instruments, Sushira are wind instruments, Avanaddha are drums covered with skin, and Ghana are solid instruments such as cymbals. Place every instrument in one class. Then attach one or two artists to each instrument. Last, mark whether the instrument belongs to Hindustani music of the north or Carnatic music of the south.",
+      "Mains questions test the close pairs. Sitar and sarod are both string instruments with different masters. Tabla and mridangam are both drums from different traditions. A statement set may give the right artist with the wrong instrument, or call the shehnai a string instrument. Folk instruments are asked with their state. Check artist and instrument, then instrument and class, as two separate steps."
+    ],
+    "topics": [
+      {
+        "name": "Instruments",
+        "what": "The main Indian instruments and the four classes they fall into.",
+        "explain": "String instruments (Tata) include the sitar, sarod, veena, santoor, sarangi and violin. Wind instruments (Sushira) include the flute, shehnai and nadaswaram. Skin-covered drums (Avanaddha) include the tabla, mridangam, pakhawaj and dholak. Solid instruments (Ghana) include the ghatam, which is a clay pot, the manjira and the jal tarang.",
+        "tip": "The santoor has many strings struck with small sticks, so it is a string instrument, not a percussion one. The ghatam is a pot, so it is Ghana, not a drum with skin."
+      },
+      {
+        "name": "Associated artists",
+        "what": "The famous players linked to each instrument.",
+        "explain": "Learn one or two names per instrument: sitar with Ravi Shankar and Vilayat Khan, sarod with Amjad Ali Khan and Ali Akbar Khan, tabla with Zakir Hussain and Alla Rakha, shehnai with Bismillah Khan, santoor with Shivkumar Sharma, flute with Hariprasad Chaurasia, and violin with L. Subramaniam and N. Rajam.",
+        "tip": "Ravi Shankar is sitar, Amjad Ali Khan is sarod. Alla Rakha and Zakir Hussain are father and son, both tabla."
+      },
+      {
+        "name": "Regional traditions",
+        "what": "Instruments tied to one state, folk form or music system.",
+        "explain": "The mridangam, veena, ghatam and nadaswaram belong to Carnatic music. The tabla, sitar, sarod and shehnai belong to Hindustani music. Folk instruments go with states: the pung drum of Manipur, the pepa horn pipe of Assam, the chenda drum of Kerala, the ektara of the Bauls of Bengal and the tumbi of Punjab.",
+        "tip": "Nadaswaram is the southern temple pipe and shehnai is the northern one. Both are wind instruments played at weddings and temples."
+      }
+    ],
+    "example": {
+      "intro": "This solved question shows how to check each artist and instrument pair and find the one that breaks.",
+      "text": "Q. Which artist is NOT correctly matched with the\ninstrument?\n(a) Bismillah Khan - Shehnai\n(b) Shivkumar Sharma - Santoor\n(c) Hariprasad Chaurasia - Sarod\n(d) Zakir Hussain - Tabla\n\nStep 1: Bismillah Khan made the shehnai a concert\n        instrument. Pair (a) is right.\nStep 2: Shivkumar Sharma brought the santoor of Kashmir\n        into classical music. Pair (b) is right.\nStep 3: Zakir Hussain, son of Alla Rakha, played the tabla.\n        Pair (d) is right.\nStep 4: Hariprasad Chaurasia plays the bansuri, the bamboo\n        flute. The sarod belongs to Amjad Ali Khan.\n\nAnswer: (c)"
+    },
+    "table": {
+      "title": "Instruments and their famous players",
+      "head": [
+        "Instrument",
+        "Type",
+        "Famous players"
+      ],
+      "rows": [
+        [
+          "Sitar",
+          "String",
+          "Ravi Shankar, Vilayat Khan"
+        ],
+        [
+          "Sarod",
+          "String",
+          "Amjad Ali Khan, Ali Akbar Khan"
+        ],
+        [
+          "Santoor",
+          "String",
+          "Shivkumar Sharma"
+        ],
+        [
+          "Sarangi",
+          "String",
+          "Ram Narayan, Sultan Khan"
+        ],
+        [
+          "Violin",
+          "String",
+          "L. Subramaniam, N. Rajam"
+        ],
+        [
+          "Veena",
+          "String",
+          "S. Balachander"
+        ],
+        [
+          "Mohan Veena",
+          "String",
+          "Vishwa Mohan Bhatt"
+        ],
+        [
+          "Mandolin",
+          "String",
+          "U. Srinivas"
+        ],
+        [
+          "Flute (bansuri)",
+          "Wind",
+          "Hariprasad Chaurasia"
+        ],
+        [
+          "Shehnai",
+          "Wind",
+          "Bismillah Khan"
+        ],
+        [
+          "Saxophone",
+          "Wind",
+          "Kadri Gopalnath"
+        ],
+        [
+          "Tabla",
+          "Percussion",
+          "Zakir Hussain, Alla Rakha"
+        ],
+        [
+          "Mridangam",
+          "Percussion",
+          "Palghat Mani Iyer"
+        ],
+        [
+          "Ghatam",
+          "Percussion (clay pot)",
+          "T. H. Vinayakram"
+        ],
+        [
+          "Pung",
+          "Percussion",
+          "Folk drum of Manipur"
+        ],
+        [
+          "Chenda",
+          "Percussion",
+          "Temple drum of Kerala"
+        ],
+        [
+          "Pepa",
+          "Wind",
+          "Horn pipe of Assam"
+        ]
+      ]
+    },
+    "shortcuts": [
+      "Four classes: Tata is string, Sushira is wind, Avanaddha is skin drum, Ghana is solid.",
+      "S for S: Shivkumar Sharma plays the Santoor. B for breath: Bismillah Khan and the Bansuri player Chaurasia both use wind.",
+      "Bharat Ratna musicians with instruments: Ravi Shankar (sitar, 1999) and Bismillah Khan (shehnai, 2001).",
+      "North and south pairs: tabla and mridangam, shehnai and nadaswaram, sitar and veena."
+    ],
+    "mistakes": [
+      "Swapping sitar and sarod. Ravi Shankar is sitar. Amjad Ali Khan and Ali Akbar Khan are sarod.",
+      "Calling the santoor a percussion instrument because it is struck. It has strings, so it is a string instrument.",
+      "Placing the mridangam in Hindustani music. It is the main drum of Carnatic music."
+    ],
+    "task": "Cover the last column of the table with a sheet of paper. For each instrument write the players from memory, then the class name in Sanskrit (Tata, Sushira, Avanaddha or Ghana). Uncover, mark yourself, and repeat the missed rows the next morning.",
+    "questions": [
+      {
+        "q": "Ustad Bismillah Khan is associated with which instrument?",
+        "options": [
+          "Sitar",
+          "Shehnai",
+          "Tabla",
+          "Sarangi"
+        ],
+        "answer": 1,
+        "why": "Bismillah Khan was the best-known shehnai player of India and received the Bharat Ratna in 2001."
+      },
+      {
+        "q": "Pandit Shivkumar Sharma is known for playing which instrument?",
+        "options": [
+          "Flute",
+          "Sarod",
+          "Veena",
+          "Santoor"
+        ],
+        "answer": 3,
+        "why": "Shivkumar Sharma made the santoor, a many-stringed instrument of Kashmir, a classical concert instrument."
+      },
+      {
+        "q": "In the Indian classification of instruments, 'Sushira' refers to which type?",
+        "options": [
+          "Wind instruments",
+          "String instruments",
+          "Skin-covered drums",
+          "Solid instruments"
+        ],
+        "answer": 0,
+        "why": "Sushira instruments are wind instruments such as the flute and shehnai. Tata are string instruments and Avanaddha are drums."
+      },
+      {
+        "q": "The 'Pung' is a traditional drum of which state?",
+        "options": [
+          "Assam",
+          "Kerala",
+          "Manipur",
+          "Punjab"
+        ],
+        "answer": 2,
+        "why": "The pung is the drum of Manipur, used in Manipuri dance and sankirtana. Assam's known folk instrument is the pepa and Kerala's is the chenda."
+      },
+      {
+        "q": "Consider the statements. 1. The mridangam is used mainly in Carnatic music. 2. Amjad Ali Khan is a sitar player. 3. The ghatam is a clay pot instrument. Which are correct?",
+        "options": [
+          "1 and 2 only",
+          "2 and 3 only",
+          "1 and 3 only",
+          "1, 2 and 3"
+        ],
+        "answer": 2,
+        "why": "Statements 1 and 3 are correct. Amjad Ali Khan plays the sarod, not the sitar."
+      }
+    ],
+    "prompt": "Name an Indian musician and ask me the instrument, then name an instrument and ask me its class and its music tradition. Do twelve rounds, mixing easy and close pairs such as sitar and sarod, and correct me after each one."
+  },
+  {
+    "n": 22,
+    "goal": "place India's major ports on the coast and recall the special feature that exams ask for each one.",
+    "lesson": [
+      "A seaport question asks which state a port is in, which coast it lies on, or what makes it special, such as a natural harbour or a tidal port. Bank exams ask it when a port is in the news: a new terminal, a name change, a record cargo year or a new port project. Ports matter to banks because trade finance and exports move through them.",
+      "Walk the coast in order. Start at Kandla in Gujarat, go south along the west coast through Mumbai, Jawaharlal Nehru Port, Mormugao, New Mangalore and Cochin, turn at the tip, then go north along the east coast through Tuticorin, Chennai, Ennore, Visakhapatnam, Paradip and Kolkata. Attach one feature to each stop. Also learn the new official names beside the old ones.",
+      "Mains questions use the official names and the fine features. You may be asked which major port is riverine, which was the first to be run as a company, or which is a tidal port. Statement sets mix major ports, run by the Union government, with non-major ports, run by states. New ports and cargo rankings change, so check the Ministry of Ports, Shipping and Waterways site, shipmin.gov.in."
+    ],
+    "topics": [
+      {
+        "name": "Major ports",
+        "what": "The large ports managed by the Union government under a central law.",
+        "explain": "India has twelve long-established major ports: Deendayal (Kandla), Mumbai, Jawaharlal Nehru, Mormugao, New Mangalore and Cochin on the west coast, and V. O. Chidambaranar (Tuticorin), Chennai, Kamarajar (Ennore), Visakhapatnam, Paradip and Syama Prasad Mookerjee (Kolkata) on the east coast. They are governed by the Major Port Authorities Act, 2021.",
+        "tip": "Six on the west and six on the east. If a list shows Mundra as a major port, it is wrong: Mundra is a large private port in Gujarat."
+      },
+      {
+        "name": "Coastal states",
+        "what": "The nine states that touch the sea, and the ports each one holds.",
+        "explain": "Nine states have a coast: Gujarat, Maharashtra, Goa, Karnataka and Kerala on the west, and Tamil Nadu, Andhra Pradesh, Odisha and West Bengal on the east. Tamil Nadu has three major ports, the most of any state. Maharashtra has two. Gujarat has the longest coastline among the states.",
+        "tip": "Tamil Nadu's three: Chennai, Ennore, Tuticorin. Telangana has no coast, so no port in Hyderabad's state."
+      },
+      {
+        "name": "Locations",
+        "what": "The water body, river or city on which each port stands.",
+        "explain": "Kandla lies on the Gulf of Kutch. Jawaharlal Nehru Port is at Nhava Sheva in Navi Mumbai. Mormugao is in Goa. Cochin Port stands on Willingdon Island in Kerala. Paradip is in Odisha. Kolkata Port is on the Hooghly river, far inland from the sea, and has a second dock system at Haldia.",
+        "tip": "Nhava Sheva is the other name of Jawaharlal Nehru Port. Questions use either name."
+      },
+      {
+        "name": "Special features",
+        "what": "The single fact that makes each port different from the rest.",
+        "explain": "Kolkata is the only riverine major port. Kandla is a tidal port, built after Partition to replace Karachi. Mumbai is a natural harbour. Chennai is one of the oldest artificial harbours. Jawaharlal Nehru Port is known for container traffic. Kamarajar Port at Ennore was the first major port run as a company. Mormugao is known for iron ore.",
+        "tip": "Riverine means on a river, tidal means ships enter with the tide. Kolkata is riverine, Kandla is tidal."
+      }
+    ],
+    "example": {
+      "intro": "This solved question shows how to use each port's single feature to remove options.",
+      "text": "Q. Which of these is the only riverine major port of India?\n(a) Paradip Port\n(b) Syama Prasad Mookerjee Port, Kolkata\n(c) Deendayal Port, Kandla\n(d) Cochin Port\n\nStep 1: Riverine means the port lies on a river, away from\n        the open sea.\nStep 2: Paradip is on the open coast of Odisha. Remove (a).\nStep 3: Kandla is on the Gulf of Kutch and is called a\n        tidal port. Remove (c).\nStep 4: Cochin is a natural harbour on the Kerala coast.\n        Remove (d).\nStep 5: Kolkata Port is on the Hooghly river, about two\n        hundred kilometres from the sea.\n\nAnswer: (b)"
+    },
+    "table": {
+      "title": "Major ports of India",
+      "head": [
+        "Port",
+        "State",
+        "Coast",
+        "Known for"
+      ],
+      "rows": [
+        [
+          "Deendayal (Kandla)",
+          "Gujarat",
+          "West",
+          "Tidal port on the Gulf of Kutch"
+        ],
+        [
+          "Mumbai",
+          "Maharashtra",
+          "West",
+          "Natural harbour"
+        ],
+        [
+          "Jawaharlal Nehru (Nhava Sheva)",
+          "Maharashtra",
+          "West",
+          "Container traffic"
+        ],
+        [
+          "Mormugao",
+          "Goa",
+          "West",
+          "Iron ore exports"
+        ],
+        [
+          "New Mangalore",
+          "Karnataka",
+          "West",
+          "Karnataka's only major port"
+        ],
+        [
+          "Cochin",
+          "Kerala",
+          "West",
+          "Natural harbour, Willingdon Island"
+        ],
+        [
+          "V. O. Chidambaranar (Tuticorin)",
+          "Tamil Nadu",
+          "East",
+          "Southernmost of the major ports"
+        ],
+        [
+          "Chennai",
+          "Tamil Nadu",
+          "East",
+          "Old artificial harbour"
+        ],
+        [
+          "Kamarajar (Ennore)",
+          "Tamil Nadu",
+          "East",
+          "First major port run as a company"
+        ],
+        [
+          "Visakhapatnam",
+          "Andhra Pradesh",
+          "East",
+          "Deep, land-locked natural harbour"
+        ],
+        [
+          "Paradip",
+          "Odisha",
+          "East",
+          "Odisha's major port"
+        ],
+        [
+          "Syama Prasad Mookerjee (Kolkata)",
+          "West Bengal",
+          "East",
+          "Only riverine major port"
+        ],
+        [
+          "Mundra",
+          "Gujarat",
+          "West",
+          "Large private port, not a major port"
+        ],
+        [
+          "Vizhinjam",
+          "Kerala",
+          "West",
+          "Deep-water transshipment port"
+        ],
+        [
+          "Vadhavan",
+          "Maharashtra",
+          "West",
+          "New major port approved in 2024"
+        ]
+      ]
+    },
+    "shortcuts": [
+      "West coast from north to south: Kandla, Mumbai, JNPT, Mormugao, New Mangalore, Cochin.",
+      "East coast from south to north: Tuticorin, Chennai, Ennore, Visakhapatnam, Paradip, Kolkata.",
+      "New names: Kandla is Deendayal, Tuticorin is V. O. Chidambaranar, Ennore is Kamarajar, Kolkata is Syama Prasad Mookerjee.",
+      "Major ports are with the Union government. Non-major ports are with the state governments.",
+      "Sagarmala is the Union programme for port-led development."
+    ],
+    "mistakes": [
+      "Calling Mundra or Vizhinjam one of the twelve classic major ports. Both are important, but they are not in that list.",
+      "Mixing up tidal and riverine. Kandla is tidal, Kolkata is riverine.",
+      "Placing Paradip in West Bengal or Visakhapatnam in Odisha. Paradip is in Odisha and Visakhapatnam is in Andhra Pradesh."
+    ],
+    "task": "Draw a rough outline of India's coast. Mark the twelve major ports in order with their new names and write one feature beside each. Then check shipmin.gov.in for the current list of major ports and the status of Vadhavan Port, and note what has changed.",
+    "questions": [
+      {
+        "q": "Deendayal Port, earlier called Kandla Port, is in which state?",
+        "options": [
+          "Maharashtra",
+          "Gujarat",
+          "Goa",
+          "Karnataka"
+        ],
+        "answer": 1,
+        "why": "Deendayal Port at Kandla lies on the Gulf of Kutch in Gujarat."
+      },
+      {
+        "q": "Which state has the highest number of major ports?",
+        "options": [
+          "Tamil Nadu",
+          "Gujarat",
+          "Kerala",
+          "West Bengal"
+        ],
+        "answer": 0,
+        "why": "Tamil Nadu has three major ports: Chennai, Kamarajar (Ennore) and V. O. Chidambaranar (Tuticorin)."
+      },
+      {
+        "q": "Nhava Sheva is another name for which port?",
+        "options": [
+          "Mumbai Port",
+          "Mormugao Port",
+          "New Mangalore Port",
+          "Jawaharlal Nehru Port"
+        ],
+        "answer": 3,
+        "why": "Jawaharlal Nehru Port in Navi Mumbai is also called Nhava Sheva. It is separate from the older Mumbai Port."
+      },
+      {
+        "q": "Which major port was the first in India to be run as a company?",
+        "options": [
+          "Paradip Port",
+          "Cochin Port",
+          "Kamarajar Port, Ennore",
+          "Visakhapatnam Port"
+        ],
+        "answer": 2,
+        "why": "Kamarajar Port at Ennore in Tamil Nadu was set up as a company, unlike the older major ports that were run by port trusts."
+      },
+      {
+        "q": "Consider the statements. 1. Major ports are administered by the Union government. 2. Mormugao Port is in Karnataka. 3. Kolkata Port lies on the Hooghly river. Which are correct?",
+        "options": [
+          "1 and 2 only",
+          "1 and 3 only",
+          "2 and 3 only",
+          "1, 2 and 3"
+        ],
+        "answer": 1,
+        "why": "Statements 1 and 3 are correct. Mormugao Port is in Goa. Karnataka's major port is New Mangalore."
+      }
+    ],
+    "prompt": "Test me on India's major ports. Ask me the state, the coast and the special feature of one port at a time, using both old and new names. After all twelve, tell me which ports I should revise."
+  },
+  {
+    "n": 23,
+    "goal": "match India's main airports to their cities, the people they are named after and their three-letter codes.",
+    "lesson": [
+      "An airport question gives the name of an airport and asks its city or state, or gives a city and asks whom the airport is named after. Bank exams ask it when a new airport opens, an airport is renamed, or one wins a service or green award. Many airports carry the names of national and regional leaders, and that name is the usual hook.",
+      "Learn each airport as a line of four parts: name, city, state, code. Group the lines by the type of person honoured: prime ministers, freedom fighters, saints and rulers. For codes, learn the logic first. Many codes come from old city names, so Mumbai is BOM from Bombay, Chennai is MAA from Madras and Kolkata is CCU from Calcutta.",
+      "Mains questions pick airports of smaller cities and airports with similar names. Rajiv Gandhi is Hyderabad but Indira Gandhi is Delhi. Two airports honour Lal Bahadur Shastri and Chaudhary Charan Singh in the same state. Statement questions add the bodies that run aviation. New airports and new names appear every year, so confirm them on the Airports Authority of India site, aai.aero."
+    ],
+    "topics": [
+      {
+        "name": "International airports",
+        "what": "Airports with customs and immigration that handle flights to other countries.",
+        "explain": "The busiest are Indira Gandhi International in Delhi, Chhatrapati Shivaji Maharaj International in Mumbai, Kempegowda International in Bengaluru, Rajiv Gandhi International in Hyderabad, Chennai International and Netaji Subhas Chandra Bose International in Kolkata. Cochin International in Kerala is known as the first airport in the world to run fully on solar power.",
+        "tip": "Kempegowda was the founder of Bengaluru. If the name is Kempegowda, the city is Bengaluru."
+      },
+      {
+        "name": "Domestic airports",
+        "what": "Airports that handle only flights within India, many built for regional links.",
+        "explain": "Smaller airports connect towns to the big hubs. The UDAN scheme, launched in 2016, supports low-cost flights on such regional routes. The name stands for Ude Desh ka Aam Nagrik. Pakyong Airport, opened in 2018, is the first airport of Sikkim. Kushok Bakula Rimpochee Airport at Leh is among the highest airports in India.",
+        "tip": "The status of an airport can be upgraded from domestic to international. Check aai.aero before you call any airport domestic in an answer."
+      },
+      {
+        "name": "Cities and states",
+        "what": "Matching an airport's name to the right city and state.",
+        "explain": "Learn the pairs that exams repeat: Sardar Vallabhbhai Patel in Ahmedabad, Lokpriya Gopinath Bordoloi in Guwahati, Chaudhary Charan Singh in Lucknow, Lal Bahadur Shastri in Varanasi, Jay Prakash Narayan in Patna, Biju Patnaik in Bhubaneswar, Birsa Munda in Ranchi, Devi Ahilyabai Holkar in Indore and Veer Savarkar in Port Blair, the city now named Sri Vijaya Puram.",
+        "tip": "Uttar Pradesh pair: Charan Singh is Lucknow, Shastri is Varanasi. Shastri was born near Varanasi, which helps you keep them apart."
+      },
+      {
+        "name": "Airport codes",
+        "what": "The three-letter code that identifies each airport on tickets and baggage tags.",
+        "explain": "The International Air Transport Association (IATA) gives every airport a three-letter code. Delhi is DEL, Mumbai is BOM, Kolkata is CCU, Chennai is MAA, Bengaluru is BLR, Hyderabad is HYD, Ahmedabad is AMD, Kochi is COK, Guwahati is GAU, Lucknow is LKO and Amritsar is ATQ.",
+        "tip": "Codes of the old metro names are the trap: BOM, CCU and MAA do not match today's city names."
+      }
+    ],
+    "example": {
+      "intro": "This solved question shows how to keep two airports of the same state apart.",
+      "text": "Q. Lal Bahadur Shastri International Airport serves which\ncity?\n(a) Lucknow\n(b) Patna\n(c) Varanasi\n(d) Prayagraj\n\nStep 1: Lucknow's airport is named after Chaudhary Charan\n        Singh. Remove (a).\nStep 2: Patna's airport is named after Jay Prakash Narayan.\n        Remove (b).\nStep 3: Two options from Uttar Pradesh remain. Shastri was\n        born at Mughalsarai, close to Varanasi.\nStep 4: The airport at Babatpur, Varanasi, carries his\n        name. Its code is VNS.\n\nAnswer: (c)"
+    },
+    "table": {
+      "title": "Airports, cities and codes",
+      "head": [
+        "Airport",
+        "City",
+        "Code"
+      ],
+      "rows": [
+        [
+          "Indira Gandhi International",
+          "Delhi",
+          "DEL"
+        ],
+        [
+          "Chhatrapati Shivaji Maharaj International",
+          "Mumbai",
+          "BOM"
+        ],
+        [
+          "Kempegowda International",
+          "Bengaluru",
+          "BLR"
+        ],
+        [
+          "Rajiv Gandhi International",
+          "Hyderabad",
+          "HYD"
+        ],
+        [
+          "Netaji Subhas Chandra Bose International",
+          "Kolkata",
+          "CCU"
+        ],
+        [
+          "Chennai International",
+          "Chennai",
+          "MAA"
+        ],
+        [
+          "Sardar Vallabhbhai Patel International",
+          "Ahmedabad",
+          "AMD"
+        ],
+        [
+          "Cochin International",
+          "Kochi",
+          "COK"
+        ],
+        [
+          "Lokpriya Gopinath Bordoloi International",
+          "Guwahati",
+          "GAU"
+        ],
+        [
+          "Chaudhary Charan Singh International",
+          "Lucknow",
+          "LKO"
+        ],
+        [
+          "Lal Bahadur Shastri International",
+          "Varanasi",
+          "VNS"
+        ],
+        [
+          "Jay Prakash Narayan",
+          "Patna",
+          "PAT"
+        ],
+        [
+          "Sri Guru Ram Dass Jee International",
+          "Amritsar",
+          "ATQ"
+        ],
+        [
+          "Biju Patnaik",
+          "Bhubaneswar",
+          "BBI"
+        ],
+        [
+          "Birsa Munda",
+          "Ranchi",
+          "IXR"
+        ],
+        [
+          "Devi Ahilyabai Holkar",
+          "Indore",
+          "IDR"
+        ],
+        [
+          "Dr. Babasaheb Ambedkar International",
+          "Nagpur",
+          "NAG"
+        ],
+        [
+          "Veer Savarkar International",
+          "Sri Vijaya Puram (Port Blair)",
+          "IXZ"
+        ]
+      ]
+    },
+    "shortcuts": [
+      "Old-name codes: BOM for Bombay, CCU for Calcutta, MAA for Madras.",
+      "Gandhi pair: Indira is Delhi, Rajiv is Hyderabad.",
+      "Bodies: Airports Authority of India (AAI, formed in 1995) runs airports, DGCA is the safety regulator, BCAS handles aviation security.",
+      "UDAN (2016) means Ude Desh ka Aam Nagrik and is about regional air links.",
+      "Cochin International: first fully solar-powered airport and India's first airport built in partnership with private investors."
+    ],
+    "mistakes": [
+      "Placing Rajiv Gandhi International Airport in Delhi. It is in Hyderabad. Delhi's airport is Indira Gandhi International.",
+      "Swapping the Lucknow and Varanasi airports. Charan Singh is Lucknow, Shastri is Varanasi.",
+      "Giving Mumbai the code MUM or Chennai the code CHE. The codes are BOM and MAA."
+    ],
+    "task": "Write the 18 airport names from the table on one side of a page. On the other side, from memory, write the city, state and code of each. Then visit aai.aero, find two airports opened or renamed in the last two years and add them with their states.",
+    "questions": [
+      {
+        "q": "Kempegowda International Airport is located in which city?",
+        "options": [
+          "Mysuru",
+          "Hyderabad",
+          "Bengaluru",
+          "Chennai"
+        ],
+        "answer": 2,
+        "why": "Kempegowda International Airport serves Bengaluru and is named after the founder of the city."
+      },
+      {
+        "q": "What is the IATA code of Chennai International Airport?",
+        "options": [
+          "MAA",
+          "CHN",
+          "CNI",
+          "MDS"
+        ],
+        "answer": 0,
+        "why": "Chennai's code is MAA, taken from the city's old name, Madras."
+      },
+      {
+        "q": "Lokpriya Gopinath Bordoloi International Airport is in which state?",
+        "options": [
+          "Manipur",
+          "Assam",
+          "Tripura",
+          "Odisha"
+        ],
+        "answer": 1,
+        "why": "The airport is at Guwahati in Assam and is named after Gopinath Bordoloi, the first Chief Minister of Assam."
+      },
+      {
+        "q": "Which airport is known as the world's first airport to run fully on solar power?",
+        "options": [
+          "Kempegowda International, Bengaluru",
+          "Rajiv Gandhi International, Hyderabad",
+          "Indira Gandhi International, Delhi",
+          "Cochin International, Kochi"
+        ],
+        "answer": 3,
+        "why": "Cochin International Airport in Kerala became the first airport in the world to operate fully on solar power, in 2015."
+      },
+      {
+        "q": "Consider the statements. 1. The UDAN scheme is about regional air connectivity. 2. The DGCA is the safety regulator of civil aviation in India. 3. The airport at Ranchi is named after Biju Patnaik. Which are correct?",
+        "options": [
+          "1 and 3 only",
+          "2 and 3 only",
+          "1 and 2 only",
+          "1, 2 and 3"
+        ],
+        "answer": 2,
+        "why": "Statements 1 and 2 are correct. Ranchi's airport is named after Birsa Munda. Biju Patnaik Airport is in Bhubaneswar."
+      }
+    ],
+    "prompt": "Ask me fifteen airport questions, one at a time: sometimes give the airport name and ask the city and state, sometimes give the city and ask the IATA code. Mark each answer and repeat the ones I miss at the end."
+  },
+  {
+    "n": 24,
+    "goal": "match famous stadiums in India and abroad to their cities, their sports and the big events held there.",
+    "lesson": [
+      "A stadium question gives a stadium and asks its city or its sport, or names an event and asks where the final was played. Bank exams ask it when a big tournament is held, a stadium is renamed, or a new one is opened. The name, city and sport of a stadium are stable, while its capacity and its latest event are not.",
+      "Learn each stadium as three parts: name, city, sport. Sort by sport first. Cricket has the longest list, so split it by state. Then keep short lists for hockey, football, athletics and tennis. For each of the largest stadiums add one landmark event, such as the 2011 Cricket World Cup final at the Wankhede Stadium in Mumbai.",
+      "Mains questions use old and new names together and ask about venues of finals. The Arun Jaitley Stadium was earlier the Feroz Shah Kotla. The stadium at Motera is now the Narendra Modi Stadium. Statement questions may put a hockey stadium under cricket. Do not learn seating capacities as exact numbers, because they change with rebuilding. Learn only which stadium is the largest."
+    ],
+    "topics": [
+      {
+        "name": "Stadium names",
+        "what": "Official names of stadiums, including old names that questions still use.",
+        "explain": "Many stadiums honour a person. The M. A. Chidambaram Stadium in Chennai is also called Chepauk. The Arun Jaitley Stadium in Delhi was the Feroz Shah Kotla. The Narendra Modi Stadium in Ahmedabad was the Motera Stadium. The Salt Lake Stadium in Kolkata is officially the Vivekananda Yuba Bharati Krirangan.",
+        "tip": "Learn both names as one line. The question may use the old name and the options the new one."
+      },
+      {
+        "name": "Locations",
+        "what": "The city and state in which each stadium stands.",
+        "explain": "Eden Gardens is in Kolkata, Wankhede and Brabourne are in Mumbai, M. Chinnaswamy is in Bengaluru, Green Park is in Kanpur, Barabati is in Cuttack, Holkar is in Indore and Sawai Mansingh is in Jaipur. Abroad, Lord's and Wembley are in London, and the Melbourne Cricket Ground is in Australia.",
+        "tip": "Mumbai has two famous cricket grounds, Wankhede and Brabourne. Kolkata has Eden Gardens for cricket and Salt Lake for football."
+      },
+      {
+        "name": "Sports",
+        "what": "The main sport played at each stadium.",
+        "explain": "Most big Indian stadiums are cricket grounds. The exceptions are asked more: Major Dhyan Chand National Stadium in Delhi, Kalinga Stadium in Bhubaneswar and Birsa Munda Stadium in Rourkela are for hockey. Salt Lake Stadium is for football. Jawaharlal Nehru Stadium in Delhi is for athletics. Wimbledon and Roland Garros are for tennis.",
+        "tip": "Odisha means hockey: Kalinga in Bhubaneswar and Birsa Munda in Rourkela. Do not mark them as cricket grounds."
+      },
+      {
+        "name": "Major events",
+        "what": "The big finals and Games linked to a stadium.",
+        "explain": "India won the 1983 Cricket World Cup final at Lord's and the 2011 final at the Wankhede Stadium. The 2023 Cricket World Cup final was played at the Narendra Modi Stadium. The Jawaharlal Nehru Stadium in Delhi was the main venue of the 1982 Asian Games and the 2010 Commonwealth Games.",
+        "tip": "For any tournament in the news, note three venues: opening match, final, and the host cities. The final is asked most."
+      }
+    ],
+    "example": {
+      "intro": "This solved question shows how to sort stadiums by sport before choosing.",
+      "text": "Q. Which of these stadiums is mainly a hockey venue?\n(a) Eden Gardens, Kolkata\n(b) Kalinga Stadium, Bhubaneswar\n(c) Wankhede Stadium, Mumbai\n(d) Green Park, Kanpur\n\nStep 1: Eden Gardens is India's best-known cricket ground.\n        Remove (a).\nStep 2: Wankhede hosted the 2011 Cricket World Cup final.\n        Remove (c).\nStep 3: Green Park in Kanpur is a Test cricket ground.\n        Remove (d).\nStep 4: Kalinga Stadium in Odisha hosted matches of the\n        men's Hockey World Cup in 2018 and 2023.\n\nAnswer: (b)"
+    },
+    "table": {
+      "title": "Stadiums to remember",
+      "head": [
+        "Stadium",
+        "City",
+        "Sport"
+      ],
+      "rows": [
+        [
+          "Narendra Modi Stadium (Motera)",
+          "Ahmedabad",
+          "Cricket"
+        ],
+        [
+          "Eden Gardens",
+          "Kolkata",
+          "Cricket"
+        ],
+        [
+          "Wankhede Stadium",
+          "Mumbai",
+          "Cricket"
+        ],
+        [
+          "M. Chinnaswamy Stadium",
+          "Bengaluru",
+          "Cricket"
+        ],
+        [
+          "M. A. Chidambaram Stadium (Chepauk)",
+          "Chennai",
+          "Cricket"
+        ],
+        [
+          "Arun Jaitley Stadium (Feroz Shah Kotla)",
+          "Delhi",
+          "Cricket"
+        ],
+        [
+          "Rajiv Gandhi International Stadium",
+          "Hyderabad",
+          "Cricket"
+        ],
+        [
+          "Green Park",
+          "Kanpur",
+          "Cricket"
+        ],
+        [
+          "Barabati Stadium",
+          "Cuttack",
+          "Cricket"
+        ],
+        [
+          "Holkar Stadium",
+          "Indore",
+          "Cricket"
+        ],
+        [
+          "Salt Lake Stadium",
+          "Kolkata",
+          "Football"
+        ],
+        [
+          "Jawaharlal Nehru Stadium",
+          "Delhi",
+          "Athletics"
+        ],
+        [
+          "Major Dhyan Chand National Stadium",
+          "Delhi",
+          "Hockey"
+        ],
+        [
+          "Kalinga Stadium",
+          "Bhubaneswar",
+          "Hockey"
+        ],
+        [
+          "Birsa Munda Hockey Stadium",
+          "Rourkela",
+          "Hockey"
+        ],
+        [
+          "Lord's",
+          "London, England",
+          "Cricket"
+        ],
+        [
+          "Melbourne Cricket Ground",
+          "Melbourne, Australia",
+          "Cricket"
+        ],
+        [
+          "Wembley Stadium",
+          "London, England",
+          "Football"
+        ],
+        [
+          "Roland Garros",
+          "Paris, France",
+          "Tennis (French Open)"
+        ]
+      ]
+    },
+    "shortcuts": [
+      "Largest cricket stadium by seats: Narendra Modi Stadium, Ahmedabad.",
+      "Lord's in London is called the home of cricket. India won its first World Cup there in 1983.",
+      "Three hockey names: Dhyan Chand (Delhi), Kalinga (Bhubaneswar), Birsa Munda (Rourkela).",
+      "World Cup finals in India: 1987 at Eden Gardens, 2011 at Wankhede, 2023 at the Narendra Modi Stadium.",
+      "Tennis venues: Wimbledon is London on grass, Roland Garros is Paris on clay."
+    ],
+    "mistakes": [
+      "Placing Eden Gardens in Mumbai or Wankhede in Kolkata. Eden Gardens is Kolkata, Wankhede is Mumbai.",
+      "Mixing the two Delhi stadiums. Jawaharlal Nehru Stadium is for athletics and Major Dhyan Chand National Stadium is for hockey.",
+      "Treating Feroz Shah Kotla and Arun Jaitley Stadium as two different grounds. It is one ground with a new name."
+    ],
+    "task": "Make a three-column list of the 19 stadiums in the table: name, city, sport. Hide the last two columns and fill them from memory. Then pick one tournament held in the last six months and write down the venue of its final and two other host cities.",
+    "questions": [
+      {
+        "q": "Eden Gardens is located in which city?",
+        "options": [
+          "Kolkata",
+          "Mumbai",
+          "Chennai",
+          "Delhi"
+        ],
+        "answer": 0,
+        "why": "Eden Gardens is the famous cricket ground of Kolkata, West Bengal."
+      },
+      {
+        "q": "The Wankhede Stadium, venue of the 2011 Cricket World Cup final, is in which city?",
+        "options": [
+          "Ahmedabad",
+          "Bengaluru",
+          "Kolkata",
+          "Mumbai"
+        ],
+        "answer": 3,
+        "why": "The Wankhede Stadium is in Mumbai. India beat Sri Lanka there in the 2011 World Cup final."
+      },
+      {
+        "q": "The Birsa Munda Hockey Stadium is located in which city?",
+        "options": [
+          "Ranchi",
+          "Rourkela",
+          "Bhubaneswar",
+          "Jamshedpur"
+        ],
+        "answer": 1,
+        "why": "The Birsa Munda Hockey Stadium is in Rourkela, Odisha, and was a venue of the 2023 men's Hockey World Cup."
+      },
+      {
+        "q": "The Arun Jaitley Stadium in Delhi was earlier known by which name?",
+        "options": [
+          "Motera Stadium",
+          "National Stadium",
+          "Feroz Shah Kotla",
+          "Chepauk"
+        ],
+        "answer": 2,
+        "why": "The Feroz Shah Kotla ground in Delhi was renamed the Arun Jaitley Stadium. Motera is the old name of the Ahmedabad stadium."
+      },
+      {
+        "q": "Consider the statements. 1. Roland Garros hosts the French Open tennis tournament. 2. The Salt Lake Stadium in Kolkata is mainly a football venue. 3. India won the 1983 Cricket World Cup final at the Melbourne Cricket Ground. Which are correct?",
+        "options": [
+          "1 and 3 only",
+          "1 and 2 only",
+          "2 and 3 only",
+          "1, 2 and 3"
+        ],
+        "answer": 1,
+        "why": "Statements 1 and 2 are correct. The 1983 World Cup final was played at Lord's in London."
+      }
+    ],
+    "prompt": "Quiz me on stadiums. Give me a stadium and ask the city and the sport, or give me a famous final and ask the venue. Use old names such as Motera and Feroz Shah Kotla at times, and explain every answer I get wrong."
+  },
+  {
+    "n": 25,
+    "goal": "match India's main power plants to their states and sort them by the source of energy they use.",
+    "lesson": [
+      "A power plant question names a plant and asks its state, its energy source or the river it stands on. Bank exams ask it when a new unit starts, a plant sets a record, or a foreign partner signs an agreement. Banks lend heavily to power projects, so the examiner treats energy as part of economic awareness. The plant, state and source are stable facts.",
+      "Sort plants into five boxes by source: thermal (coal, lignite or gas), nuclear, hydroelectric, solar and wind. For each plant learn the state. For hydro plants add the river. For nuclear plants learn the full list, because it is short. For thermal plants learn the operator when it is NTPC, India's largest power producer, since many NTPC plants are asked by name.",
+      "Mains questions test places that sound alike and plants on state borders. Singrauli plant is in Uttar Pradesh but Vindhyachal plant is in Singrauli district of Madhya Pradesh. Statement sets mix sources, calling Kudankulam a thermal plant. Capacity figures and the rank of the largest solar park change as units are added. For current figures check cea.nic.in, npcil.nic.in and mnre.gov.in."
+    ],
+    "topics": [
+      {
+        "name": "Thermal power plants",
+        "what": "Plants that burn coal, lignite or gas to make steam and turn turbines.",
+        "explain": "Thermal plants give India most of its electricity. Vindhyachal in Madhya Pradesh, run by NTPC, is known as the largest thermal plant in India. Others to learn are Singrauli and Rihand in Uttar Pradesh, Korba and Sipat in Chhattisgarh, Talcher in Odisha, Ramagundam in Telangana, Farakka in West Bengal and Neyveli in Tamil Nadu, which burns lignite.",
+        "tip": "Neyveli is the lignite answer. Lignite is a soft brown coal, and Neyveli is in Tamil Nadu."
+      },
+      {
+        "name": "Nuclear power plants",
+        "what": "Plants that make heat by splitting atoms of uranium fuel.",
+        "explain": "The Nuclear Power Corporation of India (NPCIL), based in Mumbai, runs them. The working sites are Tarapur in Maharashtra, Rawatbhata in Rajasthan, Kalpakkam in Tamil Nadu, Narora in Uttar Pradesh, Kakrapar in Gujarat, Kaiga in Karnataka and Kudankulam in Tamil Nadu. Tarapur, started in 1969, was the first. Kudankulam was built with Russian help.",
+        "tip": "Tamil Nadu has two nuclear sites, Kalpakkam and Kudankulam. Jaitapur in Maharashtra is a planned project with France, not a working plant."
+      },
+      {
+        "name": "Hydroelectric power plants",
+        "what": "Plants that use falling river water to turn turbines.",
+        "explain": "Learn the plant with its river and state: Tehri on the Bhagirathi in Uttarakhand, Bhakra Nangal and Nathpa Jhakri on the Sutlej in Himachal Pradesh, Koyna in Maharashtra, Srisailam on the Krishna, Sardar Sarovar on the Narmada in Gujarat, Hirakud on the Mahanadi in Odisha and Idukki on the Periyar in Kerala.",
+        "tip": "India's first hydroelectric station was at Sidrapong near Darjeeling in 1897. Shivanasamudra in Karnataka followed in 1902."
+      },
+      {
+        "name": "Solar power plants",
+        "what": "Large parks of panels that turn sunlight into electricity.",
+        "explain": "Big solar parks to learn are Bhadla in Jodhpur district of Rajasthan, Pavagada in Karnataka, Kurnool in Andhra Pradesh, Rewa in Madhya Pradesh and Kamuthi in Tamil Nadu. Omkareshwar in Madhya Pradesh has a floating solar project on a reservoir. The International Solar Alliance, launched in 2015, has its headquarters at Gurugram in Haryana.",
+        "tip": "Bhadla is Rajasthan, Pavagada is Karnataka. Which park is the largest changes with new projects such as Khavda in Gujarat, so check mnre.gov.in."
+      },
+      {
+        "name": "Wind power plants",
+        "what": "Farms of wind turbines, mostly in the coastal and western states.",
+        "explain": "The Muppandal wind farm in Kanyakumari district of Tamil Nadu is the best-known in India. The Jaisalmer Wind Park is in Rajasthan. Tamil Nadu and Gujarat are the leading wind states, with Maharashtra, Karnataka and Rajasthan also large. The National Institute of Wind Energy is in Chennai.",
+        "tip": "Muppandal sits near a mountain gap that channels strong winds. The leading wind state can change, so check mnre.gov.in for the current order."
+      }
+    ],
+    "example": {
+      "intro": "This solved question shows how to sort the options by energy source first.",
+      "text": "Q. Which of these is a nuclear power station?\n(a) Vindhyachal, Madhya Pradesh\n(b) Koyna, Maharashtra\n(c) Kakrapar, Gujarat\n(d) Muppandal, Tamil Nadu\n\nStep 1: Vindhyachal is NTPC's coal-based station. It is\n        thermal. Remove (a).\nStep 2: Koyna is a dam and hydroelectric project in\n        Maharashtra. Remove (b).\nStep 3: Muppandal is a wind farm in Kanyakumari district.\n        Remove (d).\nStep 4: Kakrapar, near Surat in Gujarat, is one of the\n        NPCIL atomic power stations.\n\nAnswer: (c)"
+    },
+    "table": {
+      "title": "Power plants by source",
+      "head": [
+        "Plant",
+        "State",
+        "Source"
+      ],
+      "rows": [
+        [
+          "Vindhyachal",
+          "Madhya Pradesh",
+          "Thermal (coal)"
+        ],
+        [
+          "Singrauli",
+          "Uttar Pradesh",
+          "Thermal (coal)"
+        ],
+        [
+          "Korba",
+          "Chhattisgarh",
+          "Thermal (coal)"
+        ],
+        [
+          "Talcher",
+          "Odisha",
+          "Thermal (coal)"
+        ],
+        [
+          "Ramagundam",
+          "Telangana",
+          "Thermal (coal)"
+        ],
+        [
+          "Neyveli",
+          "Tamil Nadu",
+          "Thermal (lignite)"
+        ],
+        [
+          "Tarapur",
+          "Maharashtra",
+          "Nuclear (first, 1969)"
+        ],
+        [
+          "Rawatbhata",
+          "Rajasthan",
+          "Nuclear"
+        ],
+        [
+          "Kalpakkam",
+          "Tamil Nadu",
+          "Nuclear"
+        ],
+        [
+          "Narora",
+          "Uttar Pradesh",
+          "Nuclear"
+        ],
+        [
+          "Kakrapar",
+          "Gujarat",
+          "Nuclear"
+        ],
+        [
+          "Kaiga",
+          "Karnataka",
+          "Nuclear"
+        ],
+        [
+          "Kudankulam",
+          "Tamil Nadu",
+          "Nuclear (with Russia)"
+        ],
+        [
+          "Tehri",
+          "Uttarakhand",
+          "Hydro (Bhagirathi)"
+        ],
+        [
+          "Nathpa Jhakri",
+          "Himachal Pradesh",
+          "Hydro (Sutlej)"
+        ],
+        [
+          "Koyna",
+          "Maharashtra",
+          "Hydro (Koyna)"
+        ],
+        [
+          "Bhadla Solar Park",
+          "Rajasthan",
+          "Solar"
+        ],
+        [
+          "Pavagada Solar Park",
+          "Karnataka",
+          "Solar"
+        ],
+        [
+          "Rewa Solar Park",
+          "Madhya Pradesh",
+          "Solar"
+        ],
+        [
+          "Muppandal",
+          "Tamil Nadu",
+          "Wind"
+        ]
+      ]
+    },
+    "shortcuts": [
+      "Seven nuclear sites: Tarapur, Rawatbhata, Kalpakkam, Narora, Kakrapar, Kaiga, Kudankulam.",
+      "Rivers for hydro: Tehri is Bhagirathi, Bhakra and Nathpa Jhakri are Sutlej, Sardar Sarovar is Narmada, Hirakud is Mahanadi.",
+      "NTPC is thermal-led and based in New Delhi. NPCIL is nuclear and based in Mumbai. NHPC is hydro and based in Faridabad.",
+      "Solar pairs: Bhadla with Rajasthan, Pavagada with Karnataka, Rewa with Madhya Pradesh.",
+      "International Solar Alliance: launched 2015, headquarters Gurugram."
+    ],
+    "mistakes": [
+      "Placing Vindhyachal in Uttar Pradesh. The Vindhyachal plant is in Singrauli district of Madhya Pradesh. The Singrauli plant of NTPC is in Sonbhadra district of Uttar Pradesh.",
+      "Calling Kudankulam a thermal plant, or giving its partner as the United States. It is nuclear and was built with Russia.",
+      "Quoting megawatt figures from an old book. Installed capacity changes with every new unit, so check cea.nic.in."
+    ],
+    "task": "Draw five columns headed thermal, nuclear, hydro, solar and wind. Place all 20 plants of the table in the right column with their states, from memory. Then open cea.nic.in and note India's current total installed capacity and the share of each source.",
+    "questions": [
+      {
+        "q": "India's first nuclear power station was set up at which place?",
+        "options": [
+          "Kalpakkam",
+          "Tarapur",
+          "Narora",
+          "Kaiga"
+        ],
+        "answer": 1,
+        "why": "The Tarapur Atomic Power Station in Maharashtra began working in 1969 and was India's first."
+      },
+      {
+        "q": "The Tehri hydroelectric project is built on which river?",
+        "options": [
+          "Sutlej",
+          "Alaknanda",
+          "Yamuna",
+          "Bhagirathi"
+        ],
+        "answer": 3,
+        "why": "The Tehri Dam is on the Bhagirathi river in Uttarakhand. Bhakra and Nathpa Jhakri are on the Sutlej."
+      },
+      {
+        "q": "The Neyveli thermal power station in Tamil Nadu mainly uses which fuel?",
+        "options": [
+          "Lignite",
+          "Natural gas",
+          "Uranium",
+          "Diesel"
+        ],
+        "answer": 0,
+        "why": "Neyveli is the centre of lignite mining in India, and its power stations burn lignite, a soft brown coal."
+      },
+      {
+        "q": "The Pavagada Solar Park is located in which state?",
+        "options": [
+          "Rajasthan",
+          "Andhra Pradesh",
+          "Karnataka",
+          "Gujarat"
+        ],
+        "answer": 2,
+        "why": "Pavagada Solar Park is in Tumakuru district of Karnataka. Bhadla is the park in Rajasthan and Kurnool is in Andhra Pradesh."
+      },
+      {
+        "q": "Consider the statements. 1. Kudankulam Nuclear Power Plant was built with Russian cooperation. 2. Rawatbhata nuclear plant is in Gujarat. 3. Muppandal is known for wind power. Which are correct?",
+        "options": [
+          "1 and 2 only",
+          "2 and 3 only",
+          "1, 2 and 3",
+          "1 and 3 only"
+        ],
+        "answer": 3,
+        "why": "Statements 1 and 3 are correct. Rawatbhata is in Rajasthan. The nuclear plant in Gujarat is Kakrapar."
+      }
+    ],
+    "prompt": "Name a power plant and ask me its state and energy source. For hydro plants also ask the river. Do fifteen plants in mixed order, keep score, and end with a quick revision list of the ones I missed."
+  },
+  {
+    "n": 26,
+    "goal": "match railway zones to their headquarters, name the main production units and recall the landmark trains.",
+    "lesson": [
+      "Indian Railways questions ask the headquarters of a zone, the place of a factory, or a fact about a famous train. Bank exams ask them when a new train is flagged off, a new line or zone is announced, or a rail record is set. The first train in India ran on 16 April 1853 from Bori Bunder in Mumbai to Thane, a fact asked again and again.",
+      "Learn zones as pairs of name and headquarters city. Start with the easy ones that share a city: Central and Western are both in Mumbai, Eastern and South Eastern are both in Kolkata. Then learn the pairs where the city is not a state capital, such as Hajipur, Hubballi, Bilaspur, Jabalpur and Gorakhpur. After the zones, learn factories as place and product.",
+      "Mains questions pick the less obvious headquarters and mix factories. East Central is at Hajipur but East Coast is at Bhubaneswar. A statement may place the Integral Coach Factory at Kapurthala. The number of zones has grown over time, and South Coast Railway at Visakhapatnam is the newest, so confirm the current count on indianrailways.gov.in. Train speeds, route lengths and train counts also change."
+    ],
+    "topics": [
+      {
+        "name": "Railway zones",
+        "what": "The administrative regions into which the rail network is divided.",
+        "explain": "Each zone is headed by a General Manager and split into divisions. For many years the count was 17 zones, including Metro Railway, Kolkata. South Coast Railway, with headquarters at Visakhapatnam, was announced in 2019 as a new zone. The Railway Board in New Delhi controls all zones. Konkan Railway is a separate corporation, not a zone.",
+        "tip": "Do not quote the number of zones from an old book. Check indianrailways.gov.in, because the newest zone changes the count."
+      },
+      {
+        "name": "Headquarters",
+        "what": "The city from which each zone is run.",
+        "explain": "Northern is at New Delhi, Southern at Chennai, Eastern and South Eastern at Kolkata, Central and Western at Mumbai, South Central at Secunderabad, North Eastern at Gorakhpur, Northeast Frontier at Maligaon in Guwahati, East Central at Hajipur, East Coast at Bhubaneswar, North Central at Prayagraj, North Western at Jaipur, West Central at Jabalpur, South Western at Hubballi and South East Central at Bilaspur.",
+        "tip": "North Eastern is Gorakhpur, Northeast Frontier is Guwahati. One word differs and the city moves a thousand kilometres."
+      },
+      {
+        "name": "Production units",
+        "what": "Railway-owned factories that build locomotives, coaches and wheels.",
+        "explain": "Chittaranjan Locomotive Works in West Bengal builds electric locomotives. Banaras Locomotive Works is at Varanasi. The Integral Coach Factory at Chennai builds coaches, including Vande Bharat train sets. The Rail Coach Factory is at Kapurthala in Punjab, the Modern Coach Factory at Raebareli in Uttar Pradesh and the Rail Wheel Factory at Bengaluru.",
+        "tip": "Three coach factories, three states: Chennai is Integral, Kapurthala is Rail, Raebareli is Modern."
+      },
+      {
+        "name": "Major trains",
+        "what": "Landmark trains and the fact each one is known for.",
+        "explain": "The Rajdhani Express began in 1969 and the Shatabdi Express in 1988. The Vande Bharat Express, a semi-high-speed train made in India, first ran in 2019 between New Delhi and Varanasi. The Maitree Express links Kolkata and Dhaka. The Darjeeling Himalayan Railway, a toy train, is part of a UNESCO World Heritage Site.",
+        "tip": "Vande Bharat was first called Train 18. The number of Vande Bharat routes grows every few months, so never give a count from memory."
+      }
+    ],
+    "example": {
+      "intro": "This solved question shows how to separate two zones with nearly the same name.",
+      "text": "Q. The headquarters of the North Eastern Railway zone is at\nwhich city?\n(a) Guwahati\n(b) Hajipur\n(c) Gorakhpur\n(d) Prayagraj\n\nStep 1: Guwahati (Maligaon) is the headquarters of the\n        Northeast Frontier Railway. The name is close but\n        it is a different zone. Remove (a).\nStep 2: Hajipur in Bihar is East Central Railway.\n        Remove (b).\nStep 3: Prayagraj is North Central Railway. Remove (d).\nStep 4: North Eastern Railway covers eastern Uttar Pradesh\n        and nearby areas and is run from Gorakhpur.\n\nAnswer: (c)"
+    },
+    "table": {
+      "title": "Railway zones and headquarters",
+      "head": [
+        "Zone",
+        "Headquarters"
+      ],
+      "rows": [
+        [
+          "Northern",
+          "New Delhi"
+        ],
+        [
+          "North Eastern",
+          "Gorakhpur"
+        ],
+        [
+          "Northeast Frontier",
+          "Maligaon, Guwahati"
+        ],
+        [
+          "Eastern",
+          "Kolkata"
+        ],
+        [
+          "South Eastern",
+          "Kolkata (Garden Reach)"
+        ],
+        [
+          "South Central",
+          "Secunderabad"
+        ],
+        [
+          "Southern",
+          "Chennai"
+        ],
+        [
+          "Central",
+          "Mumbai (CSMT)"
+        ],
+        [
+          "Western",
+          "Mumbai (Churchgate)"
+        ],
+        [
+          "South Western",
+          "Hubballi"
+        ],
+        [
+          "North Western",
+          "Jaipur"
+        ],
+        [
+          "West Central",
+          "Jabalpur"
+        ],
+        [
+          "North Central",
+          "Prayagraj"
+        ],
+        [
+          "South East Central",
+          "Bilaspur"
+        ],
+        [
+          "East Coast",
+          "Bhubaneswar"
+        ],
+        [
+          "East Central",
+          "Hajipur"
+        ],
+        [
+          "South Coast (newest)",
+          "Visakhapatnam"
+        ],
+        [
+          "Metro Railway",
+          "Kolkata"
+        ]
+      ]
+    },
+    "shortcuts": [
+      "Two zones each in Mumbai (Central, Western) and Kolkata (Eastern, South Eastern).",
+      "Non-capital headquarters to learn by heart: Gorakhpur, Hajipur, Hubballi, Bilaspur, Jabalpur, Prayagraj, Secunderabad.",
+      "First train: 16 April 1853, Bori Bunder to Thane, 34 km.",
+      "The separate Railway Budget was merged with the Union Budget from 2017-18.",
+      "Mountain Railways of India on the UNESCO list: Darjeeling Himalayan, Nilgiri Mountain and Kalka-Shimla."
+    ],
+    "mistakes": [
+      "Giving Guwahati as the headquarters of North Eastern Railway. Guwahati is Northeast Frontier. North Eastern is Gorakhpur.",
+      "Swapping East Central (Hajipur) and East Coast (Bhubaneswar).",
+      "Placing the Integral Coach Factory at Kapurthala. It is at Chennai. Kapurthala has the Rail Coach Factory."
+    ],
+    "task": "Write the 16 older zones on a page in any order and fill in each headquarters without looking. Next write the six production units with place and product. Then visit indianrailways.gov.in and note the current number of zones and the status of South Coast Railway.",
+    "questions": [
+      {
+        "q": "Between which two stations did the first passenger train in India run in 1853?",
+        "options": [
+          "Howrah and Hooghly",
+          "Madras and Arcot",
+          "Delhi and Agra",
+          "Bori Bunder and Thane"
+        ],
+        "answer": 3,
+        "why": "The first passenger train ran on 16 April 1853 from Bori Bunder in Mumbai to Thane, a distance of about 34 km."
+      },
+      {
+        "q": "Where is the headquarters of the South Western Railway?",
+        "options": [
+          "Hubballi",
+          "Bengaluru",
+          "Mysuru",
+          "Secunderabad"
+        ],
+        "answer": 0,
+        "why": "South Western Railway is run from Hubballi in Karnataka. Secunderabad is the headquarters of South Central Railway."
+      },
+      {
+        "q": "The Integral Coach Factory, which builds Vande Bharat train sets, is located in which city?",
+        "options": [
+          "Kapurthala",
+          "Raebareli",
+          "Chennai",
+          "Varanasi"
+        ],
+        "answer": 2,
+        "why": "The Integral Coach Factory is at Chennai. Kapurthala has the Rail Coach Factory and Raebareli has the Modern Coach Factory."
+      },
+      {
+        "q": "The East Central Railway has its headquarters at which place?",
+        "options": [
+          "Bhubaneswar",
+          "Hajipur",
+          "Patna",
+          "Bilaspur"
+        ],
+        "answer": 1,
+        "why": "East Central Railway is run from Hajipur in Bihar. Bhubaneswar is the headquarters of East Coast Railway."
+      },
+      {
+        "q": "Consider the statements. 1. Chittaranjan Locomotive Works is in West Bengal. 2. The Maitree Express runs between Kolkata and Dhaka. 3. Konkan Railway has its headquarters at Jaipur. Which are correct?",
+        "options": [
+          "1 and 3 only",
+          "2 and 3 only",
+          "1 and 2 only",
+          "1, 2 and 3"
+        ],
+        "answer": 2,
+        "why": "Statements 1 and 2 are correct. Jaipur is the headquarters of North Western Railway. Konkan Railway Corporation is based at Navi Mumbai."
+      }
+    ],
+    "prompt": "Ask me railway zone headquarters in random order, then production units with their cities. Include the confusing pairs such as North Eastern and Northeast Frontier. Tell me my score out of twenty and repeat the wrong ones."
+  },
+  {
+    "n": 27,
+    "goal": "recall the key highways, bridges, tunnels and expressways of India and the national programme each belongs to.",
+    "lesson": [
+      "Infrastructure questions ask where a bridge, tunnel or expressway is, what it connects, or what record it holds. Bank exams ask them when a project is opened, because each opening is a current affairs line with static facts attached: the river crossed, the two end cities, the state. Infrastructure is also a large area of bank lending, so the examiner links it to the economy.",
+      "For every project, write a line of four parts: name, type, state, what it connects or crosses. Then group projects by type. Under bridges note the river or sea. Under tunnels note the mountain pass or range. Under expressways note the two end cities. Learn national programmes separately as name and purpose: Bharatmala for roads, Sagarmala for ports, UDAN for regional flights.",
+      "Mains questions test record words: longest, highest, first. Each record has a narrow meaning. The longest sea bridge, the longest river bridge and the longest rail-cum-road bridge are three different answers. Statement questions change the river or the state. Lengths and records change when a new project opens, so before the exam check morth.nic.in and nhai.gov.in for projects opened in the last year."
+    ],
+    "topics": [
+      {
+        "name": "Highways",
+        "what": "National Highways, their numbers and the bodies that build them.",
+        "explain": "National Highway 44 is the longest in India and runs from Srinagar to Kanyakumari. The Golden Quadrilateral links Delhi, Mumbai, Chennai and Kolkata. The North-South corridor runs from Srinagar to Kanyakumari and the East-West corridor from Silchar to Porbandar, and the two meet at Jhansi. The National Highways Authority of India (NHAI) is based in New Delhi.",
+        "tip": "Golden Quadrilateral has four metros. Bengaluru and Hyderabad are not its corners, though the road passes Bengaluru."
+      },
+      {
+        "name": "Bridges",
+        "what": "Long or record-setting bridges over rivers, sea and valleys.",
+        "explain": "Atal Setu, the Mumbai Trans Harbour Link opened in 2024, is India's longest sea bridge. The Bhupen Hazarika Setu, or Dhola-Sadiya bridge, crosses the Lohit river in Assam. The Bogibeel bridge over the Brahmaputra in Assam carries both rail and road. The Chenab Bridge in Jammu and Kashmir is the world's highest railway arch bridge.",
+        "tip": "Assam has two record bridges. Bhupen Hazarika Setu is on the Lohit, Bogibeel is on the Brahmaputra."
+      },
+      {
+        "name": "Tunnels",
+        "what": "Road and rail tunnels through mountains, mostly in the Himalaya.",
+        "explain": "The Atal Tunnel under the Rohtang Pass in Himachal Pradesh, opened in 2020, links Manali with Lahaul and is about 9 km long. The Dr. Syama Prasad Mookerjee Tunnel, also called Chenani-Nashri, is in Jammu and Kashmir. The Sela Tunnel, opened in 2024, is in Arunachal Pradesh on the road to Tawang.",
+        "tip": "Atal Tunnel is Himachal Pradesh, Atal Setu is Maharashtra. Same name, different type and state."
+      },
+      {
+        "name": "Expressways",
+        "what": "High-speed, access-controlled roads between major cities.",
+        "explain": "The Mumbai-Pune Expressway was India's first six-lane expressway. The Yamuna Expressway links Greater Noida with Agra. The Purvanchal Expressway runs from Lucknow to Ghazipur. The Samruddhi Mahamarg links Mumbai with Nagpur. The Delhi-Mumbai Expressway is planned as the longest in India and is being opened in sections.",
+        "tip": "Uttar Pradesh has many: Yamuna, Agra-Lucknow, Purvanchal, Bundelkhand and Ganga. Learn the end cities of each."
+      },
+      {
+        "name": "Major development projects",
+        "what": "National programmes that fund and plan infrastructure across sectors.",
+        "explain": "Bharatmala is the highway programme and Sagarmala is the port-led development programme. PM Gati Shakti, launched in 2021, is a national master plan that brings different ministries on one digital platform for multi-modal connectivity. The Dedicated Freight Corridors are goods-only rail lines. The Smart Cities Mission began in 2015.",
+        "tip": "Mala pair: Bharatmala is roads, Sagarmala is ports. Parvatmala is the ropeway programme for hill areas."
+      }
+    ],
+    "example": {
+      "intro": "This solved question shows how to read the exact record word before choosing.",
+      "text": "Q. Which bridge is India's longest rail-cum-road bridge?\n(a) Atal Setu, Maharashtra\n(b) Bhupen Hazarika Setu, Assam\n(c) Bogibeel Bridge, Assam\n(d) Bandra-Worli Sea Link, Maharashtra\n\nStep 1: The key words are rail-cum-road. The bridge must\n        carry trains and vehicles both.\nStep 2: Atal Setu is a sea bridge for road traffic only.\n        Remove (a).\nStep 3: Bandra-Worli Sea Link is also road only.\n        Remove (d).\nStep 4: Bhupen Hazarika Setu on the Lohit is a road bridge.\n        Remove (b).\nStep 5: Bogibeel on the Brahmaputra has rail tracks below\n        and a road above.\n\nAnswer: (c)"
+    },
+    "table": {
+      "title": "Infrastructure facts to remember",
+      "head": [
+        "Project",
+        "Where",
+        "Known for"
+      ],
+      "rows": [
+        [
+          "National Highway 44",
+          "Srinagar to Kanyakumari",
+          "Longest National Highway"
+        ],
+        [
+          "Golden Quadrilateral",
+          "Delhi, Mumbai, Chennai, Kolkata",
+          "Highway network linking four metros"
+        ],
+        [
+          "Atal Setu",
+          "Mumbai, Maharashtra",
+          "Longest sea bridge in India"
+        ],
+        [
+          "Bandra-Worli Sea Link",
+          "Mumbai, Maharashtra",
+          "Sea link, named Rajiv Gandhi Sea Link"
+        ],
+        [
+          "Bhupen Hazarika Setu",
+          "Lohit river, Assam",
+          "Dhola-Sadiya road bridge"
+        ],
+        [
+          "Bogibeel Bridge",
+          "Brahmaputra, Assam",
+          "Longest rail-cum-road bridge"
+        ],
+        [
+          "Mahatma Gandhi Setu",
+          "Ganga, Patna, Bihar",
+          "Long river bridge to Hajipur"
+        ],
+        [
+          "Howrah Bridge",
+          "Hooghly, Kolkata",
+          "Official name Rabindra Setu"
+        ],
+        [
+          "Chenab Bridge",
+          "Jammu and Kashmir",
+          "World's highest railway arch bridge"
+        ],
+        [
+          "Pamban Bridge",
+          "Rameswaram, Tamil Nadu",
+          "Sea rail bridge to Pamban island"
+        ],
+        [
+          "Sudarshan Setu",
+          "Okha to Beyt Dwarka, Gujarat",
+          "Cable-stayed sea bridge, 2024"
+        ],
+        [
+          "Atal Tunnel",
+          "Rohtang, Himachal Pradesh",
+          "Highway tunnel, Manali to Lahaul"
+        ],
+        [
+          "Chenani-Nashri Tunnel",
+          "Jammu and Kashmir",
+          "Dr. Syama Prasad Mookerjee Tunnel"
+        ],
+        [
+          "Sela Tunnel",
+          "Arunachal Pradesh",
+          "All-weather road to Tawang"
+        ],
+        [
+          "Mumbai-Pune Expressway",
+          "Maharashtra",
+          "First six-lane expressway"
+        ],
+        [
+          "Yamuna Expressway",
+          "Uttar Pradesh",
+          "Greater Noida to Agra"
+        ],
+        [
+          "Purvanchal Expressway",
+          "Uttar Pradesh",
+          "Lucknow to Ghazipur"
+        ],
+        [
+          "Samruddhi Mahamarg",
+          "Maharashtra",
+          "Mumbai to Nagpur"
+        ]
+      ]
+    },
+    "shortcuts": [
+      "Corridors cross at Jhansi: North-South is Srinagar to Kanyakumari, East-West is Silchar to Porbandar.",
+      "Atal twice: Atal Tunnel in Himachal Pradesh (2020), Atal Setu in Maharashtra (2024).",
+      "Howrah Bridge is Rabindra Setu. The second Hooghly bridge is Vidyasagar Setu.",
+      "Programmes: Bharatmala roads, Sagarmala ports, UDAN flights, Gati Shakti multi-modal planning.",
+      "Read the record word twice: longest sea bridge, longest river bridge and highest bridge have different answers."
+    ],
+    "mistakes": [
+      "Placing the Bhupen Hazarika Setu on the Brahmaputra. It crosses the Lohit, a tributary of the Brahmaputra.",
+      "Mixing Atal Tunnel with Atal Setu. One is a mountain tunnel in Himachal Pradesh, the other a sea bridge in Mumbai.",
+      "Stating a length or a 'longest' record without checking. A new project can change the record, so confirm on morth.nic.in."
+    ],
+    "task": "Make a table with four columns: project, type, state, connects or crosses. Fill 18 rows from memory using this chapter. Then search the last six months of news for three newly opened bridges, tunnels or expressways and add them as extra rows.",
+    "questions": [
+      {
+        "q": "Which is the longest National Highway in India?",
+        "options": [
+          "NH 27",
+          "NH 44",
+          "NH 48",
+          "NH 16"
+        ],
+        "answer": 1,
+        "why": "National Highway 44 runs from Srinagar to Kanyakumari and is the longest National Highway in India."
+      },
+      {
+        "q": "The Atal Tunnel is located in which state?",
+        "options": [
+          "Himachal Pradesh",
+          "Uttarakhand",
+          "Sikkim",
+          "Arunachal Pradesh"
+        ],
+        "answer": 0,
+        "why": "The Atal Tunnel passes under the Rohtang Pass in Himachal Pradesh and links Manali with the Lahaul valley."
+      },
+      {
+        "q": "The Bhupen Hazarika Setu (Dhola-Sadiya bridge) is built over which river?",
+        "options": [
+          "Brahmaputra",
+          "Barak",
+          "Teesta",
+          "Lohit"
+        ],
+        "answer": 3,
+        "why": "The Dhola-Sadiya bridge in Assam crosses the Lohit river, a tributary of the Brahmaputra."
+      },
+      {
+        "q": "The North-South and East-West highway corridors cross each other at which city?",
+        "options": [
+          "Nagpur",
+          "Bhopal",
+          "Jhansi",
+          "Kanpur"
+        ],
+        "answer": 2,
+        "why": "The North-South corridor (Srinagar to Kanyakumari) and the East-West corridor (Silchar to Porbandar) meet at Jhansi in Uttar Pradesh."
+      },
+      {
+        "q": "Consider the statements. 1. Sagarmala is a programme for port-led development. 2. The Samruddhi Mahamarg links Mumbai and Nagpur. 3. The Chenab Bridge is in Himachal Pradesh. Which are correct?",
+        "options": [
+          "1 and 3 only",
+          "1 and 2 only",
+          "2 and 3 only",
+          "1, 2 and 3"
+        ],
+        "answer": 1,
+        "why": "Statements 1 and 2 are correct. The Chenab Bridge is in the Reasi district of Jammu and Kashmir."
+      }
+    ],
+    "prompt": "Give me the name of an Indian bridge, tunnel, expressway or programme and ask what it connects, which state it is in and what record or purpose it has. Do twelve in a row and point out any record word I misread."
+  },
+  {
+    "n": 28,
+    "goal": "name the sport behind any well-known cup or trophy and tell national tournaments from international ones.",
+    "lesson": [
+      "A trophy question gives the name of a cup and asks the sport, or gives a sport and asks which trophy does not belong. Bank exams ask it when a tournament is played or a final makes the news. The link between a trophy and its sport is fixed, so this is static GK that pays back every year. The winner changes, the sport does not.",
+      "Learn trophies sport by sport, not as one long list. Make a box for cricket, football, hockey, tennis, badminton, table tennis and golf. Inside each box, split national and international. Then mark the men's and women's pairs: Thomas and Uber in badminton, Davis and Billie Jean King in tennis, Swaythling and Corbillon in table tennis. Pairs stick better than single names.",
+      "Mains questions use trophies that share a sport and trophies that sound alike. Durand, Santosh and Subroto are all football, with different levels. A statement may call the Irani Cup a hockey trophy or the Ryder Cup a tennis event. Winners, hosts and formats change every season, so never learn a winner as permanent. Check the board's own site, such as bcci.tv or fih.hockey, for the current season."
+    ],
+    "topics": [
+      {
+        "name": "National trophies",
+        "what": "Indian domestic cups and the sport each one belongs to.",
+        "explain": "Cricket has the Ranji Trophy for first-class matches, the Duleep Trophy, the Irani Cup, the Vijay Hazare Trophy for one-day matches and the Syed Mushtaq Ali Trophy for Twenty20. Football has the Santosh Trophy, the Durand Cup and the Subroto Cup for schools. Hockey has the Rangaswami Cup and the Beighton Cup.",
+        "tip": "The Durand Cup, first played in 1888, is the oldest football tournament in Asia. This line is asked almost every year."
+      },
+      {
+        "name": "International trophies",
+        "what": "Cups played between countries, with the sport of each.",
+        "explain": "The Davis Cup is men's team tennis and the Billie Jean King Cup is women's team tennis. The Thomas Cup is men's team badminton, the Uber Cup is women's and the Sudirman Cup is for mixed teams. The Ryder Cup is golf between the United States and Europe. The Ashes is Test cricket between England and Australia.",
+        "tip": "The Billie Jean King Cup was earlier called the Fed Cup. Old books still use the old name."
+      },
+      {
+        "name": "Associated sports",
+        "what": "Matching less common cups and terms to the right sport.",
+        "explain": "Some cups belong to sports asked less often. The America's Cup is yacht racing. The Stanley Cup is ice hockey. The Swaythling Cup and Corbillon Cup are men's and women's table tennis. The Ezra Cup is polo. The Sultan Azlan Shah Cup is hockey, played in Malaysia. The Nehru Trophy is a boat race in Kerala.",
+        "tip": "The America's Cup has nothing to do with football. It is a sailing trophy."
+      },
+      {
+        "name": "Tournaments",
+        "what": "Well-known tournaments and what makes each one different.",
+        "explain": "Tennis has four Grand Slams: the Australian Open and US Open on hard courts, the French Open on clay and Wimbledon on grass. Wimbledon is the oldest. The Border-Gavaskar Trophy is the India-Australia Test series. The India-England Test series is played for the Anderson-Tendulkar Trophy, a name given in 2025.",
+        "tip": "Order of Grand Slams in a year: Australian Open, French Open, Wimbledon, US Open. Clay is only the French Open."
+      }
+    ],
+    "example": {
+      "intro": "This solved question shows how to find the odd trophy by naming the sport of each option.",
+      "text": "Q. Which of these trophies is NOT associated with cricket?\n(a) Duleep Trophy\n(b) Vijay Hazare Trophy\n(c) Santosh Trophy\n(d) Irani Cup\n\nStep 1: Duleep Trophy is a first-class cricket tournament\n        named after Duleepsinhji. It is cricket.\nStep 2: Vijay Hazare Trophy is the national one-day\n        cricket tournament. It is cricket.\nStep 3: Irani Cup is played between the Ranji Trophy\n        champions and a Rest of India team. It is cricket.\nStep 4: Santosh Trophy is the national football\n        championship for state teams.\n\nAnswer: (c)"
+    },
+    "table": {
+      "title": "Trophies and their sports",
+      "head": [
+        "Trophy",
+        "Sport",
+        "Level"
+      ],
+      "rows": [
+        [
+          "Ranji Trophy",
+          "Cricket",
+          "National, first-class"
+        ],
+        [
+          "Irani Cup",
+          "Cricket",
+          "National"
+        ],
+        [
+          "Vijay Hazare Trophy",
+          "Cricket",
+          "National, one-day"
+        ],
+        [
+          "Syed Mushtaq Ali Trophy",
+          "Cricket",
+          "National, Twenty20"
+        ],
+        [
+          "The Ashes",
+          "Cricket",
+          "England and Australia Tests"
+        ],
+        [
+          "Border-Gavaskar Trophy",
+          "Cricket",
+          "India and Australia Tests"
+        ],
+        [
+          "Santosh Trophy",
+          "Football",
+          "National, state teams"
+        ],
+        [
+          "Durand Cup",
+          "Football",
+          "National, oldest in Asia"
+        ],
+        [
+          "Subroto Cup",
+          "Football",
+          "National, schools"
+        ],
+        [
+          "Rangaswami Cup",
+          "Hockey",
+          "National"
+        ],
+        [
+          "Sultan Azlan Shah Cup",
+          "Hockey",
+          "International, Malaysia"
+        ],
+        [
+          "Davis Cup",
+          "Tennis",
+          "International, men"
+        ],
+        [
+          "Billie Jean King Cup",
+          "Tennis",
+          "International, women"
+        ],
+        [
+          "Thomas Cup",
+          "Badminton",
+          "International, men"
+        ],
+        [
+          "Uber Cup",
+          "Badminton",
+          "International, women"
+        ],
+        [
+          "Sudirman Cup",
+          "Badminton",
+          "International, mixed team"
+        ],
+        [
+          "Swaythling Cup",
+          "Table tennis",
+          "International, men"
+        ],
+        [
+          "Ryder Cup",
+          "Golf",
+          "United States and Europe"
+        ],
+        [
+          "America's Cup",
+          "Yacht racing",
+          "International"
+        ],
+        [
+          "Stanley Cup",
+          "Ice hockey",
+          "North American league"
+        ]
+      ]
+    },
+    "shortcuts": [
+      "Men and women pairs: Thomas and Uber (badminton), Davis and Billie Jean King (tennis), Swaythling and Corbillon (table tennis).",
+      "Football three: Santosh is for state teams, Durand is for clubs and is the oldest, Subroto is for schools.",
+      "Cricket formats: Ranji is first-class, Vijay Hazare is one-day, Syed Mushtaq Ali is Twenty20.",
+      "Grand Slam surfaces: hard, clay, grass, hard, in calendar order.",
+      "Learn the sport, not the winner. Check the winner only for the last six months."
+    ],
+    "mistakes": [
+      "Treating the Irani Cup as a hockey or football trophy. It is cricket.",
+      "Calling the Ryder Cup a tennis event. It is golf, between the United States and Europe.",
+      "Swapping Thomas and Uber. Thomas Cup is for men, Uber Cup is for women."
+    ],
+    "task": "Draw seven boxes for cricket, football, hockey, tennis, badminton, table tennis and other sports. Place all 20 trophies of the table in the right box from memory. Then, for three tournaments played in the last six months, write the host and the winner from the official site.",
+    "questions": [
+      {
+        "q": "The Ranji Trophy is associated with which sport?",
+        "options": [
+          "Hockey",
+          "Football",
+          "Cricket",
+          "Badminton"
+        ],
+        "answer": 2,
+        "why": "The Ranji Trophy is India's national first-class cricket championship, named after Ranjitsinhji."
+      },
+      {
+        "q": "The Uber Cup is associated with which sport?",
+        "options": [
+          "Women's badminton",
+          "Men's badminton",
+          "Women's tennis",
+          "Men's table tennis"
+        ],
+        "answer": 0,
+        "why": "The Uber Cup is the world team championship for women's badminton. The men's event is the Thomas Cup."
+      },
+      {
+        "q": "Which of these is regarded as the oldest football tournament in Asia?",
+        "options": [
+          "Santosh Trophy",
+          "Subroto Cup",
+          "Federation Cup",
+          "Durand Cup"
+        ],
+        "answer": 3,
+        "why": "The Durand Cup was first played in 1888 at Shimla and is the oldest football tournament in Asia."
+      },
+      {
+        "q": "The America's Cup is a trophy in which sport?",
+        "options": [
+          "Baseball",
+          "Yacht racing",
+          "Golf",
+          "Football"
+        ],
+        "answer": 1,
+        "why": "The America's Cup is a yacht racing (sailing) trophy and one of the oldest international sports trophies."
+      },
+      {
+        "q": "Consider the statements. 1. The French Open is played on clay courts. 2. The Sudirman Cup is a mixed team badminton event. 3. The Ryder Cup is played between India and Australia. Which are correct?",
+        "options": [
+          "1 and 3 only",
+          "2 and 3 only",
+          "1 and 2 only",
+          "1, 2 and 3"
+        ],
+        "answer": 2,
+        "why": "Statements 1 and 2 are correct. The Ryder Cup is golf between the United States and Europe. India and Australia play Tests for the Border-Gavaskar Trophy."
+      }
+    ],
+    "prompt": "Name a cup or trophy and ask me the sport and whether it is national or international. Do twenty names in quick order, mixing easy ones with rare ones such as the Ezra Cup, then show me which sports I mixed up."
+  },
+  {
+    "n": 29,
+    "goal": "match famous sportspersons to their country and sport and recall the landmark achievement of each.",
+    "lesson": [
+      "A sports personality question names a player and asks the sport, the country or a landmark first. Bank exams ask it when a player wins a major title, retires, gets a national award or becomes a brand ambassador. In Mains, most such questions come from recent news, but the examiner often adds a static line about the same player, such as a first medal or a nickname.",
+      "Keep one card per player with four lines: country, sport, landmark and nickname if any. Learn Indian Olympic medal winners first, because the list is short and asked most. Then learn Indian firsts in each sport. Last, learn a small set of world stars with their countries. For news, add the player to your cards the day you read about the win.",
+      "Mains questions go after firsts and near-firsts. The first Indian individual Olympic gold, the first Indian woman to win an Olympic medal and the first individual medal of independent India have three different answers. Records such as most runs, most titles and world rankings keep changing, so do not learn them as fixed. Learn completed, dated facts, and check current records on olympics.com or icc-cricket.com."
+    ],
+    "topics": [
+      {
+        "name": "Players and countries",
+        "what": "World sports stars and the country each one represents.",
+        "explain": "Learn the star with the flag: Lionel Messi of Argentina and Cristiano Ronaldo of Portugal in football, Roger Federer of Switzerland, Rafael Nadal of Spain and Novak Djokovic of Serbia in tennis, Usain Bolt of Jamaica in sprinting, Michael Phelps of the United States in swimming and Magnus Carlsen of Norway in chess.",
+        "tip": "Federer is Switzerland, not Sweden. Djokovic is Serbia, not Spain. The examiner picks countries that sound close."
+      },
+      {
+        "name": "Sports",
+        "what": "Indian sportspersons and the sport each one plays.",
+        "explain": "Neeraj Chopra throws the javelin. P. V. Sindhu and Saina Nehwal play badminton. M. C. Mary Kom is a boxer. Mirabai Chanu is a weightlifter. Abhinav Bindra and Manu Bhaker are shooters. Viswanathan Anand and D. Gukesh are chess players. Sunil Chhetri plays football and Pankaj Advani plays billiards and snooker.",
+        "tip": "Javelin is an athletics event, so Neeraj Chopra's sport may appear as 'athletics' in the options. Read the options before you look for the word javelin."
+      },
+      {
+        "name": "Records",
+        "what": "Landmark records that are complete and will not change.",
+        "explain": "Learn records that are closed. Sachin Tendulkar scored 100 international centuries and the first double century in men's one-day internationals. Don Bradman of Australia ended with a Test batting average of 99.94. Muttiah Muralitharan of Sri Lanka took 800 Test wickets. Michael Phelps won 28 Olympic medals, 23 of them gold.",
+        "tip": "A record held by a player who is still active can grow or be broken. For such records, check the governing body's site before the exam."
+      },
+      {
+        "name": "Achievements",
+        "what": "Famous firsts by Indian sportspersons, mainly at the Olympics.",
+        "explain": "K. D. Jadhav won independent India's first individual Olympic medal, a wrestling bronze in 1952. Karnam Malleswari was the first Indian woman to win an Olympic medal, in 2000. Abhinav Bindra won India's first individual gold, in shooting in 2008. Neeraj Chopra won India's first athletics gold, at the Tokyo Games.",
+        "tip": "Three firsts, three names: first individual medal is Jadhav, first woman is Malleswari, first individual gold is Bindra."
+      }
+    ],
+    "example": {
+      "intro": "This solved question shows how to read the exact first that is asked.",
+      "text": "Q. Who was the first Indian woman to win an Olympic medal?\n(a) P. T. Usha\n(b) Karnam Malleswari\n(c) Saina Nehwal\n(d) M. C. Mary Kom\n\nStep 1: The question asks for the first woman, any medal.\nStep 2: P. T. Usha missed a medal by a very small margin in\n        1984. She has no Olympic medal. Remove (a).\nStep 3: Saina Nehwal and Mary Kom both won bronze at\n        London in 2012. That is late. Remove (c) and (d).\nStep 4: Karnam Malleswari won a weightlifting bronze at\n        Sydney in 2000, twelve years before them.\n\nAnswer: (b)"
+    },
+    "table": {
+      "title": "Sportspersons and their landmarks",
+      "head": [
+        "Player",
+        "Sport",
+        "Landmark"
+      ],
+      "rows": [
+        [
+          "K. D. Jadhav",
+          "Wrestling",
+          "Independent India's first individual Olympic medal, 1952"
+        ],
+        [
+          "Karnam Malleswari",
+          "Weightlifting",
+          "First Indian woman Olympic medallist, 2000"
+        ],
+        [
+          "Abhinav Bindra",
+          "Shooting",
+          "India's first individual Olympic gold, 2008"
+        ],
+        [
+          "Neeraj Chopra",
+          "Javelin throw",
+          "India's first Olympic gold in athletics, Tokyo"
+        ],
+        [
+          "P. V. Sindhu",
+          "Badminton",
+          "Olympic silver 2016 and bronze at Tokyo"
+        ],
+        [
+          "M. C. Mary Kom",
+          "Boxing",
+          "Olympic bronze 2012, six world titles"
+        ],
+        [
+          "Mirabai Chanu",
+          "Weightlifting",
+          "Olympic silver at Tokyo"
+        ],
+        [
+          "Manu Bhaker",
+          "Shooting",
+          "Two bronze medals at Paris 2024"
+        ],
+        [
+          "Leander Paes",
+          "Tennis",
+          "Olympic bronze, Atlanta 1996"
+        ],
+        [
+          "Major Dhyan Chand",
+          "Hockey",
+          "Birthday, 29 August, is National Sports Day"
+        ],
+        [
+          "Sachin Tendulkar",
+          "Cricket",
+          "100 international centuries"
+        ],
+        [
+          "Kapil Dev",
+          "Cricket",
+          "Captain of the 1983 World Cup winners"
+        ],
+        [
+          "Viswanathan Anand",
+          "Chess",
+          "India's first Grandmaster, 1988"
+        ],
+        [
+          "Milkha Singh",
+          "Athletics",
+          "Known as the Flying Sikh"
+        ],
+        [
+          "P. T. Usha",
+          "Athletics",
+          "Known as the Payyoli Express"
+        ],
+        [
+          "Avani Lekhara",
+          "Para shooting",
+          "First Indian woman to win Paralympic gold"
+        ],
+        [
+          "Usain Bolt",
+          "Athletics (Jamaica)",
+          "Eight Olympic gold medals in sprints"
+        ],
+        [
+          "Michael Phelps",
+          "Swimming (USA)",
+          "28 Olympic medals"
+        ],
+        [
+          "Don Bradman",
+          "Cricket (Australia)",
+          "Test average of 99.94"
+        ]
+      ]
+    },
+    "shortcuts": [
+      "Firsts: Jadhav 1952 (first individual medal), Malleswari 2000 (first woman), Bindra 2008 (first individual gold).",
+      "Nicknames: Flying Sikh is Milkha Singh, Payyoli Express is P. T. Usha, Dhing Express is Hima Das, Master Blaster is Sachin Tendulkar.",
+      "World Cup captains: Kapil Dev 1983, M. S. Dhoni 2011 and the 2007 Twenty20 World Cup.",
+      "National Sports Day is 29 August, the birthday of Major Dhyan Chand.",
+      "Learn dated facts. Leave 'most' and 'highest' records to a last-month check."
+    ],
+    "mistakes": [
+      "Naming Abhinav Bindra as the first Indian Olympic medallist. He won the first individual gold. Individual medals began with K. D. Jadhav in 1952.",
+      "Giving P. T. Usha or Milkha Singh an Olympic medal. Both finished fourth in their finals.",
+      "Learning a running record of an active player as final. Check the current figure on the official site."
+    ],
+    "task": "Make 19 cards from the table: name on the front, country, sport and landmark on the back. Test yourself both ways. Then add five cards for sportspersons who were in the news in the last six months, with the title or award that put them there.",
+    "questions": [
+      {
+        "q": "Neeraj Chopra is associated with which sport?",
+        "options": [
+          "Shooting",
+          "Javelin throw",
+          "Wrestling",
+          "Boxing"
+        ],
+        "answer": 1,
+        "why": "Neeraj Chopra is a javelin thrower. He won gold at the Tokyo Olympic Games and silver at Paris 2024."
+      },
+      {
+        "q": "Novak Djokovic, the tennis player, represents which country?",
+        "options": [
+          "Spain",
+          "Switzerland",
+          "Croatia",
+          "Serbia"
+        ],
+        "answer": 3,
+        "why": "Novak Djokovic plays for Serbia. Rafael Nadal is from Spain and Roger Federer from Switzerland."
+      },
+      {
+        "q": "Who won India's first individual Olympic gold medal?",
+        "options": [
+          "Abhinav Bindra",
+          "Rajyavardhan Singh Rathore",
+          "Sushil Kumar",
+          "Leander Paes"
+        ],
+        "answer": 0,
+        "why": "Abhinav Bindra won the 10 metre air rifle gold at Beijing in 2008. Rathore won silver in 2004 and Paes won bronze in 1996."
+      },
+      {
+        "q": "National Sports Day in India is observed on the birthday of which sportsperson?",
+        "options": [
+          "Milkha Singh",
+          "Kapil Dev",
+          "Major Dhyan Chand",
+          "K. D. Jadhav"
+        ],
+        "answer": 2,
+        "why": "National Sports Day is observed on 29 August, the birthday of hockey player Major Dhyan Chand."
+      },
+      {
+        "q": "Consider the statements. 1. Karnam Malleswari won her Olympic medal in weightlifting. 2. Viswanathan Anand was India's first chess Grandmaster. 3. Muttiah Muralitharan played cricket for India. Which are correct?",
+        "options": [
+          "1 and 3 only",
+          "1 and 2 only",
+          "2 and 3 only",
+          "1, 2 and 3"
+        ],
+        "answer": 1,
+        "why": "Statements 1 and 2 are correct. Muttiah Muralitharan played for Sri Lanka and took 800 Test wickets."
+      }
+    ],
+    "prompt": "Name a sportsperson and ask me the country, the sport and one landmark achievement. Mix Indian Olympic medallists with world stars. After fifteen names, list the players whose landmark I could not recall."
+  },
+  {
+    "n": 30,
+    "goal": "recall the origin, governing body and host cities of the major multi-sport Games and World Cups.",
+    "lesson": [
+      "A sporting event question asks where a Games or World Cup was held, where the next one will be, who runs it, or when it began. Bank exams ask it before and after every big event. Host cities are fixed years in advance, so the next host is a safe static fact. The medal table and the winner are current affairs that you add after the event.",
+      "For each event, learn five things: the first edition with year and city, the governing body with its headquarters, how often it is held, India's hosting record, and the hosts of the last two and next two editions. Put the hosts on a single timeline by year. A timeline shows at once that the Olympics, Asian Games and Commonwealth Games each come every four years.",
+      "Mains questions mix the events. A statement may give the Asian Games host for the Commonwealth Games year, or place the Olympic body in Paris. Mascots, mottos, flag bearers and medal counts are asked just after an event. Learn those only for the latest edition and check olympics.com or the event's site, because a new edition replaces the old answers."
+    ],
+    "topics": [
+      {
+        "name": "Olympics",
+        "what": "The world's largest multi-sport Games, held every four years.",
+        "explain": "The first modern Olympic Games were held at Athens in 1896, on the idea of Pierre de Coubertin. The International Olympic Committee (IOC) has its headquarters at Lausanne in Switzerland. The five rings stand for five continents. Recent Summer Games were Rio 2016, Tokyo 2020 and Paris 2024. Los Angeles hosts in 2028 and Brisbane in 2032.",
+        "tip": "The Tokyo Games are called Tokyo 2020 but were held in 2021. India won seven medals there, one more than at Paris 2024."
+      },
+      {
+        "name": "Asian Games",
+        "what": "The multi-sport Games of Asian countries, held every four years.",
+        "explain": "The first Asian Games were held at New Delhi in 1951. India hosted again in 1982, also at New Delhi. The Olympic Council of Asia runs the Games. The 2018 Games were at Jakarta and Palembang in Indonesia, and the 2022 edition was held at Hangzhou in China in 2023, where India crossed 100 medals for the first time.",
+        "tip": "India has hosted the Asian Games twice and both times at New Delhi: 1951 and 1982."
+      },
+      {
+        "name": "Commonwealth Games",
+        "what": "The Games of Commonwealth countries, held every four years.",
+        "explain": "The first Games were held at Hamilton in Canada in 1930, under the name British Empire Games. India hosted them once, at New Delhi in 2010. Recent editions were Gold Coast in Australia in 2018, Birmingham in England in 2022 and Glasgow in Scotland in 2026. Ahmedabad has been chosen to host the 2030 Games.",
+        "tip": "Only countries of the Commonwealth take part, so China, Japan and the United States are never in the Commonwealth Games."
+      },
+      {
+        "name": "World Cups",
+        "what": "World championships of single sports such as cricket, football and hockey.",
+        "explain": "The first FIFA World Cup was held in Uruguay in 1930. The first men's Cricket World Cup was held in England in 1975 and won by the West Indies. India won it in 1983 and 2011. The first Twenty20 World Cup, in South Africa in 2007, was won by India. India won the men's Hockey World Cup in 1975.",
+        "tip": "Uruguay both hosted and won the first FIFA World Cup. The West Indies won the first two Cricket World Cups, in 1975 and 1979."
+      },
+      {
+        "name": "Host nations",
+        "what": "Where the latest and the coming editions of each event are held.",
+        "explain": "FIFA World Cup hosts: Russia in 2018, Qatar in 2022, and the United States, Canada and Mexico together in 2026. The 2023 men's Cricket World Cup was held in India, and the 2027 edition goes to South Africa, Zimbabwe and Namibia. The 2023 men's Hockey World Cup was held in Odisha.",
+        "tip": "Future hosts can be changed by the governing body. Check the official site once in your last month of revision."
+      }
+    ],
+    "example": {
+      "intro": "This solved question shows how to use the first edition and the Commonwealth rule to remove options.",
+      "text": "Q. India hosted the Commonwealth Games in which year?\n(a) 1951\n(b) 1982\n(c) 2010\n(d) 2018\n\nStep 1: 1951 is the year of the first Asian Games at New\n        Delhi. That is a different event. Remove (a).\nStep 2: 1982 is the second time New Delhi hosted the Asian\n        Games. Remove (b).\nStep 3: The 2018 Commonwealth Games were at Gold Coast in\n        Australia. Remove (d).\nStep 4: New Delhi hosted the Commonwealth Games in 2010,\n        the only time India has hosted them so far.\n\nAnswer: (c)"
+    },
+    "table": {
+      "title": "Sporting events at a glance",
+      "head": [
+        "Event",
+        "Fact",
+        "Detail"
+      ],
+      "rows": [
+        [
+          "Olympics",
+          "First modern Games",
+          "Athens, 1896"
+        ],
+        [
+          "Olympics",
+          "Governing body",
+          "IOC, Lausanne, Switzerland"
+        ],
+        [
+          "Olympics",
+          "2024 host",
+          "Paris, France"
+        ],
+        [
+          "Olympics",
+          "2028 host",
+          "Los Angeles, United States"
+        ],
+        [
+          "Olympics",
+          "2032 host",
+          "Brisbane, Australia"
+        ],
+        [
+          "Asian Games",
+          "First Games",
+          "New Delhi, 1951"
+        ],
+        [
+          "Asian Games",
+          "India as host",
+          "New Delhi, 1951 and 1982"
+        ],
+        [
+          "Asian Games",
+          "2022 edition",
+          "Hangzhou, China (held in 2023)"
+        ],
+        [
+          "Commonwealth Games",
+          "First Games",
+          "Hamilton, Canada, 1930"
+        ],
+        [
+          "Commonwealth Games",
+          "India as host",
+          "New Delhi, 2010"
+        ],
+        [
+          "Commonwealth Games",
+          "2022 host",
+          "Birmingham, England"
+        ],
+        [
+          "Commonwealth Games",
+          "2030 host chosen",
+          "Ahmedabad, India"
+        ],
+        [
+          "FIFA World Cup",
+          "First edition",
+          "Uruguay, 1930"
+        ],
+        [
+          "FIFA World Cup",
+          "2022 host",
+          "Qatar"
+        ],
+        [
+          "FIFA World Cup",
+          "2026 hosts",
+          "United States, Canada and Mexico"
+        ],
+        [
+          "Cricket World Cup (men)",
+          "First edition",
+          "England, 1975, won by West Indies"
+        ],
+        [
+          "Cricket World Cup (men)",
+          "India's titles",
+          "1983 and 2011"
+        ],
+        [
+          "Twenty20 World Cup (men)",
+          "First edition",
+          "South Africa, 2007, won by India"
+        ],
+        [
+          "Hockey World Cup (men)",
+          "India's title",
+          "1975"
+        ]
+      ]
+    },
+    "shortcuts": [
+      "First editions: Olympics 1896 Athens, Commonwealth Games 1930 Hamilton, FIFA World Cup 1930 Uruguay, Asian Games 1951 New Delhi.",
+      "India as host: Asian Games 1951 and 1982, Commonwealth Games 2010.",
+      "IOC is at Lausanne, Switzerland. FIFA is at Zurich, Switzerland. The International Cricket Council is at Dubai.",
+      "Olympic motto: Faster, Higher, Stronger - Together. The word Together was added in 2021.",
+      "Summer Olympics timeline: Rio 2016, Tokyo 2020, Paris 2024, Los Angeles 2028, Brisbane 2032."
+    ],
+    "mistakes": [
+      "Saying India hosted the Asian Games in 2010. The 2010 event at New Delhi was the Commonwealth Games.",
+      "Placing the IOC headquarters in Paris or Geneva. It is at Lausanne.",
+      "Learning the last medal tally or winner as a fixed fact. A new edition replaces it, so check the official site."
+    ],
+    "task": "Draw a timeline from 2016 to 2032. Above the line mark the hosts of the Summer Olympics, Asian Games and Commonwealth Games. Below the line mark the FIFA and Cricket World Cup hosts. Then, from official sites, add the winner or India's medal count for every event already held.",
+    "questions": [
+      {
+        "q": "Where were the first modern Olympic Games held in 1896?",
+        "options": [
+          "Paris",
+          "London",
+          "Athens",
+          "Rome"
+        ],
+        "answer": 2,
+        "why": "The first modern Olympic Games were held at Athens in Greece in 1896."
+      },
+      {
+        "q": "The first Asian Games were held in which city?",
+        "options": [
+          "New Delhi",
+          "Tokyo",
+          "Manila",
+          "Bangkok"
+        ],
+        "answer": 0,
+        "why": "New Delhi hosted the first Asian Games in 1951. It hosted them again in 1982."
+      },
+      {
+        "q": "The headquarters of the International Olympic Committee is at which place?",
+        "options": [
+          "Zurich",
+          "Geneva",
+          "Paris",
+          "Lausanne"
+        ],
+        "answer": 3,
+        "why": "The IOC is based at Lausanne in Switzerland. Zurich is the home of FIFA."
+      },
+      {
+        "q": "Which city has been chosen to host the 2032 Summer Olympic Games?",
+        "options": [
+          "Los Angeles",
+          "Brisbane",
+          "Doha",
+          "Ahmedabad"
+        ],
+        "answer": 1,
+        "why": "Brisbane in Australia hosts the 2032 Summer Games. Los Angeles hosts in 2028."
+      },
+      {
+        "q": "Consider the statements. 1. The first FIFA World Cup was held in Uruguay. 2. India won the first men's Twenty20 World Cup in 2007. 3. The first Commonwealth Games were held in London. Which are correct?",
+        "options": [
+          "1 and 2 only",
+          "2 and 3 only",
+          "1 and 3 only",
+          "1, 2 and 3"
+        ],
+        "answer": 0,
+        "why": "Statements 1 and 2 are correct. The first Commonwealth Games, then called the British Empire Games, were held at Hamilton in Canada in 1930."
+      }
+    ],
+    "prompt": "Ask me about the Olympics, Asian Games, Commonwealth Games and World Cups: first editions, governing bodies, India's hosting years and the next hosts. Give statement-type questions like the Mains paper and explain each wrong statement."
+  },
+  {
+    "n": 31,
+    "goal": "tell India's main civilian, sports and literary awards apart and answer the fixed facts on the Nobel Prize and other world awards.",
+    "lesson": [
+      "An awards question asks the field of an award, who gives it, when it began, or who was the first to receive it. Bank exams ask it every time a list of winners is announced: Padma awards in January, sports awards later in the year, Nobel Prizes in October. The winners are current affairs. The year of start, the field and the firsts are static and are asked with them.",
+      "Sort awards into six boxes: Bharat Ratna, Padma awards, Nobel Prize, sports awards, literary awards and international awards. For each award, learn four fixed facts: field, giver, starting year and first winner. When a new list comes out, add only the winners that link to banking, economics, sport or your state, and note the field for each.",
+      "Mains questions test order and exceptions. You may be asked to arrange the Padma awards by rank, to find the award that is not for literature, or to name the body that picks the Nobel Peace Prize. Renamed awards are a favourite: the Khel Ratna now carries the name of Major Dhyan Chand. For current winners, use padmaawards.gov.in and nobelprize.org, not memory."
+    ],
+    "topics": [
+      {
+        "name": "Bharat Ratna",
+        "what": "India's highest civilian award, started in 1954.",
+        "explain": "The first three recipients in 1954 were C. Rajagopalachari, S. Radhakrishnan and C. V. Raman. The award carries no money. It can be given after death, and Lal Bahadur Shastri was the first to get it that way. Indira Gandhi was the first woman recipient. Sachin Tendulkar was the first sportsperson, in 2014.",
+        "tip": "Bharat Ratna is not a title and cannot be used as a prefix to a name. The medal is shaped like a peepal leaf."
+      },
+      {
+        "name": "Padma Awards",
+        "what": "Three civilian awards ranked below the Bharat Ratna.",
+        "explain": "The Padma awards also began in 1954. In order of rank they are Padma Vibhushan, Padma Bhushan and Padma Shri. They are announced on the eve of Republic Day each year and given by the President. They cover fields such as art, social work, science, trade, medicine, literature, sports and civil service.",
+        "tip": "Rank order: Vibhushan, Bhushan, Shri. The longest name is the highest and the shortest is the lowest."
+      },
+      {
+        "name": "Nobel Prize",
+        "what": "International prizes first given in 1901 under the will of Alfred Nobel.",
+        "explain": "The original five fields are Physics, Chemistry, Medicine, Literature and Peace. The prize in Economic Sciences was added by Sweden's central bank and first given in 1969. The Peace Prize is given in Oslo, Norway, and the others in Stockholm, Sweden. Rabindranath Tagore was the first Indian winner, for Literature in 1913.",
+        "tip": "There is no Nobel Prize for Mathematics. Amartya Sen (1998) and Abhijit Banerjee (2019) won in Economics, a fact bank exams like."
+      },
+      {
+        "name": "Sports awards",
+        "what": "National awards given each year by the Ministry of Youth Affairs and Sports.",
+        "explain": "The Major Dhyan Chand Khel Ratna is the highest sports award. It was earlier named after Rajiv Gandhi and was renamed in 2021. Its first winner was Viswanathan Anand. The Arjuna Award, started in 1961, is for outstanding players. The Dronacharya Award, started in 1985, is for coaches.",
+        "tip": "Arjuna is for the player and Dronacharya is for the coach, just as in the Mahabharata the student and the teacher."
+      },
+      {
+        "name": "Literary awards",
+        "what": "Awards for writing in Indian languages and in English.",
+        "explain": "The Jnanpith Award is India's highest literary honour. It was first given in 1965 to the Malayalam poet G. Sankara Kurup. The Sahitya Akademi Award is given each year for books in the recognised Indian languages. The Saraswati Samman and the Vyas Samman are given by the K. K. Birla Foundation. The Booker Prize is for English novels.",
+        "tip": "Jnanpith is given by a trust, Bharatiya Jnanpith, not by the government. Vyas Samman is only for Hindi."
+      },
+      {
+        "name": "International awards",
+        "what": "Well-known world awards and the field of each.",
+        "explain": "The Ramon Magsaysay Award of the Philippines is called Asia's Nobel Prize. The Pulitzer Prize of the United States is for journalism and letters. The Abel Prize and the Fields Medal are for mathematics. The Pritzker Prize is for architecture. The Oscars, or Academy Awards, are for films and the Grammy Awards for music.",
+        "tip": "Mathematics has Abel and Fields. Architecture has Pritzker. These are the fields students mix most."
+      }
+    ],
+    "example": {
+      "intro": "This solved question shows how to sort awards by field to find the odd one out.",
+      "text": "Q. Which of these awards is NOT given for literature?\n(a) Jnanpith Award\n(b) Saraswati Samman\n(c) Dronacharya Award\n(d) Vyas Samman\n\nStep 1: Jnanpith is India's highest literary honour, first\n        given in 1965. It is literature.\nStep 2: Saraswati Samman is given by the K. K. Birla\n        Foundation for writing in Indian languages.\nStep 3: Vyas Samman, from the same foundation, is for\n        Hindi writing.\nStep 4: Dronacharya Award is a national sports award for\n        coaches, started in 1985.\n\nAnswer: (c)"
+    },
+    "table": {
+      "title": "Awards and their fixed facts",
+      "head": [
+        "Award",
+        "Field",
+        "Fact to remember"
+      ],
+      "rows": [
+        [
+          "Bharat Ratna",
+          "Highest civilian award",
+          "Started 1954"
+        ],
+        [
+          "Padma Vibhushan",
+          "Civilian, second highest",
+          "Started 1954"
+        ],
+        [
+          "Padma Bhushan",
+          "Civilian, third highest",
+          "Ranks above Padma Shri"
+        ],
+        [
+          "Padma Shri",
+          "Civilian, fourth highest",
+          "Announced on Republic Day eve"
+        ],
+        [
+          "Nobel Prize",
+          "Six fields",
+          "First given 1901"
+        ],
+        [
+          "Nobel Peace Prize",
+          "Peace",
+          "Given in Oslo, Norway"
+        ],
+        [
+          "Nobel in Economic Sciences",
+          "Economics",
+          "First given 1969"
+        ],
+        [
+          "Major Dhyan Chand Khel Ratna",
+          "Sports, highest",
+          "Renamed in 2021"
+        ],
+        [
+          "Arjuna Award",
+          "Sports, players",
+          "Started 1961"
+        ],
+        [
+          "Dronacharya Award",
+          "Sports, coaches",
+          "Started 1985"
+        ],
+        [
+          "Jnanpith Award",
+          "Literature",
+          "First to G. Sankara Kurup, 1965"
+        ],
+        [
+          "Sahitya Akademi Award",
+          "Literature",
+          "Indian languages, yearly"
+        ],
+        [
+          "Saraswati Samman",
+          "Literature",
+          "K. K. Birla Foundation"
+        ],
+        [
+          "Dadasaheb Phalke Award",
+          "Cinema",
+          "First to Devika Rani"
+        ],
+        [
+          "Ramon Magsaysay Award",
+          "Public service in Asia",
+          "From the Philippines"
+        ],
+        [
+          "Pulitzer Prize",
+          "Journalism and letters",
+          "United States"
+        ],
+        [
+          "Abel Prize",
+          "Mathematics",
+          "Norway"
+        ],
+        [
+          "Pritzker Prize",
+          "Architecture",
+          "B. V. Doshi was the first Indian winner"
+        ],
+        [
+          "Param Vir Chakra",
+          "Gallantry in war",
+          "Highest military award"
+        ],
+        [
+          "Ashoka Chakra",
+          "Gallantry in peacetime",
+          "Highest peacetime award"
+        ]
+      ]
+    },
+    "shortcuts": [
+      "1954 is the year of both the Bharat Ratna and the Padma awards.",
+      "Nobel winners who were Indian citizens: Tagore 1913, Raman 1930, Mother Teresa 1979, Amartya Sen 1998, Kailash Satyarthi 2014.",
+      "Peace is Oslo, the rest are Stockholm. The Nobel Prizes are presented on 10 December.",
+      "Arjuna for players, Dronacharya for coaches, Khel Ratna the highest.",
+      "Fields: Pulitzer is journalism, Pritzker is architecture, Abel is mathematics, Grammy is music."
+    ],
+    "mistakes": [
+      "Calling the Economics prize one of the original Nobel Prizes. It was added later and first given in 1969.",
+      "Using the old name Rajiv Gandhi Khel Ratna. Since 2021 it is the Major Dhyan Chand Khel Ratna.",
+      "Mixing Pulitzer and Pritzker. Pulitzer is for journalism and letters, Pritzker is for architecture."
+    ],
+    "task": "Make a grid with the 20 awards of the table as rows and four columns: field, giver, starting year, first winner. Fill what you know, then complete the grid from padmaawards.gov.in and nobelprize.org. Add this year's winners in pencil so you can update them.",
+    "questions": [
+      {
+        "q": "In which year were the Bharat Ratna and the Padma awards instituted?",
+        "options": [
+          "1947",
+          "1950",
+          "1961",
+          "1954"
+        ],
+        "answer": 3,
+        "why": "Both the Bharat Ratna and the Padma awards were instituted in 1954."
+      },
+      {
+        "q": "The Dronacharya Award is given to whom?",
+        "options": [
+          "Outstanding players",
+          "Sports coaches",
+          "Sports journalists",
+          "Adventure sportspersons"
+        ],
+        "answer": 1,
+        "why": "The Dronacharya Award, started in 1985, honours coaches. The Arjuna Award is for players."
+      },
+      {
+        "q": "Who was the first recipient of the Jnanpith Award?",
+        "options": [
+          "G. Sankara Kurup",
+          "Tarasankar Bandyopadhyay",
+          "Sumitranandan Pant",
+          "Ashapurna Devi"
+        ],
+        "answer": 0,
+        "why": "The Malayalam poet G. Sankara Kurup received the first Jnanpith Award in 1965."
+      },
+      {
+        "q": "The Nobel Peace Prize is awarded in which city?",
+        "options": [
+          "Stockholm",
+          "Geneva",
+          "Oslo",
+          "Copenhagen"
+        ],
+        "answer": 2,
+        "why": "The Peace Prize is given in Oslo by the Norwegian Nobel Committee. The other Nobel Prizes are given in Stockholm."
+      },
+      {
+        "q": "Consider the statements. 1. Padma Vibhushan ranks above Padma Bhushan. 2. The Pritzker Prize is given for architecture. 3. Rabindranath Tagore won the Nobel Prize for Peace. Which are correct?",
+        "options": [
+          "1 and 3 only",
+          "2 and 3 only",
+          "1, 2 and 3",
+          "1 and 2 only"
+        ],
+        "answer": 3,
+        "why": "Statements 1 and 2 are correct. Tagore won the Nobel Prize in Literature in 1913, not the Peace Prize."
+      }
+    ],
+    "prompt": "Name an award and ask me its field, who gives it and one fixed fact such as the starting year or first winner. Include Indian and international awards. Finish with three statement-type questions in Mains style."
+  },
+  {
+    "n": 32,
+    "goal": "match India's named military exercises to the partner country and the armed force that takes part.",
+    "lesson": [
+      "A military exercise is a planned training drill between the armed forces of two or more countries. Bank exams ask the partner country, the service involved or the place where an edition was held. Each exercise comes back every year or two under the same name, so the name and partner are static, while the edition number and venue are current affairs.",
+      "Write each exercise as a line of three parts: name, partner country, service. Then group the lines by country. With France, India has Shakti for the armies, Varuna for the navies and Garuda for the air forces. With the United States it has Yudh Abhyas, Vajra Prahar and Cope India. Country groups cut the list to a few small families.",
+      "Mains questions give four pairs and ask which is wrong, or name an exercise and ask the service. Similar names are the trap: Garuda is with France but Garuda Shakti is with Indonesia, and Maitree is with Thailand but Mitra Shakti is with Sri Lanka. Venues and edition numbers change each time, so read them only for the last six months, from pib.gov.in."
+    ],
+    "topics": [
+      {
+        "name": "Bilateral exercises",
+        "what": "Exercises held between India and one other country.",
+        "explain": "Most named exercises are bilateral. Yudh Abhyas is with the United States, Indra with Russia, Surya Kiran with Nepal, Sampriti with Bangladesh, Mitra Shakti with Sri Lanka, Dharma Guardian with Japan, Nomadic Elephant with Mongolia, Hand-in-Hand with China, Ajeya Warrior with the United Kingdom and Austra Hind with Australia.",
+        "tip": "Neighbours first: Surya Kiran is Nepal, Sampriti is Bangladesh, Mitra Shakti is Sri Lanka, Ekuverin is Maldives."
+      },
+      {
+        "name": "Multilateral exercises",
+        "what": "Exercises in which three or more countries train together.",
+        "explain": "Malabar began in 1992 between India and the United States and now includes Japan and Australia, the four Quad countries. MILAN is a multilateral naval exercise hosted by the Indian Navy. RIMPAC, hosted by the United States near Hawaii, is known as the world's largest naval exercise. Tarang Shakti is a multinational air exercise hosted by India.",
+        "tip": "Malabar has four navies: India, the United States, Japan and Australia. It is not an India-only or India-US-only drill today."
+      },
+      {
+        "name": "Participating countries",
+        "what": "Linking an exercise name to its partner country.",
+        "explain": "Group names by partner. France: Shakti, Varuna, Garuda. United Kingdom: Ajeya Warrior, Konkan, Indradhanush. Oman: Al Nagah, Naseem Al Bahr, Eastern Bridge. Japan: Dharma Guardian and JIMEX. Singapore: SIMBEX. Sri Lanka: Mitra Shakti and SLINEX. Indonesia: Garuda Shakti and Samudra Shakti. Kazakhstan: KAZIND.",
+        "tip": "A name with the partner hidden inside is easy: SLINEX has Sri Lanka, SIMBEX has Singapore, AUSINDEX has Australia, KAZIND has Kazakhstan."
+      },
+      {
+        "name": "Armed forces",
+        "what": "Which service takes part: army, navy, air force or all three.",
+        "explain": "The same partner has different exercises for each service. With France, Shakti is army, Varuna is navy and Garuda is air force. With the United States, Yudh Abhyas is army, Cope India is air force and Tiger Triumph involves all three services. Naval names often carry sea words: Varuna, Konkan, Samudra Shakti.",
+        "tip": "Garuda is a bird, so air force. Varuna is the god of the sea, so navy. Abhyas on the ground is army."
+      }
+    ],
+    "example": {
+      "intro": "This solved question shows how to check pairs by country family and catch a similar-sounding name.",
+      "text": "Q. Which exercise is NOT correctly matched with India's\npartner country?\n(a) Yudh Abhyas - United States\n(b) Surya Kiran - Nepal\n(c) Garuda Shakti - France\n(d) Dharma Guardian - Japan\n\nStep 1: Yudh Abhyas is the army exercise with the United\n        States. Pair (a) is right.\nStep 2: Surya Kiran is the army exercise with Nepal.\n        Pair (b) is right.\nStep 3: Dharma Guardian is the army exercise with Japan.\n        Pair (d) is right.\nStep 4: Garuda alone is the air exercise with France.\n        Garuda Shakti is a different exercise, held with\n        Indonesia.\n\nAnswer: (c)"
+    },
+    "table": {
+      "title": "Military exercises of India",
+      "head": [
+        "Exercise",
+        "Partner",
+        "Service"
+      ],
+      "rows": [
+        [
+          "Yudh Abhyas",
+          "United States",
+          "Army"
+        ],
+        [
+          "Cope India",
+          "United States",
+          "Air Force"
+        ],
+        [
+          "Malabar",
+          "United States, Japan, Australia",
+          "Navy"
+        ],
+        [
+          "Indra",
+          "Russia",
+          "All three services"
+        ],
+        [
+          "Shakti",
+          "France",
+          "Army"
+        ],
+        [
+          "Varuna",
+          "France",
+          "Navy"
+        ],
+        [
+          "Garuda",
+          "France",
+          "Air Force"
+        ],
+        [
+          "Ajeya Warrior",
+          "United Kingdom",
+          "Army"
+        ],
+        [
+          "Konkan",
+          "United Kingdom",
+          "Navy"
+        ],
+        [
+          "Surya Kiran",
+          "Nepal",
+          "Army"
+        ],
+        [
+          "Sampriti",
+          "Bangladesh",
+          "Army"
+        ],
+        [
+          "Mitra Shakti",
+          "Sri Lanka",
+          "Army"
+        ],
+        [
+          "SLINEX",
+          "Sri Lanka",
+          "Navy"
+        ],
+        [
+          "Dharma Guardian",
+          "Japan",
+          "Army"
+        ],
+        [
+          "JIMEX",
+          "Japan",
+          "Navy"
+        ],
+        [
+          "Nomadic Elephant",
+          "Mongolia",
+          "Army"
+        ],
+        [
+          "Hand-in-Hand",
+          "China",
+          "Army"
+        ],
+        [
+          "SIMBEX",
+          "Singapore",
+          "Navy"
+        ],
+        [
+          "AUSINDEX",
+          "Australia",
+          "Navy"
+        ],
+        [
+          "Garuda Shakti",
+          "Indonesia",
+          "Army special forces"
+        ]
+      ]
+    },
+    "shortcuts": [
+      "France family: Shakti on land, Varuna at sea, Garuda in the air.",
+      "United States family: Yudh Abhyas (army), Vajra Prahar (special forces), Cope India (air), Tiger Triumph (tri-service).",
+      "Hidden partner in the name: SLINEX, SIMBEX, JIMEX, AUSINDEX, KAZIND.",
+      "Malabar equals the four Quad navies: India, United States, Japan, Australia.",
+      "For news, note three things only: name, partner, venue of the latest edition."
+    ],
+    "mistakes": [
+      "Treating Garuda and Garuda Shakti as one exercise. Garuda is with France (air), Garuda Shakti is with Indonesia.",
+      "Mixing Maitree (Thailand) with Mitra Shakti (Sri Lanka).",
+      "Calling Malabar an army exercise. It is a naval exercise."
+    ],
+    "task": "Write the names of ten partner countries across the top of a page. Under each, list every exercise you know with the service in brackets. Check against the table. Then open pib.gov.in, find three exercises held in the last six months and write the venue of each.",
+    "questions": [
+      {
+        "q": "Exercise 'Surya Kiran' is held between India and which country?",
+        "options": [
+          "Nepal",
+          "Bhutan",
+          "Sri Lanka",
+          "Bangladesh"
+        ],
+        "answer": 0,
+        "why": "Surya Kiran is the joint army exercise of India and Nepal. Sampriti is with Bangladesh and Mitra Shakti with Sri Lanka."
+      },
+      {
+        "q": "'Varuna' is a naval exercise between India and which country?",
+        "options": [
+          "Russia",
+          "Japan",
+          "France",
+          "United Kingdom"
+        ],
+        "answer": 2,
+        "why": "Varuna is the India-France naval exercise. With France, Shakti is the army exercise and Garuda the air exercise."
+      },
+      {
+        "q": "Which countries take part in the Malabar naval exercise?",
+        "options": [
+          "India, Russia, China and Japan",
+          "India, the United States, Japan and Australia",
+          "India, France, the United Kingdom and Australia",
+          "India, Sri Lanka, Maldives and Japan"
+        ],
+        "answer": 1,
+        "why": "Malabar began in 1992 as an India-United States exercise and now includes Japan and Australia as well."
+      },
+      {
+        "q": "Exercise 'Nomadic Elephant' is conducted between India and which country?",
+        "options": [
+          "Thailand",
+          "Myanmar",
+          "Kazakhstan",
+          "Mongolia"
+        ],
+        "answer": 3,
+        "why": "Nomadic Elephant is the joint army exercise of India and Mongolia. The exercise with Kazakhstan is KAZIND."
+      },
+      {
+        "q": "Consider the statements. 1. Garuda is an air force exercise with France. 2. SIMBEX is a naval exercise with Singapore. 3. Yudh Abhyas is a naval exercise with Russia. Which are correct?",
+        "options": [
+          "1 and 3 only",
+          "2 and 3 only",
+          "1 and 2 only",
+          "1, 2 and 3"
+        ],
+        "answer": 2,
+        "why": "Statements 1 and 2 are correct. Yudh Abhyas is an army exercise with the United States. The exercise with Russia is Indra."
+      }
+    ],
+    "prompt": "Give me the name of a military exercise and ask me the partner country and the service. Use close names such as Garuda and Garuda Shakti. After fifteen, group my wrong answers by country so I can revise by family."
+  }
+]

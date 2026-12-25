@@ -1,0 +1,516 @@
+{
+  "id": "awareness-1",
+  "title": "Banking Awareness Mock 1",
+  "subject": "Banking awareness",
+  "level": "Mains",
+  "minutes": 20,
+  "count": 40,
+  "about": "Forty stand-alone banking awareness questions at the level of the Mains general awareness section, eight from each part of the syllabus, on stable facts and concepts.",
+  "groups": [
+    {
+      "topic": "Banking fundamentals",
+      "questions": [
+        {
+          "q": "The Imperial Bank of India was formed by merging the three Presidency banks in which year?",
+          "options": [
+            "1806",
+            "1935",
+            "1921",
+            "1949",
+            "1955"
+          ],
+          "answer": 2,
+          "why": "The Bank of Bengal, the Bank of Bombay and the Bank of Madras were merged in 1921 to form the Imperial Bank of India. It became the State Bank of India in 1955."
+        },
+        {
+          "q": "The Reserve Bank of India started as a privately owned bank. In which year was it nationalised?",
+          "options": [
+            "1949",
+            "1934",
+            "1935",
+            "1955",
+            "1969"
+          ],
+          "answer": 0,
+          "why": "The RBI Act was passed in 1934 and the RBI began work on 1 April 1935. It was nationalised on 1 January 1949."
+        },
+        {
+          "q": "How many commercial banks were nationalised in the second round of bank nationalisation in 1980?",
+          "options": [
+            "5",
+            "7",
+            "14",
+            "20",
+            "6"
+          ],
+          "answer": 4,
+          "why": "14 banks were nationalised in 1969 and 6 more in 1980. The trap is mixing up the two rounds."
+        },
+        {
+          "q": "In banking, the term CASA stands for",
+          "options": [
+            "Cash Account and Savings Account",
+            "Current Account and Savings Account",
+            "Current Account and Salary Account",
+            "Credit Account and Savings Account",
+            "Current Assets and Statutory Assets"
+          ],
+          "answer": 1,
+          "why": "CASA deposits are current and savings deposits. They cost the bank little interest, so a high CASA ratio means cheaper funds."
+        },
+        {
+          "q": "Which of these is a primary function of a commercial bank?",
+          "options": [
+            "Providing safe deposit lockers",
+            "Collecting dividends for customers",
+            "Issuing demand drafts",
+            "Accepting deposits from the public",
+            "Underwriting share issues"
+          ],
+          "answer": 3,
+          "why": "The primary functions are accepting deposits and lending. Lockers, drafts, collection and underwriting are secondary functions, split into agency and general utility services."
+        },
+        {
+          "q": "The Deposit Insurance and Credit Guarantee Corporation (DICGC) is a wholly owned subsidiary of",
+          "options": [
+            "the Reserve Bank of India",
+            "the Government of India",
+            "the State Bank of India",
+            "NABARD",
+            "the Indian Banks' Association"
+          ],
+          "answer": 0,
+          "why": "DICGC insures bank deposits and is fully owned by the RBI. It was formed under the DICGC Act, 1961."
+        },
+        {
+          "q": "Which of these activities is a payments bank not allowed to do?",
+          "options": [
+            "Accepting savings deposits",
+            "Issuing debit cards",
+            "Offering remittance services",
+            "Giving loans to customers",
+            "Selling insurance of other companies"
+          ],
+          "answer": 3,
+          "why": "A payments bank can take demand deposits, issue debit cards, send money and sell third-party products. It cannot lend and cannot issue credit cards."
+        },
+        {
+          "q": "In a Regional Rural Bank, the share capital is held by the Central Government, the State Government and the sponsor bank. What is the share of the sponsor bank?",
+          "options": [
+            "15 per cent",
+            "35 per cent",
+            "25 per cent",
+            "50 per cent",
+            "51 per cent"
+          ],
+          "answer": 1,
+          "why": "The Centre holds 50 per cent, the sponsor bank 35 per cent and the State Government 15 per cent."
+        }
+      ]
+    },
+    {
+      "topic": "Monetary policy and banking regulation",
+      "questions": [
+        {
+          "q": "How many members does the Monetary Policy Committee of India have?",
+          "options": [
+            "Four",
+            "Five",
+            "Seven",
+            "Eight",
+            "Six"
+          ],
+          "answer": 4,
+          "why": "The MPC has six members: three from the RBI and three named by the Central Government. The Governor chairs it and has a casting vote in a tie."
+        },
+        {
+          "q": "The rate at which the RBI lends short-term money to banks against government securities under the Liquidity Adjustment Facility is called the",
+          "options": [
+            "reverse repo rate",
+            "bank rate",
+            "repo rate",
+            "base rate",
+            "call rate"
+          ],
+          "answer": 2,
+          "why": "Under repo the bank sells securities to the RBI and agrees to buy them back. Bank rate lending is without such a repurchase agreement, and the call rate is a market rate between banks."
+        },
+        {
+          "q": "Cash Reserve Ratio is the share of its deposits that a bank must keep",
+          "options": [
+            "as gold in its own vaults",
+            "as a cash balance with the RBI",
+            "in government securities with itself",
+            "as cash with its sponsor bank",
+            "as deposits with NABARD"
+          ],
+          "answer": 1,
+          "why": "CRR is kept as cash with the RBI and earns no interest. Reserves kept by the bank itself in gold, cash or approved securities are the SLR."
+        },
+        {
+          "q": "The inflation target given to the RBI under flexible inflation targeting is measured by which index?",
+          "options": [
+            "Wholesale Price Index",
+            "GDP deflator",
+            "Consumer Price Index for Industrial Workers",
+            "Index of Industrial Production",
+            "Consumer Price Index (Combined)"
+          ],
+          "answer": 4,
+          "why": "The target is set on headline CPI (Combined) inflation. WPI was the main measure before 2014."
+        },
+        {
+          "q": "A situation of high inflation along with slow growth and high unemployment is called",
+          "options": [
+            "stagflation",
+            "deflation",
+            "disinflation",
+            "reflation",
+            "hyperinflation"
+          ],
+          "answer": 0,
+          "why": "Stagflation is stagnation plus inflation. Deflation is falling prices, and disinflation is a fall in the rate of inflation."
+        },
+        {
+          "q": "A term loan is classified as a non-performing asset when interest or principal stays overdue for more than",
+          "options": [
+            "30 days",
+            "60 days",
+            "120 days",
+            "90 days",
+            "180 days"
+          ],
+          "answer": 3,
+          "why": "The 90-day overdue rule decides NPA status. Before 90 days the account is a Special Mention Account, not an NPA."
+        },
+        {
+          "q": "The Basel Committee on Banking Supervision, which frames the Basel norms, has its secretariat at the Bank for International Settlements in which country?",
+          "options": [
+            "Belgium",
+            "Germany",
+            "Switzerland",
+            "France",
+            "United States"
+          ],
+          "answer": 2,
+          "why": "The Committee sits at the Bank for International Settlements in Basel, Switzerland. That is why the capital rules are called Basel norms."
+        },
+        {
+          "q": "What is the main feature that separates the Standing Deposit Facility from a reverse repo?",
+          "options": [
+            "Banks can borrow from the RBI without collateral",
+            "It is open only to cooperative banks",
+            "It absorbs money for one year or more",
+            "The RBI takes in money from banks without giving any collateral",
+            "Its rate is fixed by the Government and not the RBI"
+          ],
+          "answer": 3,
+          "why": "Under reverse repo the RBI gives government securities as collateral. Under the SDF it absorbs surplus money with no collateral, so its own stock of securities is not a limit."
+        }
+      ]
+    },
+    {
+      "topic": "Indian economy and financial markets",
+      "questions": [
+        {
+          "q": "The Foreign Exchange Management Act, 1999 replaced which earlier law?",
+          "options": [
+            "Foreign Trade (Development and Regulation) Act, 1992",
+            "Foreign Exchange Regulation Act, 1973",
+            "Prevention of Money Laundering Act, 2002",
+            "Banking Regulation Act, 1949",
+            "Customs Act, 1962"
+          ],
+          "answer": 1,
+          "why": "FEMA replaced FERA, 1973. FERA treated violations as criminal offences. FEMA treats them as civil offences."
+        },
+        {
+          "q": "Gross Domestic Product plus net factor income from abroad gives",
+          "options": [
+            "Net Domestic Product",
+            "Net National Product",
+            "Gross National Product",
+            "Gross Value Added",
+            "Per capita income"
+          ],
+          "answer": 2,
+          "why": "GNP = GDP + net factor income from abroad. Subtracting depreciation from a gross figure gives the net figure."
+        },
+        {
+          "q": "Fiscal deficit minus interest payments gives the",
+          "options": [
+            "primary deficit",
+            "revenue deficit",
+            "effective revenue deficit",
+            "budget deficit",
+            "trade deficit"
+          ],
+          "answer": 0,
+          "why": "Primary deficit shows the borrowing need of the current year without the interest burden of old loans."
+        },
+        {
+          "q": "Treasury bills of the Government of India are at present issued for which set of maturities?",
+          "options": [
+            "14 days, 91 days and 182 days",
+            "30 days, 60 days and 90 days",
+            "91 days, 180 days and 365 days",
+            "7 days, 91 days and 364 days",
+            "91 days, 182 days and 364 days"
+          ],
+          "answer": 4,
+          "why": "T-bills come in 91-day, 182-day and 364-day maturities. Note 182 and 364, not 180 and 365."
+        },
+        {
+          "q": "A short-term unsecured promissory note issued by a highly rated company to raise funds from the money market is a",
+          "options": [
+            "certificate of deposit",
+            "treasury bill",
+            "commercial bill",
+            "debenture",
+            "commercial paper"
+          ],
+          "answer": 4,
+          "why": "Companies issue commercial paper. Banks issue certificates of deposit, and the Central Government issues treasury bills."
+        },
+        {
+          "q": "SEBI was set up in 1988. In which year did it get statutory powers through the SEBI Act?",
+          "options": [
+            "1956",
+            "1990",
+            "1992",
+            "1996",
+            "1999"
+          ],
+          "answer": 2,
+          "why": "SEBI was a non-statutory body from 1988 and became a statutory regulator under the SEBI Act, 1992."
+        },
+        {
+          "q": "The Sensex is the benchmark index of the BSE. How many companies does it track?",
+          "options": [
+            "25",
+            "50",
+            "100",
+            "30",
+            "500"
+          ],
+          "answer": 3,
+          "why": "The Sensex has 30 companies. The Nifty 50 of the NSE has 50."
+        },
+        {
+          "q": "The Goods and Services Tax was brought in through which Constitution Amendment Act?",
+          "options": [
+            "101st",
+            "100th",
+            "102nd",
+            "103rd",
+            "122nd"
+          ],
+          "answer": 0,
+          "why": "The 101st Constitution Amendment Act, 2016 brought in GST. The trap is 122nd, which was only the number of the Bill."
+        }
+      ]
+    },
+    {
+      "topic": "Banking laws and digital banking",
+      "questions": [
+        {
+          "q": "Which section of the Negotiable Instruments Act, 1881 deals with dishonour of a cheque for want of funds?",
+          "options": [
+            "Section 6",
+            "Section 138",
+            "Section 13",
+            "Section 123",
+            "Section 131"
+          ],
+          "answer": 1,
+          "why": "Section 138 makes dishonour of a cheque for insufficient funds an offence. Section 6 only defines a cheque."
+        },
+        {
+          "q": "For how long from its date is a cheque valid for payment?",
+          "options": [
+            "3 months",
+            "1 month",
+            "6 months",
+            "9 months",
+            "12 months"
+          ],
+          "answer": 0,
+          "why": "A cheque is valid for 3 months from its date. After that it is a stale cheque and the bank will not pay it."
+        },
+        {
+          "q": "Which payment system settles every transaction one by one and at once in the books of the RBI, with no netting?",
+          "options": [
+            "NEFT",
+            "NACH",
+            "Cheque Truncation System",
+            "Aadhaar Enabled Payment System",
+            "RTGS"
+          ],
+          "answer": 4,
+          "why": "RTGS means Real Time Gross Settlement: each payment is settled singly and at once. NEFT settles in half-hourly batches."
+        },
+        {
+          "q": "How many characters does an IFSC have?",
+          "options": [
+            "6",
+            "11",
+            "9",
+            "10",
+            "12"
+          ],
+          "answer": 1,
+          "why": "IFSC has 11 characters: four letters for the bank, a zero, and six characters for the branch. MICR has 9 digits."
+        },
+        {
+          "q": "ATMs that are set up, owned and run by non-bank companies are called",
+          "options": [
+            "brown-label ATMs",
+            "micro ATMs",
+            "white-label ATMs",
+            "onsite ATMs",
+            "green-label ATMs"
+          ],
+          "answer": 2,
+          "why": "A white-label ATM carries no bank brand and belongs to a non-bank operator. In a brown-label ATM the bank is the sponsor and an outside company owns the machine."
+        },
+        {
+          "q": "Under the Prevention of Money Laundering Act, 2002, banks send suspicious transaction reports to",
+          "options": [
+            "the Enforcement Directorate",
+            "the Central Bureau of Investigation",
+            "the Securities and Exchange Board of India",
+            "the Financial Intelligence Unit - India",
+            "the Central Vigilance Commission"
+          ],
+          "answer": 3,
+          "why": "Banks report cash and suspicious transactions to FIU-IND. The Enforcement Directorate investigates money laundering cases."
+        },
+        {
+          "q": "Suresh takes a loan to buy a car. The car stays with him and the bank has a charge on it. This charge is called",
+          "options": [
+            "pledge",
+            "hypothecation",
+            "mortgage",
+            "lien",
+            "assignment"
+          ],
+          "answer": 1,
+          "why": "Hypothecation is a charge on a movable asset that stays with the borrower. In a pledge the lender keeps the asset. A mortgage is on immovable property."
+        },
+        {
+          "q": "A fraudster phones a customer, claims to be a bank officer and asks for the OTP. This fraud is called",
+          "options": [
+            "phishing",
+            "smishing",
+            "skimming",
+            "vishing",
+            "pharming"
+          ],
+          "answer": 3,
+          "why": "Vishing is voice phishing, done over a phone call. Phishing uses fake emails or sites, and smishing uses SMS."
+        }
+      ]
+    },
+    {
+      "topic": "Government policies and economic development",
+      "questions": [
+        {
+          "q": "The Finance Commission is set up under which Article of the Constitution?",
+          "options": [
+            "Article 110",
+            "Article 112",
+            "Article 280",
+            "Article 266",
+            "Article 360"
+          ],
+          "answer": 2,
+          "why": "Article 280 provides for the Finance Commission. Article 112 is on the annual budget and Article 110 defines a Money Bill."
+        },
+        {
+          "q": "Who is the ex officio Chairperson of NITI Aayog?",
+          "options": [
+            "The President",
+            "The Finance Minister",
+            "The Cabinet Secretary",
+            "The Governor of the RBI",
+            "The Prime Minister"
+          ],
+          "answer": 4,
+          "why": "The Prime Minister chairs NITI Aayog by virtue of the office, as was the case with the Planning Commission that it replaced in 2015."
+        },
+        {
+          "q": "Pradhan Mantri Jan Dhan Yojana, the national mission for financial inclusion, was launched in",
+          "options": [
+            "2014",
+            "2012",
+            "2015",
+            "2016",
+            "2018"
+          ],
+          "answer": 0,
+          "why": "PMJDY was launched in August 2014. The three social security schemes PMJJBY, PMSBY and APY came in 2015."
+        },
+        {
+          "q": "Atal Pension Yojana is administered by",
+          "options": [
+            "IRDAI",
+            "EPFO",
+            "PFRDA",
+            "LIC",
+            "SEBI"
+          ],
+          "answer": 2,
+          "why": "The Pension Fund Regulatory and Development Authority runs APY through the National Pension System set-up."
+        },
+        {
+          "q": "Where is the head office of the Insurance Regulatory and Development Authority of India?",
+          "options": [
+            "Hyderabad",
+            "Mumbai",
+            "New Delhi",
+            "Chennai",
+            "Bengaluru"
+          ],
+          "answer": 0,
+          "why": "IRDAI has its head office in Hyderabad. Most other financial regulators sit in Mumbai or New Delhi, which is the trap."
+        },
+        {
+          "q": "The headquarters of the Asian Development Bank is in",
+          "options": [
+            "Tokyo",
+            "Manila",
+            "Beijing",
+            "Shanghai",
+            "Jakarta"
+          ],
+          "answer": 1,
+          "why": "ADB is based in Manila, Philippines. Beijing hosts the AIIB and Shanghai hosts the New Development Bank."
+        },
+        {
+          "q": "Which body recommends the Minimum Support Prices of crops to the Government?",
+          "options": [
+            "Food Corporation of India",
+            "NITI Aayog",
+            "NABARD",
+            "Commission for Agricultural Costs and Prices",
+            "Finance Commission"
+          ],
+          "answer": 3,
+          "why": "CACP recommends the prices and the Cabinet Committee on Economic Affairs approves them. FCI buys the grain."
+        },
+        {
+          "q": "A Public Provident Fund account matures after how many years?",
+          "options": [
+            "5 years",
+            "10 years",
+            "20 years",
+            "21 years",
+            "15 years"
+          ],
+          "answer": 4,
+          "why": "PPF has a 15-year term and can then be extended in blocks of 5 years."
+        }
+      ]
+    }
+  ]
+}

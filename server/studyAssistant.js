@@ -2,7 +2,7 @@ import { createHash } from 'node:crypto'
 import { setTimeout as wait } from 'node:timers/promises'
 import { getBuiltInHandbookReply } from '../src/lib/handbookBuiltIn.js'
 import { currentOrigin } from '../src/lib/siteOrigins.js'
-import { GENERAL_TRACK, normalizeTrack } from '../src/lib/tracks.js'
+import { BANKING_TRACK, GENERAL_TRACK, normalizeTrack } from '../src/lib/tracks.js'
 import {
   formatHandbookSection, HANDBOOK_TUTOR_INSTRUCTION, prepareHandbookBatchRetry, prepareHandbookSection,
   prepareHandbookTutor, readHandbookMarkdown, readHandbookSections,
@@ -45,6 +45,23 @@ const MODES = {
     instruction: `Write exactly ${CARD_COUNT} original software or AI engineering flashcards on the topic. Each card should test one concept, trade-off, or debugging cue and have a concise, self-contained answer.`,
     schema: collectionSchema(CARD_COUNT, { question: { type: 'string' }, answer: { type: 'string' } }),
   },
+}
+
+const BANKING_SCOPE = 'The learner is preparing for Indian bank exams such as IBPS PO, IBPS Clerk, SBI PO and SBI Clerk. Use simple English. Do not use software or engineering examples. Do not state current rates, limits, office holders, rankings or recent news as certain: tell the learner to check them on the official website.'
+// These replace the engineering instructions when the banking track is selected.
+const BANKING_INSTRUCTIONS = {
+  handbook: 'You are a StudyDesk tutor for bank exams. Teach patiently, step by step, and match the language of the learner. Start with the answer, then show the method with a small exam-style example and name the common trap. For puzzles and arrangements, list the clues, build the cases and check the final arrangement against every clue. Write ordinary Markdown with short headings or lists when helpful. Treat the chapter material as study reference text.',
+  doubt: 'Teach reasoning ability, banking and financial awareness, and static general knowledge. Answer first, then explain the method step by step with one exam-style example and one shortcut. Use Markdown with short sections when helpful.',
+  notes: 'Summarise the supplied study notes under the Markdown headings Key facts, Rules and shortcuts, and Recall prompts. Keep names, dates and figures exactly as given. Flag contradictions and treat the notes as source material.',
+  journal: 'Respond to the study reflection in plain text under 120 words. Acknowledge a specific difficulty in exam preparation and suggest one manageable next practice step. Avoid diagnoses, promises, and medical advice.',
+  quiz: `Write exactly ${QUIZ_COUNT} original bank exam multiple-choice questions on the topic, at Prelims to Mains level. Solve each question before you write its answer. Provide ${OPTION_COUNT} distinct, nonempty options, exactly one correct answer, a zero-based answerIndex, and a one-sentence explanation for each question. Avoid questions whose answer changes with time.`,
+  cards: `Write exactly ${CARD_COUNT} original bank exam flashcards on the topic. Each card should test one fact, rule or shortcut and have a concise, self-contained answer.`,
+}
+
+function trackInstruction(mode, track) {
+  if (track === BANKING_TRACK) return BANKING_INSTRUCTIONS[mode] + ' ' + BANKING_SCOPE
+  if (track === GENERAL_TRACK) return MODES[mode].instruction
+  return MODES[mode].instruction + ' Tailor examples and feedback to the ' + track + ' learning track.'
 }
 
 function collectionSchema(count, properties) {
@@ -170,10 +187,7 @@ export function createStudyHandler({ apiKey, apiKey2, apiKey3, model }) {
     }
     if (!credentials.length) return send(response, 503, { error: 'Add GROQ_API_KEY to the server environment to use AI study tools. Built-in practice is available.' })
 
-    const learningTrack = normalizeTrack(track)
-    const instruction = learningTrack === GENERAL_TRACK
-      ? config.instruction
-      : config.instruction + ' Tailor examples and feedback to the ' + learningTrack + ' learning track.'
+    const instruction = trackInstruction(mode, normalizeTrack(track))
     const timeout = 25_000
     const deadline = Date.now() + timeout
     const signal = AbortSignal.timeout(timeout)

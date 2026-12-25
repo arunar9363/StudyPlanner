@@ -1,0 +1,481 @@
+{
+  "id": "reasoning-prelims-7",
+  "title": "Reasoning Prelims Mock 7",
+  "subject": "Reasoning",
+  "level": "Prelims",
+  "minutes": 20,
+  "count": 35,
+  "about": "This mock mixes SBI Clerk and IBPS PO style sets: a month and date puzzle, two rows of six people and a day puzzle with cities, followed by a set of three-digit numbers, coded inequality and the other short topics.",
+  "groups": [
+    {
+      "topic": "Month based puzzle",
+      "passage": "Eight people, A, B, C, D, E, F, G and H, were born in the same year in four months: March, June, August and November. In each month, one person was born on the 11th and one on the 24th. C was born on the 24th of a month that has 30 days. Exactly three people were born between C and F. As many people were born before H as after G. A and G were born in the same month. Exactly two people were born between E and C. D was born in November.",
+      "questions": [
+        {
+          "q": "When was H born?",
+          "options": [
+            "11 June",
+            "24 June",
+            "11 March",
+            "11 August",
+            "24 March"
+          ],
+          "answer": 0,
+          "why": "The order is E (11 March), B (24 March), H (11 June), C (24 June), A (11 August), G (24 August), D (11 November), F (24 November). So H was born on 11 June."
+        },
+        {
+          "q": "How many people were born between B and D?",
+          "options": [
+            "Two",
+            "Four",
+            "Three",
+            "One",
+            "Five"
+          ],
+          "answer": 1,
+          "why": "The order is E (11 March), B (24 March), H (11 June), C (24 June), A (11 August), G (24 August), D (11 November), F (24 November). H, C, A and G were born between B and D."
+        },
+        {
+          "q": "Who was born immediately after A?",
+          "options": [
+            "B",
+            "C",
+            "G",
+            "F",
+            "D"
+          ],
+          "answer": 2,
+          "why": "The order is E (11 March), B (24 March), H (11 June), C (24 June), A (11 August), G (24 August), D (11 November), F (24 November). A was born on 11 August and G on 24 August."
+        },
+        {
+          "q": "Which of the following pairs was born in the same month?",
+          "options": [
+            "G and D",
+            "E and G",
+            "C and A",
+            "D and F",
+            "B and H"
+          ],
+          "answer": 3,
+          "why": "The order is E (11 March), B (24 March), H (11 June), C (24 June), A (11 August), G (24 August), D (11 November), F (24 November). D and F were both born in November. The people in every other pair were born in different months."
+        },
+        {
+          "q": "Which of the following statements is true?",
+          "options": [
+            "Only one person was born between H and G",
+            "B was born immediately after H",
+            "A was born on the 24th of a month",
+            "E was born before everyone else",
+            "C was born in a month that has 31 days"
+          ],
+          "answer": 3,
+          "why": "The order is E (11 March), B (24 March), H (11 June), C (24 June), A (11 August), G (24 August), D (11 November), F (24 November). E has the first date, 11 March. Two people, C and A, were born between H and G."
+        }
+      ]
+    },
+    {
+      "topic": "Parallel row seating arrangement",
+      "passage": "Twelve people sit in two parallel rows of six seats each. In Row 1, J, K, L, M, N and O sit facing north. In Row 2, U, V, W, X, Y and Z sit facing south. Each person in Row 1 faces exactly one person in Row 2. The one who faces K is an immediate neighbour of V. Z sits second to the right of Y. Exactly two people sit between X and V. J faces Z. M sits at one of the extreme ends of the row. U faces O. Exactly three people sit between L and K. K does not sit at an extreme end of the row.",
+      "questions": [
+        {
+          "q": "Who faces N?",
+          "options": [
+            "U",
+            "W",
+            "Y",
+            "V",
+            "Z"
+          ],
+          "answer": 3,
+          "why": "From west to east Row 1 is L, O, J, N, K, M and Row 2 is X, U, Z, V, Y, W. N and V are both fourth from the west end."
+        },
+        {
+          "q": "Who sits third to the left of the one who faces O?",
+          "options": [
+            "Y",
+            "V",
+            "X",
+            "Z",
+            "W"
+          ],
+          "answer": 0,
+          "why": "From west to east Row 1 is L, O, J, N, K, M and Row 2 is X, U, Z, V, Y, W. U faces O. Row 2 faces south, so left is towards the east, and third to the left of U is Y."
+        },
+        {
+          "q": "Which four people sit at the extreme ends of the two rows?",
+          "options": [
+            "J, N, Z and V",
+            "L, M, X and W",
+            "L, M, U and Y",
+            "L, K, X and Y",
+            "O, M, U and W"
+          ],
+          "answer": 1,
+          "why": "From west to east Row 1 is L, O, J, N, K, M and Row 2 is X, U, Z, V, Y, W. L and M are at the ends of Row 1, and X and W are at the ends of Row 2."
+        },
+        {
+          "q": "X is related to O and V is related to K in a certain way based on the arrangement. In the same way, Z is related to whom?",
+          "options": [
+            "M",
+            "L",
+            "J",
+            "O",
+            "N"
+          ],
+          "answer": 4,
+          "why": "From west to east Row 1 is L, O, J, N, K, M and Row 2 is X, U, Z, V, Y, W. X faces L, and O is to the immediate right of L. V faces N, and K is to the immediate right of N. Z faces J, and N is to the immediate right of J."
+        },
+        {
+          "q": "Which of the following statements is true?",
+          "options": [
+            "W sits to the immediate left of Y",
+            "Z sits at an extreme end of the row",
+            "Three people sit between O and K",
+            "J sits to the immediate right of N",
+            "K faces V"
+          ],
+          "answer": 0,
+          "why": "From west to east Row 1 is L, O, J, N, K, M and Row 2 is X, U, Z, V, Y, W. Row 2 faces south, so left is towards the east, and W is just east of Y. K faces Y, and only J and N sit between O and K."
+        }
+      ]
+    },
+    {
+      "topic": "Day based puzzle",
+      "passage": "Seven people, Charvi, Ishir, Luvya, Neel, Ojas, Tejas and Veda, visit seven different cities: Bhopal, Indore, Jaipur, Kochi, Pune, Ranchi and Surat. Each person goes on a different day of the same week, from Monday to Sunday. Ojas goes on Wednesday. Two people go between Ojas and the one who visits Jaipur. Charvi visits Surat. Only one person goes between Charvi and Luvya. Tejas visits Bhopal. The one who visits Kochi goes immediately before Ishir. The one who visits Ranchi goes immediately before the one who visits Pune. Luvya goes after the one who visits Jaipur. Veda goes before Tejas.",
+      "questions": [
+        {
+          "q": "Who visits Indore?",
+          "options": [
+            "Neel",
+            "Tejas",
+            "Veda",
+            "Ishir",
+            "Luvya"
+          ],
+          "answer": 4,
+          "why": "Monday to Sunday the order is Veda (Kochi), Ishir (Ranchi), Ojas (Pune), Tejas (Bhopal), Charvi (Surat), Neel (Jaipur), Luvya (Indore). So Luvya visits Indore."
+        },
+        {
+          "q": "On which day does Tejas go?",
+          "options": [
+            "Friday",
+            "Tuesday",
+            "Monday",
+            "Thursday",
+            "Saturday"
+          ],
+          "answer": 3,
+          "why": "Monday to Sunday the order is Veda (Kochi), Ishir (Ranchi), Ojas (Pune), Tejas (Bhopal), Charvi (Surat), Neel (Jaipur), Luvya (Indore). So Tejas goes on Thursday."
+        },
+        {
+          "q": "Which of the following combinations is correct?",
+          "options": [
+            "Charvi - Thursday - Surat",
+            "Ojas - Wednesday - Bhopal",
+            "Ishir - Tuesday - Ranchi",
+            "Neel - Sunday - Jaipur",
+            "Veda - Monday - Indore"
+          ],
+          "answer": 2,
+          "why": "Monday to Sunday the order is Veda (Kochi), Ishir (Ranchi), Ojas (Pune), Tejas (Bhopal), Charvi (Surat), Neel (Jaipur), Luvya (Indore). Only the combination of Ishir, Tuesday and Ranchi matches this order in full."
+        },
+        {
+          "q": "How many people go between Charvi and the one who visits Kochi?",
+          "options": [
+            "Four",
+            "Three",
+            "One",
+            "Five",
+            "Two"
+          ],
+          "answer": 1,
+          "why": "Monday to Sunday the order is Veda (Kochi), Ishir (Ranchi), Ojas (Pune), Tejas (Bhopal), Charvi (Surat), Neel (Jaipur), Luvya (Indore). Veda visits Kochi on Monday and Charvi goes on Friday, so Ishir, Ojas and Tejas go between them."
+        },
+        {
+          "q": "Ishir is related to Bhopal and Ojas is related to Surat in a certain way based on the arrangement. In the same way, Tejas is related to which city?",
+          "options": [
+            "Surat",
+            "Ranchi",
+            "Pune",
+            "Jaipur",
+            "Indore"
+          ],
+          "answer": 3,
+          "why": "Monday to Sunday the order is Veda (Kochi), Ishir (Ranchi), Ojas (Pune), Tejas (Bhopal), Charvi (Surat), Neel (Jaipur), Luvya (Indore). Bhopal is visited two days after Ishir goes, and Surat two days after Ojas goes. Two days after Tejas goes, the city is Jaipur."
+        }
+      ]
+    },
+    {
+      "topic": "Coding-decoding",
+      "passage": "In a certain code language, 'farmers grow fresh rice' is written as 'ni ba so ke', 'fresh market prices rise' is written as 'do ke lu ye', 'rice prices hurt farmers' is written as 'lu ni wa ba' and 'market rise helps farmers' is written as 'ye do ba xi'. The code words in a sentence are not always in the same order as the words.",
+      "questions": [
+        {
+          "q": "What is the code for 'grow'?",
+          "options": [
+            "ni",
+            "ke",
+            "so",
+            "ba",
+            "wa"
+          ],
+          "answer": 2,
+          "why": "In the first sentence, fresh is 'ke', farmers is 'ba' and rice is 'ni'. The code left, 'so', is grow."
+        },
+        {
+          "q": "Which word does the code 'lu' stand for?",
+          "options": [
+            "hurt",
+            "rise",
+            "prices",
+            "market",
+            "rice"
+          ],
+          "answer": 2,
+          "why": "The only word common to the second and third sentences is prices, and the only code common to them is 'lu'."
+        },
+        {
+          "q": "What is the code for 'market'?",
+          "options": [
+            "Either 'ye' or 'xi'",
+            "Only 'do'",
+            "Either 'do' or 'ye'",
+            "Only 'ye'",
+            "Either 'do' or 'lu'"
+          ],
+          "answer": 2,
+          "why": "market and rise come together in the second and fourth sentences, and nowhere else. Their codes are 'do' and 'ye', but nothing tells you which is which."
+        },
+        {
+          "q": "Which of these can be the code for 'fresh rice helps buyers'?",
+          "options": [
+            "ni xi ke lu",
+            "so xi ke zu",
+            "ni wa ke zu",
+            "ba xi ke zu",
+            "ni xi ke zu"
+          ],
+          "answer": 4,
+          "why": "fresh is 'ke', rice is 'ni' and helps is 'xi'. buyers is a new word, so it needs a code not used so far, such as 'zu'."
+        }
+      ]
+    },
+    {
+      "topic": "Inequality",
+      "questions": [
+        {
+          "q": "In this question, 'P @ Q' means P is smaller than Q, 'P # Q' means P is greater than Q, 'P % Q' means P is not smaller than Q, 'P & Q' means P is not greater than Q, and 'P $ Q' means P is equal to Q. Statements: D # F, F % G, G $ H, H @ J. Conclusions: I. D # H. II. J # F.",
+          "options": [
+            "Only conclusion I follows",
+            "Only conclusion II follows",
+            "Either conclusion I or conclusion II follows",
+            "Neither conclusion I nor conclusion II follows",
+            "Both conclusions I and II follow"
+          ],
+          "answer": 0,
+          "why": "The statements mean D > F ≥ G = H and H < J. So D > H and I follows. F and J both stand at or above H, so no relation between J and F is fixed."
+        },
+        {
+          "q": "In this question, 'P @ Q' means P is smaller than Q, 'P # Q' means P is greater than Q, 'P % Q' means P is not smaller than Q, 'P & Q' means P is not greater than Q, and 'P $ Q' means P is equal to Q. Statements: L & N, N @ S, S $ V, V % W. Conclusions: I. W @ N. II. L # W.",
+          "options": [
+            "Only conclusion I follows",
+            "Only conclusion II follows",
+            "Either conclusion I or conclusion II follows",
+            "Neither conclusion I nor conclusion II follows",
+            "Both conclusions I and II follow"
+          ],
+          "answer": 3,
+          "why": "The statements mean L ≤ N < S = V ≥ W. The sign turns around at S and V, so W has no fixed relation with N or with L. Neither follows."
+        },
+        {
+          "q": "In this question, 'P @ Q' means P is smaller than Q, 'P # Q' means P is greater than Q, 'P % Q' means P is not smaller than Q, 'P & Q' means P is not greater than Q, and 'P $ Q' means P is equal to Q. Statements: B & C, C $ E, E & A, A @ Z. Conclusions: I. A # B. II. A $ B.",
+          "options": [
+            "Only conclusion I follows",
+            "Only conclusion II follows",
+            "Either conclusion I or conclusion II follows",
+            "Neither conclusion I nor conclusion II follows",
+            "Both conclusions I and II follow"
+          ],
+          "answer": 2,
+          "why": "The statements mean B ≤ C = E ≤ A < Z. This gives only A ≥ B, so A is either greater than B or equal to B, and one of the two must be true."
+        },
+        {
+          "q": "In which of the following expressions is 'H < K' definitely true?",
+          "options": [
+            "H < J ≥ K",
+            "H ≤ J = L < K",
+            "H ≤ L ≤ J = K",
+            "K > L ≤ J > H",
+            "K ≥ J = H"
+          ],
+          "answer": 1,
+          "why": "In H ≤ J = L < K the chain from H to K never turns around and has one strict sign, so H < K. The other chains either turn around or allow H = K."
+        }
+      ]
+    },
+    {
+      "topic": "Syllogism",
+      "questions": [
+        {
+          "q": "Statements: Only a few rubies are pearls. All pearls are opals. No opal is a topaz. Conclusions: I. All rubies being topazes is a possibility. II. No pearl is a topaz.",
+          "options": [
+            "Only conclusion I follows",
+            "Only conclusion II follows",
+            "Either conclusion I or conclusion II follows",
+            "Neither conclusion I nor conclusion II follows",
+            "Both conclusions I and II follow"
+          ],
+          "answer": 1,
+          "why": "Some rubies are pearls, so they are opals and can never be topazes. That makes I false. Every pearl is an opal and no opal is a topaz, so II follows."
+        },
+        {
+          "q": "Statements: Some trains are buses. All buses are trucks. Only a few trucks are vans. Conclusions: I. Some trains are trucks. II. All buses being vans is a possibility.",
+          "options": [
+            "Only conclusion I follows",
+            "Only conclusion II follows",
+            "Either conclusion I or conclusion II follows",
+            "Neither conclusion I nor conclusion II follows",
+            "Both conclusions I and II follow"
+          ],
+          "answer": 4,
+          "why": "The trains that are buses are also trucks, so I follows. Only a few limits trucks and vans, and the trucks that are not vans need not be buses, so all buses can be vans and II follows."
+        },
+        {
+          "q": "Statements: Only a few poets are singers. No singer is a dancer. Some dancers are actors. Conclusions: I. All actors being singers is a possibility. II. Some poets are dancers.",
+          "options": [
+            "Only conclusion I follows",
+            "Only conclusion II follows",
+            "Either conclusion I or conclusion II follows",
+            "Neither conclusion I nor conclusion II follows",
+            "Both conclusions I and II follow"
+          ],
+          "answer": 3,
+          "why": "Some actors are dancers, and no dancer is a singer, so all actors can never be singers. The poets who are not singers may or may not be dancers, so II is not sure."
+        },
+        {
+          "q": "Statements: All forks are spoons. Some spoons are plates. No plate is a bowl. Conclusions: I. Some spoons are not bowls. II. No fork is a bowl.",
+          "options": [
+            "Only conclusion I follows",
+            "Only conclusion II follows",
+            "Either conclusion I or conclusion II follows",
+            "Neither conclusion I nor conclusion II follows",
+            "Both conclusions I and II follow"
+          ],
+          "answer": 0,
+          "why": "The spoons that are plates cannot be bowls, so I follows. The forks need not be plates, so some forks may be bowls and II is not sure."
+        }
+      ]
+    },
+    {
+      "topic": "Direction and distance",
+      "questions": [
+        {
+          "q": "Ruhaan stands facing north-west. He turns 90 degrees clockwise, then 135 degrees anticlockwise, and then turns right around to face the opposite way. Which direction is he facing now?",
+          "options": [
+            "North",
+            "East",
+            "South",
+            "South-east",
+            "West"
+          ],
+          "answer": 1,
+          "why": "From north-west, 90 degrees clockwise is north-east. From there, 135 degrees anticlockwise is west. The opposite of west is east."
+        },
+        {
+          "q": "Kimaya walks 18 m south from her home. She turns left and walks 15 m. She turns left again, walks 10 m and stops. How far and in which direction is her home from her?",
+          "options": [
+            "23 m, north-west",
+            "17 m, north-east",
+            "15 m, west",
+            "17 m, south-east",
+            "17 m, north-west"
+          ],
+          "answer": 4,
+          "why": "She ends 15 m east and 18 - 10 = 8 m south of her home. The distance is the square root of 225 + 64, which is 17 m. Her home is to the north-west of her."
+        },
+        {
+          "q": "Point R is 9 m north of point S. Point T is 20 m east of point R. Point U is 24 m south of point T. What is the shortest distance between S and U, and in which direction is U from S?",
+          "options": [
+            "20 m, east",
+            "25 m, south-east",
+            "35 m, south-east",
+            "25 m, south-west",
+            "25 m, north-west"
+          ],
+          "answer": 1,
+          "why": "U is 20 m east and 24 - 9 = 15 m south of S. The distance is the square root of 400 + 225, which is 25 m, to the south-east."
+        }
+      ]
+    },
+    {
+      "topic": "Blood relations",
+      "questions": [
+        {
+          "q": "'A + B' means A is the father of B. 'A - B' means A is the wife of B. 'A * B' means A is the brother of B. 'A / B' means A is the daughter of B. In 'R - S * T / U', how is R related to U?",
+          "options": [
+            "Daughter",
+            "Sister-in-law",
+            "Granddaughter",
+            "Mother-in-law",
+            "Daughter-in-law"
+          ],
+          "answer": 4,
+          "why": "T is the daughter of U and S is the brother of T, so S is the son of U. R is the wife of S, so R is the daughter-in-law of U."
+        },
+        {
+          "q": "C has only two children, a son D and a daughter E. H is the husband of E. J is the wife of D. F is the son of D and J. How is F related to H?",
+          "options": [
+            "Nephew",
+            "Brother-in-law",
+            "Son",
+            "Son-in-law",
+            "Cousin"
+          ],
+          "answer": 0,
+          "why": "D is the brother of H's wife E. F is the son of D, so F is the nephew of H."
+        }
+      ]
+    },
+    {
+      "topic": "Alphanumeric series",
+      "passage": "Study this set of five three-digit numbers and answer the questions.\n528 346 791 435 862",
+      "questions": [
+        {
+          "q": "If the digits within each number are arranged in ascending order from left to right, which of the original numbers gives the second highest number?",
+          "options": [
+            "862",
+            "791",
+            "528",
+            "346",
+            "435"
+          ],
+          "answer": 4,
+          "why": "The new numbers are 258, 346, 179, 345 and 268. The second highest is 345, which comes from 435."
+        },
+        {
+          "q": "What is the sum of the first digit of the highest number and the last digit of the lowest number?",
+          "options": [
+            "13",
+            "16",
+            "14",
+            "10",
+            "12"
+          ],
+          "answer": 2,
+          "why": "The highest number is 862 and its first digit is 8. The lowest number is 346 and its last digit is 6. The sum is 14."
+        },
+        {
+          "q": "If the first and the last digits of each number are interchanged, how many of the new numbers are odd?",
+          "options": [
+            "Three",
+            "Two",
+            "Four",
+            "One",
+            "Five"
+          ],
+          "answer": 0,
+          "why": "The new numbers are 825, 643, 197, 534 and 268. Three of them, 825, 643 and 197, are odd."
+        }
+      ]
+    }
+  ]
+}

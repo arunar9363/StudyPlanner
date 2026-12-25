@@ -1,5 +1,5 @@
 ﻿import {
-  AI_TRACK, BACKEND_TRACK, BUSINESS_ANALYSIS_TRACK, DATA_ANALYSIS_TRACK,
+  AI_TRACK, BACKEND_TRACK, BANKING_TRACK, BUSINESS_ANALYSIS_TRACK, DATA_ANALYSIS_TRACK,
   DATA_ENGINEERING_TRACK, DEVOPS_TRACK, DIGITAL_MARKETING_TRACK, FRONTEND_TRACK, QA_TRACK, SOFTWARE_TRACK,
 } from './tracks'
 
@@ -501,6 +501,68 @@ export const practice = {
         options: ['Moving the whole budget to assistant ads', 'Publishing thousands of AI pages', 'Hiding prices from every bot', 'Keeping product data, price and stock accurate'],
         answerIndex: 3,
         explanation: 'Accurate product data supports shopping ads, search and assistants. It is useful even if adoption is slow.',
+      },
+    ],
+  },
+  [BANKING_TRACK]: {
+    Reasoning: [
+      {
+        question: 'Statements: P > Q, Q = R, R > S. Which conclusion is definitely true?',
+        options: ['S > P', 'P > S', 'Q > P', 'R > P'],
+        answerIndex: 1,
+        explanation: 'P > Q = R > S, so P is greater than S.',
+      },
+      {
+        question: 'Asha is 12th from the left and 9th from the right in a row. How many people are in the row?',
+        options: ['21', '22', '20', '19'],
+        answerIndex: 2,
+        explanation: 'Add both ranks and subtract 1, because Asha is counted twice: 12 + 9 - 1 = 20.',
+      },
+      {
+        question: 'Ravi walks 6 km north, then turns right and walks 8 km. How far is he from the start?',
+        options: ['10 km', '14 km', '12 km', '2 km'],
+        answerIndex: 0,
+        explanation: 'The two paths form a right angle, so the distance is the square root of 36 + 64, which is 10 km.',
+      },
+    ],
+    'Banking awareness': [
+      {
+        question: 'Under which facility do banks place surplus funds with the RBI without receiving collateral?',
+        options: ['Marginal Standing Facility', 'Repo', 'Open market sale', 'Standing Deposit Facility'],
+        answerIndex: 3,
+        explanation: 'The Standing Deposit Facility absorbs surplus funds without the RBI giving securities as collateral.',
+      },
+      {
+        question: 'After how many days overdue does a term loan normally become a non-performing asset?',
+        options: ['More than 30 days', 'More than 90 days', 'More than 60 days', 'More than 180 days'],
+        answerIndex: 1,
+        explanation: 'A term loan is an NPA when interest or an instalment stays overdue for more than 90 days.',
+      },
+      {
+        question: 'Which organisation operates UPI?',
+        options: ['NPCI', 'SEBI', 'NABARD', 'SIDBI'],
+        answerIndex: 0,
+        explanation: 'The National Payments Corporation of India built and operates UPI.',
+      },
+    ],
+    'Static GK': [
+      {
+        question: 'Kaziranga National Park is in which state?',
+        options: ['West Bengal', 'Odisha', 'Assam', 'Kerala'],
+        answerIndex: 2,
+        explanation: 'Kaziranga is in Assam and is known for the one-horned rhinoceros.',
+      },
+      {
+        question: 'On which river is the Bhakra Dam built?',
+        options: ['Beas', 'Sutlej', 'Ravi', 'Chenab'],
+        answerIndex: 1,
+        explanation: 'The Bhakra Dam is on the Sutlej in Himachal Pradesh.',
+      },
+      {
+        question: 'Where is the headquarters of the Asian Development Bank?',
+        options: ['Beijing', 'Tokyo', 'Singapore', 'Manila'],
+        answerIndex: 3,
+        explanation: 'The Asian Development Bank is based in Manila, in the Philippines.',
       },
     ],
   },

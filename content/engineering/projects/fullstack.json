@@ -1,0 +1,94 @@
+[
+  {
+    "level": "Beginner",
+    "title": "Digital menu and order page for a tiffin service",
+    "brief": "A tiffin cook sends the menu as a photo on WhatsApp every morning and copies the orders by hand. Build a fast page with today's menu, a small order basket and a button that opens WhatsApp with a clean order message. It needs only HTML, CSS and JavaScript, so it can be hosted for free. The cook gets readable orders, and you practise the whole browser side of the web.",
+    "steps": [
+      "Talk to a cook or a mess owner. Write down the items, prices, order closing time and what goes wrong with orders today.",
+      "Draw the phone screen on paper first: menu, quantity buttons, total, name, address and Send.",
+      "Write the page with semantic HTML, real labels for the form and one title. Make it work with the keyboard only.",
+      "Keep the menu in a small JSON file and load it with fetch. Show a loading line and a clear message when it fails.",
+      "Style it with Tailwind for a 360 pixel wide screen first, and then for a computer. Add a dark theme.",
+      "Write functions for adding, removing and the total. Keep the basket in localStorage, so a reload does not empty it.",
+      "Check the form, then build a wa.me link with encodeURIComponent, so the order opens as a ready WhatsApp message.",
+      "Put the code on GitHub, publish it on a free static host and test it on two real phones."
+    ],
+    "done": [
+      "A person who has never seen the page can order two items in under one minute on a phone.",
+      "The total is correct after adding, removing and reloading.",
+      "An order without a name, or with an empty basket, shows a clear message and does not open WhatsApp.",
+      "With the network switched off, the menu area shows a useful error and not a blank page.",
+      "The cook can change a price in the JSON file, and the new price appears after publishing."
+    ],
+    "stretch": "Add Hindi and English with one switch, and close the order button after the cook's daily time limit, calculated for Indian time."
+  },
+  {
+    "level": "Intermediate",
+    "title": "Fee and attendance desk for a coaching centre",
+    "brief": "A small coaching centre keeps students, monthly fees and attendance in three notebooks. Build a Next.js app with PostgreSQL where one person can manage students, mark attendance and see who has not paid. Use invented student data while you build. You can run everything on your laptop or on free plans, and you will learn to design tables that stay correct.",
+    "steps": [
+      "Write the user stories in one line each, such as \"I can see all unpaid students of July in ten seconds\".",
+      "Design the tables for students, batches, attendance and payments. Store money in paise as a whole number.",
+      "Create the schema with Drizzle, read the migration file and add invented data with a seed script.",
+      "Build the student list with server components, search, pagination and a filter for unpaid fees.",
+      "Add forms with server functions and Zod for new students, payments and daily attendance.",
+      "Add a unique rule so a student has only one attendance row per day, and handle the error kindly.",
+      "Add a loading, empty and error state to every page, and a route handler that exports one month as CSV.",
+      "Work in branches with small pull requests. Review the code of your coding assistant line by line before each merge."
+    ],
+    "done": [
+      "The unpaid list for a month matches a list that you made by hand from the same data.",
+      "Marking attendance twice for the same day changes the row and does not add a second one.",
+      "A wrong amount, such as -500 or abc, is refused by the server even when the browser check is removed.",
+      "The student list stays quick with 5,000 invented students, and you can show which index helps.",
+      "A new developer can start the project with the README in 15 minutes."
+    ],
+    "stretch": "Add a printable monthly receipt for each payment, with a receipt number that can never repeat, even with two people working at once. Before you store real students, add the login from chapter 13."
+  },
+  {
+    "level": "Advanced",
+    "title": "Notice assistant for a college office",
+    "brief": "Students ask the college office the same questions about fees, exams and forms. Build an assistant that answers from the college's public notices and shows the exact source. Office staff log in and upload notices, while students can only ask. When the notices do not contain the answer, the assistant says so and gives the office contact. Use only public notices, and keep the model bill tiny with strict limits.",
+    "steps": [
+      "Collect 15 public notices and 30 real questions. Note the correct notice for each question, and add 6 questions that have no answer.",
+      "Add login with two roles, staff and student. Protect the upload page and its server functions with a role check.",
+      "Store each notice with its title, date and text. Cut it into chunks, create embeddings and save them with pgvector.",
+      "Test retrieval alone. Count how often the correct notice is in the top five, and improve the chunks until you are satisfied.",
+      "Build the chat with streaming, a Stop button, safe Markdown and an answer that lists its sources.",
+      "Add a daily limit for each user, a maximum question length and a clear message when the limit is reached.",
+      "Write tests for the role check, the chunk function and the limit, and one Playwright test for the main path.",
+      "Run all 36 questions, save the results in the repository and let two office staff try the page."
+    ],
+    "done": [
+      "The correct notice is in the top five for at least 25 of the 30 answerable questions.",
+      "At least 5 of the 6 questions without an answer get \"not found\" and no invented rule.",
+      "A student account cannot upload or delete a notice, even by calling the server directly.",
+      "After a notice is replaced, no answer uses the old version.",
+      "Each source opens the exact paragraph, and CI runs the tests on every pull request."
+    ],
+    "stretch": "Let students ask in Hindi or Hinglish. Add 15 such questions to your test set, and compare the results with the English ones before you announce the feature."
+  },
+  {
+    "level": "Expert",
+    "title": "Capstone: a support desk for a small online shop",
+    "brief": "Build a product that a real small shop could use every day. Customers log in, ask about orders, returns and products, and get streamed answers from shop documents and their own orders. The assistant can prepare a return, but it acts only after the customer says yes, and staff approve large refunds. Behind it are tests, evals, traces, limits, a deployment and a short user guide. This project joins every part of the course.",
+    "steps": [
+      "Meet a shop owner, collect 40 real but anonymous questions, and write a one-page plan with the main path, the key action and what you will not build.",
+      "Create the Next.js app with login, the roles customer and staff, and tables for shops, products, orders, returns, documents and messages. Every query filters by shop and owner.",
+      "Add document upload for staff with type and size checks. Read, cut and embed the files in a background job that is safe to repeat.",
+      "Build streaming chat with saved conversations, retrieval with sources, and Stop, retry and clear error messages.",
+      "Add the tools findOrder, checkReturnRule and createReturn. The last one needs approval, has an owner check and cannot run twice for one item.",
+      "Create 40 eval cases: facts, wrong orders, missing answers, hidden orders inside documents and Hinglish. Run them in CI before each release, with traces and a daily cost view.",
+      "Set limits for each user and for the whole shop, send one email for each return, and write a privacy notice with a delete option.",
+      "Deploy with separate preview and production databases, test the rollback and a backup, and invite five users for one week."
+    ],
+    "done": [
+      "A new customer can log in, ask about an order, see a source and finish a return on a phone without help.",
+      "A second customer can never read or change the first one's data, by address, by tool or by asking the assistant. Tests prove it.",
+      "At least 34 of 40 eval cases pass, no safety case fails, and the results are saved for every release.",
+      "A repeated approval, job or email event creates one return and one message.",
+      "You can show the live site, one trace, the average cost of a solved question, a restored backup and three changes that came from users."
+    ],
+    "stretch": "Publish two read-only tools through an MCP server with access tokens, add a paid plan with Razorpay Test Mode, or support a second shop and prove with tests that the two shops can never see each other's data."
+  }
+]

@@ -1,0 +1,481 @@
+{
+  "id": "reasoning-prelims-8",
+  "title": "Reasoning Prelims Mock 8",
+  "subject": "Reasoning",
+  "level": "Prelims",
+  "minutes": 20,
+  "count": 35,
+  "about": "This mock mixes SBI PO and IBPS RRB Officer style sets: a triangular table, a floor and flat puzzle and a department puzzle, followed by letter and number coding, a set of words and the other short topics.",
+  "groups": [
+    {
+      "topic": "Triangular seating arrangement",
+      "passage": "Nine people, B, D, F, H, K, M, P, R and T, sit around a triangular table. Three of them sit at the three corners and face the centre. The other six sit along the sides, two on each side, and face outside, away from the centre. D sits at a corner. B sits third to the left of D. P sits to the immediate right of K. R sits fourth to the right of K. H is an immediate neighbour of R. T sits to the immediate left of F. Exactly two people sit between M and T. K does not sit at a corner.",
+      "questions": [
+        {
+          "q": "Which three people sit at the corners of the table?",
+          "options": [
+            "D, M and T",
+            "B, D and H",
+            "K, M and T",
+            "B, F and R",
+            "D, P and R"
+          ],
+          "answer": 1,
+          "why": "Clockwise the order is D, K, P, B, M, R, H, T, F, with D, B and H at the corners. The other six people sit along the sides."
+        },
+        {
+          "q": "Who sits second to the left of M?",
+          "options": [
+            "R",
+            "H",
+            "K",
+            "B",
+            "P"
+          ],
+          "answer": 4,
+          "why": "Clockwise the order is D, K, P, B, M, R, H, T, F, with D, B and H at the corners. M sits on a side and faces outside, so left is anticlockwise. Two seats anticlockwise from M is P."
+        },
+        {
+          "q": "How many people sit between F and B when counted clockwise from F?",
+          "options": [
+            "Four",
+            "Two",
+            "One",
+            "Three",
+            "Five"
+          ],
+          "answer": 3,
+          "why": "Clockwise the order is D, K, P, B, M, R, H, T, F, with D, B and H at the corners. Going clockwise from F you pass D, K and P before you reach B."
+        },
+        {
+          "q": "What is the position of D with respect to H?",
+          "options": [
+            "Third to the left",
+            "Fourth to the right",
+            "Second to the left",
+            "Fourth to the left",
+            "Third to the right"
+          ],
+          "answer": 0,
+          "why": "Clockwise the order is D, K, P, B, M, R, H, T, F, with D, B and H at the corners. H sits at a corner and faces the centre, so left is clockwise. From H count T, F, D."
+        },
+        {
+          "q": "Four of the following five are alike in a certain way based on the arrangement and so form a group. Which one does not belong to the group?",
+          "options": [
+            "K",
+            "M",
+            "H",
+            "R",
+            "T"
+          ],
+          "answer": 2,
+          "why": "Clockwise the order is D, K, P, B, M, R, H, T, F, with D, B and H at the corners. K, M, R and T sit along the sides and face outside. H sits at a corner and faces the centre."
+        }
+      ]
+    },
+    {
+      "topic": "Floor puzzle",
+      "passage": "Eight people, G, S, U, V, W, X, Y and Z, live in a building with four floors. The lowest floor is numbered 1 and the topmost floor is numbered 4. Each floor has two flats, Flat A and Flat B, and Flat A is to the west of Flat B. One person lives in each flat. S lives in Flat A of an odd-numbered floor. There is only one floor between the floors of S and X. Z lives immediately above U in the same type of flat. Y lives to the immediate west of U. V lives on the floor immediately below Y, but not in the same type of flat as Y. G lives in Flat B. V lives on a floor below S.",
+      "questions": [
+        {
+          "q": "Who lives on the same floor as S?",
+          "options": [
+            "Z",
+            "U",
+            "G",
+            "V",
+            "W"
+          ],
+          "answer": 0,
+          "why": "Floor 1 has X and V, floor 2 has Y and U, floor 3 has S and Z, and floor 4 has W and G, with the Flat A person named first. So Z shares floor 3 with S."
+        },
+        {
+          "q": "Where does Y live?",
+          "options": [
+            "Flat A of floor 1",
+            "Flat B of floor 2",
+            "Flat A of floor 2",
+            "Flat A of floor 3",
+            "Flat B of floor 1"
+          ],
+          "answer": 2,
+          "why": "Floor 1 has X and V, floor 2 has Y and U, floor 3 has S and Z, and floor 4 has W and G, with the Flat A person named first. So Y lives in Flat A of floor 2."
+        },
+        {
+          "q": "Who lives immediately above S in the same type of flat?",
+          "options": [
+            "X",
+            "W",
+            "Y",
+            "G",
+            "Z"
+          ],
+          "answer": 1,
+          "why": "Floor 1 has X and V, floor 2 has Y and U, floor 3 has S and Z, and floor 4 has W and G, with the Flat A person named first. S is in Flat A of floor 3 and W is in Flat A of floor 4."
+        },
+        {
+          "q": "In which of the following pairs do both people live in the same type of flat?",
+          "options": [
+            "W and Z",
+            "U and G",
+            "Y and G",
+            "X and U",
+            "S and V"
+          ],
+          "answer": 1,
+          "why": "Floor 1 has X and V, floor 2 has Y and U, floor 3 has S and Z, and floor 4 has W and G, with the Flat A person named first. U and G both live in Flat B. Every other pair has one person in Flat A and one in Flat B."
+        },
+        {
+          "q": "Which of the following statements is true?",
+          "options": [
+            "Z lives on the topmost floor",
+            "There are two floors between the floors of X and G",
+            "U lives to the west of Y",
+            "G lives in the same type of flat as Y",
+            "V lives on an even-numbered floor"
+          ],
+          "answer": 1,
+          "why": "Floor 1 has X and V, floor 2 has Y and U, floor 3 has S and Z, and floor 4 has W and G, with the Flat A person named first. X is on floor 1 and G is on floor 4, so floors 2 and 3 lie between them."
+        }
+      ]
+    },
+    {
+      "topic": "Category puzzle",
+      "passage": "Seven people, Hridaan, Ira, Jivika, Kabir, Mihika, Oorja and Samar, work in three departments of a bank: Loans, Treasury and Audit. At least two and at most three of them work in each department. Each person likes a different game: carrom, chess, cricket, golf, hockey, squash or tennis. Ira works in Loans with only the one who likes golf. Jivika works with Samar but not with Mihika. The one who likes cricket works in Audit with Hridaan. Samar likes hockey. Jivika and the one who likes squash work in the same department. The one who likes carrom does not work in Treasury. Ira does not like carrom. Kabir likes neither squash nor cricket. Jivika likes neither tennis nor carrom.",
+      "questions": [
+        {
+          "q": "Which game does Jivika like?",
+          "options": [
+            "Carrom",
+            "Golf",
+            "Hockey",
+            "Chess",
+            "Squash"
+          ],
+          "answer": 3,
+          "why": "Loans has Ira (tennis) and Kabir (golf). Treasury has Jivika (chess), Samar (hockey) and Oorja (squash). Audit has Hridaan (carrom) and Mihika (cricket). So Jivika likes chess."
+        },
+        {
+          "q": "Who works in Treasury?",
+          "options": [
+            "Only Oorja and Samar",
+            "Only Jivika, Kabir and Samar",
+            "Only Jivika, Oorja and Samar",
+            "Only Jivika and Samar",
+            "Only Hridaan, Jivika and Samar"
+          ],
+          "answer": 2,
+          "why": "Loans has Ira (tennis) and Kabir (golf). Treasury has Jivika (chess), Samar (hockey) and Oorja (squash). Audit has Hridaan (carrom) and Mihika (cricket). So Treasury has these three people: Jivika, Oorja and Samar."
+        },
+        {
+          "q": "Which of the following combinations is correct?",
+          "options": [
+            "Kabir - Loans - Golf",
+            "Hridaan - Audit - Cricket",
+            "Oorja - Treasury - Hockey",
+            "Samar - Loans - Hockey",
+            "Ira - Audit - Tennis"
+          ],
+          "answer": 0,
+          "why": "Loans has Ira (tennis) and Kabir (golf). Treasury has Jivika (chess), Samar (hockey) and Oorja (squash). Audit has Hridaan (carrom) and Mihika (cricket). Only the combination of Kabir, Loans and golf matches in full."
+        },
+        {
+          "q": "Who likes carrom?",
+          "options": [
+            "Mihika",
+            "Ira",
+            "Oorja",
+            "Hridaan",
+            "Kabir"
+          ],
+          "answer": 3,
+          "why": "Loans has Ira (tennis) and Kabir (golf). Treasury has Jivika (chess), Samar (hockey) and Oorja (squash). Audit has Hridaan (carrom) and Mihika (cricket). So Hridaan likes carrom."
+        },
+        {
+          "q": "Which of the following pairs works in the same department?",
+          "options": [
+            "Mihika and the one who likes carrom",
+            "Samar and the one who likes tennis",
+            "Kabir and the one who likes squash",
+            "Oorja and the one who likes golf",
+            "Ira and the one who likes cricket"
+          ],
+          "answer": 0,
+          "why": "Loans has Ira (tennis) and Kabir (golf). Treasury has Jivika (chess), Samar (hockey) and Oorja (squash). Audit has Hridaan (carrom) and Mihika (cricket). Mihika works in Audit with Hridaan, who likes carrom."
+        }
+      ]
+    },
+    {
+      "topic": "Coding-decoding",
+      "passage": "In a certain code language, 'open new branch today' is written as 'O4@ X3# I6# Z5#', 'urban clerk issued cards' is written as 'O5@ L5# E6@ T5#' and 'every agent sells policy' is written as 'Z5@ U5@ T5# Z6#'. The codes are in the same order as the words, and every word is coded by the same rule.",
+      "questions": [
+        {
+          "q": "What is the code for 'urgent'?",
+          "options": [
+            "T6@",
+            "V6@",
+            "U6@",
+            "U6#",
+            "U7@"
+          ],
+          "answer": 2,
+          "why": "The rule has three parts: the letter after the last letter of the word, the number of letters, and @ if the word starts with a vowel or # if it starts with a consonant. 'urgent' ends with t, has 6 letters and starts with a vowel, so it is U6@."
+        },
+        {
+          "q": "What is the code for 'small village office'?",
+          "options": [
+            "M5# F7# F6#",
+            "L5# F7# F6@",
+            "M5# F6# F6@",
+            "M5# E7# E6@",
+            "M5# F7# F6@"
+          ],
+          "answer": 4,
+          "why": "Each code has the letter after the last letter, the number of letters, and @ for a vowel start or # for a consonant start. small is M5#, village is F7# and office is F6@."
+        },
+        {
+          "q": "Which of these words has the code 'S6#'?",
+          "options": [
+            "lender",
+            "lockers",
+            "market",
+            "insurer",
+            "editor"
+          ],
+          "answer": 0,
+          "why": "S comes after r, so the word ends with r. It has 6 letters, and # means it starts with a consonant. Only lender fits. editor also ends with r and has 6 letters, but it starts with a vowel."
+        },
+        {
+          "q": "If 'honest officer' is written as 'U6# ?', which code comes in place of the question mark?",
+          "options": [
+            "R7@",
+            "T7@",
+            "S7@",
+            "S7#",
+            "S6@"
+          ],
+          "answer": 2,
+          "why": "officer ends with r, so the letter is S. It has 7 letters and starts with a vowel, so the code is S7@."
+        }
+      ]
+    },
+    {
+      "topic": "Inequality",
+      "questions": [
+        {
+          "q": "Statements: R = S ≤ T < U; V ≥ U; W < S. Conclusions: I. V > W. II. T > R.",
+          "options": [
+            "Only conclusion I follows",
+            "Only conclusion II follows",
+            "Either conclusion I or conclusion II follows",
+            "Neither conclusion I nor conclusion II follows",
+            "Both conclusions I and II follow"
+          ],
+          "answer": 0,
+          "why": "V ≥ U > T ≥ S > W gives V > W, so I follows. T ≥ S = R allows T = R, so II is not sure."
+        },
+        {
+          "q": "Statements: G > H ≥ I; J ≤ I; J = K ≥ N. Conclusions: I. H ≥ N. II. G > K.",
+          "options": [
+            "Only conclusion I follows",
+            "Only conclusion II follows",
+            "Either conclusion I or conclusion II follows",
+            "Neither conclusion I nor conclusion II follows",
+            "Both conclusions I and II follow"
+          ],
+          "answer": 4,
+          "why": "H ≥ I ≥ J = K ≥ N gives H ≥ N. G > H ≥ I ≥ J = K gives G > K. Both follow."
+        },
+        {
+          "q": "Which symbols should replace the two question marks, in the same order, so that both 'A > D' and 'C ≥ E' are definitely true? Expression: A ≥ B ? C = D ? E",
+          "options": [
+            "=, >",
+            ">, <",
+            ">, ≥",
+            "<, =",
+            "≥, ≥"
+          ],
+          "answer": 2,
+          "why": "A > D needs one strict sign between A and D, so the first symbol must be >. C = D ≥ E then gives C ≥ E, so the second symbol can be ≥."
+        },
+        {
+          "q": "Statements: E < F ≤ G; H ≥ G = L; L > O. Conclusions: I. O < F. II. H > E.",
+          "options": [
+            "Only conclusion I follows",
+            "Only conclusion II follows",
+            "Either conclusion I or conclusion II follows",
+            "Neither conclusion I nor conclusion II follows",
+            "Both conclusions I and II follow"
+          ],
+          "answer": 1,
+          "why": "H ≥ G ≥ F > E gives H > E, so II follows. O and F both stand at or below G, so no relation between O and F is fixed."
+        }
+      ]
+    },
+    {
+      "topic": "Syllogism",
+      "questions": [
+        {
+          "q": "Statements: Only a few tablets are laptops. Only a few laptops are phones. All phones are cameras. Conclusions: I. Some tablets are phones. II. Some laptops are cameras.",
+          "options": [
+            "Only conclusion I follows",
+            "Only conclusion II follows",
+            "Either conclusion I or conclusion II follows",
+            "Neither conclusion I nor conclusion II follows",
+            "Both conclusions I and II follow"
+          ],
+          "answer": 1,
+          "why": "The laptops that are phones need not be tablets, so I is not sure. The laptops that are phones are also cameras, so II follows."
+        },
+        {
+          "q": "Statements: No river is a canal. All canals are streams. Some streams are lakes. Conclusions: I. Some lakes are canals. II. No lake is a canal.",
+          "options": [
+            "Only conclusion I follows",
+            "Only conclusion II follows",
+            "Either conclusion I or conclusion II follows",
+            "Neither conclusion I nor conclusion II follows",
+            "Both conclusions I and II follow"
+          ],
+          "answer": 2,
+          "why": "The streams that are lakes may or may not be canals, so neither is sure alone. I and II are a some and no pair on the same two terms, so one of them must be true."
+        },
+        {
+          "q": "Statements: Only a few coats are shirts. All shirts are scarves. No scarf is a belt. Conclusions: I. All coats being scarves is a possibility. II. All coats being belts is a possibility.",
+          "options": [
+            "Only conclusion I follows",
+            "Only conclusion II follows",
+            "Either conclusion I or conclusion II follows",
+            "Neither conclusion I nor conclusion II follows",
+            "Both conclusions I and II follow"
+          ],
+          "answer": 0,
+          "why": "The coats that are not shirts can still be scarves, so I follows. Some coats are shirts, so they are scarves and can never be belts. That makes II false."
+        },
+        {
+          "q": "Statements: Some nurses are doctors. All doctors are surgeons. Only a few surgeons are pilots. Conclusions: I. All doctors are pilots. II. Some nurses are pilots.",
+          "options": [
+            "Only conclusion I follows",
+            "Only conclusion II follows",
+            "Either conclusion I or conclusion II follows",
+            "Neither conclusion I nor conclusion II follows",
+            "Both conclusions I and II follow"
+          ],
+          "answer": 3,
+          "why": "The surgeons who are pilots need not be doctors or nurses, so neither conclusion is sure. The two conclusions have different terms, so they do not make an either-or pair."
+        }
+      ]
+    },
+    {
+      "topic": "Direction and distance",
+      "questions": [
+        {
+          "q": "One evening just before sunset, Avyukt walks straight and his shadow falls exactly to his left. He turns right and walks 5 m. Then he turns right again. Which direction is he facing now?",
+          "options": [
+            "South",
+            "West",
+            "East",
+            "North-west",
+            "North"
+          ],
+          "answer": 4,
+          "why": "In the evening the sun is in the west, so shadows fall to the east. East is to his left, so he first faces south. One right turn makes him face west, and the next makes him face north."
+        },
+        {
+          "q": "Kavin walks 5 m north from point P. He turns right and walks 12 m. He turns right again and walks 14 m. Then he turns right once more, walks 24 m and stops. How far and in which direction is he from point P?",
+          "options": [
+            "12 m, west",
+            "21 m, south-west",
+            "15 m, north-west",
+            "15 m, south-west",
+            "15 m, south-east"
+          ],
+          "answer": 3,
+          "why": "He ends 24 - 12 = 12 m west and 14 - 5 = 9 m south of P. The distance is the square root of 144 + 81, which is 15 m, to the south-west."
+        },
+        {
+          "q": "Nysa and Reva start from the same gate. Nysa walks 9 m north, turns right and walks 4 m. Reva walks 6 m south, turns left and walks 12 m. How far and in which direction is Reva from Nysa now?",
+          "options": [
+            "17 m, north-west",
+            "15 m, south-east",
+            "23 m, south-east",
+            "17 m, south-east",
+            "17 m, south-west"
+          ],
+          "answer": 3,
+          "why": "Nysa is 4 m east and 9 m north of the gate. Reva is 12 m east and 6 m south of it. So Reva is 8 m east and 15 m south of Nysa, and the distance is the square root of 64 + 225, which is 17 m."
+        }
+      ]
+    },
+    {
+      "topic": "Blood relations",
+      "questions": [
+        {
+          "q": "W is the father of X. X is the sister of Y. Y is the husband of Z. Z is the daughter of V. How is X related to Z?",
+          "options": [
+            "Mother-in-law",
+            "Sister",
+            "Daughter-in-law",
+            "Sister-in-law",
+            "Aunt"
+          ],
+          "answer": 3,
+          "why": "Y is the husband of Z, and X is the sister of Y. A husband's sister is a sister-in-law."
+        },
+        {
+          "q": "Pointing to a boy, Oviya said, 'He is the son of the only son of my father's father.' How is the boy related to Oviya?",
+          "options": [
+            "Cousin",
+            "Nephew",
+            "Uncle",
+            "Father",
+            "Brother"
+          ],
+          "answer": 4,
+          "why": "The only son of her father's father is her own father. The boy is her father's son, so he is her brother."
+        }
+      ]
+    },
+    {
+      "topic": "Alphanumeric series",
+      "passage": "Study this set of five words and answer the questions.\nTAP HEN GUM FIR SOB",
+      "questions": [
+        {
+          "q": "If each letter in every word is replaced by the next letter in the English alphabet, how many of the new words have at least one vowel?",
+          "options": [
+            "One",
+            "Three",
+            "None",
+            "Four",
+            "Two"
+          ],
+          "answer": 4,
+          "why": "The new words are UBQ, IFO, HVN, GJS and TPC. UBQ has U and IFO has I and O. The other three have no vowel."
+        },
+        {
+          "q": "If the five words are arranged as in an English dictionary from left to right, which word is fourth from the left?",
+          "options": [
+            "GUM",
+            "SOB",
+            "FIR",
+            "HEN",
+            "TAP"
+          ],
+          "answer": 1,
+          "why": "The dictionary order is FIR, GUM, HEN, SOB, TAP. The fourth word is SOB."
+        },
+        {
+          "q": "How many letters are there in the English alphabet between the first letter of the second word from the left and the last letter of the second word from the right?",
+          "options": [
+            "Eight",
+            "Seven",
+            "Ten",
+            "Eleven",
+            "Nine"
+          ],
+          "answer": 4,
+          "why": "The second word from the left is HEN and the second word from the right is FIR. Between H and R there are nine letters, I to Q."
+        }
+      ]
+    }
+  ]
+}

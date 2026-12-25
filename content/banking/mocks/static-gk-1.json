@@ -1,0 +1,516 @@
+{
+  "id": "static-gk-1",
+  "title": "Static GK Mock 1",
+  "subject": "Static GK",
+  "level": "Mains",
+  "minutes": 20,
+  "count": 40,
+  "about": "Forty direct static GK questions, eight from each part of the syllabus, at the speed the Mains general awareness section needs.",
+  "groups": [
+    {
+      "topic": "Indian and world geography",
+      "questions": [
+        {
+          "q": "What is the capital of Australia?",
+          "options": [
+            "Sydney",
+            "Canberra",
+            "Melbourne",
+            "Perth",
+            "Brisbane"
+          ],
+          "answer": 1,
+          "why": "Canberra is the capital. Sydney and Melbourne are bigger cities, which is why they are used as traps."
+        },
+        {
+          "q": "What is the currency of Japan?",
+          "options": [
+            "Yuan",
+            "Won",
+            "Ringgit",
+            "Baht",
+            "Yen"
+          ],
+          "answer": 4,
+          "why": "Japan uses the Yen. Yuan is of China, Won of South Korea, Ringgit of Malaysia and Baht of Thailand."
+        },
+        {
+          "q": "Kaziranga National Park, known for the one-horned rhinoceros, is in which state?",
+          "options": [
+            "West Bengal",
+            "Assam",
+            "Arunachal Pradesh",
+            "Meghalaya",
+            "Odisha"
+          ],
+          "answer": 1,
+          "why": "Kaziranga is in Assam, on the bank of the Brahmaputra. It is famous for the one-horned rhinoceros."
+        },
+        {
+          "q": "Hirakud Dam is built on which river?",
+          "options": [
+            "Godavari",
+            "Krishna",
+            "Mahanadi",
+            "Damodar",
+            "Narmada"
+          ],
+          "answer": 2,
+          "why": "Hirakud Dam is on the Mahanadi near Sambalpur in Odisha."
+        },
+        {
+          "q": "Chilika Lake, a large brackish water lagoon, is in which state?",
+          "options": [
+            "Andhra Pradesh",
+            "Kerala",
+            "Odisha",
+            "Tamil Nadu",
+            "West Bengal"
+          ],
+          "answer": 2,
+          "why": "Chilika is on the coast of Odisha. Brackish means a mix of fresh water and sea water."
+        },
+        {
+          "q": "Nathu La pass is in which state?",
+          "options": [
+            "Sikkim",
+            "Arunachal Pradesh",
+            "Himachal Pradesh",
+            "Uttarakhand",
+            "Assam"
+          ],
+          "answer": 0,
+          "why": "Nathu La is in Sikkim and links it with Tibet."
+        },
+        {
+          "q": "Which line is the boundary between India and Pakistan?",
+          "options": [
+            "McMahon Line",
+            "Durand Line",
+            "Maginot Line",
+            "Radcliffe Line",
+            "38th Parallel"
+          ],
+          "answer": 3,
+          "why": "The Radcliffe Line was drawn in 1947. The McMahon Line is between India and China."
+        },
+        {
+          "q": "The river Godavari rises near which place?",
+          "options": [
+            "Mahabaleshwar",
+            "Nashik",
+            "Amarkantak",
+            "Multai",
+            "Talakaveri"
+          ],
+          "answer": 1,
+          "why": "The Godavari rises at Trimbakeshwar near Nashik. Krishna rises at Mahabaleshwar, Narmada at Amarkantak, Tapi at Multai and Kaveri at Talakaveri."
+        }
+      ]
+    },
+    {
+      "topic": "Indian art and culture",
+      "questions": [
+        {
+          "q": "Kathakali is a classical dance of which state?",
+          "options": [
+            "Tamil Nadu",
+            "Karnataka",
+            "Andhra Pradesh",
+            "Kerala",
+            "Odisha"
+          ],
+          "answer": 3,
+          "why": "Kathakali is from Kerala. It is known for heavy face make-up and large costumes."
+        },
+        {
+          "q": "Garba is a folk dance of which state?",
+          "options": [
+            "Rajasthan",
+            "Punjab",
+            "Gujarat",
+            "Maharashtra",
+            "Madhya Pradesh"
+          ],
+          "answer": 2,
+          "why": "Garba is from Gujarat and is performed during Navratri."
+        },
+        {
+          "q": "The Meenakshi Temple is in which city?",
+          "options": [
+            "Thanjavur",
+            "Rameswaram",
+            "Kanchipuram",
+            "Tiruchirappalli",
+            "Madurai"
+          ],
+          "answer": 4,
+          "why": "The Meenakshi Amman Temple is in Madurai, Tamil Nadu."
+        },
+        {
+          "q": "The Hornbill Festival is celebrated in which state?",
+          "options": [
+            "Mizoram",
+            "Manipur",
+            "Tripura",
+            "Sikkim",
+            "Nagaland"
+          ],
+          "answer": 4,
+          "why": "The Hornbill Festival is held every December in Nagaland."
+        },
+        {
+          "q": "Who started the building of the Qutub Minar in Delhi?",
+          "options": [
+            "Qutb-ud-din Aibak",
+            "Iltutmish",
+            "Alauddin Khalji",
+            "Firoz Shah Tughlaq",
+            "Balban"
+          ],
+          "answer": 0,
+          "why": "Qutb-ud-din Aibak started it. Iltutmish completed it, so he is the usual trap."
+        },
+        {
+          "q": "Who wrote the book \"The Discovery of India\"?",
+          "options": [
+            "Jawaharlal Nehru",
+            "Mahatma Gandhi",
+            "Rabindranath Tagore",
+            "S. Radhakrishnan",
+            "B. R. Ambedkar"
+          ],
+          "answer": 0,
+          "why": "Jawaharlal Nehru wrote it in Ahmednagar Fort jail during the 1940s."
+        },
+        {
+          "q": "Ustad Bismillah Khan is linked with which musical instrument?",
+          "options": [
+            "Sitar",
+            "Sarod",
+            "Tabla",
+            "Shehnai",
+            "Santoor"
+          ],
+          "answer": 3,
+          "why": "Bismillah Khan made the shehnai famous on the concert stage."
+        },
+        {
+          "q": "The Ajanta Caves, a UNESCO World Heritage Site, are in which state?",
+          "options": [
+            "Madhya Pradesh",
+            "Karnataka",
+            "Gujarat",
+            "Maharashtra",
+            "Odisha"
+          ],
+          "answer": 3,
+          "why": "The Ajanta Caves are in Maharashtra and are known for Buddhist paintings."
+        }
+      ]
+    },
+    {
+      "topic": "Infrastructure and energy",
+      "questions": [
+        {
+          "q": "Deendayal Port, earlier called Kandla Port, is in which state?",
+          "options": [
+            "Maharashtra",
+            "Goa",
+            "Karnataka",
+            "Gujarat",
+            "Kerala"
+          ],
+          "answer": 3,
+          "why": "Deendayal Port is at Kandla on the Gulf of Kutch in Gujarat."
+        },
+        {
+          "q": "Rajiv Gandhi International Airport serves which city?",
+          "options": [
+            "New Delhi",
+            "Bengaluru",
+            "Chennai",
+            "Hyderabad",
+            "Kochi"
+          ],
+          "answer": 3,
+          "why": "Rajiv Gandhi International Airport is at Shamshabad, Hyderabad. The airport in New Delhi is named after Indira Gandhi."
+        },
+        {
+          "q": "The Eden Gardens cricket stadium is in which city?",
+          "options": [
+            "Mumbai",
+            "Chennai",
+            "New Delhi",
+            "Kanpur",
+            "Kolkata"
+          ],
+          "answer": 4,
+          "why": "Eden Gardens is in Kolkata, West Bengal."
+        },
+        {
+          "q": "Where was the first nuclear power station of India set up?",
+          "options": [
+            "Kalpakkam",
+            "Rawatbhata",
+            "Narora",
+            "Kaiga",
+            "Tarapur"
+          ],
+          "answer": 4,
+          "why": "Tarapur in Maharashtra got the first station in 1969."
+        },
+        {
+          "q": "The first passenger train in India ran in 1853 between which two places?",
+          "options": [
+            "Howrah and Hooghly",
+            "Madras and Arcot",
+            "Bombay and Thane",
+            "Bombay and Pune",
+            "Calcutta and Raniganj"
+          ],
+          "answer": 2,
+          "why": "It ran on 16 April 1853 from Bori Bunder in Bombay to Thane."
+        },
+        {
+          "q": "The Atal Tunnel, built under the Rohtang Pass, is in which state?",
+          "options": [
+            "Uttarakhand",
+            "Sikkim",
+            "Himachal Pradesh",
+            "Arunachal Pradesh",
+            "Punjab"
+          ],
+          "answer": 2,
+          "why": "The Atal Tunnel is in Himachal Pradesh on the road from Manali towards Lahaul and Leh."
+        },
+        {
+          "q": "Which major port of India is a river port on the Hooghly?",
+          "options": [
+            "Kolkata",
+            "Visakhapatnam",
+            "Chennai",
+            "Paradip",
+            "Thoothukudi"
+          ],
+          "answer": 0,
+          "why": "Kolkata port is on the river Hooghly, away from the open sea. The other four are sea ports."
+        },
+        {
+          "q": "The Integral Coach Factory of Indian Railways is in which city?",
+          "options": [
+            "Kapurthala",
+            "Chennai",
+            "Raebareli",
+            "Varanasi",
+            "Chittaranjan"
+          ],
+          "answer": 1,
+          "why": "The Integral Coach Factory is at Perambur, Chennai. Kapurthala has the Rail Coach Factory, a different unit."
+        }
+      ]
+    },
+    {
+      "topic": "Sports, awards and defence",
+      "questions": [
+        {
+          "q": "The Thomas Cup is linked with which sport?",
+          "options": [
+            "Badminton",
+            "Tennis",
+            "Table tennis",
+            "Hockey",
+            "Football"
+          ],
+          "answer": 0,
+          "why": "The Thomas Cup is the world team championship for men in badminton."
+        },
+        {
+          "q": "Which is the highest civilian award of India?",
+          "options": [
+            "Padma Vibhushan",
+            "Padma Bhushan",
+            "Padma Shri",
+            "Param Vir Chakra",
+            "Bharat Ratna"
+          ],
+          "answer": 4,
+          "why": "Bharat Ratna is the highest civilian award. Param Vir Chakra is a military award."
+        },
+        {
+          "q": "Which is the highest wartime gallantry award of India?",
+          "options": [
+            "Ashoka Chakra",
+            "Param Vir Chakra",
+            "Maha Vir Chakra",
+            "Kirti Chakra",
+            "Vir Chakra"
+          ],
+          "answer": 1,
+          "why": "Param Vir Chakra is the highest in war. Ashoka Chakra is the highest in peacetime."
+        },
+        {
+          "q": "The Dronacharya Award is given to which group of people?",
+          "options": [
+            "Sports players",
+            "School teachers",
+            "Sports coaches",
+            "Soldiers",
+            "Film directors"
+          ],
+          "answer": 2,
+          "why": "The Dronacharya Award honours coaches. Players get the Arjuna Award."
+        },
+        {
+          "q": "The first modern Olympic Games were held in 1896 in which city?",
+          "options": [
+            "Athens",
+            "Paris",
+            "London",
+            "Rome",
+            "Stockholm"
+          ],
+          "answer": 0,
+          "why": "The first modern Olympics were held in Athens, Greece, in 1896."
+        },
+        {
+          "q": "Indian Navy Day is observed on which date?",
+          "options": [
+            "15 January",
+            "4 December",
+            "8 October",
+            "26 July",
+            "7 December"
+          ],
+          "answer": 1,
+          "why": "Navy Day is 4 December. Army Day is 15 January and Air Force Day is 8 October."
+        },
+        {
+          "q": "Exercise Surya Kiran is a joint army exercise of India and which country?",
+          "options": [
+            "Bangladesh",
+            "Sri Lanka",
+            "Nepal",
+            "Bhutan",
+            "Myanmar"
+          ],
+          "answer": 2,
+          "why": "Surya Kiran is held between the armies of India and Nepal."
+        },
+        {
+          "q": "The Indian Military Academy is in which city?",
+          "options": [
+            "Pune",
+            "Chennai",
+            "Dehradun",
+            "Hyderabad",
+            "Wellington"
+          ],
+          "answer": 2,
+          "why": "The Indian Military Academy is in Dehradun. The National Defence Academy is at Khadakwasla near Pune."
+        }
+      ]
+    },
+    {
+      "topic": "Economy, organisations and reports",
+      "questions": [
+        {
+          "q": "Where is the headquarters of the International Monetary Fund?",
+          "options": [
+            "Washington DC",
+            "New York",
+            "Geneva",
+            "Paris",
+            "Vienna"
+          ],
+          "answer": 0,
+          "why": "The IMF and the World Bank both have their headquarters in Washington DC."
+        },
+        {
+          "q": "In which year was the Reserve Bank of India set up?",
+          "options": [
+            "1934",
+            "1947",
+            "1949",
+            "1955",
+            "1935"
+          ],
+          "answer": 4,
+          "why": "The RBI started work on 1 April 1935. The RBI Act was passed in 1934, and the bank was nationalised in 1949."
+        },
+        {
+          "q": "Where is the secretariat of SAARC?",
+          "options": [
+            "Dhaka",
+            "New Delhi",
+            "Colombo",
+            "Kathmandu",
+            "Thimphu"
+          ],
+          "answer": 3,
+          "why": "The SAARC secretariat is in Kathmandu, Nepal."
+        },
+        {
+          "q": "Which organisation publishes the Human Development Report?",
+          "options": [
+            "World Bank",
+            "IMF",
+            "World Economic Forum",
+            "UNESCO",
+            "UNDP"
+          ],
+          "answer": 4,
+          "why": "The United Nations Development Programme publishes the Human Development Report."
+        },
+        {
+          "q": "Where is the headquarters of Bank of Baroda?",
+          "options": [
+            "Mumbai",
+            "Vadodara",
+            "Ahmedabad",
+            "Pune",
+            "Bengaluru"
+          ],
+          "answer": 1,
+          "why": "Bank of Baroda has its headquarters in Vadodara, Gujarat. Its corporate office in Mumbai is the trap."
+        },
+        {
+          "q": "World Environment Day is observed on which date?",
+          "options": [
+            "5 June",
+            "22 April",
+            "22 March",
+            "16 September",
+            "21 March"
+          ],
+          "answer": 0,
+          "why": "World Environment Day is 5 June. Earth Day is 22 April and World Water Day is 22 March."
+        },
+        {
+          "q": "Which article of the Constitution gives the right to constitutional remedies?",
+          "options": [
+            "Article 14",
+            "Article 32",
+            "Article 19",
+            "Article 21",
+            "Article 44"
+          ],
+          "answer": 1,
+          "why": "Article 32 lets you move the Supreme Court to enforce fundamental rights."
+        },
+        {
+          "q": "What is the full form of NEFT?",
+          "options": [
+            "National Electronic Fast Transfer",
+            "National Exchange of Funds and Transfers",
+            "Net Electronic Funds Transfer",
+            "National Electronic Funds Transfer",
+            "National Electronic Finance Transaction"
+          ],
+          "answer": 3,
+          "why": "NEFT stands for National Electronic Funds Transfer, a payment system run by the RBI."
+        }
+      ]
+    }
+  ]
+}

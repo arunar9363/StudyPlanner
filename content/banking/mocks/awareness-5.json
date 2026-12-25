@@ -1,0 +1,516 @@
+{
+  "id": "awareness-5",
+  "title": "Banking Awareness Mock 5",
+  "subject": "Banking awareness",
+  "level": "Mains",
+  "minutes": 20,
+  "count": 40,
+  "about": "Forty stand-alone Mains level questions, eight from each part of the syllabus, with recent rule changes and the concepts behind them.",
+  "groups": [
+    {
+      "topic": "Banking fundamentals",
+      "questions": [
+        {
+          "q": "Which committee on the financial system, in its 1991 report, advised cutting the Statutory Liquidity Ratio and bringing in prudential norms for banks?",
+          "options": [
+            "Rangarajan Committee",
+            "Nachiket Mor Committee",
+            "Raghuram Rajan Committee",
+            "Tarapore Committee",
+            "Narasimham Committee"
+          ],
+          "answer": 4,
+          "why": "The first Narasimham Committee shaped the bank reforms of the 1990s. The Tarapore Committee dealt with capital account convertibility."
+        },
+        {
+          "q": "Meera proves to the RBI Ombudsman that a mistake by her bank caused her a loss of Rs 18 lakh. She also claims Rs 5 lakh for her time and harassment. Under the Integrated Ombudsman Scheme of 2026, what is the most the Ombudsman can award in all?",
+          "options": [
+            "Rs 19 lakh",
+            "Rs 33 lakh",
+            "Rs 23 lakh",
+            "Rs 20 lakh",
+            "Rs 21 lakh"
+          ],
+          "answer": 4,
+          "why": "The 2026 scheme allows up to Rs 30 lakh for consequential loss, so the full Rs 18 lakh can be given. For time, expenses and harassment the cap is Rs 3 lakh. The total is Rs 21 lakh. The old caps of the 2021 scheme were Rs 20 lakh and Rs 1 lakh."
+        },
+        {
+          "q": "Which subsidiary of the State Bank of India works as a primary dealer in government securities?",
+          "options": [
+            "SBI Funds Management Limited",
+            "SBI Capital Markets Limited",
+            "SBI Cards and Payment Services Limited",
+            "SBI DFHI Limited",
+            "SBI Global Factors Limited"
+          ],
+          "answer": 3,
+          "why": "SBI DFHI buys and trades government securities as a primary dealer. The name comes from the Discount and Finance House of India, which merged with SBI Gilts."
+        },
+        {
+          "q": "Compare payments banks and small finance banks. I. A payments bank can open a subsidiary to run a loan business. II. A small finance bank cannot lend to its own promoters. III. Both must keep the Cash Reserve Ratio with the RBI. Which of the statements is/are correct?",
+          "options": [
+            "Only I and III",
+            "Only I",
+            "Only I and II",
+            "I, II and III",
+            "Only II and III"
+          ],
+          "answer": 4,
+          "why": "A payments bank is not allowed to set up a subsidiary for non-banking financial business. A small finance bank cannot take exposure to its promoters or major shareholders, and every scheduled bank keeps CRR."
+        },
+        {
+          "q": "Assume the end-of-day balance limit in a payments bank is Rs 2 lakh. Ganesh has Rs 1,90,000 in his account and receives Rs 40,000 in the evening. He has linked a savings account in a partner bank for extra money. What happens at the end of the day?",
+          "options": [
+            "Rs 40,000 is moved to the partner bank account",
+            "Rs 30,000 is moved to the partner bank account",
+            "Rs 30,000 is given to him as a loan",
+            "The account is closed for crossing the limit",
+            "Rs 2,30,000 stays in the payments bank"
+          ],
+          "answer": 1,
+          "why": "The balance becomes Rs 2,30,000. The part above Rs 2 lakh, which is Rs 30,000, is swept to the linked account in another bank."
+        },
+        {
+          "q": "Which description fits the Indian Banks' Association, formed in 1946?",
+          "options": [
+            "A court that hears loan recovery cases",
+            "A voluntary body that represents banks in India",
+            "A statutory regulator of banks",
+            "A government department for bank staff",
+            "A subsidiary of the RBI for deposit insurance"
+          ],
+          "answer": 1,
+          "why": "The IBA is an association of member banks with its office in Mumbai. It coordinates and advises, for example in wage talks, but it does not regulate banks."
+        },
+        {
+          "q": "Rumours make depositors of a sound bank rush to withdraw money. Its assets are good but it has little cash, and other banks will not lend to it. The RBI gives it money against good securities. Which role is the RBI playing?",
+          "options": [
+            "Custodian of foreign exchange",
+            "Banker to the Government",
+            "Lender of last resort",
+            "Debt manager of the Government",
+            "Issuer of currency"
+          ],
+          "answer": 2,
+          "why": "The RBI lends when a sound bank has no other source. This stops panic from spreading. It is meant for a shortage of cash, not for a bank whose losses are bigger than its capital."
+        },
+        {
+          "q": "Read these statements about the National Bank for Financing Infrastructure and Development (NaBFID). I. It was set up under an Act of 2021. II. The RBI regulates it as an All India Financial Institution. III. Its main work is giving crop loans through village societies. Which of the statements is/are correct?",
+          "options": [
+            "Only II and III",
+            "Only I",
+            "Only I and II",
+            "I, II and III",
+            "Only I and III"
+          ],
+          "answer": 2,
+          "why": "NaBFID was created by the NaBFID Act, 2021 to give long-term finance for infrastructure, and it is the fifth All India Financial Institution under the RBI. Farm credit is the field of NABARD."
+        }
+      ]
+    },
+    {
+      "topic": "Monetary policy and banking regulation",
+      "questions": [
+        {
+          "q": "The RBI reviewed its liquidity management framework in September 2025. Which rate did it keep as the operating target of monetary policy?",
+          "options": [
+            "91-day treasury bill rate",
+            "Yield on the 10-year government bond",
+            "Marginal cost of funds based lending rate",
+            "Weighted average call rate",
+            "Weighted average lending rate"
+          ],
+          "answer": 3,
+          "why": "The RBI manages liquidity so that the weighted average rate in the overnight call market stays close to the repo rate. This is the first step of transmission."
+        },
+        {
+          "q": "A commercial bank checks its loans for the weaker sections sub-target under the Priority Sector Lending Directions of 2025. Which of these loans counts?",
+          "options": [
+            "A loan of Rs 2 crore to a farming company",
+            "A loan of Rs 1.8 lakh to an individual woman who runs a tailoring shop",
+            "A loan of Rs 5 crore to build a private hospital",
+            "A loan of Rs 20 lakh to a salaried man for his son's study abroad",
+            "A loan of Rs 20 crore to a medium-sized steel unit"
+          ],
+          "answer": 1,
+          "why": "Loans up to Rs 2 lakh to individual women count under weaker sections for commercial banks. The others may be priority sector loans at best, but size or type keeps them out of this sub-target."
+        },
+        {
+          "q": "The new Consumer Price Index series first released in February 2026 uses which base year?",
+          "options": [
+            "2011-12",
+            "2020",
+            "2024",
+            "2022-23",
+            "2012"
+          ],
+          "answer": 2,
+          "why": "The new series has 2024 as 100 and took the place of the 2012 series. The year 2022-23 is the base of the new GDP series."
+        },
+        {
+          "q": "Read these statements about the priority sector rules of 2025. I. The total target for Urban Cooperative Banks is 60 per cent. II. A bank loan to a medium enterprise can never count as priority sector. III. The overall target of small finance banks was reduced to 60 per cent from 2025-26. Which of the statements is/are correct?",
+          "options": [
+            "Only II and III",
+            "Only I and III",
+            "Only I",
+            "Only I and II",
+            "I, II and III"
+          ],
+          "answer": 1,
+          "why": "Both kinds of banks have a 60 per cent total target. Loans to micro, small and medium enterprises all count when the guidelines are met, though only micro enterprises have a separate 7.5 per cent sub-target."
+        },
+        {
+          "q": "A large company's term loan is a standard asset. The company is in financial trouble, so the bank gives it two more years to repay. No special RBI relief applies. How is the loan classified straight after this restructuring?",
+          "options": [
+            "Doubtful",
+            "Standard",
+            "Loss",
+            "Substandard",
+            "Special Mention Account"
+          ],
+          "answer": 3,
+          "why": "When terms are eased because the borrower is in financial difficulty, a standard loan is normally downgraded at once to substandard. It can be upgraded after satisfactory repayment."
+        },
+        {
+          "q": "A bank can file a recovery case in a Debts Recovery Tribunal only when the amount due is at least",
+          "options": [
+            "Rs 20 lakh",
+            "Rs 10 lakh",
+            "Rs 50 lakh",
+            "Rs 1 lakh",
+            "Rs 1 crore"
+          ],
+          "answer": 0,
+          "why": "The limit was raised from Rs 10 lakh to Rs 20 lakh in 2018. The figure of Rs 1 crore is the minimum default for a corporate insolvency case."
+        },
+        {
+          "q": "A bank has given 30 per cent of all its loans to textile mills. A sudden fall in demand hurts the whole textile industry and many of these loans go bad together. Which risk has the bank ignored most?",
+          "options": [
+            "Exchange rate risk",
+            "Settlement risk",
+            "Legal risk",
+            "Operational risk",
+            "Credit concentration risk"
+          ],
+          "answer": 4,
+          "why": "Too much lending to one industry or group is concentration risk, a part of credit risk. Banks control it with exposure limits and by spreading loans."
+        },
+        {
+          "q": "Read these statements about the expected credit loss method that commercial banks start from 1 April 2027. I. The 90-day rule for calling a loan an NPA is dropped. II. A bank sets aside money for losses it expects, not only for losses that have already shown up. III. A loan whose credit risk has risen a lot can need a higher provision even before it turns NPA. Which of the statements is/are correct?",
+          "options": [
+            "Only I",
+            "Only II and III",
+            "Only I and II",
+            "I, II and III",
+            "Only I and III"
+          ],
+          "answer": 1,
+          "why": "The method looks ahead and puts loans in stages. A loan with much higher risk moves to a stage where losses for its full life are covered. The 90-day NPA rule stays."
+        }
+      ]
+    },
+    {
+      "topic": "Indian economy and financial markets",
+      "questions": [
+        {
+          "q": "The Sensex and the Nifty 50 are both calculated by which method?",
+          "options": [
+            "Equal weight to every share",
+            "Total number of shares issued",
+            "Total sales of the companies",
+            "Free-float market capitalisation",
+            "Simple average of share prices"
+          ],
+          "answer": 3,
+          "why": "Only shares that are free to trade are counted, so holdings of promoters are left out. A company with a larger free-float value has a larger weight."
+        },
+        {
+          "q": "A bank borrows Rs 100 crore in the call money market for one day at 5.84 per cent a year. Taking 365 days in a year, how much interest does it pay?",
+          "options": [
+            "Rs 16,000",
+            "Rs 16 lakh",
+            "Rs 1.6 lakh",
+            "Rs 5.84 lakh",
+            "Rs 58,400"
+          ],
+          "answer": 2,
+          "why": "Interest for a year = 5.84 per cent of 100 crore = Rs 5.84 crore. For one day it is 5.84 crore / 365 = Rs 1,60,000."
+        },
+        {
+          "q": "In which type of budget must every department justify each rupee afresh, without taking last year's spending as the starting point?",
+          "options": [
+            "Zero-based budget",
+            "Vote on account",
+            "Balanced budget",
+            "Performance budget",
+            "Supplementary budget"
+          ],
+          "answer": 0,
+          "why": "A zero-based budget starts from zero every year. A vote on account only gives the government money for a few months until the full budget is passed."
+        },
+        {
+          "q": "Read these statements about government borrowing. I. The RBI regularly buys new bonds directly from the Centre in the primary auction. II. State governments sell their bonds in auctions run by the RBI. III. Dated securities of the Centre have a maturity of more than one year. Which of the statements is/are correct?",
+          "options": [
+            "Only I and II",
+            "Only I and III",
+            "Only I",
+            "Only II and III",
+            "I, II and III"
+          ],
+          "answer": 3,
+          "why": "The RBI manages the debt of the Centre and the states and runs these auctions, and dated securities are long-term. Since April 2006 the fiscal responsibility law bars the RBI from buying in the primary market, except in special cases."
+        },
+        {
+          "q": "A farmer uses no bought inputs and sells wheat to a miller for Rs 100. The miller makes flour and sells it to a baker for Rs 160. The baker sells bread to families for Rs 260. How much do these sales add to GDP?",
+          "options": [
+            "Rs 260",
+            "Rs 520",
+            "Rs 420",
+            "Rs 100",
+            "Rs 160"
+          ],
+          "answer": 0,
+          "why": "Add only the value added at each stage: 100 + 60 + 100 = Rs 260. This equals the price of the final good. Adding all three sales gives 520 and counts the wheat and flour more than once."
+        },
+        {
+          "q": "Which term best describes the exchange rate system that India follows?",
+          "options": [
+            "Fixed rate linked to gold",
+            "Fixed peg to the US dollar",
+            "Free float with no action by the central bank",
+            "Currency board",
+            "Managed float"
+          ],
+          "answer": 4,
+          "why": "Demand and supply decide the value of the rupee, and the RBI steps in to reduce sharp swings. It does not defend a fixed rate."
+        },
+        {
+          "q": "Imran buys shares of a listed company worth Rs 5 lakh on the National Stock Exchange from another investor. Leaving out charges, how much of this money goes to the company?",
+          "options": [
+            "Rs 2.5 lakh",
+            "Only the premium over the face value",
+            "Nothing",
+            "Rs 5 lakh",
+            "Only the face value of the shares"
+          ],
+          "answer": 2,
+          "why": "This is a trade in the secondary market, so the money goes to the investor who sold. A company gets money only when it issues new shares in the primary market."
+        },
+        {
+          "q": "Read these statements about growth and development. I. Economic growth means a rise in output, while development also covers health, education and quality of life. II. Nominal GDP can rise even if the country produces no more goods than before. III. Real GDP is measured at the prices of a base year. Which of the statements is/are correct?",
+          "options": [
+            "Only II and III",
+            "Only I and III",
+            "Only I and II",
+            "Only I",
+            "I, II and III"
+          ],
+          "answer": 4,
+          "why": "All three are right. Nominal GDP uses current prices, so a rise in prices alone lifts it. That is why growth is measured with real GDP."
+        }
+      ]
+    },
+    {
+      "topic": "Banking laws and digital banking",
+      "questions": [
+        {
+          "q": "Chip-based debit and credit cards follow a global standard called EMV. What do the three letters stand for?",
+          "options": [
+            "Electronic Money Verification",
+            "Electronic Merchant Voucher",
+            "Europay, Mastercard and Visa",
+            "Encrypted Magnetic Value",
+            "Embedded Mobile Validation"
+          ],
+          "answer": 2,
+          "why": "The standard is named after the three companies that made it. An EMV chip creates a new code for each payment, so a copied card is of little use."
+        },
+        {
+          "q": "A cheque is payable to \"Ramesh or order\". Ramesh wants to transfer it to Pooja so that she becomes its holder. What must he do?",
+          "options": [
+            "Cancel the crossing and hand it over",
+            "Get a new signature from the person who issued it",
+            "Only hand over the cheque",
+            "Get the paying bank to accept the cheque first",
+            "Sign on the back in favour of Pooja and hand over the cheque"
+          ],
+          "answer": 4,
+          "why": "An order cheque passes by endorsement and delivery together. A bearer cheque passes by delivery alone."
+        },
+        {
+          "q": "Which pair must a customer give to withdraw cash through the Aadhaar Enabled Payment System?",
+          "options": [
+            "UPI ID and UPI PIN",
+            "IFSC and a transaction password",
+            "Debit card and PIN",
+            "Aadhaar number and a biometric such as a fingerprint",
+            "Cheque and a specimen signature"
+          ],
+          "answer": 3,
+          "why": "AePS needs the name of the bank, the Aadhaar number and a live biometric. No card or PIN is needed, which helps in villages served by Business Correspondents."
+        },
+        {
+          "q": "Read these statements about the RBI rules on authentication of digital payments that apply from 1 April 2026. I. A digital payment normally needs at least two different factors of authentication. II. When the card is not physically present, at least one factor must be created or proven afresh for that payment. III. OTP by SMS is banned as a factor. Which of the statements is/are correct?",
+          "options": [
+            "Only I and III",
+            "Only I and II",
+            "Only I",
+            "Only II and III",
+            "I, II and III"
+          ],
+          "answer": 1,
+          "why": "Two factors are the rule, and one must be dynamic for payments other than card-present ones. SMS OTP is still allowed, but banks can now use other methods too, such as an app token or biometrics."
+        },
+        {
+          "q": "Neha takes a digital loan of Rs 20,000 and changes her mind the next morning. The cooling-off period in her loan papers is still open. What does she have to pay to leave the loan?",
+          "options": [
+            "The principal and the proportionate annual percentage rate, with no penalty",
+            "The full interest for the loan period",
+            "Only half of the principal",
+            "The principal and the interest for one full year",
+            "The principal and a penalty of one EMI"
+          ],
+          "answer": 0,
+          "why": "RBI rules on digital lending give a borrower a cooling-off period to exit without penalty. The lender may keep a reasonable one-time processing fee if the Key Fact Statement says so."
+        },
+        {
+          "q": "To help customers spot fake websites, the RBI asked banks to move to a special internet domain by 31 October 2025. Which one?",
+          "options": [
+            ".bank.in",
+            ".fin.in",
+            ".banking.com",
+            ".gov.in",
+            ".rbi.in"
+          ],
+          "answer": 0,
+          "why": "Only regulated banks can get a .bank.in address, so it is harder for a fraudster to copy. The domain .fin.in is planned for other financial firms."
+        },
+        {
+          "q": "Under the RBI rules in force since 1 April 2026, a loan against gold ornaments for household needs can go up to 85 per cent of the value when the loan is up to Rs 2.5 lakh. Usha's ornaments are valued at Rs 2,80,000. What is the most she can borrow?",
+          "options": [
+            "Rs 2,80,000",
+            "Rs 2,50,000",
+            "Rs 2,38,000",
+            "Rs 2,24,000",
+            "Rs 2,10,000"
+          ],
+          "answer": 2,
+          "why": "85 per cent of 2,80,000 = Rs 2,38,000, and this is within the Rs 2.5 lakh slab. The cap falls to 80 per cent for loans above Rs 2.5 lakh and up to Rs 5 lakh, and to 75 per cent above that."
+        },
+        {
+          "q": "Read these statements about the Banking Laws (Amendment) Act, 2025. I. It raised the limit for \"substantial interest\" from Rs 5 lakh to Rs 2 crore. II. It raised the longest term of a director of a cooperative bank from 8 to 10 years, leaving out the chairman and whole-time directors. III. It ended the need for a bank to have a licence from the RBI. Which of the statements is/are correct?",
+          "options": [
+            "Only I",
+            "Only II and III",
+            "Only I and III",
+            "Only I and II",
+            "I, II and III"
+          ],
+          "answer": 3,
+          "why": "The old limit of Rs 5 lakh dated from the 1960s. The Act also changed the rules on nomination and unclaimed shares, but a bank still needs an RBI licence."
+        }
+      ]
+    },
+    {
+      "topic": "Government policies and economic development",
+      "questions": [
+        {
+          "q": "Which ministry runs the rural part of Pradhan Mantri Awas Yojana, called PMAY-Gramin?",
+          "options": [
+            "Ministry of Rural Development",
+            "Ministry of Housing and Urban Affairs",
+            "Ministry of Panchayati Raj",
+            "Ministry of Jal Shakti",
+            "Ministry of Finance"
+          ],
+          "answer": 0,
+          "why": "PMAY-Gramin replaced the Indira Awaas Yojana in 2016 and is under the Ministry of Rural Development. The urban part is under the Ministry of Housing and Urban Affairs."
+        },
+        {
+          "q": "India's national Multidimensional Poverty Index gives weights to 12 indicators and uses a cut-off of one-third. The Yadav family is deprived in indicators that carry 40 per cent of the total weight. How is it counted?",
+          "options": [
+            "Poor only if its income is also below the poverty line",
+            "Outside the index, because it covers only cities",
+            "Poor only if it is deprived in all 12 indicators",
+            "Not poor, because the figure is below 50 per cent",
+            "Multidimensionally poor"
+          ],
+          "answer": 4,
+          "why": "A household is counted as poor when its weighted deprivation is one-third or more. At 40 per cent the family crosses the cut-off. The index does not use income."
+        },
+        {
+          "q": "The agreement to create the New Development Bank was signed at the BRICS summit of 2014. In which city was that summit held?",
+          "options": [
+            "Ufa",
+            "Fortaleza",
+            "Durban",
+            "Xiamen",
+            "Goa"
+          ],
+          "answer": 1,
+          "why": "The leaders signed it in Fortaleza, Brazil, in July 2014. The bank then opened its headquarters in Shanghai in 2015."
+        },
+        {
+          "q": "Read these statements about the Asian Development Bank. I. It was founded in 1944 at Bretton Woods. II. India is its largest shareholder. III. Every one of its presidents so far, up to 2026, has been from Japan. Which of the statements is/are correct?",
+          "options": [
+            "Only I and III",
+            "I, II and III",
+            "Only II and III",
+            "Only III",
+            "Only I and II"
+          ],
+          "answer": 3,
+          "why": "All its presidents have been Japanese. The bank was founded in 1966, while the 1944 Bretton Woods meeting created the IMF and the World Bank. Japan and the United States are the largest shareholders, and India comes well below them."
+        },
+        {
+          "q": "Assume the yearly deposit limit for the Public Provident Fund is Rs 1.5 lakh. Arvind has put Rs 1 lakh in his own account this year. He is also the guardian for his minor daughter's account. How much can he put in her account this year?",
+          "options": [
+            "Rs 50,000",
+            "Nothing, because a minor cannot have such an account",
+            "Rs 1 lakh",
+            "Rs 1.5 lakh",
+            "Rs 2.5 lakh"
+          ],
+          "answer": 0,
+          "why": "The yearly limit covers a person's own account and the account he opens for a minor together. So 1.5 lakh - 1 lakh = Rs 50,000 is left."
+        },
+        {
+          "q": "The strategic sale of which public sector company to a Tata group firm was completed in January 2022?",
+          "options": [
+            "Bharat Earth Movers Limited",
+            "Bharat Petroleum Corporation",
+            "Air India",
+            "Container Corporation of India",
+            "Shipping Corporation of India"
+          ],
+          "answer": 2,
+          "why": "Air India went to Talace, a company of the Tata group, along with management control. This makes it privatisation and not only a sale of a minority stake."
+        },
+        {
+          "q": "One bank is given charge of a district. It calls meetings of all banks there and prepares the yearly credit plan of the district. Under which arrangement does it work?",
+          "options": [
+            "Sponsor bank system for rural banks",
+            "Lead Bank Scheme",
+            "Banking Ombudsman scheme",
+            "Consortium lending",
+            "Correspondent banking"
+          ],
+          "answer": 1,
+          "why": "The Lead Bank Scheme began in 1969, after the Gadgil Study Group and the Nariman Committee. A sponsor bank, by contrast, holds capital in a Regional Rural Bank."
+        },
+        {
+          "q": "Read these statements about insurance in India. I. Shares of LIC have been listed on the stock exchanges since May 2022. II. A law passed by Parliament in December 2025 allowed foreign investment in insurers to go up from 74 per cent to 100 per cent. III. LIC is outside the supervision of IRDAI. Which of the statements is/are correct?",
+          "options": [
+            "Only I and II",
+            "Only II and III",
+            "Only I and III",
+            "Only I",
+            "I, II and III"
+          ],
+          "answer": 0,
+          "why": "LIC was listed in May 2022, and the 2025 amendment raised the foreign investment limit to 100 per cent. LIC works under its own Act of 1956, but IRDAI still regulates it as an insurer."
+        }
+      ]
+    }
+  ]
+}

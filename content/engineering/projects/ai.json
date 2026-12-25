@@ -1,0 +1,92 @@
+[
+  {
+    "level": "Beginner",
+    "title": "Shop review sorter",
+    "brief": "A small restaurant or shop has hundreds of reviews and no time to read them. Build a command line tool that reads reviews from a CSV file, sorts each one by topic and mood, and writes a weekly summary for the owner. You practise Python, files, Pydantic, a model call and a first fair test. Cost: free with a small local model, or a very small amount with an API.",
+    "steps": [
+      "Create a uv project. Write 100 short sample reviews in English, Hindi and Hinglish, or use your own shop's reviews with names removed.",
+      "Label 60 reviews by hand: topic (food, delivery, price, staff, other) and mood (good, bad, mixed). Keep these labels in a separate file.",
+      "Load the CSV with Python. Skip empty rows, remove exact copies and count how many rows you skipped.",
+      "Before using a model, write a simple keyword version. Measure how many of the 60 labels it gets right.",
+      "Write a Pydantic model for the result, then use ask_json to label each review. Improve the prompt with only 20 of the labelled reviews.",
+      "Test the final prompt on the other 40. Compare it with the keyword version and read every mistake.",
+      "Create a report: number of reviews for each topic, the three most common problems, and two example reviews for each. Count in Python, not with the model."
+    ],
+    "done": [
+      "The program reads a CSV with an empty row and a copied row without stopping.",
+      "The README shows the score of the keyword version and the model on the same 40 unseen reviews.",
+      "The counts in the report add up to the number of valid reviews.",
+      "No API key, customer name or phone number is in the repository."
+    ],
+    "stretch": "Compare a small local model through Ollama with your API model on the same 40 reviews. Report score, time and cost."
+  },
+  {
+    "level": "Intermediate",
+    "title": "Bill photos to a clean ledger",
+    "brief": "A kirana shop owner types supplier bills into a sheet every night. Build a small app that reads a bill photo, checks the numbers, lets a person correct them and saves the result. You practise structured output, image input, SQL and human checking. Cost: a few paid image calls, or none if you use a local vision model.",
+    "steps": [
+      "Collect 30 bill photos with permission and hide private details, or design and print your own sample bills. Write the correct values in a CSV file.",
+      "Measure the old way first: type five bills by hand and note the minutes and mistakes.",
+      "Create SQLite tables for bills and bill lines. Store money as whole paise, and add a unique rule for supplier plus bill number.",
+      "Use a Pydantic model and a vision call to read each photo. Allow null for values that cannot be read.",
+      "Write code checks: lines and tax equal the total, the date is valid, and the bill was not saved before.",
+      "Build a simple review page with FastAPI and HTML. Show the photo beside the fields, and mark the problems found by your checks.",
+      "Save only after a person confirms. Keep both the first model value and the corrected value.",
+      "Test all 30 bills. Report the score for each field and how many wrong bills reached the ledger without a warning."
+    ],
+    "done": [
+      "A bill with a wrong total is marked before it can be saved.",
+      "Saving the same bill twice does not create a second row.",
+      "The report shows accuracy for each field and the average seconds for a person to check one bill.",
+      "Every saved row can be traced back to its photo and to the person who confirmed it.",
+      "A blurred photo leads to empty fields and a request for help, not to invented numbers."
+    ],
+    "stretch": "Export a monthly sheet by supplier, and use saved corrections to find the one bill layout that causes the most mistakes."
+  },
+  {
+    "level": "Advanced",
+    "title": "College notice helper with sources",
+    "brief": "Students ask the same questions about fees, exams and hostels, while the answers sit in long PDF notices. Build a RAG helper that answers from official notices, shows the page, and says when it does not know. You practise chunking, hybrid search, evals, permissions and streaming. Cost: free tools for storage and search, and a small amount for model calls if you do not run a local model.",
+    "steps": [
+      "Collect 20 public notices from your college website, or write realistic sample notices. Record title, date, department and who may read each one.",
+      "Write 80 test questions with the correct answer and page. Include 15 that the notices cannot answer, and some in Hinglish.",
+      "Clean the text, cut it into chunks, create embeddings and store them in PostgreSQL with pgvector. Mark old notices that a newer one replaces.",
+      "Build keyword search first and measure if the right page is in the top five. Add vector search, join both lists, and measure again.",
+      "Write the answer step. Each answer must name its notice and page, and code must check that the named page was really retrieved.",
+      "Add user types such as student and staff. Filter by permission inside the SQL query, before the model sees any text.",
+      "Serve it with FastAPI and stream the answer. Add a limit for each user and a button to report a wrong answer.",
+      "Run the whole test set after each change, and write one page about what helped and what did not."
+    ],
+    "done": [
+      "The report shows retrieval and answer scores separately on the same 80 questions.",
+      "At least 12 of the 15 questions without an answer get a clear I do not know.",
+      "A student account can never receive text from a staff notice, and a test proves it.",
+      "When two notices disagree, the newer valid one is used.",
+      "The user sees the first words before the full answer is ready, and every answer links to its page."
+    ],
+    "stretch": "Create an MCP server with one read-only search tool over the public notices, so students can use it from other AI apps."
+  },
+  {
+    "level": "Expert",
+    "title": "Capstone: tiffin support desk",
+    "brief": "A tiffin service gets hundreds of messages about menus, late food, holidays and refunds. Build a support assistant that answers from company rules, looks up orders with tools, proposes refunds for a person to approve, and is watched in production. This joins the whole course. Use made-up customers and orders. Build most of it with a fake or local model, so that paid calls stay few.",
+    "steps": [
+      "Write one page with the user, the problem, a success target, a cost limit and three things that must never happen. Prepare 40 sample customers, 200 orders and 10 pages of rules.",
+      "Create 120 test cases: rule questions, order questions, refunds, unclear messages, other languages, and at least 20 attacks or attempts to see another customer's data. Keep 40 cases hidden until the end.",
+      "Build retrieval over the company rules with sources. Measure it alone before you add anything else.",
+      "Add typed tools: get_order, get_menu and propose_refund. Take the customer ID from the login, set limits on steps and cost, and build a staff page for approval.",
+      "Join everything with a simple router: rules go to retrieval, orders go to tools, serious or unclear cases go to a person. Use an agent loop only where the next step is truly unknown.",
+      "Run evals automatically on every change. Block a release if quality falls or any safety case fails.",
+      "Pack the API with Docker, deploy it with https, login, rate limits and a spending limit, and add traces with prompt version, time, tokens and cost. Mask private data in them.",
+      "Release a second version to one tenth of test users. Turn off the main model, watch the backup work, then return to the old version. Finally write the README with results and limits."
+    ],
+    "done": [
+      "One command runs all evals and prints scores for retrieval, tools, final answers, safety and cost.",
+      "No test case shows another customer's data, and no refund is completed without a staff approval record.",
+      "For any wrong answer, you can open its trace and name the step that caused it.",
+      "With the main model turned off, users get a backup answer or a clear message, never an endless wait.",
+      "A stranger can open the live demo, follow the README on a new computer and see the hidden-set results and known limits."
+    ],
+    "stretch": "Run a pilot with five people for one week, turn their ten most useful corrections into tests, and publish a second report that shows what improved."
+  }
+]

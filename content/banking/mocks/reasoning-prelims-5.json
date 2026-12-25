@@ -1,0 +1,481 @@
+{
+  "id": "reasoning-prelims-5",
+  "title": "Reasoning Prelims Mock 5",
+  "subject": "Reasoning",
+  "level": "Prelims",
+  "minutes": 20,
+  "count": 35,
+  "about": "Copies the 2026 Prelims mix of month and date, square table and a row that faces both ways, with \"only a few\" syllogisms, coding, inequality and short direction questions.",
+  "groups": [
+    {
+      "topic": "Month based puzzle",
+      "passage": "Eight people, Ambika, Brijesh, Chandni, Dhruv, Ekansh, Fatima, Gautam and Hina, have meetings on two dates, the 9th and the 22nd, of four months of the same year: March, April, July and September. Only one person has a meeting on each date. Count only these eight dates when a clue says before, after, immediately or between. Hina has her meeting on the 22nd of a month that has 31 days. Exactly three people have their meetings between Hina and Chandni. As many people have their meetings before Fatima as after Hina. Fatima and Ambika have their meetings on the same date of different months. Dhruv has his meeting before Brijesh, in a month that has 30 days. Brijesh has his meeting immediately before Ekansh. Gautam has his meeting before Ambika.",
+      "questions": [
+        {
+          "q": "Who has a meeting on 22 March?",
+          "options": [
+            "Chandni",
+            "Gautam",
+            "Dhruv",
+            "Fatima",
+            "Hina"
+          ],
+          "answer": 0,
+          "why": "The order is 9 March Gautam, 22 March Chandni, 9 April Fatima, 22 April Dhruv, 9 July Ambika, 22 July Hina, 9 September Brijesh, 22 September Ekansh. Hina can be on 22 March or 22 July. If she were on 22 March, Fatima would be on 9 September, and Dhruv, Brijesh, Ekansh, Gautam and Ambika could not all be placed as the clues say. So Hina is on 22 July and Chandni on 22 March."
+        },
+        {
+          "q": "When does Ambika have her meeting?",
+          "options": [
+            "9 March",
+            "9 September",
+            "22 July",
+            "9 April",
+            "9 July"
+          ],
+          "answer": 4,
+          "why": "The order is 9 March Gautam, 22 March Chandni, 9 April Fatima, 22 April Dhruv, 9 July Ambika, 22 July Hina, 9 September Brijesh, 22 September Ekansh. Fatima is on 9 April, so Ambika is also on the 9th of a month. She comes after Gautam, and Brijesh and Ekansh take September, so she is on 9 July."
+        },
+        {
+          "q": "How many people have their meetings between Fatima and Ekansh?",
+          "options": [
+            "Two",
+            "Four",
+            "Three",
+            "Five",
+            "One"
+          ],
+          "answer": 1,
+          "why": "The order is 9 March Gautam, 22 March Chandni, 9 April Fatima, 22 April Dhruv, 9 July Ambika, 22 July Hina, 9 September Brijesh, 22 September Ekansh. Dhruv, Ambika, Hina and Brijesh have their meetings between them, so four people."
+        },
+        {
+          "q": "Four of the following five are alike in a certain way based on the arrangement and so form a group. Which one does not belong to the group?",
+          "options": [
+            "Chandni",
+            "Dhruv",
+            "Hina",
+            "Brijesh",
+            "Ekansh"
+          ],
+          "answer": 3,
+          "why": "The order is 9 March Gautam, 22 March Chandni, 9 April Fatima, 22 April Dhruv, 9 July Ambika, 22 July Hina, 9 September Brijesh, 22 September Ekansh. Chandni, Dhruv, Hina and Ekansh have their meetings on the 22nd. Brijesh has his on the 9th."
+        },
+        {
+          "q": "Which of the following statements is true?",
+          "options": [
+            "Gautam and Chandni have their meetings in the same month",
+            "Dhruv has his meeting after Ambika",
+            "Only one person has a meeting after Hina",
+            "Brijesh has his meeting in July",
+            "Fatima has her meeting immediately before Ambika"
+          ],
+          "answer": 0,
+          "why": "The order is 9 March Gautam, 22 March Chandni, 9 April Fatima, 22 April Dhruv, 9 July Ambika, 22 July Hina, 9 September Brijesh, 22 September Ekansh. Gautam and Chandni both have their meetings in March. Each of the other statements breaks this order."
+        }
+      ]
+    },
+    {
+      "topic": "Square seating arrangement",
+      "passage": "Eight people, Iqbal, Juhi, Karan, Lata, Madhav, Nisha, Oviya and Parth, sit around a square table. Four of them sit at the corners and the other four sit in the middle of the sides. Those at the corners face the centre. Those in the middle of the sides face outside, away from the centre. Juhi and Lata both sit at corners. Madhav sits third to the left of Juhi. Karan sits exactly opposite Iqbal. Parth sits second to the right of Karan. Nisha sits second to the right of Lata. Oviya is not an immediate neighbour of Karan.",
+      "questions": [
+        {
+          "q": "Who sits exactly opposite Juhi?",
+          "options": [
+            "Oviya",
+            "Madhav",
+            "Lata",
+            "Karan",
+            "Nisha"
+          ],
+          "answer": 4,
+          "why": "Going clockwise from a corner, the order is Lata, Parth, Juhi, Iqbal, Oviya, Madhav, Nisha, Karan. Lata, Juhi, Oviya and Nisha are at the corners. Nisha is four seats from Juhi, at the opposite corner."
+        },
+        {
+          "q": "Who sits to the immediate right of Oviya?",
+          "options": [
+            "Madhav",
+            "Nisha",
+            "Iqbal",
+            "Juhi",
+            "Parth"
+          ],
+          "answer": 2,
+          "why": "Going clockwise from a corner, the order is Lata, Parth, Juhi, Iqbal, Oviya, Madhav, Nisha, Karan. Lata, Juhi, Oviya and Nisha are at the corners. Oviya faces the centre, so her right is anticlockwise. The next seat that way is taken by Iqbal."
+        },
+        {
+          "q": "What is the position of Lata with respect to Iqbal?",
+          "options": [
+            "Second to the left",
+            "Third to the right",
+            "Second to the right",
+            "Third to the left",
+            "Fourth to the left"
+          ],
+          "answer": 3,
+          "why": "Going clockwise from a corner, the order is Lata, Parth, Juhi, Iqbal, Oviya, Madhav, Nisha, Karan. Lata, Juhi, Oviya and Nisha are at the corners. Iqbal faces outside, so his left is anticlockwise. Count Juhi, Parth, Lata, which is three places."
+        },
+        {
+          "q": "How many people sit between Karan and Oviya when counted from the left of Karan?",
+          "options": [
+            "One",
+            "Five",
+            "Three",
+            "Four",
+            "Two"
+          ],
+          "answer": 4,
+          "why": "Going clockwise from a corner, the order is Lata, Parth, Juhi, Iqbal, Oviya, Madhav, Nisha, Karan. Lata, Juhi, Oviya and Nisha are at the corners. Karan faces outside, so his left is anticlockwise. Nisha and Madhav come before Oviya, so two people."
+        },
+        {
+          "q": "Four of the following five are alike in a certain way based on the arrangement and so form a group. Which one does not belong to the group?",
+          "options": [
+            "Madhav",
+            "Juhi",
+            "Oviya",
+            "Nisha",
+            "Lata"
+          ],
+          "answer": 0,
+          "why": "Going clockwise from a corner, the order is Lata, Parth, Juhi, Iqbal, Oviya, Madhav, Nisha, Karan. Lata, Juhi, Oviya and Nisha are at the corners. Madhav sits in the middle of a side."
+        }
+      ]
+    },
+    {
+      "topic": "Linear seating arrangement",
+      "passage": "Seven people, Ritesh, Shabana, Tushar, Urmila, Vikrant, Wamika and Zubin, sit in a straight row that runs from west to east. Some of them face north and the others face south. As many people sit on one side of Vikrant as on the other side. Shabana sits to the immediate left of Vikrant. Tushar sits second to the left of Ritesh. Exactly two people sit between Ritesh and Zubin. Urmila sits to the immediate right of Zubin. Wamika sits third to the left of Shabana. Tushar and Ritesh face the same direction. Exactly three people face north.",
+      "questions": [
+        {
+          "q": "How many people sit between Urmila and Wamika?",
+          "options": [
+            "One",
+            "Two",
+            "Three",
+            "Four",
+            "Five"
+          ],
+          "answer": 3,
+          "why": "From west to east the row is Urmila (north), Zubin (south), Shabana (south), Vikrant (north), Ritesh (south), Wamika (north), Tushar (south). Vikrant is in the middle seat. If he faced south, more than three people would face north, so he faces north. Zubin, Shabana, Vikrant and Ritesh sit between Urmila and Wamika."
+        },
+        {
+          "q": "Who sits second to the right of Ritesh?",
+          "options": [
+            "Shabana",
+            "Vikrant",
+            "Zubin",
+            "Wamika",
+            "Tushar"
+          ],
+          "answer": 0,
+          "why": "From west to east the row is Urmila (north), Zubin (south), Shabana (south), Vikrant (north), Ritesh (south), Wamika (north), Tushar (south). Ritesh faces south, so his right is towards the west. The second person on that side is Shabana."
+        },
+        {
+          "q": "Which of the following pairs has both people facing north?",
+          "options": [
+            "Zubin and Wamika",
+            "Vikrant and Zubin",
+            "Ritesh and Tushar",
+            "Shabana and Urmila",
+            "Urmila and Wamika"
+          ],
+          "answer": 4,
+          "why": "From west to east the row is Urmila (north), Zubin (south), Shabana (south), Vikrant (north), Ritesh (south), Wamika (north), Tushar (south). Only Urmila, Vikrant and Wamika face north, so the pair is Urmila and Wamika."
+        },
+        {
+          "q": "What is the position of Zubin with respect to Wamika?",
+          "options": [
+            "Third to the left",
+            "Fourth to the right",
+            "Fourth to the left",
+            "Fifth to the left",
+            "Third to the right"
+          ],
+          "answer": 2,
+          "why": "From west to east the row is Urmila (north), Zubin (south), Shabana (south), Vikrant (north), Ritesh (south), Wamika (north), Tushar (south). Wamika faces north, so her left is towards the west. Count Ritesh, Vikrant, Shabana, Zubin, which is four places."
+        },
+        {
+          "q": "Which of the following statements is true?",
+          "options": [
+            "Tushar sits at the west end of the row",
+            "Shabana and Ritesh face the same direction",
+            "Exactly two people sit between Zubin and Vikrant",
+            "Zubin faces north",
+            "Urmila is an immediate neighbour of Shabana"
+          ],
+          "answer": 1,
+          "why": "From west to east the row is Urmila (north), Zubin (south), Shabana (south), Vikrant (north), Ritesh (south), Wamika (north), Tushar (south). Shabana and Ritesh both face south. Tushar is at the east end, only Shabana sits between Zubin and Vikrant, and Zubin sits between Urmila and Shabana."
+        }
+      ]
+    },
+    {
+      "topic": "Syllogism",
+      "questions": [
+        {
+          "q": "Statements: Only a few shirts are coats. Only a few coats are ties. No tie is a belt. Conclusions: I. Some coats are not belts. II. All belts being coats is a possibility.",
+          "options": [
+            "Only conclusion I follows",
+            "Only conclusion II follows",
+            "Either conclusion I or conclusion II follows",
+            "Neither conclusion I nor conclusion II follows",
+            "Both conclusions I and II follow"
+          ],
+          "answer": 4,
+          "why": "The coats that are ties cannot be belts, so I follows. The coats that are not ties have no limit with belts, so all belts can be coats and II follows."
+        },
+        {
+          "q": "Statements: All files are folders. Some folders are papers. No paper is a pen. Conclusions: I. Some files are papers. II. No file is a pen.",
+          "options": [
+            "Only conclusion I follows",
+            "Only conclusion II follows",
+            "Either conclusion I or conclusion II follows",
+            "Neither conclusion I nor conclusion II follows",
+            "Both conclusions I and II follow"
+          ],
+          "answer": 3,
+          "why": "The folders that are papers may not be files, so I is not sure. Files that are not papers may be pens, so II is not sure. The two have different terms, so either-or does not apply."
+        },
+        {
+          "q": "Statements: Some phones are tablets. All tablets are laptops. Only a few laptops are cameras. Conclusions: I. All phones are laptops. II. Some phones are not laptops.",
+          "options": [
+            "Only conclusion I follows",
+            "Only conclusion II follows",
+            "Either conclusion I or conclusion II follows",
+            "Neither conclusion I nor conclusion II follows",
+            "Both conclusions I and II follow"
+          ],
+          "answer": 2,
+          "why": "The phones that are tablets are laptops, but nothing is known about the other phones. So neither is sure alone. All and some not on the same two terms are opposites, so one of them must be true."
+        },
+        {
+          "q": "Statements: Only a few poets are critics. All critics are readers. Some readers are editors. Conclusions: I. All poets being critics is a possibility. II. Some readers are poets.",
+          "options": [
+            "Only conclusion I follows",
+            "Only conclusion II follows",
+            "Either conclusion I or conclusion II follows",
+            "Neither conclusion I nor conclusion II follows",
+            "Both conclusions I and II follow"
+          ],
+          "answer": 1,
+          "why": "Only a few poets are critics means that some poets are not critics, so all poets can never be critics and I is false. The poets that are critics are also readers, so II follows."
+        }
+      ]
+    },
+    {
+      "topic": "Coding-decoding",
+      "passage": "In a certain code language, 'farmers sell fresh mangoes' is written as 'ba ke lo vi', 'markets sell fresh fruit' is written as 'vi du ke sa', 'farmers visit markets early' is written as 'sa lo jo ne' and 'fruit stalls open early' is written as 'ne du hi mu'. The code words in a sentence are not in the same order as the words.",
+      "questions": [
+        {
+          "q": "What is the code for 'visit'?",
+          "options": [
+            "jo",
+            "ne",
+            "sa",
+            "lo",
+            "du"
+          ],
+          "answer": 0,
+          "why": "In the third sentence farmers is 'lo' (common with the first), markets is 'sa' (common with the second) and early is 'ne' (common with the fourth). The code left for visit is 'jo'."
+        },
+        {
+          "q": "Which word does the code 'ba' stand for?",
+          "options": [
+            "farmers",
+            "fresh",
+            "mangoes",
+            "sell",
+            "fruit"
+          ],
+          "answer": 2,
+          "why": "In the first sentence farmers is 'lo', and sell and fresh share 'ke' and 'vi'. The code left is 'ba', so it is mangoes."
+        },
+        {
+          "q": "What is the code for 'sell'?",
+          "options": [
+            "ke",
+            "Either ke or vi",
+            "du",
+            "vi",
+            "Either du or sa"
+          ],
+          "answer": 1,
+          "why": "sell and fresh appear together in the first two sentences and nowhere else. Their codes are 'ke' and 'vi', but you cannot tell which is which."
+        },
+        {
+          "q": "Which of these can be the code for 'early farmers buy fruit'?",
+          "options": [
+            "ne lo ba du",
+            "ne sa wy du",
+            "ne lo wy du",
+            "jo lo wy du",
+            "ne lo wy ke"
+          ],
+          "answer": 2,
+          "why": "early is 'ne', farmers is 'lo' and fruit is 'du'. buy is a new word, so it needs a code that is not used so far, such as 'wy'."
+        }
+      ]
+    },
+    {
+      "topic": "Inequality",
+      "questions": [
+        {
+          "q": "Statements: C ≤ D < E; F = E; G ≥ F; H < C. Conclusions: I. G > C. II. H < E.",
+          "options": [
+            "Only conclusion I follows",
+            "Only conclusion II follows",
+            "Either conclusion I or conclusion II follows",
+            "Neither conclusion I nor conclusion II follows",
+            "Both conclusions I and II follow"
+          ],
+          "answer": 4,
+          "why": "G ≥ F = E > D ≥ C gives G > C, so I follows. H < C ≤ D < E gives H < E, so II follows."
+        },
+        {
+          "q": "Statements: Q ≤ R; S = R; S ≤ T; U > T; W < Q. Conclusions: I. T > Q. II. Q = T.",
+          "options": [
+            "Only conclusion I follows",
+            "Only conclusion II follows",
+            "Either conclusion I or conclusion II follows",
+            "Neither conclusion I nor conclusion II follows",
+            "Both conclusions I and II follow"
+          ],
+          "answer": 2,
+          "why": "Q ≤ R = S ≤ T gives T ≥ Q. So T is either greater than Q or equal to Q. Neither is sure alone, but one of them must be true."
+        },
+        {
+          "q": "Statements: K > L ≥ M; N < M; P = K. Which of the following is definitely false?",
+          "options": [
+            "P > M",
+            "L ≥ P",
+            "N < L",
+            "M > N",
+            "K > N"
+          ],
+          "answer": 1,
+          "why": "P = K > L gives P > L, so L ≥ P can never be true. All the other relations follow from P = K > L ≥ M > N."
+        },
+        {
+          "q": "Statements: V > W ≤ X; Y ≥ X; Z < V. Conclusions: I. Y > V. II. Z ≤ X.",
+          "options": [
+            "Only conclusion I follows",
+            "Only conclusion II follows",
+            "Either conclusion I or conclusion II follows",
+            "Neither conclusion I nor conclusion II follows",
+            "Both conclusions I and II follow"
+          ],
+          "answer": 3,
+          "why": "V and X are both only known from W, so nothing links V to Y or Z to X. Neither conclusion follows, and the two have different terms, so either-or does not apply."
+        }
+      ]
+    },
+    {
+      "topic": "Blood relations",
+      "questions": [
+        {
+          "q": "Sunita and Vinay are the children of Madan. Deepak is the son-in-law of Madan and the husband of Sunita. Tara is the daughter of Deepak and Sunita. Usha is the wife of Vinay, and Akash is their son. How is Tara related to Akash?",
+          "options": [
+            "Sister",
+            "Cousin",
+            "Niece",
+            "Aunt",
+            "Daughter"
+          ],
+          "answer": 1,
+          "why": "Sunita is the mother of Tara and Vinay is the father of Akash. Sunita and Vinay are sister and brother, so their children Tara and Akash are cousins."
+        },
+        {
+          "q": "Anita is the wife of Bharat. They have only two children, Chitra and Dev. Chitra is the unmarried sister of Dev. Esha is the daughter-in-law of Anita, and Farah is the daughter of Esha. How is Farah related to Chitra?",
+          "options": [
+            "Niece",
+            "Daughter",
+            "Sister",
+            "Cousin",
+            "Sister-in-law"
+          ],
+          "answer": 0,
+          "why": "Chitra is unmarried, so Esha is the wife of Dev. Farah is the daughter of Dev and Esha, and Chitra is the sister of Dev. So Farah is the niece of Chitra."
+        }
+      ]
+    },
+    {
+      "topic": "Direction and distance",
+      "questions": [
+        {
+          "q": "A van leaves a depot and goes 9 km west. It turns right and goes 14 km. It turns right again and goes 21 km. It then turns right once more, goes 19 km and stops. How far and in which direction is the van from the depot?",
+          "options": [
+            "13 km, north-east",
+            "17 km, south-east",
+            "13 km, south-west",
+            "13 km, south-east",
+            "12 km, south-east"
+          ],
+          "answer": 3,
+          "why": "The van ends 21 - 9 = 12 km east and 19 - 14 = 5 km south of the depot. The distance is the square root of 144 + 25, which is 13 km, and the direction is south-east."
+        },
+        {
+          "q": "Point G is 11 m to the south of point F. Point H is 7 m to the east of point G. Point I is 18 m to the north of point H. Point J is 16 m to the west of point I. In four of the following five pairs, the first point lies in the same direction from the second point. Which pair is different?",
+          "options": [
+            "I and G",
+            "J and G",
+            "F and H",
+            "J and F",
+            "J and H"
+          ],
+          "answer": 0,
+          "why": "Take F as the start. G is 11 m south of F, H is 7 m east and 11 m south, I is 7 m east and 7 m north, and J is 9 m west and 7 m north. In the other four pairs the first point is north-west of the second. I is north-east of G."
+        },
+        {
+          "q": "Town A is 16 km to the north of town B. Town C is 12 km to the east of town B. A straight road joins A and C. How much shorter is the straight road from A to C than the way from A to C through B?",
+          "options": [
+            "10 km",
+            "4 km",
+            "6 km",
+            "20 km",
+            "8 km"
+          ],
+          "answer": 4,
+          "why": "The way through B is 16 + 12 = 28 km. The straight road is the square root of 256 + 144, which is 20 km. The difference is 8 km."
+        }
+      ]
+    },
+    {
+      "topic": "Alphanumeric series",
+      "passage": "Study this series and answer the questions. Count every letter, number and symbol as one element.\nD 7 & F G 3 A Q 9 % 5 U L 2 @ N E 6 # 8 P $ J K 4 I * V",
+      "questions": [
+        {
+          "q": "How many letters in the series have a letter immediately before them and a number immediately after them?",
+          "options": [
+            "One",
+            "Two",
+            "Five",
+            "Four",
+            "Three"
+          ],
+          "answer": 2,
+          "why": "The letters that fit are G (F G 3), Q (A Q 9), L (U L 2), E (N E 6) and K (J K 4), so five."
+        },
+        {
+          "q": "Four of the following five groups are alike in a certain way based on their positions in the series. Which one does not belong to the group?",
+          "options": [
+            "D & G",
+            "% U @",
+            "L @ E",
+            "E # P",
+            "G A 9"
+          ],
+          "answer": 1,
+          "why": "In the other four groups each element is two places to the right of the one before it. U is two places to the right of %, but @ is three places to the right of U."
+        },
+        {
+          "q": "If the first fourteen elements of the series are written in reverse order, which element is eighth from the left end of the new series?",
+          "options": [
+            "3",
+            "9",
+            "Q",
+            "A",
+            "%"
+          ],
+          "answer": 3,
+          "why": "The first fourteen elements in reverse order are 2 L U 5 % 9 Q A 3 G F & 7 D. The eighth of these is A."
+        }
+      ]
+    }
+  ]
+}

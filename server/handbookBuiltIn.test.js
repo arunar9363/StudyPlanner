@@ -6,9 +6,9 @@ import { createElement } from 'react'
 import { renderToStaticMarkup } from 'react-dom/server'
 import Markdown from 'react-markdown'
 import { getBuiltInHandbookReply } from '../src/lib/handbookBuiltIn.js'
-import { HANDBOOKS, isCourse } from '../src/lib/handbooks.js'
+import { HANDBOOKS, isBanking, isCourse } from '../src/lib/handbooks.js'
 import {
-  BACKEND_TRACK, BUSINESS_ANALYSIS_TRACK, DATA_ANALYSIS_TRACK, DATA_ENGINEERING_TRACK,
+  BACKEND_TRACK, BANKING_TRACK, BUSINESS_ANALYSIS_TRACK, DATA_ANALYSIS_TRACK, DATA_ENGINEERING_TRACK,
   DEVOPS_TRACK, DIGITAL_MARKETING_TRACK, FRONTEND_TRACK, normalizeLearningTrack, QA_TRACK,
 } from '../src/lib/tracks.js'
 import { createStudyHandler } from './studyAssistant.js'
@@ -50,7 +50,34 @@ async function requestStudy(handler, chapter, action, extra = {}) {
   return { status, data }
 }
 
-for (const [bookId, title] of Object.entries(books)) {
+// Books with a chapter count are built from content/ and show their lessons and answers on the page.
+for (const book of HANDBOOKS.filter(({ chapters }) => chapters)) {
+  test(`${book.title} publishes every chapter, plan and checklist item`, async () => {
+    const html = (await readFile(new URL(`../public/handbooks/${book.id}.html`, import.meta.url), 'utf8')).replaceAll('\r\n', '\n')
+    const chapters = await publishedChapters(book.id)
+    assert.equal(book.track === BANKING_TRACK, isBanking(book))
+    assert.equal(normalizeLearningTrack(book.track), book.track)
+    assert.equal(chapters.length, book.chapters)
+    // The study server rejects a chapter outside these limits.
+    for (const { title, topics, questions, reference } of chapters) {
+      assert.ok(topics.length > 0 && topics.length <= 24 && topics.every((topic) => topic.length <= 1000), title)
+      assert.equal(questions.length, 5, title)
+      assert.ok(questions.every((question) => question.length <= 1000) && reference.length <= 6000, title)
+    }
+    const ids = Array.from(html.matchAll(/<input type="checkbox" data-id="([^"]+)"/g), ([, id]) => id)
+    assert.equal(ids.length, book.checks)
+    assert.equal(new Set(ids).size, ids.length)
+    for (const { title, length } of Object.values(book.plans)) {
+      const table = html.match(new RegExp(`<h3>${title}</h3>\\s*<p>[^<]+</p>\\s*<div class="tablewrap">([\\s\\S]+?)</div>`))[1]
+      const days = Array.from(table.matchAll(/<tr><td>(\d+)<\/td><td>[^<]+<\/td><\/tr>/g), ([, day]) => Number(day))
+      assert.deepEqual(days, Array.from({ length }, (_, index) => index + 1))
+    }
+    const targets = Array.from(html.matchAll(/href="#([^"]+)"/g), ([, id]) => id)
+    assert.ok(targets.every((id) => html.includes(`id="${id}"`)))
+  })
+}
+
+for (const { id: bookId, title } of HANDBOOKS.filter(({ chapters }) => !chapters)) {
   test(`${title} has prepared explanations and answers for every published chapter`, async () => {
     const chapters = await publishedChapters(bookId)
     const handler = createStudyHandler({})

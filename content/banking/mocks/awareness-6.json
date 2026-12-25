@@ -1,0 +1,516 @@
+{
+  "id": "awareness-6",
+  "title": "Banking Awareness Mock 6",
+  "subject": "Banking awareness",
+  "level": "Mains",
+  "minutes": 20,
+  "count": 40,
+  "about": "Forty banking awareness questions at Mains level, with eight from each part of the syllabus, that mix direct facts, short cases and statement-based questions.",
+  "groups": [
+    {
+      "topic": "Banking fundamentals",
+      "questions": [
+        {
+          "q": "The oldest of the three Presidency banks opened in 1806. Under which name did it start?",
+          "options": [
+            "Bank of Calcutta",
+            "Imperial Bank of India",
+            "Bank of Bombay",
+            "Bank of Bengal",
+            "Bank of Hindustan"
+          ],
+          "answer": 0,
+          "why": "It opened as the Bank of Calcutta in 1806 and was renamed the Bank of Bengal in 1809. The trap is giving the later name."
+        },
+        {
+          "q": "Which committee, set up by the RBI, studied the governance of the boards of banks in India and reported in 2014?",
+          "options": [
+            "Urjit Patel Committee",
+            "N K Singh Committee",
+            "Nachiket Mor Committee",
+            "Bimal Jalan Committee",
+            "P J Nayak Committee"
+          ],
+          "answer": 4,
+          "why": "The P J Nayak Committee looked at governance of bank boards. Urjit Patel dealt with the monetary policy framework, Bimal Jalan with the economic capital of the RBI and Nachiket Mor with financial services for low income households."
+        },
+        {
+          "q": "The Board for Financial Supervision, set up in November 1994, works as a committee of",
+          "options": [
+            "the Monetary Policy Committee",
+            "the Indian Banks' Association",
+            "the Department of Financial Services",
+            "the Central Board of Directors of the RBI",
+            "the Financial Stability and Development Council"
+          ],
+          "answer": 3,
+          "why": "It is a committee of the Central Board of the RBI and oversees the supervision of banks, financial institutions and NBFCs."
+        },
+        {
+          "q": "A bank pays 5.5 per cent on average on its deposits and earns 9 per cent on average on its loans. What is the gap of 3.5 percentage points between the two called?",
+          "options": [
+            "Net worth",
+            "Spread",
+            "Leverage",
+            "Margin money",
+            "Haircut"
+          ],
+          "answer": 1,
+          "why": "Spread is the gap between the rate earned on loans and the rate paid on deposits. Margin money is the share of the cost that the borrower brings himself."
+        },
+        {
+          "q": "Farida gets a monthly salary and has no lump sum. She wants to put aside Rs 3,000 every month for three years at a fixed rate of interest and take the whole amount at the end. Which deposit suits her best?",
+          "options": [
+            "Current account",
+            "FCNR(B) deposit",
+            "Recurring deposit",
+            "Fixed deposit made in one payment",
+            "Certificate of deposit"
+          ],
+          "answer": 2,
+          "why": "A recurring deposit takes the same amount every month for a fixed period. A fixed deposit needs a lump sum at the start and a current account earns no interest."
+        },
+        {
+          "q": "An Indian bank keeps a US dollar account with a bank in New York to settle the payments of its customers. In the books of the Indian bank, this account is a",
+          "options": [
+            "nostro account",
+            "vostro account",
+            "NRE account",
+            "escrow account",
+            "loro account"
+          ],
+          "answer": 0,
+          "why": "Nostro means our account with you. The New York bank calls the same account a vostro account, that is, your account with us."
+        },
+        {
+          "q": "Read these statements about the balance sheet of a commercial bank. 1. Its balance with the RBI is a liability. 2. A home loan it has given is an asset. 3. A fixed deposit it has accepted from a customer is a liability. Which of the statements is/are correct?",
+          "options": [
+            "Only 2",
+            "Only 2 and 3",
+            "Only 1 and 3",
+            "1, 2 and 3",
+            "Only 1 and 2"
+          ],
+          "answer": 1,
+          "why": "Money the bank keeps with the RBI belongs to the bank, so it is an asset. Loans given are assets and deposits accepted are liabilities."
+        },
+        {
+          "q": "Read these statements on development institutions. 1. SIDBI was set up on 2 April 1990 as a fully owned company of the World Bank. 2. The National Housing Bank is at present fully owned by the RBI. 3. The power to regulate housing finance companies moved from the National Housing Bank to the RBI in 2019. Which of the statements is/are correct?",
+          "options": [
+            "Only 2 and 3",
+            "Only 1",
+            "Only 2",
+            "Only 1 and 3",
+            "Only 3"
+          ],
+          "answer": 4,
+          "why": "SIDBI was set up under an Act of the Indian Parliament. The RBI sold its stake in the National Housing Bank, and the government has owned it fully since 2019. The regulation of housing finance companies moved to the RBI in the same year."
+        }
+      ]
+    },
+    {
+      "topic": "Monetary policy and banking regulation",
+      "questions": [
+        {
+          "q": "Under which section of the RBI Act, 1934 do scheduled banks keep the Cash Reserve Ratio with the RBI?",
+          "options": [
+            "Section 45ZB",
+            "Section 49",
+            "Section 42",
+            "Section 22",
+            "Section 24"
+          ],
+          "answer": 2,
+          "why": "Section 42(1) covers CRR. Section 22 is on the issue of bank notes, and SLR comes from Section 24 of a different law, the Banking Regulation Act, 1949."
+        },
+        {
+          "q": "When NARCL buys a bad loan from a bank, how does it normally pay the price?",
+          "options": [
+            "100 per cent in cash on the day of sale",
+            "50 per cent in cash and 50 per cent in equity shares",
+            "100 per cent in treasury bills",
+            "15 per cent in cash and 85 per cent in security receipts",
+            "85 per cent in cash and 15 per cent in security receipts"
+          ],
+          "answer": 3,
+          "why": "NARCL pays 15 per cent in cash and 85 per cent in security receipts, which carry a government guarantee."
+        },
+        {
+          "q": "Basel II rested on three pillars. The first was minimum capital and the second was supervisory review. What was the third?",
+          "options": [
+            "Deposit insurance",
+            "Market discipline through disclosure",
+            "A liquidity coverage ratio",
+            "A capital conservation buffer",
+            "Priority sector lending"
+          ],
+          "answer": 1,
+          "why": "The third pillar makes banks publish details of their risks and capital so that the market can judge them. The capital buffer and the liquidity ratio came later, with Basel III."
+        },
+        {
+          "q": "In a meeting with bank heads, the RBI requests them to go slow on loans for speculation in shares. It issues no order and no direction. Which tool of credit control is this?",
+          "options": [
+            "Open market operations",
+            "Margin requirement",
+            "Moral suasion",
+            "Direct action",
+            "Credit rationing"
+          ],
+          "answer": 2,
+          "why": "Moral suasion is persuasion without an order. Credit rationing fixes limits and direct action punishes a bank that breaks the rules."
+        },
+        {
+          "q": "A bank has gross NPA of Rs 900 crore and holds provisions of Rs 630 crore against them. What is its Provision Coverage Ratio?",
+          "options": [
+            "43 per cent",
+            "30 per cent",
+            "143 per cent",
+            "63 per cent",
+            "70 per cent"
+          ],
+          "answer": 4,
+          "why": "Provision Coverage Ratio = provisions / gross NPA x 100 = 630 / 900 x 100 = 70 per cent."
+        },
+        {
+          "q": "A bank holds central government securities of Rs 300 crore (risk weight 0 per cent), loans of Rs 400 crore (risk weight 75 per cent) and loans of Rs 200 crore (risk weight 100 per cent). What are its risk-weighted assets?",
+          "options": [
+            "Rs 300 crore",
+            "Rs 725 crore",
+            "Rs 600 crore",
+            "Rs 500 crore",
+            "Rs 900 crore"
+          ],
+          "answer": 3,
+          "why": "300 x 0 + 400 x 0.75 + 200 x 1 = 0 + 300 + 200 = Rs 500 crore."
+        },
+        {
+          "q": "Read these statements on the monetary policy stance. 1. An accommodative stance means that a rate hike is unlikely for now. 2. A dovish member leans towards tighter policy. 3. Under a neutral stance the rate can move in either direction. Which of the statements is/are correct?",
+          "options": [
+            "Only 1 and 3",
+            "Only 1 and 2",
+            "1, 2 and 3",
+            "Only 1",
+            "Only 2 and 3"
+          ],
+          "answer": 0,
+          "why": "A dovish member leans towards lower rates and support for growth. A hawkish member leans towards tightening."
+        },
+        {
+          "q": "Read these statements on Priority Sector Lending Certificates. 1. All certificates expire on 31 March. 2. There are four kinds: Agriculture, Small and Marginal Farmers, Micro Enterprises and General. 3. The fee on them is decided by the market and not fixed by the RBI. Which of the statements is/are correct?",
+          "options": [
+            "Only 1 and 2",
+            "Only 2 and 3",
+            "1, 2 and 3",
+            "Only 2",
+            "Only 1 and 3"
+          ],
+          "answer": 2,
+          "why": "All the statements are correct. A bank short of its target buys the certificates on the RBI's e-Kuber platform at a fee set by demand and supply."
+        }
+      ]
+    },
+    {
+      "topic": "Indian economy and financial markets",
+      "questions": [
+        {
+          "q": "Most letters of credit around the world follow a set of rules made by the International Chamber of Commerce. Which one is it?",
+          "options": [
+            "GATT 1994",
+            "The Marrakesh Agreement",
+            "Incoterms 2020",
+            "UCP 600",
+            "Basel III"
+          ],
+          "answer": 3,
+          "why": "UCP 600 is the code of practice for documentary credits. Incoterms are also made by the ICC, but they divide the costs and risks of delivery between buyer and seller."
+        },
+        {
+          "q": "Which committee reviewed the FRBM Act, 2003 and gave its report in 2017?",
+          "options": [
+            "Tarapore Committee",
+            "N K Singh Committee",
+            "Bimal Jalan Committee",
+            "R H Khan Working Group",
+            "Vijay Kelkar Committee on GST"
+          ],
+          "answer": 1,
+          "why": "The FRBM review committee was headed by N K Singh. It suggested using the ratio of debt to GDP as the main anchor of fiscal policy."
+        },
+        {
+          "q": "The new series of India's national accounts, first released in February 2026, uses which year as its base year?",
+          "options": [
+            "2022-23",
+            "2017-18",
+            "2011-12",
+            "2020-21",
+            "2024-25"
+          ],
+          "answer": 0,
+          "why": "The base year of GDP moved from 2011-12 to 2022-23. The consumer price index moved to a different base, 2024."
+        },
+        {
+          "q": "A foreign company buys 12 per cent of the equity shares of a listed Indian company. How is this investment classified?",
+          "options": [
+            "Foreign portfolio investment, because the stake is below 26 per cent",
+            "Foreign direct investment, because every foreign purchase of shares is direct investment",
+            "External commercial borrowing, because the money comes from abroad",
+            "Foreign portfolio investment, because the company is listed",
+            "Foreign direct investment, because the stake is 10 per cent or more"
+          ],
+          "answer": 4,
+          "why": "In a listed company, a foreign stake of 10 per cent or more is direct investment. A stake below 10 per cent is portfolio investment."
+        },
+        {
+          "q": "In a year, the real national income of a country grows by 6 per cent and its population grows by 2 per cent. Real per capita income grows by about",
+          "options": [
+            "6 per cent",
+            "12 per cent",
+            "4 per cent",
+            "8 per cent",
+            "3 per cent"
+          ],
+          "answer": 2,
+          "why": "Per capita income = national income / population. 1.06 / 1.02 is about 1.039, so the growth is about 4 per cent."
+        },
+        {
+          "q": "Kiran pays a premium of Rs 20 per share for the right to sell a share at Rs 500. On the last day the share trades at Rs 450. Ignoring other costs, what is his net gain per share?",
+          "options": [
+            "Rs 430",
+            "Rs 20",
+            "Rs 50",
+            "Rs 70",
+            "Rs 30"
+          ],
+          "answer": 4,
+          "why": "He holds a put option. He gains 500 - 450 = Rs 50 by using his right, and after the premium of Rs 20 his net gain is Rs 30."
+        },
+        {
+          "q": "Read these statements on the balance of payments. 1. Exports of software services are counted in the balance of trade in goods. 2. Interest paid on foreign loans comes under primary income. 3. The current account includes trade in services as well as in goods. Which of the statements is/are correct?",
+          "options": [
+            "Only 1 and 3",
+            "Only 2 and 3",
+            "1, 2 and 3",
+            "Only 3",
+            "Only 1 and 2"
+          ],
+          "answer": 1,
+          "why": "The balance of trade covers goods only. Software exports are part of services, which are in the current account but not in the goods balance."
+        },
+        {
+          "q": "Read these statements on the Goods and Services Tax. 1. It came into force on 1 July 2017. 2. It is an origin-based tax, so the revenue goes to the state where the goods are made. 3. IGST is charged on imports. Which of the statements is/are correct?",
+          "options": [
+            "Only 1 and 3",
+            "Only 1 and 2",
+            "1, 2 and 3",
+            "Only 2 and 3",
+            "Only 1"
+          ],
+          "answer": 0,
+          "why": "GST is destination-based: the revenue goes to the state where the goods or services are consumed."
+        }
+      ]
+    },
+    {
+      "topic": "Banking laws and digital banking",
+      "questions": [
+        {
+          "q": "A MICR code on a cheque has nine digits. What do the first three digits stand for?",
+          "options": [
+            "The branch",
+            "The bank",
+            "The cheque number",
+            "The city",
+            "The account type"
+          ],
+          "answer": 3,
+          "why": "MICR has three digits each for city, bank and branch, in that order."
+        },
+        {
+          "q": "The Bharat Bill Payment System, run by a subsidiary of NPCI, now uses which brand name?",
+          "options": [
+            "UMANG",
+            "BharatNet",
+            "Bharat Connect",
+            "BHIM Pay",
+            "Bharat QR"
+          ],
+          "answer": 2,
+          "why": "BBPS is now branded as Bharat Connect. Bharat QR is a common QR code and BharatNet is a rural broadband project."
+        },
+        {
+          "q": "Which agency investigates violations of the Foreign Exchange Management Act, 1999?",
+          "options": [
+            "Financial Intelligence Unit - India",
+            "Central Vigilance Commission",
+            "Serious Fraud Investigation Office",
+            "Directorate General of Foreign Trade",
+            "Enforcement Directorate"
+          ],
+          "answer": 4,
+          "why": "The Enforcement Directorate investigates FEMA violations and also money laundering cases. The RBI administers FEMA but is not the investigating agency."
+        },
+        {
+          "q": "Nisha receives a cheque drawn as payable to her order. She signs on its back and writes nothing else. What is the effect?",
+          "options": [
+            "It is a blank endorsement, and the cheque becomes payable to bearer",
+            "It is a full endorsement, and only a named person can be paid",
+            "It is a sans recourse endorsement, and Nisha takes no liability",
+            "It is a restrictive endorsement, and no further transfer is possible",
+            "It is a special crossing, and only one bank can collect the cheque"
+          ],
+          "answer": 0,
+          "why": "When the endorser only signs and names nobody, the endorsement is blank and whoever holds the cheque can claim payment. Naming the next person would make it a full endorsement."
+        },
+        {
+          "q": "At a chemist's shop, the billing screen shows a new QR code for each bill. Ravi scans it and the amount is already filled in. What kind of code is this?",
+          "options": [
+            "Static QR code",
+            "SWIFT code",
+            "Virtual Payment Address",
+            "Dynamic QR code",
+            "MICR code"
+          ],
+          "answer": 3,
+          "why": "A dynamic QR code is made for one bill and holds the amount. A static QR code stays the same and the payer types the amount."
+        },
+        {
+          "q": "Crime money that is already inside the banking system is moved through twenty accounts and three shell companies to hide where it came from. Which stage of money laundering is this?",
+          "options": [
+            "Placement",
+            "Layering",
+            "Structuring",
+            "Tokenisation",
+            "Integration"
+          ],
+          "answer": 1,
+          "why": "Layering hides the trail through many transactions. Placement is the first entry of the money, and integration brings it back as clean money."
+        },
+        {
+          "q": "Read these statements on the SARFAESI Act, 2002. 1. A bank needs an order of a civil court before it can sell the security. 2. A borrower can go to the Debts Recovery Tribunal against the action of the bank. 3. The Act also lets banks recover unsecured personal loans. Which of the statements is/are correct?",
+          "options": [
+            "Only 1 and 2",
+            "Only 1",
+            "Only 2 and 3",
+            "Only 2",
+            "1, 2 and 3"
+          ],
+          "answer": 3,
+          "why": "The Act lets a bank enforce its security without a court, so it works only for secured loans. The borrower can take his complaint to the Debts Recovery Tribunal."
+        },
+        {
+          "q": "Read these statements on the Account Aggregator framework. 1. Data moves only with the consent of the customer. 2. The aggregator cannot read the data that passes through it. 3. The aggregator may sell the data to advertisers. Which of the statements is/are correct?",
+          "options": [
+            "Only 1",
+            "Only 1 and 2",
+            "1, 2 and 3",
+            "Only 2 and 3",
+            "Only 1 and 3"
+          ],
+          "answer": 1,
+          "why": "The aggregator only carries data in locked form from the provider to the user, with consent. It cannot store, read or sell it."
+        }
+      ]
+    },
+    {
+      "topic": "Government policies and economic development",
+      "questions": [
+        {
+          "q": "Five-Year Plans have been discontinued in India. Which plan was the last one?",
+          "options": [
+            "Fourteenth Plan",
+            "Thirteenth Plan",
+            "Twelfth Plan",
+            "Tenth Plan",
+            "Eleventh Plan"
+          ],
+          "answer": 2,
+          "why": "The Twelfth Plan ran from 2012 to 2017. NITI Aayog had already replaced the Planning Commission and no thirteenth plan was made."
+        },
+        {
+          "q": "Which is the oldest international financial institution, set up in 1930?",
+          "options": [
+            "Asian Development Bank",
+            "International Finance Corporation",
+            "International Bank for Reconstruction and Development",
+            "International Monetary Fund",
+            "Bank for International Settlements"
+          ],
+          "answer": 4,
+          "why": "The BIS was set up in 1930. The IMF and the IBRD came out of the Bretton Woods conference of 1944."
+        },
+        {
+          "q": "The Kisan Credit Card scheme of 1998 was introduced on the recommendation of which committee?",
+          "options": [
+            "R V Gupta Committee",
+            "Nachiket Mor Committee",
+            "B Sivaraman Committee",
+            "Gorwala Committee",
+            "Malhotra Committee"
+          ],
+          "answer": 0,
+          "why": "The R V Gupta Committee recommended it. The B Sivaraman Committee led to NABARD and the Gorwala Committee led to the State Bank of India."
+        },
+        {
+          "q": "For a new highway, the government pays the private builder 40 per cent of the project cost during construction. The rest is paid as annuity over the years after it opens. Which model is this?",
+          "options": [
+            "Engineering, Procurement and Construction",
+            "Build-Operate-Transfer (Toll)",
+            "Hybrid Annuity Model",
+            "Toll-Operate-Transfer",
+            "Viability Gap Funding"
+          ],
+          "answer": 2,
+          "why": "This is the Hybrid Annuity Model. Under the toll model the builder recovers his cost from road users, and under the EPC model the government pays the full cost of the work."
+        },
+        {
+          "q": "A Japanese company plans a power project in a developing country but fears that a future government may seize its assets. Which member of the World Bank Group insures investors against such political risk?",
+          "options": [
+            "IBRD",
+            "IFC",
+            "IDA",
+            "MIGA",
+            "ICSID"
+          ],
+          "answer": 3,
+          "why": "The Multilateral Investment Guarantee Agency sells cover against political risk. ICSID only settles investment disputes, and IFC lends to and invests in private companies."
+        },
+        {
+          "q": "Salma runs a tailoring shop and needs a loan of Rs 3 lakh under the Pradhan Mantri Mudra Yojana. Which category does her loan fall in?",
+          "options": [
+            "Tarun Plus",
+            "Stand-Up",
+            "Shishu",
+            "Tarun",
+            "Kishore"
+          ],
+          "answer": 4,
+          "why": "Shishu covers loans up to Rs 50,000, Kishore covers loans above that up to Rs 5 lakh, and Tarun starts above Rs 5 lakh. Rs 3 lakh is in Kishore."
+        },
+        {
+          "q": "Read these statements on bank mergers under the Banking Regulation Act, 1949. 1. A voluntary merger of two private sector banks under Section 44A needs the sanction of the RBI. 2. Section 45 allows a weak bank to be merged under a scheme prepared by the RBI. 3. The transferor bank is the one that continues after the merger. Which of the statements is/are correct?",
+          "options": [
+            "Only 2 and 3",
+            "Only 1 and 2",
+            "1, 2 and 3",
+            "Only 2",
+            "Only 1 and 3"
+          ],
+          "answer": 1,
+          "why": "The transferor bank hands over its business and disappears. The transferee, or anchor, bank continues."
+        },
+        {
+          "q": "Read these statements on the Sukanya Samriddhi Yojana. 1. The account can be opened for a girl below 10 years of age. 2. Deposits must be made every year for 21 years. 3. The scheme was launched as part of Beti Bachao Beti Padhao. Which of the statements is/are correct?",
+          "options": [
+            "Only 1 and 3",
+            "Only 3",
+            "Only 1 and 2",
+            "1, 2 and 3",
+            "Only 2 and 3"
+          ],
+          "answer": 0,
+          "why": "Deposits are made for 15 years. The account then keeps earning interest until it matures 21 years after opening."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,516 @@
+{
+  "id": "static-gk-5",
+  "title": "Static GK Mock 5",
+  "subject": "Static GK",
+  "level": "Mains",
+  "minutes": 20,
+  "count": 40,
+  "about": "A final revision set of forty questions, eight from each part of the syllabus, with matching and statement questions mixed in as in Mains.",
+  "groups": [
+    {
+      "topic": "Indian and world geography",
+      "questions": [
+        {
+          "q": "Consider these statements about national parks. 1. Bandipur National Park is in Karnataka. 2. Periyar National Park is in Kerala. 3. Simlipal National Park is in Jharkhand. Which of them are correct?",
+          "options": [
+            "2 and 3 only",
+            "1, 2 and 3",
+            "3 only",
+            "1 and 2 only",
+            "1 and 3 only"
+          ],
+          "answer": 3,
+          "why": "Simlipal is in Mayurbhanj district of Odisha. The other two statements are true."
+        },
+        {
+          "q": "Which pair of wildlife sanctuary and state is NOT correctly matched?",
+          "options": [
+            "Bhadra Wildlife Sanctuary - Assam",
+            "Mudumalai Wildlife Sanctuary - Tamil Nadu",
+            "Dalma Wildlife Sanctuary - Jharkhand",
+            "Kamlang Wildlife Sanctuary - Arunachal Pradesh",
+            "Chinnar Wildlife Sanctuary - Kerala"
+          ],
+          "answer": 0,
+          "why": "Bhadra is in the Western Ghats of Karnataka and is also a tiger reserve."
+        },
+        {
+          "q": "Ashtamudi Lake, whose name means eight branches, is in which state?",
+          "options": [
+            "Karnataka",
+            "Kerala",
+            "Andhra Pradesh",
+            "Odisha",
+            "Tamil Nadu"
+          ],
+          "answer": 1,
+          "why": "Ashtamudi Lake is in Kollam district of Kerala. It is a Ramsar site."
+        },
+        {
+          "q": "Which mountain pass lies on the road to Tawang in Arunachal Pradesh?",
+          "options": [
+            "Niti Pass",
+            "Sela Pass",
+            "Mana Pass",
+            "Rohtang Pass",
+            "Jelep La"
+          ],
+          "answer": 1,
+          "why": "Sela Pass connects Tawang with the rest of the state. Jelep La is in Sikkim, Mana and Niti are in Uttarakhand and Rohtang is in Himachal Pradesh."
+        },
+        {
+          "q": "Aconcagua, the highest peak of South America, is in which country?",
+          "options": [
+            "Argentina",
+            "Peru",
+            "Bolivia",
+            "Chile",
+            "Ecuador"
+          ],
+          "answer": 0,
+          "why": "Aconcagua is in Argentina, in the Andes, close to the border with Chile."
+        },
+        {
+          "q": "Which pair of boundary line and countries is NOT correctly matched?",
+          "options": [
+            "Durand Line - Iran and Iraq",
+            "Blue Line - Israel and Lebanon",
+            "Mannerheim Line - Finland and Russia",
+            "Maginot Line - France and Germany",
+            "Oder-Neisse Line - Germany and Poland"
+          ],
+          "answer": 0,
+          "why": "The Durand Line is between Pakistan and Afghanistan. The Maginot and Mannerheim lines were defence lines built along borders."
+        },
+        {
+          "q": "The Jaduguda mine in Jharkhand is known for which mineral?",
+          "options": [
+            "Gold",
+            "Bauxite",
+            "Uranium",
+            "Chromite",
+            "Manganese"
+          ],
+          "answer": 2,
+          "why": "Jaduguda was the first uranium mine of India."
+        },
+        {
+          "q": "Consider these statements about world geography. 1. The Strait of Gibraltar separates Spain from Morocco. 2. Madagascar is an island in the Atlantic Ocean. 3. The Bering Strait separates Asia from North America. Which of them are correct?",
+          "options": [
+            "2 and 3 only",
+            "2 only",
+            "1, 2 and 3",
+            "1 and 2 only",
+            "1 and 3 only"
+          ],
+          "answer": 4,
+          "why": "Madagascar is in the Indian Ocean, off the east coast of Africa. The other two statements are true."
+        }
+      ]
+    },
+    {
+      "topic": "Indian art and culture",
+      "questions": [
+        {
+          "q": "Consider these statements about folk dances. 1. Kalbelia is a dance of Rajasthan. 2. Chhau is on the UNESCO list of intangible cultural heritage. 3. Raut Nacha is a dance of Punjab. Which of them are NOT correct?",
+          "options": [
+            "1 only",
+            "1 and 2 only",
+            "2 and 3 only",
+            "2 only",
+            "3 only"
+          ],
+          "answer": 4,
+          "why": "Raut Nacha is a dance of the cattle-herding community of Chhattisgarh. Kalbelia and Chhau both joined the UNESCO list in 2010."
+        },
+        {
+          "q": "Match the temples with their states. Temples: 1. Somnath, 2. Padmanabhaswamy, 3. Kamakhya. States: A. Assam, B. Kerala, C. Gujarat.",
+          "options": [
+            "1-B, 2-C, 3-A",
+            "1-C, 2-B, 3-A",
+            "1-A, 2-B, 3-C",
+            "1-C, 2-A, 3-B",
+            "1-B, 2-A, 3-C"
+          ],
+          "answer": 1,
+          "why": "Somnath is in Gujarat, Padmanabhaswamy is at Thiruvananthapuram in Kerala and Kamakhya is at Guwahati in Assam."
+        },
+        {
+          "q": "The Hemis festival, which honours Guru Padmasambhava, is held in which state or Union Territory?",
+          "options": [
+            "Ladakh",
+            "Himachal Pradesh",
+            "Arunachal Pradesh",
+            "Sikkim",
+            "Uttarakhand"
+          ],
+          "answer": 0,
+          "why": "It is held at the Hemis monastery near Leh in Ladakh, with masked dances by the monks."
+        },
+        {
+          "q": "Which was the first Indian city to be listed as a UNESCO World Heritage City, in 2017?",
+          "options": [
+            "Ahmedabad",
+            "New Delhi",
+            "Varanasi",
+            "Hyderabad",
+            "Jaipur"
+          ],
+          "answer": 0,
+          "why": "The historic city of Ahmedabad was listed in 2017. Jaipur followed in 2019."
+        },
+        {
+          "q": "Which pair of fort and city is NOT correctly matched?",
+          "options": [
+            "Mehrangarh Fort - Jodhpur",
+            "Junagarh Fort - Udaipur",
+            "Amber Fort - Jaipur",
+            "Fort St. George - Chennai",
+            "Golconda Fort - Hyderabad"
+          ],
+          "answer": 1,
+          "why": "Junagarh Fort is in Bikaner, Rajasthan. Do not mix it up with the city of Junagadh in Gujarat."
+        },
+        {
+          "q": "Consider these statements about products with a GI tag. 1. Muga silk comes from Assam. 2. Sikki grass products come from Bihar. 3. Patan Patola comes from Gujarat. Which of them are correct?",
+          "options": [
+            "2 and 3 only",
+            "1 and 2 only",
+            "1, 2 and 3",
+            "1 and 3 only",
+            "2 only"
+          ],
+          "answer": 2,
+          "why": "All three are true. Muga is a golden silk, Sikki work is weaving with grass, and Patola is a double ikat silk from Patan."
+        },
+        {
+          "q": "Who wrote the book \"The Argumentative Indian\"?",
+          "options": [
+            "Jagdish Bhagwati",
+            "Shashi Tharoor",
+            "Nirad C. Chaudhuri",
+            "Amartya Sen",
+            "Ramachandra Guha"
+          ],
+          "answer": 3,
+          "why": "Amartya Sen, the Nobel Prize-winning economist, wrote this book of essays, published in 2005."
+        },
+        {
+          "q": "N. Rajam is a well-known player of which musical instrument?",
+          "options": [
+            "Veena",
+            "Sarangi",
+            "Flute",
+            "Violin",
+            "Sitar"
+          ],
+          "answer": 3,
+          "why": "N. Rajam plays Hindustani music on the violin in the singing style called gayaki ang."
+        }
+      ]
+    },
+    {
+      "topic": "Infrastructure and energy",
+      "questions": [
+        {
+          "q": "Consider these statements about ports. 1. The site chosen for Vadhvan Port is in Maharashtra. 2. The Haldia Dock Complex is a part of Paradip Port. 3. Alang in Gujarat is known for ship breaking. Which of them are correct?",
+          "options": [
+            "1, 2 and 3",
+            "1 and 3 only",
+            "1 and 2 only",
+            "2 only",
+            "2 and 3 only"
+          ],
+          "answer": 1,
+          "why": "Haldia Dock Complex is a part of the Kolkata port, now called Syama Prasad Mookerjee Port. The other two statements are true."
+        },
+        {
+          "q": "Which pair of airport and city is NOT correctly matched?",
+          "options": [
+            "Birsa Munda Airport - Ranchi",
+            "Biju Patnaik Airport - Bhubaneswar",
+            "Jay Prakash Narayan Airport - Patna",
+            "Maharana Pratap Airport - Udaipur",
+            "Devi Ahilya Bai Holkar Airport - Bhopal"
+          ],
+          "answer": 4,
+          "why": "Devi Ahilya Bai Holkar Airport is at Indore. The airport at Bhopal is named after Raja Bhoj."
+        },
+        {
+          "q": "The Maracana Stadium, which hosted the FIFA World Cup final in 2014, is in which city?",
+          "options": [
+            "Montevideo",
+            "Buenos Aires",
+            "Sao Paulo",
+            "Rio de Janeiro",
+            "Brasilia"
+          ],
+          "answer": 3,
+          "why": "The Maracana is in Rio de Janeiro, Brazil. It was built for the 1950 World Cup."
+        },
+        {
+          "q": "The Subansiri Lower hydroelectric project lies on the border of Assam and which other state?",
+          "options": [
+            "Meghalaya",
+            "Mizoram",
+            "Arunachal Pradesh",
+            "Nagaland",
+            "Manipur"
+          ],
+          "answer": 2,
+          "why": "It is on the Subansiri river, a tributary of the Brahmaputra, on the border of Arunachal Pradesh and Assam. NHPC is the developer."
+        },
+        {
+          "q": "Match the railway production units with their places. Units: 1. Rail Coach Factory, 2. Modern Coach Factory, 3. Banaras Locomotive Works. Places: A. Raebareli, B. Varanasi, C. Kapurthala.",
+          "options": [
+            "1-A, 2-B, 3-C",
+            "1-B, 2-C, 3-A",
+            "1-C, 2-A, 3-B",
+            "1-A, 2-C, 3-B",
+            "1-B, 2-A, 3-C"
+          ],
+          "answer": 2,
+          "why": "Rail Coach Factory is at Kapurthala in Punjab. Modern Coach Factory is at Raebareli and Banaras Locomotive Works at Varanasi, both in Uttar Pradesh."
+        },
+        {
+          "q": "Where is the headquarters of the Northeast Frontier Railway?",
+          "options": [
+            "Dibrugarh",
+            "Gorakhpur",
+            "Siliguri",
+            "Maligaon, Guwahati",
+            "Agartala"
+          ],
+          "answer": 3,
+          "why": "The Northeast Frontier Railway is run from Maligaon in Guwahati. Gorakhpur is the seat of the North Eastern Railway, a common trap."
+        },
+        {
+          "q": "Sudarshan Setu, a cable-stayed bridge in Gujarat, links Okha with which island?",
+          "options": [
+            "Diu",
+            "Beyt Dwarka",
+            "Majuli",
+            "Piram",
+            "Elephanta"
+          ],
+          "answer": 1,
+          "why": "It replaced the ferry to the temple island of Beyt Dwarka and opened in February 2024."
+        },
+        {
+          "q": "Consider these statements about infrastructure. 1. Bharatmala is a programme to build highways. 2. The Silkyara tunnel is in Uttarakhand. 3. The Sonamarg (Z-Morh) tunnel is in Himachal Pradesh. Which of them are correct?",
+          "options": [
+            "1 and 3 only",
+            "1 and 2 only",
+            "2 and 3 only",
+            "3 only",
+            "1, 2 and 3"
+          ],
+          "answer": 1,
+          "why": "The Sonamarg tunnel is in Jammu and Kashmir, on the road from Srinagar to Leh."
+        }
+      ]
+    },
+    {
+      "topic": "Sports, awards and defence",
+      "questions": [
+        {
+          "q": "The Swaythling Cup is linked with which sport?",
+          "options": [
+            "Badminton",
+            "Golf",
+            "Hockey",
+            "Table tennis",
+            "Lawn tennis"
+          ],
+          "answer": 3,
+          "why": "It is given to the winning men's team at the World Team Table Tennis Championships. The women's cup is the Corbillon Cup."
+        },
+        {
+          "q": "Which pair of sportsperson and country is NOT correctly matched?",
+          "options": [
+            "Roger Federer - Switzerland",
+            "Eliud Kipchoge - Kenya",
+            "Magnus Carlsen - Denmark",
+            "Pele - Brazil",
+            "Usain Bolt - Jamaica"
+          ],
+          "answer": 2,
+          "why": "Magnus Carlsen, the chess player, is from Norway."
+        },
+        {
+          "q": "Which city hosted the 1960 Games that are counted as the first Paralympic Games?",
+          "options": [
+            "Rome",
+            "Mexico City",
+            "Seoul",
+            "Tokyo",
+            "Athens"
+          ],
+          "answer": 0,
+          "why": "The Rome Games of 1960 are counted as the first Paralympics. They grew out of the Stoke Mandeville Games in England."
+        },
+        {
+          "q": "Consider these statements about awards. 1. The Ramon Magsaysay Award is named after a president of Indonesia. 2. C. V. Raman won the Nobel Prize in Physics in 1930. 3. The economics prize in memory of Alfred Nobel was first given in 1969. Which of them are correct?",
+          "options": [
+            "1 and 2 only",
+            "1, 2 and 3",
+            "2 and 3 only",
+            "1 only",
+            "1 and 3 only"
+          ],
+          "answer": 2,
+          "why": "Ramon Magsaysay was a president of the Philippines. The other two statements are true."
+        },
+        {
+          "q": "Tarang Shakti, first held in 2024, is a multinational exercise hosted by which Indian force?",
+          "options": [
+            "Border Security Force",
+            "Indian Army",
+            "Indian Navy",
+            "Indian Coast Guard",
+            "Indian Air Force"
+          ],
+          "answer": 4,
+          "why": "The Indian Air Force held the first Tarang Shakti at Sulur in Tamil Nadu and Jodhpur in Rajasthan."
+        },
+        {
+          "q": "Consider these statements about Indian defence. 1. INS Arihant is a nuclear-powered submarine. 2. The Indian Coast Guard works under the Ministry of Home Affairs. 3. The headquarters of DRDO is in New Delhi. Which of them are NOT correct?",
+          "options": [
+            "1 and 2 only",
+            "2 and 3 only",
+            "3 only",
+            "2 only",
+            "1 only"
+          ],
+          "answer": 3,
+          "why": "The Indian Coast Guard works under the Ministry of Defence. The Border Security Force is under the Ministry of Home Affairs."
+        },
+        {
+          "q": "In which year did India launch Chandrayaan-1, its first mission to the Moon?",
+          "options": [
+            "2013",
+            "2019",
+            "2010",
+            "2005",
+            "2008"
+          ],
+          "answer": 4,
+          "why": "Chandrayaan-1 was launched on 22 October 2008 by a PSLV. The Mars mission followed in 2013 and Chandrayaan-2 in 2019."
+        },
+        {
+          "q": "Match the scientific institutions with their cities. Institutions: 1. Centre for Cellular and Molecular Biology, 2. Bhabha Atomic Research Centre, 3. Raman Research Institute. Cities: A. Mumbai, B. Hyderabad, C. Bengaluru.",
+          "options": [
+            "1-B, 2-A, 3-C",
+            "1-B, 2-C, 3-A",
+            "1-C, 2-A, 3-B",
+            "1-A, 2-C, 3-B",
+            "1-A, 2-B, 3-C"
+          ],
+          "answer": 0,
+          "why": "CCMB is in Hyderabad, BARC is at Trombay in Mumbai and the Raman Research Institute is in Bengaluru."
+        }
+      ]
+    },
+    {
+      "topic": "Economy, organisations and reports",
+      "questions": [
+        {
+          "q": "Where is the headquarters of the Botanical Survey of India?",
+          "options": [
+            "Bengaluru",
+            "Lucknow",
+            "Dehradun",
+            "New Delhi",
+            "Kolkata"
+          ],
+          "answer": 4,
+          "why": "Both the Botanical Survey and the Zoological Survey of India are in Kolkata. Dehradun has the Survey of India and the Forest Survey of India."
+        },
+        {
+          "q": "Consider these statements about international groupings. 1. The secretariat of ASEAN is in Jakarta. 2. The New Development Bank set up by BRICS has its headquarters in Shanghai. 3. The G20 has a permanent secretariat in Geneva. Which of them are correct?",
+          "options": [
+            "1 and 2 only",
+            "1, 2 and 3",
+            "2 and 3 only",
+            "1 and 3 only",
+            "3 only"
+          ],
+          "answer": 0,
+          "why": "The G20 has no permanent secretariat. The country that holds the presidency runs its work for the year."
+        },
+        {
+          "q": "Match the reports with their publishers. Reports: 1. State of World Population, 2. World Investment Report, 3. Global Financial Stability Report. Publishers: A. IMF, B. UNFPA, C. UNCTAD.",
+          "options": [
+            "1-B, 2-A, 3-C",
+            "1-C, 2-A, 3-B",
+            "1-B, 2-C, 3-A",
+            "1-A, 2-B, 3-C",
+            "1-A, 2-C, 3-B"
+          ],
+          "answer": 2,
+          "why": "UNFPA is the UN Population Fund. UNCTAD deals with trade and development, and the IMF brings out the Global Financial Stability Report."
+        },
+        {
+          "q": "Which regulatory body has the duty to stop cartels and other practices that harm competition in Indian markets?",
+          "options": [
+            "Bureau of Indian Standards",
+            "Central Vigilance Commission",
+            "Securities and Exchange Board of India",
+            "NITI Aayog",
+            "Competition Commission of India"
+          ],
+          "answer": 4,
+          "why": "The Competition Commission of India works under the Competition Act, 2002. A cartel is a group of firms that secretly agree on prices or supply. The Central Vigilance Commission deals with corruption."
+        },
+        {
+          "q": "Which pair of committee or commission and subject is NOT correctly matched?",
+          "options": [
+            "B. N. Srikrishna Committee (2017) - Data protection",
+            "Bimal Jalan Committee (2018) - Capital reserves of the RBI",
+            "Raja Chelliah Committee - Police reforms",
+            "Kothari Commission - Education",
+            "Sarkaria Commission - Centre-state relations"
+          ],
+          "answer": 2,
+          "why": "The Raja Chelliah Committee of the early 1990s dealt with tax reforms."
+        },
+        {
+          "q": "National Panchayati Raj Day is observed on which date?",
+          "options": [
+            "31 October",
+            "26 November",
+            "2 October",
+            "24 April",
+            "25 January"
+          ],
+          "answer": 3,
+          "why": "The 73rd Constitutional Amendment on panchayats came into force on 24 April 1993. 26 November is Constitution Day."
+        },
+        {
+          "q": "Consider these statements about Articles of the Constitution. 1. Article 19 gives the right to free education for children. 2. Article 17 abolishes untouchability. 3. Article 21 protects life and personal liberty. Which of them are correct?",
+          "options": [
+            "1, 2 and 3",
+            "2 and 3 only",
+            "1 and 2 only",
+            "1 and 3 only",
+            "1 only"
+          ],
+          "answer": 1,
+          "why": "The right to free education is in Article 21A. Article 19 covers freedoms such as speech and movement."
+        },
+        {
+          "q": "In banking, what does AePS stand for?",
+          "options": [
+            "Account enabled Payment Service",
+            "Aadhaar electronic Postal Service",
+            "Automated electronic Payment System",
+            "Automatic e-Payment Switch",
+            "Aadhaar enabled Payment System"
+          ],
+          "answer": 4,
+          "why": "AePS lets a customer do basic banking at a business correspondent with an Aadhaar number and a fingerprint or other biometric."
+        }
+      ]
+    }
+  ]
+}

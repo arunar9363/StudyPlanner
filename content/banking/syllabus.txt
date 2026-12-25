@@ -1,0 +1,854 @@
+= reasoning
+## A | Verbal reasoning | Prelims + Mains
+1 | Alphabet and alphanumeric series
+- Alphabet positions and reverse positions
+- Letter series
+- Number series in reasoning
+- Alphanumeric series
+- Symbol-based series
+- Mixed series
+- Missing and wrong elements
+- Pair formation
+- Word formation
+- Meaningful word identification
+- Letter and digit rearrangement
+- Dictionary-based arrangement
+2 | Coding and decoding
+- Letter coding
+- Number coding
+- Letter-number coding
+- Substitution coding
+- Chinese coding
+- Conditional coding
+- Symbol-based coding
+- Matrix coding
+- New pattern coding-decoding
+- Sentence-based coding
+- Reverse coding
+3 | Direction and distance
+- Basic directions and sub-directions
+- Left and right turns
+- Final direction identification
+- Shortest distance
+- Pythagoras theorem-based questions
+- Relative position
+- Shadow-based questions
+- Coded directions
+- Multiple-person direction problems
+4 | Blood relations
+- Basic family relationships
+- Family tree
+- Generation-based relationships
+- Pointing towards a person
+- Photograph-based questions
+- Coded blood relations
+- Mixed family relations
+- Blood relation-based puzzles
+5 | Order and ranking
+- Rank from left and right
+- Rank from top and bottom
+- Total number of persons
+- Interchanging positions
+- Overlapping and non-overlapping positions
+- Height and weight comparison
+- Age-based ranking
+- Marks and performance ranking
+- Comparison-based puzzles
+6 | Seating arrangement
+- Single linear seating arrangement
+- Double parallel rows
+- Multiple-row arrangements
+- North and south-facing arrangements
+- Circular seating arrangement
+- Inward and outward-facing arrangements
+- Square seating arrangement
+- Rectangular seating arrangement
+- Triangular seating arrangement
+- Polygon-based arrangement
+- Uncertain number of persons
+- Vacant seat arrangement
+- Mixed-direction seating
+- Seating arrangement with additional variables
+- Advanced mains-level seating arrangements
+7 | Puzzles
+- Floor-based puzzles
+- Floor and flat-based puzzles
+- Box-based puzzles
+- Month-based puzzles
+- Day-based puzzles
+- Date and year-based puzzles
+- Age-based puzzles
+- Scheduling puzzles
+- Designation and hierarchy puzzles
+- Distribution-based puzzles
+- Selection-based puzzles
+- Classification puzzles
+- Comparison puzzles
+- Appointment-based puzzles
+- City and profession-based puzzles
+- Colour and object-based puzzles
+- Parallel and overlapping puzzles
+- Variable-based puzzles
+- Conditional puzzles
+- Multiple-variable puzzles
+- Advanced mains-level puzzles
+8 | Data sufficiency
+- Two-statement data sufficiency
+- Three-statement data sufficiency
+- Blood relation-based questions
+- Direction-based questions
+- Ranking-based questions
+- Coding-decoding-based questions
+- Seating arrangement-based questions
+- Puzzle-based questions
+- Logical data sufficiency
+## B | Analytical reasoning | Prelims + Mains
+9 | Inequality
+- Direct inequality
+- Coded inequality
+- Mathematical symbols
+- Combined statements
+- Multiple conclusions
+- Either-or cases
+- Neither-nor cases
+- Reverse inequality
+- Missing symbol inequality
+- Possibility-based inequality
+10 | Syllogism
+- Basic Venn diagrams
+- All, Some, No and Some Not
+- Definite conclusions
+- Possibility-based conclusions
+- Only and Only a Few
+- A Few and Few
+- Either-or conclusions
+- Complementary pairs
+- Reverse syllogism
+- Coded syllogism
+- Multiple-statement syllogism
+- Advanced syllogism
+11 | Machine input-output | Mains
+- Word-based input-output
+- Number-based input-output
+- Mixed input-output
+- Ascending and descending arrangement
+- Alphabetical arrangement
+- Shifting-based patterns
+- Mathematical operations
+- Conditional input-output
+- Coded input-output
+- Step identification
+- Missing step identification
+12 | Decision making | Mains
+- Eligibility criteria
+- Selection and rejection
+- Recruitment-based conditions
+- Exception-based conditions
+- Case studies
+- Rule-based decision making
+- Conditional decision making
+## C | Logical and critical reasoning | Mains
+13 | Statement and assumption
+- Explicit and implicit assumptions
+- Valid and invalid assumptions
+- Necessary assumptions
+- Multiple assumption questions
+14 | Statement and argument
+- Strong and weak arguments
+- Relevant and irrelevant arguments
+- Supporting arguments
+- Opposing arguments
+15 | Statement and conclusion
+- Direct conclusions
+- Indirect conclusions
+- Logical conclusions
+- Multiple conclusions
+16 | Statement and inference
+- Fact-based inference
+- Passage-based inference
+- Implicit information
+- Valid and invalid inferences
+17 | Course of action
+- Problem identification
+- Practical solutions
+- Feasibility of actions
+- Multiple courses of action
+18 | Cause and effect
+- Direct cause and effect
+- Independent causes
+- Common causes
+- Independent effects
+- Multiple causes and effects
+19 | Critical reasoning
+- Strengthening arguments
+- Weakening arguments
+- Identifying assumptions
+- Identifying contradictions
+- Resolving paradoxes
+- Evaluating arguments
+- Drawing conclusions
+- Identifying the main idea
+- Fact, inference and judgement
+- Passage-based logical reasoning
+20 | Additional reasoning topics | Prelims + Mains
+- Mathematical operations
+- Word rearrangement
+- Logical sequence of words
+- Odd one out
+- Pattern recognition
+- Data flow and conditional reasoning
+
+= awareness
+## A | Banking fundamentals | Mains
+1 | Introduction to banking
+- Meaning and functions of banks
+- Primary and secondary functions
+- Role of banks in economic development
+- Banking terminology
+- Deposits and advances
+- Assets and liabilities
+- Credit creation
+- Banking products and services
+2 | History of banking in India
+- Ancient and modern banking
+- Presidency banks
+- Imperial Bank of India
+- Establishment of RBI
+- Establishment of SBI
+- Bank nationalisation
+- Banking reforms
+- Liberalisation and privatisation
+- Bank mergers and consolidation
+- Important banking committees
+3 | Types of bank accounts
+- Savings account
+- Current account
+- Fixed deposit
+- Recurring deposit
+- Salary account
+- Zero-balance account
+- Basic Savings Bank Deposit Account (BSBDA)
+- Joint account
+- Minor account
+- NRE, NRO and FCNR accounts
+- Dormant and inoperative accounts
+- CASA ratio
+- Nomination facilities
+4 | Types of banks and banking
+- Central bank
+- Commercial banks
+- Public sector banks
+- Private sector banks
+- Foreign banks
+- Regional Rural Banks
+- Cooperative banks
+- Scheduled and non-scheduled banks
+- Development banks
+- Universal banking
+- Retail and wholesale banking
+- Merchant banking
+- Investment banking
+- Correspondent banking
+- Digital banking
+5 | Payments banks and small finance banks
+- Objectives and functions
+- Licensing framework
+- Deposit restrictions
+- Lending permissions
+- Capital requirements
+- Financial inclusion
+- Differences between payments banks and small finance banks
+6 | State Bank of India
+- History and establishment
+- SBI Act, 1955
+- Functions and services
+- Associate bank mergers
+- Subsidiaries
+- Headquarters and leadership
+- Government ownership
+7 | Reserve Bank of India
+- RBI Act, 1934
+- Establishment and nationalisation
+- Organisational structure
+- Governor and Deputy Governors
+- Central Board of Directors
+- Currency issuance
+- Banker to the government
+- Banker's bank
+- Lender of last resort
+- Foreign exchange management
+- Regulation and supervision
+- RBI publications and reports
+8 | Banking institutions and organisations
+- Indian Banks' Association (IBA)
+- Board for Financial Supervision (BFS)
+- Deposit Insurance and Credit Guarantee Corporation (DICGC)
+- National Payments Corporation of India (NPCI)
+- NABARD
+- SIDBI
+- EXIM Bank
+- National Housing Bank (NHB)
+- NaBFID
+- RBI Integrated Ombudsman Scheme
+- Customer grievance redressal
+## B | Monetary policy and banking regulation | Mains
+9 | Monetary policy
+- Objectives of monetary policy
+- Monetary Policy Committee
+- Repo rate
+- Reverse repo rate
+- Bank rate
+- Cash Reserve Ratio (CRR)
+- Statutory Liquidity Ratio (SLR)
+- Marginal Standing Facility (MSF)
+- Standing Deposit Facility (SDF)
+- Liquidity Adjustment Facility (LAF)
+- Open Market Operations (OMO)
+- Quantitative and qualitative credit controls
+- Monetary policy transmission
+- Monetary policy stance
+10 | Inflation
+- Meaning and causes of inflation
+- Demand-pull inflation
+- Cost-push inflation
+- Core and headline inflation
+- Hyperinflation
+- Deflation
+- Disinflation
+- Stagflation
+- Consumer Price Index (CPI)
+- Wholesale Price Index (WPI)
+- Inflation targeting
+- Measures to control inflation
+11 | Priority sector lending
+- Objectives and targets
+- Agriculture and allied activities
+- Micro, Small and Medium Enterprises
+- Education loans
+- Housing loans
+- Export credit
+- Renewable energy
+- Social infrastructure
+- Weaker sections
+- Priority Sector Lending Certificates (PSLC)
+12 | Non-performing assets
+- Performing and non-performing assets
+- Standard assets
+- Substandard assets
+- Doubtful assets
+- Loss assets
+- Gross NPA and Net NPA
+- Special Mention Accounts
+- Loan provisioning
+- Loan restructuring
+- Wilful defaulters
+- Asset Reconstruction Companies
+- Bad bank and NARCL
+- SARFAESI Act
+- Insolvency and Bankruptcy Code
+- Debt Recovery Tribunals
+13 | Basel norms and risk management
+- Basel Committee
+- Basel I, II and III
+- Capital adequacy ratio
+- Risk-weighted assets
+- Tier 1 and Tier 2 capital
+- Common Equity Tier 1
+- Capital conservation buffer
+- Liquidity Coverage Ratio
+- Net Stable Funding Ratio
+- Leverage ratio
+- Credit risk
+- Market risk
+- Operational risk
+- Prompt Corrective Action
+## C | Indian economy and financial markets | Mains
+14 | Foreign trade and foreign exchange
+- Imports and exports
+- Balance of Trade
+- Balance of Payments
+- Current account deficit
+- Capital and financial accounts
+- Foreign exchange reserves
+- Exchange rate systems
+- Currency appreciation and depreciation
+- Devaluation and revaluation
+- FDI and FPI
+- FEMA, 1999
+- Letter of Credit
+- SWIFT
+- WTO and international trade
+15 | National income
+- Gross Domestic Product (GDP)
+- Gross National Product (GNP)
+- Net Domestic Product (NDP)
+- Net National Product (NNP)
+- Gross Value Added (GVA)
+- Per capita income
+- Nominal and real GDP
+- GDP deflator
+- Methods of calculating national income
+- Primary, secondary and tertiary sectors
+- Economic growth and development
+16 | Union Budget and Economic Survey
+- Types of budgets
+- Revenue receipts and expenditure
+- Capital receipts and expenditure
+- Fiscal deficit
+- Revenue deficit
+- Primary deficit
+- Direct and indirect taxes
+- Goods and Services Tax
+- Fiscal policy
+- FRBM Act
+- Government borrowing
+- Disinvestment
+- Subsidies
+- Latest Union Budget
+- Latest Economic Survey
+17 | Money market
+- Call money
+- Notice money
+- Term money
+- Treasury bills
+- Commercial papers
+- Certificates of deposit
+- Commercial bills
+- Repo transactions
+- Money market mutual funds
+- Government securities
+18 | Capital market
+- Primary and secondary markets
+- Equity and preference shares
+- Bonds and debentures
+- Initial Public Offering (IPO)
+- Follow-on Public Offer (FPO)
+- Rights and bonus issues
+- Mutual funds
+- NAV and SIP
+- Stock exchanges
+- BSE and NSE
+- Sensex and Nifty
+- SEBI
+- Demat and trading accounts
+- Futures and options
+- Exchange-Traded Funds
+## D | Banking laws and digital banking | Mains
+19 | Negotiable Instruments Act, 1881
+- Promissory note
+- Bill of exchange
+- Cheque
+- Drawer, drawee and payee
+- Bearer and order cheques
+- Crossed cheques
+- Post-dated and stale cheques
+- Endorsement
+- Dishonour of cheque
+- Cheque Truncation System
+- Demand draft
+- Positive Pay System
+20 | ATM and card banking
+- Types of ATMs
+- White-label and brown-label ATMs
+- Micro ATMs
+- Cash deposit machines
+- Debit cards
+- Credit cards
+- Prepaid cards
+- RuPay, Visa and Mastercard
+- Contactless payments
+- POS machines
+- Card tokenisation
+21 | Payment and settlement systems
+- NEFT
+- RTGS
+- IMPS
+- UPI
+- UPI Lite and UPI 123PAY
+- BHIM
+- Aadhaar Enabled Payment System
+- NACH
+- ECS
+- Bharat Bill Payment System
+- FASTag
+- QR code payments
+- Mobile wallets
+- Internet and mobile banking
+- Central Bank Digital Currency (Digital Rupee)
+- IFSC, MICR and SWIFT codes
+22 | Banking laws and compliance
+- Banking Regulation Act, 1949
+- RBI Act, 1934
+- SBI Act, 1955
+- FEMA, 1999
+- Prevention of Money Laundering Act, 2002
+- SARFAESI Act, 2002
+- Payment and Settlement Systems Act, 2007
+- Insolvency and Bankruptcy Code, 2016
+- Know Your Customer (KYC)
+- Anti-Money Laundering (AML)
+- Customer Due Diligence
+- Credit information companies and CIBIL
+23 | Loans and advances
+- Secured and unsecured loans
+- Personal loans
+- Home loans
+- Education loans
+- Vehicle loans
+- Agricultural loans
+- Cash credit
+- Overdraft
+- Term loans
+- Working capital
+- Mortgage, pledge and hypothecation
+- MCLR and external benchmark lending
+- Credit scores
+- EMI and interest rates
+24 | Banking technology and cybersecurity
+- Core Banking Solutions
+- FinTech
+- Digital lending
+- Account Aggregator framework
+- Artificial intelligence in banking
+- Blockchain fundamentals
+- Banking frauds
+- Phishing and vishing
+- OTP and authentication
+- Digital transaction security
+- Customer protection guidelines
+## E | Government policies and economic development | Mains
+25 | Government commissions and economic policies
+- Finance Commission
+- Eighth Central Pay Commission
+- Minimum Support Price (MSP)
+- Public Sector Undertakings (PSUs)
+- Maharatna, Navratna and Miniratna
+- Public-private partnerships
+- Privatisation and disinvestment
+26 | NITI Aayog and economic planning
+- Planning Commission
+- Five-Year Plans
+- NITI Aayog
+- Objectives and organisational structure
+- Sustainable Development Goals
+- Aspirational Districts Programme
+- Important development indices
+27 | Government schemes
+- Pradhan Mantri Jan Dhan Yojana
+- Pradhan Mantri Mudra Yojana
+- Pradhan Mantri Jeevan Jyoti Bima Yojana
+- Pradhan Mantri Suraksha Bima Yojana
+- Atal Pension Yojana
+- Sukanya Samriddhi Yojana
+- Public Provident Fund
+- National Pension System
+- PM-KISAN
+- Kisan Credit Card
+- Stand-Up India
+- Startup India
+- PM SVANidhi
+- PM Vishwakarma
+- Pradhan Mantri Awas Yojana
+- Direct Benefit Transfer
+- Financial inclusion schemes
+- Recent central government schemes
+28 | Insurance and pension awareness
+- Life and general insurance
+- Health insurance
+- Reinsurance
+- Insurance terminology
+- LIC
+- IRDAI
+- PFRDA
+- Pension schemes
+- Insurance penetration and density
+29 | International financial institutions
+- International Monetary Fund
+- World Bank Group
+- Asian Development Bank
+- Asian Infrastructure Investment Bank
+- New Development Bank
+- Bank for International Settlements
+- Financial Action Task Force
+- International financial reports and indices
+30 | Current banking and financial awareness
+- Latest RBI circulars and notifications
+- Monetary policy updates
+- Banking appointments
+- Bank mergers and acquisitions
+- Banking licences
+- RBI penalties
+- Banking partnerships
+- New financial products
+- Digital payment developments
+- Financial reports and rankings
+- Important banking committees
+- Current economic indicators
+
+= gk
+## A | Indian and world geography | Mains
+1 | States and Union Territories
+- Capitals
+- Chief Ministers
+- Governors and Lieutenant Governors
+- Formation days
+- Official languages
+2 | Countries and capitals
+- Capitals
+- Currencies
+- Continents
+- National languages
+- Presidents and prime ministers
+3 | National parks
+- State and location
+- Famous species
+- Establishment
+- Important facts
+4 | Wildlife sanctuaries
+- Tiger reserves
+- Elephant reserves
+- Biosphere reserves
+- Protected areas
+5 | Dams
+- River and state
+- Reservoirs
+- Purpose of dams
+- Major hydroelectric projects
+6 | Lakes
+- Freshwater lakes
+- Saltwater lakes
+- Artificial lakes
+- Location of lakes
+- Ramsar sites
+7 | Mountain passes
+- Location of passes
+- Mountain range
+- Connecting regions
+8 | Rivers
+- Origin
+- Tributaries
+- Drainage system
+- River projects
+- Riverside cities
+9 | Mountains
+- Mountain ranges
+- Highest peaks
+- Hills
+- Plateaus
+10 | International boundary lines
+- Radcliffe Line
+- McMahon Line
+- Durand Line
+- Other important boundaries
+11 | Indian geography
+- Soil
+- Climate
+- Minerals
+- Crops
+- Forests
+- Natural resources
+12 | World geography
+- Continents
+- Oceans
+- Deserts
+- Islands
+- Straits
+- Canals
+## B | Indian art and culture | Mains
+13 | Classical dances
+- Dance forms
+- Associated states
+- Famous personalities
+14 | Folk dances
+- State-wise folk dances
+- Tribal dances
+15 | Famous temples
+- Location
+- Deity
+- Architecture
+- Historical significance
+16 | Festivals
+- State-wise festivals
+- Tribal festivals
+- Cultural fairs
+17 | UNESCO World Heritage Sites
+- Cultural heritage sites
+- Natural heritage sites
+- Mixed heritage sites
+18 | Historical monuments
+- Forts
+- Palaces
+- Monuments
+- Builders and locations
+19 | GI tags
+- Agricultural products
+- Handicrafts
+- Textiles
+- Regional products
+20 | Books and authors
+- Famous books
+- Autobiographies
+- Literary works
+- Recent publications
+21 | Musical instruments
+- Instruments
+- Associated artists
+- Regional traditions
+## C | Infrastructure and energy | Mains
+22 | Seaports
+- Major ports
+- Coastal states
+- Locations
+- Special features
+23 | Airports
+- International airports
+- Domestic airports
+- Cities and states
+- Airport codes
+24 | Stadiums
+- Stadium names
+- Locations
+- Sports
+- Major events
+25 | Power plants
+- Thermal power plants
+- Nuclear power plants
+- Hydroelectric power plants
+- Solar power plants
+- Wind power plants
+26 | Indian Railways
+- Railway zones
+- Headquarters
+- Production units
+- Major trains
+27 | Important infrastructure
+- Highways
+- Bridges
+- Tunnels
+- Expressways
+- Major development projects
+## D | Sports, awards and defence | Mains
+28 | Sports and trophies
+- National trophies
+- International trophies
+- Associated sports
+- Tournaments
+29 | Sports personalities
+- Players and countries
+- Sports
+- Records
+- Achievements
+30 | Sporting events
+- Olympics
+- Asian Games
+- Commonwealth Games
+- World Cups
+- Host nations
+31 | Awards and honours
+- Bharat Ratna
+- Padma Awards
+- Nobel Prize
+- Sports awards
+- Literary awards
+- International awards
+32 | Military exercises
+- Bilateral exercises
+- Multilateral exercises
+- Participating countries
+- Armed forces
+33 | Indian defence
+- Army
+- Navy
+- Air Force
+- Commands and headquarters
+- Missiles
+- Defence organisations
+34 | Space and science
+- ISRO
+- NASA
+- Satellites
+- Launch vehicles
+- Missions
+- Scientific institutions
+## E | Economy, organisations and reports | Mains
+35 | International organisations
+- Establishment
+- Headquarters
+- Members
+- Objectives
+- Heads
+36 | National organisations
+- Headquarters
+- Establishment
+- Functions
+- Chairpersons
+37 | International groupings
+- G20
+- G7
+- BRICS
+- ASEAN
+- SAARC
+- SCO
+- BIMSTEC
+- QUAD
+38 | Reports and indices
+- Publishing organisations
+- India's rank
+- Leading countries
+- Methodology
+39 | Census
+- Population
+- Literacy
+- Sex ratio
+- Density
+- State-wise statistics
+40 | Bank headquarters
+- Headquarters
+- Taglines
+- Establishment years
+- Leadership
+41 | Regulatory bodies
+- RBI
+- SEBI
+- IRDAI
+- PFRDA
+- NABARD
+- Other financial institutions
+42 | Important committees
+- Chairpersons
+- Objectives
+- Major recommendations
+43 | Important days
+- National days
+- International days
+- Themes
+- Significance
+44 | Indian polity
+- Constitution
+- Fundamental rights
+- Parliament
+- Constitutional bodies
+- Important articles
+45 | National symbols
+- National emblem
+- National flag
+- National anthem
+- National animal and bird
+- National flower
+- Other national symbols
+46 | First in India and world
+- Important achievements
+- Discoveries
+- Appointments
+- Records
+47 | Largest, longest and highest
+- India geographical records
+- World geographical records
+- Architectural records
+- Infrastructure records
+48 | Important abbreviations
+- Banking and finance
+- Economy
+- Government
+- Science
+- International organisations

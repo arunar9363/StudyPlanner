@@ -1,0 +1,842 @@
+[
+  {
+    "n": 25,
+    "goal": "say which body fixes the tax share of states, central pay, crop prices and the sale of government companies, and answer questions on each.",
+    "lesson": [
+      "This chapter covers the bodies and policies through which the Union government shares money, pays its staff, supports farmers and runs or sells its companies. Examiners like it because every item has a fixed fact behind it: an Article of the Constitution, a ministry, a year or a recommending body. Questions are mostly one-line facts in Prelims style, and they come back in Mains linked to a news item such as a new commission report.",
+      "Learn each item with the same five hooks. One, who sets it up or announces it. Two, under which Article, Act or ministry. Three, what exactly it decides. Four, whether its advice is binding. Five, the latest edition and its period. For example: the Finance Commission is set up by the President under Article 280, it recommends how taxes are shared, and its advice is not binding but is normally accepted. Write these five hooks as one line per item.",
+      "Mains questions mix two bodies in one statement set. A statement may say that the Finance Commission announces MSP, or that DIPAM grants Maharatna status. You must know the exact owner of each job. Mains also asks the newest facts: the award period of the latest Finance Commission, the newest Navratna company, the latest MSP rise. These change, so learn the structure here and note the newest fact from the official site before the exam."
+    ],
+    "topics": [
+      {
+        "name": "Finance Commission",
+        "what": "A constitutional body that recommends how central taxes are shared with states.",
+        "explain": "The President sets up a Finance Commission under Article 280 every five years or earlier. It has a chairman and four other members. It recommends the share of states in central taxes (vertical devolution), how that share is split among states (horizontal devolution) and grants under Article 275. The Fifteenth Commission, chaired by N. K. Singh, gave states 41 per cent for 2021-26.",
+        "tip": "The Sixteenth Finance Commission covers the five years from 1 April 2026. Check its accepted share and criteria on fincomindia.nic.in. Its advice is recommendatory, not binding."
+      },
+      {
+        "name": "Eighth Central Pay Commission",
+        "what": "A body that reviews pay, allowances and pensions of central government staff.",
+        "explain": "A Central Pay Commission is set up by the Union government about once in ten years. It is not a constitutional body. The Seventh Commission, chaired by Justice A. K. Mathur, took effect from 1 January 2016 and used a fitment factor of 2.57. The Union Cabinet approved the setting up of the Eighth Commission in January 2025.",
+        "tip": "The fitment factor is the number that multiplies old basic pay to give new basic pay. Check the Eighth Commission's chairperson, report date and fitment factor on doe.gov.in, because these are still moving."
+      },
+      {
+        "name": "Minimum Support Price (MSP)",
+        "what": "The price at which the government promises to buy notified crops from farmers.",
+        "explain": "MSP is announced before each sowing season by the Cabinet Committee on Economic Affairs, on the advice of the Commission for Agricultural Costs and Prices (CACP). CACP recommends MSP for 22 crops: 14 kharif, 6 rabi and 2 commercial crops. Sugarcane gets a Fair and Remunerative Price (FRP) instead. Since 2018-19 the MSP is kept at least 1.5 times the cost of production.",
+        "tip": "CACP only recommends, the Cabinet committee decides. Sugarcane has FRP, not MSP. Check the latest season's prices on pib.gov.in."
+      },
+      {
+        "name": "Public Sector Undertakings (PSUs)",
+        "what": "Companies in which the government holds at least 51 per cent of the shares.",
+        "explain": "A Central Public Sector Enterprise (CPSE) is a company where the Union government owns 51 per cent or more. A state PSU is owned the same way by a state government. Public sector banks and insurers are counted separately. The Department of Public Enterprises (DPE) frames policy for CPSEs. DPE was moved to the Ministry of Finance in 2021.",
+        "tip": "Remember the cut-off as 51 per cent, not 50. A question may ask the ministry of DPE: it is Finance now, not Heavy Industries."
+      },
+      {
+        "name": "Maharatna, Navratna and Miniratna",
+        "what": "Three status grades that give profitable CPSEs more freedom to invest.",
+        "explain": "The status decides how much a company board can invest without asking the government. Navratna and Miniratna grades began in 1997 and Maharatna in 2010. A Maharatna board can invest up to Rs 5,000 crore in one project and a Navratna board up to Rs 1,000 crore. Miniratna has Category I and Category II with smaller limits.",
+        "tip": "The number of companies in each grade changes often. Check the current list on dpe.gov.in and note the newest entrant, because that is what gets asked."
+      },
+      {
+        "name": "Public-private partnerships",
+        "what": "Long contracts where a private firm builds or runs a public asset.",
+        "explain": "In a public-private partnership (PPP), the government and a private company share cost, risk and reward. In Build-Operate-Transfer (BOT) the firm builds, collects toll for a fixed period and hands the asset back. In the Hybrid Annuity Model (HAM) for highways the government pays 40 per cent during construction and the rest as annuity. Viability Gap Funding is a grant for projects that are useful but not profitable.",
+        "tip": "Learn the full forms BOT, BOOT, HAM and VGF. The Kelkar Committee of 2015 reviewed the PPP model, a common match question."
+      },
+      {
+        "name": "Privatisation and disinvestment",
+        "what": "Selling government shares in a company, with or without giving up control.",
+        "explain": "Disinvestment means the government sells part of its stake. If it sells a small part and keeps control, it is minority stake sale, done through an IPO or Offer for Sale. If it sells 50 per cent or more along with management control, it is strategic disinvestment, which is privatisation. The Department of Investment and Public Asset Management (DIPAM) in the Ministry of Finance handles it.",
+        "tip": "Disinvestment receipts are non-debt capital receipts in the Budget. The Air India sale to the Tata group, completed in January 2022, is the standard example of privatisation."
+      }
+    ],
+    "example": {
+      "intro": "A Mains-style statement question that mixes two bodies to test who does what.",
+      "text": "Q. Which of the statements is or are correct?\n1. The Finance Commission is set up under Article 280.\n2. Its recommendations are binding on the government.\n3. MSP is recommended by CACP.\n\nStep 1: Article 280 is the Finance Commission. 1 is right.\nStep 2: The Commission only recommends. The government\n        normally accepts, but it is not bound. 2 is wrong.\nStep 3: CACP recommends MSP and the Cabinet Committee on\n        Economic Affairs approves it. 3 is right.\n\nAnswer: Only 1 and 3.\nTrap: 'binding' and 'announces' are the words changed."
+    },
+    "table": {
+      "title": "Who decides what",
+      "head": ["Item", "Body", "Basis"],
+      "rows": [
+        ["Share of states in taxes", "Finance Commission", "Article 280"],
+        ["Grants to states in need", "Finance Commission", "Article 275"],
+        ["Central staff pay", "Central Pay Commission", "Government resolution"],
+        ["MSP recommendation", "CACP", "Ministry of Agriculture"],
+        ["MSP approval", "Cabinet Committee on Economic Affairs", "Union Cabinet"],
+        ["CPSE policy and Ratna status", "Department of Public Enterprises", "Ministry of Finance"],
+        ["Disinvestment", "DIPAM", "Ministry of Finance"],
+        ["PPP viability gap funding", "Department of Economic Affairs", "Ministry of Finance"]
+      ]
+    },
+    "shortcuts": [
+      "Article 280 is the Finance Commission. Article 275 is grants to states. Keep the two numbers together.",
+      "CACP recommends, CCEA approves. Sugarcane gets FRP, the other 22 crops get MSP.",
+      "Ratna years: Navratna and Miniratna 1997, Maharatna 2010. Board power: Rs 1,000 crore for Navratna, Rs 5,000 crore for Maharatna.",
+      "DPE looks after running CPSEs, DIPAM looks after selling them. Both sit in the Ministry of Finance.",
+      "HAM is 40 per cent paid during construction, 60 per cent as annuity."
+    ],
+    "mistakes": [
+      "Calling the Pay Commission a constitutional body. Only the Finance Commission has an Article behind it.",
+      "Writing that every disinvestment is privatisation. It is privatisation only when management control is handed over.",
+      "Learning the count of Maharatna or Navratna companies from an old book. The list grows, so check dpe.gov.in."
+    ],
+    "task": "On one page, write the five hooks (who sets it up, legal basis, what it decides, binding or not, latest edition) for the Finance Commission, the Pay Commission and CACP. Then open dpe.gov.in and copy the current Maharatna list with the date you checked it.",
+    "questions": [
+      {
+        "q": "Under which Article of the Constitution is the Finance Commission set up?",
+        "options": ["Article 110", "Article 280", "Article 324", "Article 360"],
+        "answer": 1,
+        "why": "Article 280 asks the President to set up a Finance Commission every five years or earlier. Article 324 is the Election Commission and 360 is financial emergency."
+      },
+      {
+        "q": "Which body recommends the Minimum Support Price of crops?",
+        "options": ["NABARD", "Food Corporation of India", "NITI Aayog", "Commission for Agricultural Costs and Prices"],
+        "answer": 3,
+        "why": "CACP recommends MSP and the Cabinet Committee on Economic Affairs approves it. FCI only buys the grain."
+      },
+      {
+        "q": "The price announced by the Union government for sugarcane is called",
+        "options": ["Fair and Remunerative Price", "Minimum Support Price", "Issue Price", "State Advised Price"],
+        "answer": 0,
+        "why": "Sugarcane gets a Fair and Remunerative Price fixed by the Centre. State Advised Price is fixed by some states, not by the Union."
+      },
+      {
+        "q": "Up to how much can the board of a Maharatna company invest in a single project without government approval?",
+        "options": ["Rs 500 crore", "Rs 1,000 crore", "Rs 5,000 crore", "Rs 10,000 crore"],
+        "answer": 2,
+        "why": "A Maharatna board can clear up to Rs 5,000 crore in one project. Rs 1,000 crore is the Navratna limit."
+      },
+      {
+        "q": "Consider the statements. 1. Strategic disinvestment includes transfer of management control. 2. DIPAM works under the Ministry of Heavy Industries. 3. Disinvestment receipts are capital receipts. Which are correct?",
+        "options": ["Only 1 and 2", "Only 1 and 3", "Only 2 and 3", "All 1, 2 and 3"],
+        "answer": 1,
+        "why": "Statements 1 and 3 are correct. Statement 2 is wrong because DIPAM is a department of the Ministry of Finance."
+      }
+    ],
+    "prompt": "Ask me ten one-line questions mixing the Finance Commission, Pay Commission, MSP, Ratna status and disinvestment. After each answer, tell me which body or ministry I confused and give me a memory aid."
+  },
+  {
+    "n": 26,
+    "goal": "explain how planning moved from the Planning Commission to NITI Aayog and match plans, goals and indices with their facts.",
+    "lesson": [
+      "India planned its economy through Five-Year Plans from 1951 to 2017. The Planning Commission wrote those plans. In 2015 it was replaced by NITI Aayog, a think tank that advises instead of allotting money. Examiners ask this chapter as match questions: plan with its period and focus, body with its year, index with its publisher. In Mains it comes with a news item, such as a new NITI Aayog index or a Governing Council meeting.",
+      "Study it in three layers. First, the timeline: Planning Commission 1950, first plan 1951, NITI Aayog 1 January 2015, last plan ended 2017. Second, structure: who chairs, who are members, what the body can and cannot do. Third, the outputs: Sustainable Development Goals tracking, the Aspirational Districts Programme and the indices. For each index learn only two things that do not change, the publisher and what it measures.",
+      "Mains asks differences and details. You may be asked how NITI Aayog differs from the Planning Commission, how many indicators the Aspirational Districts Programme uses, or which goal number of the Sustainable Development Goals is about hunger. It also asks India's latest rank in an index. Ranks change every year, so never learn them from a course. Note the newest rank from the publisher's site in the month before your exam."
+    ],
+    "topics": [
+      {
+        "name": "Planning Commission",
+        "what": "The body that wrote India's Five-Year Plans from 1950 to 2014.",
+        "explain": "The Planning Commission was set up on 15 March 1950 by a government resolution, so it was neither constitutional nor statutory. The Prime Minister was its chairman and a Deputy Chairman ran its daily work. It wrote the plans and decided how plan funds went to states. The National Development Council, formed in 1952, approved the plans. The Commission was replaced by NITI Aayog on 1 January 2015.",
+        "tip": "If a question says the Planning Commission was set up by an Act of Parliament or under an Article, the statement is wrong. It was set up by an executive resolution."
+      },
+      {
+        "name": "Five-Year Plans",
+        "what": "Twelve national plans that set growth targets from 1951 to 2017.",
+        "explain": "The First Plan (1951-56) followed the Harrod-Domar model and stressed agriculture. The Second Plan (1956-61) followed the Mahalanobis model and stressed heavy industry. There were plan holidays in 1966-69, a Rolling Plan in 1978-80 and annual plans in 1990-92. The Twelfth Plan (2012-17) was the last. Five-Year Plans have been discontinued and no thirteenth plan was made.",
+        "tip": "Learn the first, second, fifth and twelfth plans in detail and the gaps between plans. The gaps (1966-69, 1978-80, 1990-92) are favourite questions."
+      },
+      {
+        "name": "NITI Aayog",
+        "what": "The government's policy think tank that replaced the Planning Commission in 2015.",
+        "explain": "NITI stands for National Institution for Transforming India. It was formed on 1 January 2015 by a resolution of the Union Cabinet, so it too is not constitutional or statutory. It gives policy advice to the Centre and states and promotes cooperative federalism, which means the Centre and states working as partners. Unlike the Planning Commission, it does not allot funds. The Ministry of Finance does that.",
+        "tip": "Two words separate the bodies: the Planning Commission was top-down and allotted money, NITI Aayog is bottom-up and only advises."
+      },
+      {
+        "name": "Objectives and organisational structure",
+        "what": "What NITI Aayog aims to do and who sits on it.",
+        "explain": "The Prime Minister is the Chairperson. The Governing Council has the Chief Ministers of all states and the Lieutenant Governors or Administrators of Union Territories. The Prime Minister appoints the Vice-Chairperson. There are full-time members, up to two part-time members, up to four Union ministers as ex-officio members and a Chief Executive Officer of Secretary rank. Its aims include shared national vision, village-level planning and monitoring of schemes.",
+        "tip": "Do not learn the names of the Vice-Chairperson or CEO from a course. Check niti.gov.in a month before the exam, because these posts change."
+      },
+      {
+        "name": "Sustainable Development Goals",
+        "what": "Seventeen United Nations goals to be met by 2030.",
+        "explain": "The Sustainable Development Goals (SDGs) were adopted by United Nations members in September 2015. There are 17 goals and 169 targets, with 2030 as the deadline. They replaced the eight Millennium Development Goals of 2000-2015. Goal 1 is no poverty, Goal 2 zero hunger, Goal 3 good health, Goal 4 quality education, Goal 5 gender equality and Goal 13 climate action. NITI Aayog tracks states through its SDG India Index.",
+        "tip": "Remember 17-169-2030. The SDG India Index is by NITI Aayog, while the global Sustainable Development Report is by a UN-linked network. Do not mix the two."
+      },
+      {
+        "name": "Aspirational Districts Programme",
+        "what": "A NITI Aayog programme to lift 112 of India's least developed districts.",
+        "explain": "Launched in January 2018, the programme tracks 112 districts on 49 indicators under five themes: health and nutrition, education, agriculture and water resources, financial inclusion and skill development, and infrastructure. It works on three Cs: convergence of schemes, collaboration of officers and competition among districts. Districts are ranked every month by their improvement, called delta ranking. The Aspirational Blocks Programme of 2023 took the idea to 500 blocks.",
+        "tip": "Learn 112 districts, 49 indicators, 5 themes, 3 Cs. Ranking is on improvement, not on the absolute level, which is a common statement trap."
+      },
+      {
+        "name": "Important development indices",
+        "what": "Global and national scorecards that rank countries or states on development.",
+        "explain": "For each index learn the publisher and the thing measured. The Human Development Index is by the United Nations Development Programme and uses health, education and income. The Global Hunger Index is by Concern Worldwide and Welthungerhilfe. The Global Innovation Index is by the World Intellectual Property Organization. The Global Gender Gap Report is by the World Economic Forum. NITI Aayog publishes the SDG India Index.",
+        "tip": "Publishers are stable, ranks are not. Note India's latest rank and the top country from the publisher's own site, never from memory of last year."
+      }
+    ],
+    "example": {
+      "intro": "A match question on Five-Year Plans, solved by fixing the surest pair first.",
+      "text": "Q. Match the plan with its feature.\nA. First Plan       1. Mahalanobis model\nB. Second Plan      2. Last Five-Year Plan\nC. Twelfth Plan     3. Harrod-Domar model\n\nStep 1: The surest pair is C-2. The Twelfth Plan\n        (2012-17) was the last one.\nStep 2: The First Plan (1951-56) stressed farming and\n        used the Harrod-Domar model. A-3.\nStep 3: The Second Plan (1956-61) stressed heavy\n        industry on the Mahalanobis model. B-1.\n\nAnswer: A-3, B-1, C-2.\nTip: in a match, lock one pair and cut options with it."
+    },
+    "table": {
+      "title": "Five-Year Plans at a glance",
+      "head": ["Plan", "Period", "Remember it for"],
+      "rows": [
+        ["First", "1951-56", "Harrod-Domar model, agriculture"],
+        ["Second", "1956-61", "Mahalanobis model, heavy industry"],
+        ["Third", "1961-66", "Self-reliance, hit by wars and drought"],
+        ["Plan holidays", "1966-69", "Three annual plans"],
+        ["Fourth", "1969-74", "Growth with stability"],
+        ["Fifth", "1974-79", "Poverty removal, ended a year early"],
+        ["Rolling Plan", "1978-80", "Plan reviewed every year"],
+        ["Sixth", "1980-85", "Poverty removal and jobs"],
+        ["Seventh", "1985-90", "Food, work and productivity"],
+        ["Annual plans", "1990-92", "Gap during economic crisis"],
+        ["Eighth", "1992-97", "Started after 1991 reforms"],
+        ["Ninth", "1997-2002", "Growth with social justice"],
+        ["Tenth", "2002-07", "Higher growth target"],
+        ["Eleventh", "2007-12", "Faster and more inclusive growth"],
+        ["Twelfth", "2012-17", "Faster, more inclusive and sustainable growth"]
+      ]
+    },
+    "shortcuts": [
+      "15 March 1950 Planning Commission, 1 January 2015 NITI Aayog. Both by resolution, neither by an Act.",
+      "First plan is farm (Harrod-Domar), second plan is factory (Mahalanobis).",
+      "SDGs: 17 goals, 169 targets, year 2030. They followed 8 Millennium Development Goals.",
+      "Aspirational Districts: 112-49-5-3 (districts, indicators, themes, Cs).",
+      "HDI is UNDP, Hunger is Concern Worldwide and Welthungerhilfe, Innovation is WIPO, Gender Gap is WEF."
+    ],
+    "mistakes": [
+      "Saying NITI Aayog allots funds to states. It advises, and the Ministry of Finance allots.",
+      "Learning India's rank in an index from an old PDF. Ranks change each year, so check the publisher's site.",
+      "Writing that a Thirteenth Five-Year Plan is running. The plans ended with the Twelfth in 2017."
+    ],
+    "task": "Draw a timeline from 1950 to 2017 on paper and mark all twelve plans and the three gaps. Under it, list eight indices with their publishers. Leave a blank column for India's latest rank and fill it from each publisher's site.",
+    "questions": [
+      {
+        "q": "NITI Aayog came into being on",
+        "options": ["15 March 1950", "1 April 2014", "1 January 2015", "15 August 2015"],
+        "answer": 2,
+        "why": "NITI Aayog was formed on 1 January 2015 by a Cabinet resolution. 15 March 1950 is the date of the Planning Commission."
+      },
+      {
+        "q": "Who is the Chairperson of NITI Aayog by virtue of office?",
+        "options": ["The Prime Minister", "The Finance Minister", "The President", "The Cabinet Secretary"],
+        "answer": 0,
+        "why": "The Prime Minister is the ex-officio Chairperson of NITI Aayog, as was the case with the Planning Commission."
+      },
+      {
+        "q": "Which Five-Year Plan was based on the Mahalanobis model?",
+        "options": ["First", "Third", "Fifth", "Second"],
+        "answer": 3,
+        "why": "The Second Plan (1956-61) followed the Mahalanobis model and pushed heavy industry. The First Plan used the Harrod-Domar model."
+      },
+      {
+        "q": "The Aspirational Districts Programme tracks districts on how many indicators and themes?",
+        "options": ["17 indicators, 5 themes", "49 indicators, 5 themes", "49 indicators, 3 themes", "112 indicators, 5 themes"],
+        "answer": 1,
+        "why": "The programme uses 49 indicators under 5 themes. 112 is the number of districts and 3 is the number of Cs."
+      },
+      {
+        "q": "Consider the statements. 1. NITI Aayog was created by an Act of Parliament. 2. The Governing Council includes all Chief Ministers. 3. The SDGs have 17 goals with 2030 as the deadline. Which are correct?",
+        "options": ["Only 1 and 2", "Only 1 and 3", "Only 2 and 3", "All 1, 2 and 3"],
+        "answer": 2,
+        "why": "NITI Aayog was created by a Cabinet resolution, so statement 1 is wrong. Statements 2 and 3 are correct."
+      }
+    ],
+    "prompt": "Quiz me on Five-Year Plans, NITI Aayog structure, SDG numbers and index publishers with match-the-following questions. After each one, show which pair I got wrong and how to remember it."
+  },
+  {
+    "n": 27,
+    "goal": "state the launch year, ministry, target group and key feature of each major central scheme and avoid mixing similar schemes.",
+    "lesson": [
+      "Government schemes are the largest single source of banking awareness questions, because banks are the counters through which most schemes reach people. A bank clerk opens Jan Dhan accounts, enrols customers for insurance and pension schemes and sanctions Mudra loans. So examiners ask who a scheme is for, which ministry runs it, when it began and what its one special feature is. Mains adds recent changes in amounts and newly launched schemes.",
+      "Use a four-column card for every scheme: launch year, ministry or operator, who it is for, key feature. Group the cards. Jan Suraksha group: PMJJBY, PMSBY and APY, all launched on 9 May 2015. Savings group: SSY, PPF, NPS. Credit group: Mudra, KCC, Stand-Up India, PM SVANidhi, PM Vishwakarma. Transfer group: PM-KISAN and DBT. Learn the age limits as part of the key feature, because they are stable and often asked.",
+      "Amounts are the risky part. Premiums, loan limits, interest rates and income limits are revised through Budgets and Cabinet decisions. Where this course gives an amount, treat it as the figure to verify, and check the current figure on the scheme's official page or india.gov.in before the exam. Mains also frames statement questions that swap features of twin schemes, such as life cover for PMSBY. Compare the twins side by side."
+    ],
+    "topics": [
+      {
+        "name": "Pradhan Mantri Jan Dhan Yojana",
+        "what": "The national mission to give every household a basic bank account.",
+        "explain": "Launched on 28 August 2014 by the Ministry of Finance, PMJDY opens a Basic Savings Bank Deposit account with no minimum balance for any unbanked person. The account comes with a RuPay debit card that carries accident insurance, and an overdraft facility after satisfactory operation. Its slogan is Mera Khata, Bhagya Vidhata. Check the current overdraft and insurance figures on pmjdy.gov.in.",
+        "tip": "Announced on 15 August 2014, launched on 28 August 2014. Examiners ask the launch date, so learn 28 August."
+      },
+      {
+        "name": "Pradhan Mantri Mudra Yojana",
+        "what": "Collateral-free loans for small non-farm, non-corporate businesses.",
+        "explain": "Launched on 8 April 2015 under the Ministry of Finance. MUDRA stands for Micro Units Development and Refinance Agency. Banks, NBFCs and microfinance institutions lend to small shops, traders and workshops without collateral. Loans fall in categories by size: Shishu (up to Rs 50,000), Kishore (up to Rs 5 lakh), Tarun (up to Rs 10 lakh) and a higher Tarun Plus slab. Check the current slab limits on mudra.org.in.",
+        "tip": "Order by size is Shishu, Kishore, Tarun: child, teenager, youth. MUDRA refinances lenders, it does not lend directly to the borrower."
+      },
+      {
+        "name": "Pradhan Mantri Jeevan Jyoti Bima Yojana",
+        "what": "A one-year renewable life insurance cover for bank account holders.",
+        "explain": "Launched on 9 May 2015 under the Ministry of Finance. PMJJBY gives life cover for death from any cause to savings account holders aged 18 to 50. The cover is Rs 2 lakh and runs from 1 June to 31 May. The premium is auto-debited once a year from the account. Check the current premium on jansuraksha.gov.in, since it has been revised before.",
+        "tip": "Jeevan means life: death by any cause, entry age 18 to 50. Do not mix it with PMSBY, which is only for accidents."
+      },
+      {
+        "name": "Pradhan Mantri Suraksha Bima Yojana",
+        "what": "A one-year renewable accident insurance cover for bank account holders.",
+        "explain": "Launched on 9 May 2015 under the Ministry of Finance. PMSBY covers death or disability caused by an accident for account holders aged 18 to 70. The cover is Rs 2 lakh for death or total disability and Rs 1 lakh for partial disability. A very small yearly premium is auto-debited. Check the current premium on jansuraksha.gov.in.",
+        "tip": "Suraksha means safety: accident only, entry age 18 to 70. Natural death is not covered, a common trap option."
+      },
+      {
+        "name": "Atal Pension Yojana",
+        "what": "A guaranteed pension scheme for workers of the unorganised sector.",
+        "explain": "Launched on 9 May 2015 and administered by the Pension Fund Regulatory and Development Authority (PFRDA). A person aged 18 to 40 with a bank or post office account can join. The subscriber contributes till 60 and then gets a guaranteed monthly pension of Rs 1,000 to Rs 5,000, chosen at entry. Income tax payers cannot join since 1 October 2022. APY replaced the Swavalamban scheme.",
+        "tip": "Entry age 18 to 40, pension starts at 60, so the minimum contribution period is 20 years. PFRDA runs it, not IRDAI."
+      },
+      {
+        "name": "Sukanya Samriddhi Yojana",
+        "what": "A small savings account for the future of a girl child.",
+        "explain": "Launched on 22 January 2015 as part of Beti Bachao Beti Padhao. A parent or guardian opens this Ministry of Finance small savings account for a girl below 10 years. Deposits are made for 15 years and the account matures 21 years after opening. Yearly deposit ranges from Rs 250 to Rs 1.5 lakh. Check the interest rate, set every quarter, on nsiindia.gov.in.",
+        "tip": "Three numbers: below 10 to open, 15 years of deposits, 21 years to mature. Normally two accounts per family, one per girl."
+      },
+      {
+        "name": "Public Provident Fund",
+        "what": "A 15-year government-backed savings scheme open to any resident individual.",
+        "explain": "Started in 1968 and run by the Ministry of Finance through post offices and banks. A PPF account runs for 15 years and can be extended in blocks of 5 years. Yearly deposit is from Rs 500 to Rs 1.5 lakh. Deposit, interest and maturity amount are all tax-free under the old tax regime, called EEE status. Check the quarterly interest rate on nsiindia.gov.in.",
+        "tip": "PPF is 15 years, not 21. Non-resident Indians cannot open a new PPF account, a frequent statement question."
+      },
+      {
+        "name": "National Pension System",
+        "what": "A market-linked, contribution-based retirement savings scheme regulated by PFRDA.",
+        "explain": "NPS started on 1 January 2004 for new central government employees, except the armed forces, and was opened to all citizens on 1 May 2009. Each subscriber gets a Permanent Retirement Account Number (PRAN). Tier I is the pension account with withdrawal limits and Tier II is a voluntary savings account. At exit a part of the corpus must buy an annuity. Check current exit rules on pfrda.org.in.",
+        "tip": "NPS is defined contribution: the pension depends on the corpus. The old pension scheme was defined benefit. The Unified Pension Scheme is an option for central staff from 1 April 2025."
+      },
+      {
+        "name": "PM-KISAN",
+        "what": "Direct income support paid to landholding farmer families.",
+        "explain": "Pradhan Mantri Kisan Samman Nidhi was launched on 24 February 2019 and took effect from 1 December 2018. It is a central sector scheme of the Ministry of Agriculture and Farmers Welfare, fully funded by the Centre. Eligible farmer families get Rs 6,000 a year in three equal instalments, paid straight into bank accounts. Check the current amount and latest instalment number on pmkisan.gov.in.",
+        "tip": "Three instalments of Rs 2,000, once every four months. Income tax payers and holders of constitutional posts are excluded."
+      },
+      {
+        "name": "Kisan Credit Card",
+        "what": "A revolving credit limit for farmers' crop and allied needs.",
+        "explain": "The Kisan Credit Card scheme began in 1998 on the recommendation of the R. V. Gupta Committee, and NABARD prepared the model scheme. Commercial banks, Regional Rural Banks and cooperative banks issue it. It covers crop cultivation, post-harvest costs and working capital, and was extended to animal husbandry and fisheries. Interest subvention makes prompt repayers pay a lower rate. Check current loan limits and rates on pib.gov.in or nabard.org.",
+        "tip": "KCC is a credit product from 1998, not a recent scheme. The committee name R. V. Gupta is the usual one-mark question."
+      },
+      {
+        "name": "Stand-Up India",
+        "what": "Bank loans for SC, ST and women entrepreneurs starting a new enterprise.",
+        "explain": "Launched on 5 April 2016 under the Ministry of Finance. Each scheduled commercial bank branch was to give a loan between Rs 10 lakh and Rs 1 crore to at least one Scheduled Caste or Scheduled Tribe borrower and at least one woman borrower. The loan is for a greenfield enterprise, which means a first-time venture. Check the scheme's present status on standupmitra.in.",
+        "tip": "Stand-Up is bank loans for SC, ST and women. Startup India is recognition and support for innovative firms. Different ministries, different years."
+      },
+      {
+        "name": "Startup India",
+        "what": "A programme to recognise and support innovative new companies.",
+        "explain": "Launched on 16 January 2016 and run by the Department for Promotion of Industry and Internal Trade (DPIIT) in the Ministry of Commerce and Industry. DPIIT recognises an entity as a startup based on its age, turnover and innovation. Recognised startups get tax benefits and access to a Fund of Funds managed by SIDBI. 16 January is National Startup Day. Check the current age and turnover limits on startupindia.gov.in.",
+        "tip": "Operator is DPIIT, fund manager is SIDBI. The Fund of Funds does not invest in startups directly, it invests in venture funds that do."
+      },
+      {
+        "name": "PM SVANidhi",
+        "what": "Collateral-free working capital loans for street vendors.",
+        "explain": "PM Street Vendor's AtmaNirbhar Nidhi was launched on 1 June 2020 by the Ministry of Housing and Urban Affairs to help vendors restart work after the lockdown. A vendor gets a small first loan and, on timely repayment, larger second and third loans. It also gives interest subsidy and rewards for digital payments. Check the current loan amounts and end date on pmsvanidhi.mohua.gov.in.",
+        "tip": "The ministry is Housing and Urban Affairs, not Finance or MSME. That is the question asked most."
+      },
+      {
+        "name": "PM Vishwakarma",
+        "what": "Support for traditional artisans and craftspeople working with hands and tools.",
+        "explain": "Launched on 17 September 2023, Vishwakarma Jayanti, by the Ministry of Micro, Small and Medium Enterprises. It is a central sector scheme covering 18 traditional trades such as carpenter, blacksmith, potter, cobbler and tailor. Benefits are a certificate and identity card, skill training with stipend, a toolkit incentive and collateral-free credit in two tranches at a concessional interest rate. Check current amounts on pmvishwakarma.gov.in.",
+        "tip": "Remember 18 trades and 17 September. Only one member of a family can get the benefit."
+      },
+      {
+        "name": "Pradhan Mantri Awas Yojana",
+        "what": "The housing-for-all mission with separate urban and rural parts.",
+        "explain": "PMAY-Urban was launched on 25 June 2015 by the Ministry of Housing and Urban Affairs. PMAY-Gramin was launched in 2016 by the Ministry of Rural Development and replaced the Indira Awaas Yojana. Both help poor families build or buy a pucca house, which is a house with permanent walls and roof. Check the current assistance amounts and targets on pmaymis.gov.in and pmayg.nic.in.",
+        "tip": "Two parts, two ministries. A statement that one ministry runs both parts is wrong."
+      },
+      {
+        "name": "Direct Benefit Transfer",
+        "what": "Paying subsidies and benefits straight into the beneficiary's bank account.",
+        "explain": "DBT began on 1 January 2013 to cut leakage and delay. Money moves from the government to an Aadhaar-linked bank account without middlemen. It rests on the JAM trinity: Jan Dhan accounts, Aadhaar and Mobile. The DBT Mission works under the Cabinet Secretariat. PAHAL, the LPG subsidy transfer, is one of the largest DBT schemes. Payments are routed through the Public Financial Management System.",
+        "tip": "DBT is a delivery method, not a scheme with its own benefit. JAM is the full form asked most."
+      },
+      {
+        "name": "Financial inclusion schemes",
+        "what": "Efforts to bring affordable banking, credit, insurance and pension to everyone.",
+        "explain": "Financial inclusion means every adult can use basic financial services at a fair cost. Key steps are Jan Dhan accounts, Business Correspondents who act as bank agents in villages, the three Jan Suraksha schemes and Mudra loans. RBI measures progress through its Financial Inclusion Index, launched in 2021, which scores 0 to 100 on three parts: access, usage and quality. Check the latest value on rbi.org.in.",
+        "tip": "In the index, usage has the highest weight, then access, then quality. The index has no base year, a popular statement question."
+      },
+      {
+        "name": "Recent central government schemes",
+        "what": "Schemes launched in the last two years, which Mains asks most.",
+        "explain": "Every Budget and many Cabinet meetings bring new schemes. Examples from recent years are PM Surya Ghar Muft Bijli Yojana of 2024 for rooftop solar and NPS Vatsalya of 2024 for minors. For each new scheme note five things: launch date, ministry, target group, benefit and whether it is a central sector or centrally sponsored scheme. Use pib.gov.in and india.gov.in, not social media forwards.",
+        "tip": "A central sector scheme is fully funded by the Centre. A centrally sponsored scheme is shared between Centre and states. Examiners ask which type a new scheme is."
+      }
+    ],
+    "example": {
+      "intro": "A statement question that swaps the features of two twin insurance schemes.",
+      "text": "Q. Which statements are correct?\n1. PMJJBY covers death from any cause.\n2. PMSBY is open to people aged 18 to 50.\n3. Both were launched on 9 May 2015.\n\nStep 1: Jeevan Jyoti is life cover, so any cause of\n        death is covered. 1 is right.\n\nStep 2: Age 18 to 50 belongs to PMJJBY. PMSBY, the\n        accident cover, is for 18 to 70. 2 is wrong.\n\nStep 3: PMJJBY, PMSBY and APY were launched together\n        on 9 May 2015. 3 is right.\n\nAnswer: Only 1 and 3.\nTrap: the age limits of the twins were swapped."
+    },
+    "table": {
+      "title": "Schemes with launch year and purpose",
+      "head": ["Scheme", "Launch", "Run by", "Purpose"],
+      "rows": [
+        ["PMJDY", "2014", "Finance", "Basic bank account for all"],
+        ["PM Mudra Yojana", "2015", "Finance", "Collateral-free small business loans"],
+        ["PMJJBY", "2015", "Finance", "Life cover, age 18 to 50"],
+        ["PMSBY", "2015", "Finance", "Accident cover, age 18 to 70"],
+        ["Atal Pension Yojana", "2015", "PFRDA", "Pension, entry age 18 to 40"],
+        ["Sukanya Samriddhi", "2015", "Finance", "Savings for girl child below 10"],
+        ["PPF", "1968", "Finance", "15-year tax-free savings"],
+        ["NPS", "2004", "PFRDA", "Market-linked retirement savings"],
+        ["PM-KISAN", "2019", "Agriculture", "Income support to farmers"],
+        ["Kisan Credit Card", "1998", "Banks, NABARD model", "Crop and allied credit"],
+        ["Stand-Up India", "2016", "Finance", "Loans to SC, ST and women"],
+        ["Startup India", "2016", "DPIIT, Commerce", "Support for startups"],
+        ["PM SVANidhi", "2020", "Housing and Urban Affairs", "Loans to street vendors"],
+        ["PM Vishwakarma", "2023", "MSME", "Support for 18 artisan trades"],
+        ["PMAY-Urban", "2015", "Housing and Urban Affairs", "Urban housing"],
+        ["PMAY-Gramin", "2016", "Rural Development", "Rural housing"],
+        ["DBT", "2013", "Cabinet Secretariat", "Benefits straight to accounts"]
+      ]
+    },
+    "shortcuts": [
+      "9 May 2015 gave three schemes together: PMJJBY, PMSBY and APY. Entry ages 18-50, 18-70 and 18-40.",
+      "Mudra sizes grow like a person: Shishu, Kishore, Tarun.",
+      "SSY is 10-15-21: open below age 10, deposit for 15 years, mature after 21 years. PPF is 15 years.",
+      "Vendors go to Housing and Urban Affairs, artisans go to MSME, farmers go to Agriculture.",
+      "JAM is Jan Dhan, Aadhaar, Mobile. It is the base of DBT."
+    ],
+    "mistakes": [
+      "Swapping PMJJBY and PMSBY. Jeevan Jyoti is life cover for any death, Suraksha is accident cover only.",
+      "Writing amounts from an old book. Premiums, loan slabs and limits get revised, so verify them on the scheme's site.",
+      "Mixing Stand-Up India with Startup India. One is bank loans for SC, ST and women, the other is DPIIT recognition for startups."
+    ],
+    "task": "Make 18 cards, one per topic of this chapter, with four lines each: launch date, ministry or operator, who it is for, key feature. Add a fifth line, 'amount checked on', and fill it only after you open the official site of that scheme.",
+    "questions": [
+      {
+        "q": "Pradhan Mantri Jan Dhan Yojana was launched on",
+        "options": ["28 August 2014", "8 April 2015", "9 May 2015", "22 January 2015"],
+        "answer": 0,
+        "why": "PMJDY was launched on 28 August 2014. 8 April 2015 is Mudra, 9 May 2015 is the Jan Suraksha trio and 22 January 2015 is Sukanya Samriddhi."
+      },
+      {
+        "q": "Which ministry runs PM SVANidhi for street vendors?",
+        "options": ["Ministry of Finance", "Ministry of MSME", "Ministry of Housing and Urban Affairs", "Ministry of Labour and Employment"],
+        "answer": 2,
+        "why": "PM SVANidhi is run by the Ministry of Housing and Urban Affairs, because street vending is an urban livelihood subject."
+      },
+      {
+        "q": "The entry age for joining Atal Pension Yojana is",
+        "options": ["18 to 50 years", "18 to 40 years", "18 to 70 years", "21 to 60 years"],
+        "answer": 1,
+        "why": "APY entry age is 18 to 40 and pension starts at 60. 18 to 50 is PMJJBY and 18 to 70 is PMSBY."
+      },
+      {
+        "q": "A Sukanya Samriddhi account matures",
+        "options": ["15 years after opening", "when the girl turns 18", "when the girl turns 21", "21 years after opening"],
+        "answer": 3,
+        "why": "Deposits are made for 15 years and the account matures 21 years from the date of opening, not at the girl's age of 21."
+      },
+      {
+        "q": "Consider the statements. 1. Stand-Up India loans are for greenfield enterprises. 2. The Fund of Funds for Startups is managed by SIDBI. 3. PM Vishwakarma is run by the Ministry of Housing and Urban Affairs. Which are correct?",
+        "options": ["Only 1", "Only 1 and 2", "Only 2 and 3", "All 1, 2 and 3"],
+        "answer": 1,
+        "why": "Statements 1 and 2 are correct. PM Vishwakarma is run by the Ministry of MSME, so statement 3 is wrong."
+      }
+    ],
+    "prompt": "Name a central government scheme and ask me its launch year, ministry, target group and key feature, one scheme at a time. Correct me, and remind me which amounts I must verify on the official site."
+  },
+  {
+    "n": 28,
+    "goal": "use insurance and pension terms correctly and state the role, Act and headquarters of LIC, IRDAI and PFRDA.",
+    "lesson": [
+      "Banks sell insurance and pension products across the counter, a business called bancassurance. So bank exams test whether you know the basic terms, the kinds of insurance and the bodies that regulate them. Questions are direct: which Act set up the regulator, where is its head office, what does a term such as surrender value mean. Mains adds recent changes in rules and the yearly figures on how much India is insured.",
+      "Build the chapter in three steps. First, split insurance into life and general, and place health under general. Second, learn the terms as pairs of opposites or neighbours: premium and sum assured, insurer and insured, indemnity and subrogation, penetration and density. Third, learn the three bodies with a fixed card: year, Act, headquarters, what it regulates. LIC is an insurer, IRDAI regulates insurers, PFRDA regulates pension funds.",
+      "Mains questions change one word in a definition. Penetration is premium as a share of GDP, density is premium per person, and the examiner swaps them. It also asks rules that are revised by IRDAI or Parliament, such as foreign investment limits and the free look period. Learn the idea here and check the current rule on irdai.gov.in. For pension, be clear which body runs which scheme, since EPFO, PFRDA and LIC all appear as options."
+    ],
+    "topics": [
+      {
+        "name": "Life and general insurance",
+        "what": "The two broad classes of insurance business in India.",
+        "explain": "Life insurance pays a fixed sum on death or at maturity. General insurance, also called non-life insurance, covers loss to property and liability, such as fire, motor, marine and crop cover. General insurance works on indemnity, which means you are paid only the actual loss. Life business was nationalised in 1956 and general business in 1972. Private insurers were allowed again after 1999.",
+        "tip": "The four public general insurers are New India Assurance (Mumbai), National Insurance (Kolkata), Oriental Insurance (New Delhi) and United India Insurance (Chennai)."
+      },
+      {
+        "name": "Health insurance",
+        "what": "Cover that pays hospital and treatment costs of the insured.",
+        "explain": "Health insurance is part of general insurance and is also sold by stand-alone health insurers. In a cashless claim the insurer pays the hospital directly, often through a Third Party Administrator (TPA). A waiting period is the time before some illnesses are covered. Ayushman Bharat PM-JAY, launched in 2018 and run by the National Health Authority, gives poor families hospital cover. Check its current cover on pmjay.gov.in.",
+        "tip": "TPA is a service agent licensed by IRDAI, not an insurer. It processes claims but does not bear the risk."
+      },
+      {
+        "name": "Reinsurance",
+        "what": "Insurance bought by an insurance company to share its own risk.",
+        "explain": "An insurer passes part of a large risk to a reinsurer and pays a premium for it. The part passed on is the cession and the part kept is the retention. A treaty covers a whole class of policies, while facultative reinsurance covers one risk at a time. General Insurance Corporation of India, called GIC Re, formed in 1972, is the national reinsurer.",
+        "tip": "The policyholder has no contract with the reinsurer. If a question says the customer claims from the reinsurer, it is wrong."
+      },
+      {
+        "name": "Insurance terminology",
+        "what": "The common words used in policies and in exam questions.",
+        "explain": "Premium is the price paid for cover. Sum assured is the amount promised. A nominee receives the money on the policyholder's death. Surrender value is paid if you close a policy early. A rider is an add-on. Insurable interest means you must stand to lose if the insured event happens. Subrogation lets the insurer recover from the party at fault.",
+        "tip": "Utmost good faith means both sides must disclose all material facts. Subrogation and indemnity apply to general insurance, not to life insurance."
+      },
+      {
+        "name": "LIC",
+        "what": "India's state-owned life insurer, formed in 1956.",
+        "explain": "Life Insurance Corporation of India was set up on 1 September 1956 under the LIC Act, 1956, by merging 245 private insurers and provident societies. Its head office is in Mumbai. Its motto is Yogakshemam Vahamyaham, which means your welfare is my responsibility. LIC became a listed company in May 2022 after its initial public offer. The Union government remains the majority owner.",
+        "tip": "LIC is an insurer, not a regulator. Do not learn the name of its chief from a course, check licindia.in."
+      },
+      {
+        "name": "IRDAI",
+        "what": "The statutory regulator of the insurance sector in India.",
+        "explain": "The Insurance Regulatory and Development Authority of India was set up under the IRDA Act, 1999, on the advice of the Malhotra Committee. Its head office is in Hyderabad. It has a chairperson, five whole-time members and four part-time members. It licenses insurers, protects policyholders and frames rules. Its long-term aim is Insurance for All by 2047, supported by Bima Sugam, Bima Vistaar and Bima Vahak.",
+        "tip": "IRDAI is the only major financial regulator based in Hyderabad. The word India was added to its name in 2014. Check current foreign investment limits on irdai.gov.in."
+      },
+      {
+        "name": "PFRDA",
+        "what": "The statutory regulator of pension funds, NPS and Atal Pension Yojana.",
+        "explain": "The Pension Fund Regulatory and Development Authority began in 2003 as an interim body and became statutory under the PFRDA Act, 2013. Its head office is in New Delhi. It regulates the National Pension System and administers Atal Pension Yojana. It registers pension fund managers, central recordkeeping agencies and points of presence, which are the banks and offices where you open an NPS account.",
+        "tip": "Two years are asked: 2003 for the interim body and 2013 for the Act. PFRDA does not regulate the Employees' Provident Fund."
+      },
+      {
+        "name": "Pension schemes",
+        "what": "Schemes that give regular income after working life ends.",
+        "explain": "A defined benefit scheme promises a fixed pension. A defined contribution scheme, such as NPS, pays according to the money collected. The Employees' Pension Scheme, 1995 is run by the Employees' Provident Fund Organisation under the Ministry of Labour and Employment. PM Shram Yogi Maan-dhan of 2019 is a contributory pension for unorganised workers aged 18 to 40. Check pension amounts on the scheme sites.",
+        "tip": "Match the operator: EPS is EPFO, NPS and APY are PFRDA, Shram Yogi Maan-dhan is the Labour Ministry. The Unified Pension Scheme for central staff began on 1 April 2025."
+      },
+      {
+        "name": "Insurance penetration and density",
+        "what": "Two measures of how far insurance has spread in a country.",
+        "explain": "Insurance penetration is total premium collected in a year as a percentage of GDP. Insurance density is premium per person, usually shown in US dollars. If India collects more premium but GDP grows faster, penetration can fall while density rises. IRDAI gives both figures each year in its Annual Report. Check the latest figures for life and non-life business on irdai.gov.in.",
+        "tip": "Penetration is a percentage of GDP, density is dollars per head. Life penetration in India is higher than non-life penetration."
+      }
+    ],
+    "example": {
+      "intro": "A calculation that shows the difference between penetration and density.",
+      "text": "Q. A country has GDP of Rs 200 lakh crore and a\npopulation of 100 crore. Total insurance premium in the\nyear is Rs 8 lakh crore. Find penetration and density.\n\nStep 1: Penetration = premium / GDP x 100\n        = 8 / 200 x 100 = 4 per cent.\n\nStep 2: Density = premium / population\n        = Rs 8 lakh crore / 100 crore\n        = Rs 8,000 per person.\n\nAnswer: penetration 4 per cent, density Rs 8,000.\nNote: official density is quoted in US dollars. The\nexaminer swaps the two definitions, so fix them."
+    },
+    "table": {
+      "title": "Insurance and pension bodies",
+      "head": ["Body", "Year", "Head office", "Role"],
+      "rows": [
+        ["LIC", "1956", "Mumbai", "State-owned life insurer"],
+        ["GIC Re", "1972", "Mumbai", "National reinsurer"],
+        ["New India Assurance", "1919", "Mumbai", "Public general insurer"],
+        ["National Insurance", "1906", "Kolkata", "Public general insurer"],
+        ["Oriental Insurance", "1947", "New Delhi", "Public general insurer"],
+        ["United India Insurance", "1938", "Chennai", "Public general insurer"],
+        ["IRDAI", "1999 Act", "Hyderabad", "Insurance regulator"],
+        ["PFRDA", "2013 Act", "New Delhi", "Pension regulator"]
+      ]
+    },
+    "shortcuts": [
+      "LIC 1956, general insurance nationalised 1972, IRDA Act 1999, PFRDA Act 2013. Four years in rising order.",
+      "IRDAI is in Hyderabad, PFRDA is in New Delhi, LIC and GIC Re are in Mumbai.",
+      "Penetration is per cent of GDP. Density is per person.",
+      "Indemnity and subrogation belong to general insurance. Life insurance pays the sum assured, not the measured loss.",
+      "Malhotra Committee gave IRDA and opened insurance to private companies."
+    ],
+    "mistakes": [
+      "Swapping penetration and density in a statement question. Fix one with GDP and the other with population.",
+      "Placing IRDAI in Mumbai or New Delhi. Its head office is in Hyderabad.",
+      "Saying PFRDA regulates the Employees' Provident Fund. EPFO under the Labour Ministry runs that."
+    ],
+    "task": "Write 20 insurance terms from this chapter with a one-line meaning in your own words. Then make a three-row card for LIC, IRDAI and PFRDA with year, Act, head office and role, and test yourself by covering one column at a time.",
+    "questions": [
+      {
+        "q": "Where is the head office of IRDAI?",
+        "options": ["Mumbai", "New Delhi", "Chennai", "Hyderabad"],
+        "answer": 3,
+        "why": "IRDAI has its head office in Hyderabad. LIC and GIC Re are in Mumbai and PFRDA is in New Delhi."
+      },
+      {
+        "q": "Life Insurance Corporation of India was set up in",
+        "options": ["1956", "1949", "1972", "1999"],
+        "answer": 0,
+        "why": "LIC was formed on 1 September 1956 under the LIC Act, 1956. General insurance was nationalised in 1972."
+      },
+      {
+        "q": "Insurance density means",
+        "options": ["premium as a percentage of GDP", "number of policies per branch", "premium per person", "claims paid as a share of premium"],
+        "answer": 2,
+        "why": "Density is premium divided by population. Premium as a percentage of GDP is penetration."
+      },
+      {
+        "q": "The right of an insurer, after paying a claim, to recover the loss from the party at fault is called",
+        "options": ["Indemnity", "Subrogation", "Contribution", "Reinsurance"],
+        "answer": 1,
+        "why": "Subrogation passes the insured's right of recovery to the insurer after the claim is paid. Indemnity is the principle of paying only the actual loss."
+      },
+      {
+        "q": "Consider the statements. 1. PFRDA administers Atal Pension Yojana. 2. NPS is a defined benefit scheme. 3. GIC Re is the national reinsurer. Which are correct?",
+        "options": ["Only 1 and 2", "Only 2 and 3", "Only 1 and 3", "All 1, 2 and 3"],
+        "answer": 2,
+        "why": "NPS is a defined contribution scheme, so statement 2 is wrong. Statements 1 and 3 are correct."
+      }
+    ],
+    "prompt": "Give me insurance and pension terms one by one and ask me to define each in one line. Then give me five statement questions that swap LIC, IRDAI, PFRDA and EPFO, and explain every wrong answer."
+  },
+  {
+    "n": 29,
+    "goal": "match each international financial institution with its headquarters, founding year, purpose and reports.",
+    "lesson": [
+      "International financial institutions lend to countries, set rules for banks and publish the reports that newspapers quote on growth. A banker meets them through foreign exchange, Basel capital rules and anti-money-laundering checks. Examiners ask four stable facts on each: headquarters, founding year, what it does and which report it brings out. Mains links them to news, such as a growth forecast for India or a new loan to a state.",
+      "Make one row per institution with headquarters, year, purpose and reports. Start with the Bretton Woods twins of 1944, the IMF and the World Bank, both in Washington DC. Then the Asian lenders: ADB in Manila, AIIB in Beijing, NDB in Shanghai. Then the rule setters: BIS in Basel and FATF in Paris. Say the row aloud city first, because headquarters questions are the most common.",
+      "Mains mixes the bodies. The IMF helps with balance of payments, the World Bank lends for development, and statements swap these roles. Reports are swapped too: World Economic Outlook is IMF, Global Economic Prospects is World Bank. Mains also asks the latest growth forecast, the newest member or the current head. These change, so check imf.org, worldbank.org, adb.org and fatf-gafi.org close to the exam and do not learn names of heads from a course."
+    ],
+    "topics": [
+      {
+        "name": "International Monetary Fund",
+        "what": "A global body that keeps the international monetary system stable.",
+        "explain": "The IMF was conceived at the Bretton Woods Conference in 1944. Its headquarters is in Washington DC. It helps members facing balance of payments trouble and watches exchange rate policies. Each member has a quota that decides its contribution and votes. The Special Drawing Right (SDR), created in 1969, is its reserve asset, valued on five currencies: US dollar, euro, Chinese renminbi, Japanese yen and pound sterling.",
+        "tip": "SDR is not a currency, it is a claim on currencies. The IMF publishes the World Economic Outlook and the Global Financial Stability Report."
+      },
+      {
+        "name": "World Bank Group",
+        "what": "Five linked institutions that fund development and reduce poverty.",
+        "explain": "The group has its headquarters in Washington DC. IBRD (1944) lends to middle-income countries. IDA (1960) gives very cheap loans to the poorest countries. IFC (1956) funds the private sector. MIGA (1988) insures investors against political risk. ICSID (1966) settles investment disputes. The term World Bank means IBRD and IDA together. India is a member of four of the five and not of ICSID.",
+        "tip": "IDA is the soft loan window. The World Bank publishes the World Development Report and Global Economic Prospects."
+      },
+      {
+        "name": "Asian Development Bank",
+        "what": "A regional development bank for Asia and the Pacific.",
+        "explain": "ADB was set up in 1966 with its headquarters in Manila, Philippines. It gives loans, grants and technical help for roads, power, cities and social projects in Asia and the Pacific. Japan and the United States are its largest shareholders. India is a founding member and one of its biggest borrowers. Its main report is the Asian Development Outlook, which gives growth forecasts for Asian economies.",
+        "tip": "ADB is Manila, AIIB is Beijing. Examiners place both in the options together."
+      },
+      {
+        "name": "Asian Infrastructure Investment Bank",
+        "what": "A multilateral bank that funds infrastructure, mainly in Asia.",
+        "explain": "AIIB began operations in January 2016 and has its headquarters in Beijing, China. It funds energy, transport, water and urban projects. China is the largest shareholder and India is the second largest. India is also among its largest borrowers. Membership is open to countries outside Asia too, so it has many European members. Check the current member count on aiib.org.",
+        "tip": "Largest shareholder China, second largest India. This pair is asked more than any other AIIB fact."
+      },
+      {
+        "name": "New Development Bank",
+        "what": "The development bank set up by the BRICS countries.",
+        "explain": "The agreement for the New Development Bank was signed at the BRICS summit in Fortaleza, Brazil, in 2014 and the bank opened in 2015. Its headquarters is in Shanghai, China. The five founders, Brazil, Russia, India, China and South Africa, took equal shares. K. V. Kamath of India was its first president. It funds infrastructure and sustainable development and has since admitted new members. Check the list on ndb.int.",
+        "tip": "It was earlier called the BRICS Bank. Equal shares for founders is the feature that sets it apart from AIIB, where China leads."
+      },
+      {
+        "name": "Bank for International Settlements",
+        "what": "The bank for central banks, based in Basel, Switzerland.",
+        "explain": "BIS was set up in 1930 and is the oldest international financial institution. Its members are central banks, including the RBI. It helps central banks cooperate and acts as their bank. It hosts the Basel Committee on Banking Supervision, formed in 1974, which wrote the Basel I, II and III capital norms. These norms tell banks how much capital to hold against risky assets.",
+        "tip": "Basel norms take their name from the city of Basel. BIS does not lend to governments or the public, only deals with central banks."
+      },
+      {
+        "name": "Financial Action Task Force",
+        "what": "The global watchdog against money laundering and terror financing.",
+        "explain": "FATF was set up in 1989 by the G7 countries and has its secretariat in Paris. It issues the 40 Recommendations that countries follow to stop money laundering and terrorist financing. Countries with serious gaps go on the black list, called high-risk jurisdictions subject to a call for action. Countries under increased monitoring form the grey list. India has been a member since 2010.",
+        "tip": "The lists change after each plenary, held three times a year. Check the current black and grey lists on fatf-gafi.org and do not learn them from old notes."
+      },
+      {
+        "name": "International financial reports and indices",
+        "what": "Flagship reports through which institutions publish forecasts and rankings.",
+        "explain": "Learn each report with its publisher. World Economic Outlook, Global Financial Stability Report and Fiscal Monitor are by the IMF. World Development Report, Global Economic Prospects and International Debt Report are by the World Bank. Asian Development Outlook is by ADB. The World Bank's Ease of Doing Business report was discontinued in 2021 and replaced by Business Ready, called B-READY.",
+        "tip": "Outlook with World is IMF, Prospects is World Bank, Outlook with Asian is ADB. Check the latest India growth forecast on each site, since it is revised several times a year."
+      }
+    ],
+    "example": {
+      "intro": "A match question on headquarters, solved by removing the surest pairs first.",
+      "text": "Q. Match the institution with its headquarters.\nA. ADB      1. Basel\nB. AIIB     2. Shanghai\nC. NDB      3. Manila\nD. BIS      4. Beijing\n\nStep 1: BIS gives the Basel norms. D-1.\nStep 2: ADB is in Manila, Philippines. A-3.\nStep 3: Two Chinese cities are left. AIIB, led by\n        China, is in the capital Beijing. B-4.\nStep 4: NDB, the BRICS bank, is in Shanghai. C-2.\n\nAnswer: A-3, B-4, C-2, D-1.\nTrap: AIIB and NDB are both in China. Fix them as\nAIIB-Beijing and NDB-Shanghai."
+    },
+    "table": {
+      "title": "Institutions with headquarters and founding year",
+      "head": ["Institution", "Founded", "Headquarters", "Known for"],
+      "rows": [
+        ["IMF", "1944", "Washington DC", "Balance of payments help, SDR"],
+        ["IBRD", "1944", "Washington DC", "Loans to middle-income countries"],
+        ["IFC", "1956", "Washington DC", "Private sector finance"],
+        ["IDA", "1960", "Washington DC", "Soft loans to poorest countries"],
+        ["ICSID", "1966", "Washington DC", "Investment dispute settlement"],
+        ["MIGA", "1988", "Washington DC", "Political risk guarantee"],
+        ["ADB", "1966", "Manila", "Development loans in Asia-Pacific"],
+        ["AIIB", "2016", "Beijing", "Infrastructure finance"],
+        ["NDB", "2015", "Shanghai", "BRICS development bank"],
+        ["BIS", "1930", "Basel", "Bank for central banks"],
+        ["FATF", "1989", "Paris", "Anti-money-laundering standards"]
+      ]
+    },
+    "shortcuts": [
+      "Bretton Woods 1944 gave two bodies in one city: IMF and World Bank, Washington DC.",
+      "ADB Manila, AIIB Beijing, NDB Shanghai. Read them west to east only after fixing AIIB with the capital.",
+      "World Bank Group has five arms. India is in four, not in ICSID.",
+      "SDR basket has five currencies: dollar, euro, renminbi, yen, pound.",
+      "BIS 1930 Basel sets bank capital norms. FATF 1989 Paris sets anti-money-laundering norms."
+    ],
+    "mistakes": [
+      "Giving the IMF the job of funding dams and roads. Project lending is the World Bank's work, the IMF handles balance of payments.",
+      "Learning the FATF grey list or member counts from old notes. They change after plenaries, so check the official site.",
+      "Crediting the World Economic Outlook to the World Bank. It is an IMF report."
+    ],
+    "task": "Copy the table of institutions on paper from memory, then check it against this chapter. Open imf.org and worldbank.org, find the latest growth forecast for India in each flagship report and write it with the month of release.",
+    "questions": [
+      {
+        "q": "The headquarters of the Asian Development Bank is in",
+        "options": ["Beijing", "Tokyo", "Manila", "Shanghai"],
+        "answer": 2,
+        "why": "ADB is based in Manila, Philippines. Beijing is AIIB and Shanghai is NDB."
+      },
+      {
+        "q": "Which institution of the World Bank Group gives soft loans to the poorest countries?",
+        "options": ["IDA", "IFC", "MIGA", "ICSID"],
+        "answer": 0,
+        "why": "The International Development Association, formed in 1960, is the soft loan window. IFC funds the private sector."
+      },
+      {
+        "q": "The Basel Committee on Banking Supervision is hosted by",
+        "options": ["International Monetary Fund", "World Bank", "Financial Action Task Force", "Bank for International Settlements"],
+        "answer": 3,
+        "why": "The Basel Committee sits at the Bank for International Settlements in Basel, Switzerland, and frames the Basel capital norms."
+      },
+      {
+        "q": "Which of these is published by the International Monetary Fund?",
+        "options": ["Global Economic Prospects", "World Economic Outlook", "Asian Development Outlook", "World Development Report"],
+        "answer": 1,
+        "why": "World Economic Outlook is the IMF's flagship. Global Economic Prospects and World Development Report are World Bank reports."
+      },
+      {
+        "q": "Consider the statements. 1. India is the second largest shareholder of AIIB. 2. The founders of NDB hold equal shares. 3. India is a member of ICSID. Which are correct?",
+        "options": ["Only 1 and 2", "Only 1 and 3", "Only 2 and 3", "All 1, 2 and 3"],
+        "answer": 0,
+        "why": "Statements 1 and 2 are correct. India is not a member of ICSID, so statement 3 is wrong."
+      }
+    ],
+    "prompt": "Test me on the IMF, World Bank Group, ADB, AIIB, NDB, BIS and FATF with questions on headquarters, year, role and reports. When I mix two institutions, show both side by side."
+  },
+  {
+    "n": 30,
+    "goal": "track banking and financial news in a fixed format, verify it on official sites and answer the way Mains frames it.",
+    "lesson": [
+      "Current banking awareness is the part of the paper that no book can freeze, because it changes every week. Mains general awareness draws most of its marks from the last six months of news. This course ships offline, so this chapter states no news item. Instead it teaches what to note from each kind of news, how examiners turn it into a question and which official site settles a doubt.",
+      "Keep one notebook with twelve sections, one for each topic below. Spend twenty minutes a day. Read the RBI press releases page and one business newspaper. For every item write a single line in a fixed format: date, who, what, number, reason. On Sunday, revise the week's lines. At the end of each month, rewrite only the lines that carry a first, a largest, a new limit or a new name.",
+      "Mains frames current affairs in three ways. One, the direct fact: which bank, which rate, which committee. Two, the statement set, where one number or name is altered. Three, the linked static fact: a news item on a bank leads to a question on its headquarters or tagline. So add one static fact to every news line. When two sources differ, trust the regulator's own site over any app or video."
+    ],
+    "topics": [
+      {
+        "name": "Latest RBI circulars and notifications",
+        "what": "Rules and directions that RBI issues to banks and other regulated entities.",
+        "explain": "RBI issues notifications, master directions and master circulars. A master direction collects all rules on one subject and is updated when rules change. For each new circular note the subject, who it applies to, the main change and the date it takes effect. Questions ask the new limit or the type of entity covered. Read the Notifications and Press Releases pages on rbi.org.in.",
+        "tip": "Note the effective date, not only the issue date. Examiners ask from when a rule applies, and the two dates often differ."
+      },
+      {
+        "name": "Monetary policy updates",
+        "what": "Decisions of the Monetary Policy Committee on rates and policy stance.",
+        "explain": "The Monetary Policy Committee has six members, three from RBI and three named by the government, and the Governor has a casting vote. It must meet at least four times a year. After each meeting note the repo rate, stance, vote split and projections. As of December 2026 the repo rate is 6.00%, the Standing Deposit Facility 5.75% and the Marginal Standing Facility and Bank Rate 6.25%.",
+        "tip": "Rates change, so recheck them on rbi.org.in after every policy. Learn the corridor: SDF is the floor below repo, MSF is the ceiling above it."
+      },
+      {
+        "name": "Banking appointments",
+        "what": "New heads of RBI, banks, regulators and financial institutions.",
+        "explain": "Note the person, the post, the term and whom they replaced. Also learn who appoints. The central government appoints the RBI Governor and up to four Deputy Governors. The Financial Services Institutions Bureau (FSIB), which replaced the Banks Board Bureau in 2022, recommends heads of public sector banks and insurers. A private bank needs RBI approval to appoint its Managing Director.",
+        "tip": "This course names no office holders because they change. Make your own list from rbi.org.in and each bank's site in the month before the exam."
+      },
+      {
+        "name": "Bank mergers and acquisitions",
+        "what": "Two or more banks combining, or one entity buying another.",
+        "explain": "For each merger note the transferor bank, which disappears, the anchor bank, which stays, the effective date and the new count of banks in that group. Voluntary mergers of private banks need RBI sanction under Section 44A of the Banking Regulation Act. Section 45 lets RBI force a merger of a weak bank. The 2020 consolidation, for example, left 12 public sector banks. Check the current count on rbi.org.in.",
+        "tip": "Questions ask which bank merged into which, and the headquarters of the anchor bank. Write the pair with an arrow so the direction is clear."
+      },
+      {
+        "name": "Banking licences",
+        "what": "RBI's permission to start or convert into a bank.",
+        "explain": "No company can do banking in India without a licence from RBI under Section 22 of the Banking Regulation Act, 1949. Licences come in types: universal banks, small finance banks, payments banks and local area banks. RBI first gives in-principle approval and then the final licence. Note the applicant, the type of licence and the stage. Check capital requirements and the list of banks on rbi.org.in.",
+        "tip": "In-principle approval is not a licence. A statement that treats the two as the same is wrong."
+      },
+      {
+        "name": "RBI penalties",
+        "what": "Money fines and curbs that RBI places on banks for breaking rules.",
+        "explain": "RBI can fine a bank under Section 47A of the Banking Regulation Act for not following its directions. It can also place business curbs, such as a bar on adding customers. Note the bank, the rule broken and the kind of action. The exact fine is rarely asked. RBI states that a penalty is for a compliance lapse and does not judge any customer transaction.",
+        "tip": "Learn the reason categories: KYC norms, customer service, loan rules, cyber security. Questions ask why a bank was penalised more than how much."
+      },
+      {
+        "name": "Banking partnerships",
+        "what": "Tie-ups between banks and insurers, fintech firms, NBFCs or government bodies.",
+        "explain": "Common forms are bancassurance, where a bank sells an insurer's policies, co-lending, where a bank and an NBFC share a loan, and co-branded cards. A memorandum of understanding (MoU) is a signed statement of intent. For each tie-up note both partners, the purpose and the customer group it serves, such as MSMEs, farmers or defence staff. Verify on the bank's press release page.",
+        "tip": "Questions give the purpose and ask the pair, or give one partner and ask the other. Note public sector bank tie-ups first, since they are asked more."
+      },
+      {
+        "name": "New financial products",
+        "what": "Newly launched deposit schemes, cards, bonds, funds and digital offerings.",
+        "explain": "When a bank or regulator launches a product, note who launched it, for whom, the feature that makes it new and any word like first or only. For example, the digital rupee is RBI's central bank digital currency, piloted from late 2022. Product names are often asked with the bank's name, so write them as pairs. Verify on the launching body's own site.",
+        "tip": "Claims of 'first in India' are common in advertisements. Trust them only when the regulator or the bank's official press release says so."
+      },
+      {
+        "name": "Digital payment developments",
+        "what": "Changes in UPI, cards, wallets and other payment systems.",
+        "explain": "The National Payments Corporation of India (NPCI) runs UPI, RuPay, IMPS and NACH, and RBI regulates all payment systems. Note new features, new transaction limits, new countries where UPI works and record volumes. RBI's Digital Payments Index, with March 2018 as base, shows how far digital payments have spread. Check limits and monthly data on npci.org.in and rbi.org.in.",
+        "tip": "Transaction limits are revised often and differ by category. Never trust an old limit, and note the date beside every limit you write."
+      },
+      {
+        "name": "Financial reports and rankings",
+        "what": "Regular reports by RBI and others that carry data and rankings.",
+        "explain": "RBI releases the Financial Stability Report twice a year, the Report on Trend and Progress of Banking in India once a year, its Annual Report and the Monetary Policy Report. From each note two or three headline numbers, such as the gross NPA ratio and capital adequacy of banks. RBI also names Domestic Systemically Important Banks, the banks too big to fail. Check the current list on rbi.org.in.",
+        "tip": "Note the direction with the number: rose or fell, highest or lowest in how many years. Statement questions flip the direction."
+      },
+      {
+        "name": "Important banking committees",
+        "what": "Expert groups whose reports shaped banking rules in India.",
+        "explain": "Learn each committee by its chairman and subject. Narasimham Committees of 1991 and 1998 gave banking sector reforms. The Urjit Patel Committee gave the inflation-targeting monetary policy framework. The Nachiket Mor Committee led to payments banks. The P. J. Nayak Committee covered governance of bank boards. The Bimal Jalan Committee covered RBI's economic capital framework. For a new committee note chairman, subject and the body that formed it.",
+        "tip": "Committees are named after the chairperson. When a new committee is in the news, note who set it up: RBI, SEBI or the Ministry of Finance."
+      },
+      {
+        "name": "Current economic indicators",
+        "what": "Regular data such as GDP growth, inflation and foreign exchange reserves.",
+        "explain": "Learn who publishes each indicator and how often. The National Statistics Office releases GDP, the Consumer Price Index and the Index of Industrial Production. The Office of the Economic Adviser in DPIIT releases the Wholesale Price Index. RBI releases foreign exchange reserves every week. A Purchasing Managers' Index above 50 shows expansion. RBI's inflation target is 4 per cent, with 2 per cent allowed either side.",
+        "tip": "Base years of GDP, CPI and IIP are revised from time to time. Check the current base year on mospi.gov.in before you write it in your notes."
+      }
+    ],
+    "example": {
+      "intro": "How one line in your news notebook answers the three ways Mains can frame it.",
+      "text": "Sample notebook line (made-up names, format only):\n'12 Mar - RBI - fine on Bank X - KYC lapse -\n Sec 47A BR Act - Bank X HQ: city Y'\n\nFraming 1, direct fact:\n RBI recently fined which bank for KYC lapses?\n -> the 'who' part of your line.\n\nFraming 2, statement set:\n 'The fine was imposed under the RBI Act, 1934.'\n -> wrong, your line says Banking Regulation Act.\n\nFraming 3, linked static fact:\n Where is the headquarters of Bank X?\n -> the last part of your line.\n\nLesson: date, who, what, reason, law, one static fact."
+    },
+    "table": {
+      "title": "Banking committees to remember",
+      "head": ["Committee", "Subject"],
+      "rows": [
+        ["Narasimham I (1991)", "Banking sector reforms"],
+        ["Narasimham II (1998)", "Second round of banking reforms"],
+        ["Malhotra (1993)", "Insurance sector reforms"],
+        ["Tarapore (1997)", "Capital account convertibility"],
+        ["R. V. Gupta (1998)", "Kisan Credit Card, farm credit"],
+        ["Rangarajan (2008)", "Financial inclusion"],
+        ["Malegam (2011)", "Microfinance sector"],
+        ["Nachiket Mor (2013)", "Financial services for small businesses and low-income households"],
+        ["Urjit Patel (2014)", "Monetary policy framework"],
+        ["P. J. Nayak (2014)", "Governance of bank boards"],
+        ["Deepak Mohanty (2015)", "Medium-term path on financial inclusion"],
+        ["Bimal Jalan (2019)", "RBI economic capital framework"],
+        ["U. K. Sinha (2019)", "MSME sector"]
+      ]
+    },
+    "shortcuts": [
+      "One line per news item: date, who, what, number, reason, plus one static fact.",
+      "MPC is 3 plus 3 with the Governor's casting vote, and it meets at least four times a year.",
+      "Sections to remember from the Banking Regulation Act: 22 licence, 44A voluntary merger, 45 forced merger, 47A penalty.",
+      "FSR comes twice a year, Trend and Progress once a year.",
+      "PMI above 50 is expansion, below 50 is contraction."
+    ],
+    "mistakes": [
+      "Learning current affairs from a six-month-old PDF without checking. Rates, limits and names may have changed since.",
+      "Noting the amount of a penalty but not the reason and the bank. The reason is what gets asked.",
+      "Skipping the static link. A news item on a bank often brings a question on its headquarters, tagline or founding year."
+    ],
+    "task": "Start the twelve-section notebook today. For the next seven days, add at least one line per day from the RBI press releases page in the fixed format. On day seven, write three questions of your own from the lines, one in each Mains framing.",
+    "questions": [
+      {
+        "q": "How many members does the Monetary Policy Committee have?",
+        "options": ["Four", "Five", "Six", "Seven"],
+        "answer": 2,
+        "why": "The committee has six members: three from RBI including the Governor, and three nominated by the central government."
+      },
+      {
+        "q": "RBI grants a banking licence under which section of the Banking Regulation Act, 1949?",
+        "options": ["Section 22", "Section 35A", "Section 44A", "Section 47A"],
+        "answer": 0,
+        "why": "Section 22 deals with licensing of banking companies. Section 44A is voluntary amalgamation and 47A is the power to impose penalty."
+      },
+      {
+        "q": "How often does RBI publish the Financial Stability Report?",
+        "options": ["Every month", "Every quarter", "Once a year", "Twice a year"],
+        "answer": 3,
+        "why": "The Financial Stability Report comes out twice a year. The Report on Trend and Progress of Banking in India is yearly."
+      },
+      {
+        "q": "Which body recommends persons for the top posts of public sector banks?",
+        "options": ["Banks Board Bureau", "Financial Services Institutions Bureau", "Indian Banks' Association", "Monetary Policy Committee"],
+        "answer": 1,
+        "why": "The Financial Services Institutions Bureau took over this work from the Banks Board Bureau in 2022."
+      },
+      {
+        "q": "Consider the statements. 1. The Wholesale Price Index is released by the National Statistics Office. 2. A PMI reading above 50 shows expansion. 3. The Urjit Patel Committee dealt with the monetary policy framework. Which are correct?",
+        "options": ["Only 1 and 2", "Only 2 and 3", "Only 1 and 3", "All 1, 2 and 3"],
+        "answer": 1,
+        "why": "The Wholesale Price Index is released by the Office of the Economic Adviser in DPIIT, so statement 1 is wrong. Statements 2 and 3 are correct."
+      }
+    ],
+    "prompt": "I will paste five lines from my banking news notebook. Turn each into three questions: a direct fact, a statement set with one altered detail and a linked static fact. Check my answers and tell me what my line was missing."
+  }
+]

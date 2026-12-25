@@ -1,0 +1,91 @@
+[
+  {
+    "level": "Beginner",
+    "title": "Udhaar book for a kirana shop",
+    "brief": "Many small shops write credit sales in a paper book, and pages get lost. Build a console app where the shop owner adds customers, records what they take on credit and what they pay back, and sees who owes how much. Everything is saved in a text file, so it is still there tomorrow. You need only the JDK.",
+    "steps": [
+      "Write down the menu: add customer, add credit, add payment, show one customer, show everyone who owes money, exit.",
+      "Create a class Customer with a name and a phone number, and a class Entry with a date, an amount in whole rupees, a kind (credit or payment) and a note.",
+      "Create a class CreditBook that holds the customers and calculates a balance from the entries. It must refuse amounts of zero or less, and payments larger than the balance.",
+      "Write the menu loop with Scanner. After wrong input, show a clear message and ask again.",
+      "Save every entry as one line in a file, and read the file when the program starts. Decide what happens with a damaged line.",
+      "Print the list of open balances, highest first, with aligned columns and a total.",
+      "Test the app with one day of invented sales for five customers, and compare the result with a calculation on paper."
+    ],
+    "done": [
+      "After closing and starting again, all customers and balances are the same.",
+      "Letters, a negative amount or an empty line do not stop the program.",
+      "A payment larger than the balance is refused with a clear message.",
+      "The total of all balances equals your calculation on paper."
+    ],
+    "stretch": "Print a monthly statement for one customer into its own text file, which the owner can send on WhatsApp."
+  },
+  {
+    "level": "Intermediate",
+    "title": "Fee report for a coaching centre",
+    "brief": "A coaching centre keeps student fees in a spreadsheet and loses hours each month finding unpaid ones. Build a Maven project that reads a CSV export, checks each row, and creates a report: income by course, students with open fees and how many days they are late. It is a command-line tool with unit tests, so the office can trust its numbers.",
+    "steps": [
+      "Create a Maven project with JUnit. Make a CSV file with 30 invented rows: student, course, due date, fee and paid amount.",
+      "Describe a row as a record, and the state of a fee (PAID, PARTLY_PAID, LATE, NOT_DUE) as an enum.",
+      "Write a reader that returns good rows and a list of problems with line numbers. One bad row must not stop the report.",
+      "Write the rules for the state in a class without file access. Pass today in as a LocalDate, so tests do not depend on the calendar.",
+      "Use streams to group income by course, and to sort late students by the number of days.",
+      "Write unit tests for the rules: due today, paid in part, paid in full, and a leap-year date.",
+      "Write the report to a file with aligned columns, and read the file names from the program arguments.",
+      "Keep the project in Git with small commits and a README that shows one example run."
+    ],
+    "done": [
+      "mvn test passes, and it fails when you change a rule on purpose.",
+      "A file with three bad rows gives a report and names the three line numbers.",
+      "The income of all courses together equals the sum of the paid column in the CSV file.",
+      "Another person can run the tool with only your README."
+    ],
+    "stretch": "Compare two monthly files and list the students who paid since the last report."
+  },
+  {
+    "level": "Advanced",
+    "title": "Room and complaint service for a hostel",
+    "brief": "Hostel students report a broken fan or a water problem on paper, and nobody knows what happened to it. Build a REST API with Spring Boot and PostgreSQL. Students create complaints, wardens assign and close them, and everyone can see the history. It should be good enough that a friend could build a mobile app on top of it.",
+    "steps": [
+      "Write the list of addresses, methods and status codes first. Allow only sensible changes of state, such as OPEN to ASSIGNED to DONE.",
+      "Create the tables for rooms, students, complaints and history with Flyway. Add an index for complaints by state.",
+      "Write entities, repositories and services. Each change of state adds a history row in the same transaction.",
+      "Add controllers with separate request and response records, validation, paging and one error format.",
+      "Show the API with springdoc-openapi, and add example data for the dev profile.",
+      "Prevent two wardens from overwriting each other with a @Version field, and answer 409 when it happens.",
+      "Test the rules without Spring, the web layer with a slice, and the queries with a real PostgreSQL in Testcontainers.",
+      "Turn on the SQL log and remove every N+1 problem from the list of complaints."
+    ],
+    "done": [
+      "A wrong change of state, such as DONE back to OPEN, gives 409 and changes nothing.",
+      "Listing 50 complaints with room and student names uses a small, fixed number of queries.",
+      "If writing the history fails, the state of the complaint does not change either.",
+      "All tests pass with one command on a computer that has only Java and Docker.",
+      "Every address can be tried from the documentation page."
+    ],
+    "stretch": "Add photos to complaints. Limit the size and type of a file, and keep the files outside the database."
+  },
+  {
+    "level": "Expert",
+    "title": "Capstone: an order platform for a tiffin business",
+    "brief": "Finish the service from this course as a product that a real tiffin business could try. Customers log in, see the menu and order. The kitchen sees its tickets, and the owner sees daily numbers. It has a REST API, PostgreSQL, security, tests, Docker, monitoring and one AI feature: a help desk that reads chat messages and answers from the rules of the business. Everything can run free on your laptop.",
+    "steps": [
+      "Write one page: the users, their three most important tasks, the load in the busiest minute and what must never be lost. Draw the parts.",
+      "Build the core as one modular application: menu, orders and kitchen tickets, with Flyway, validation, paging and problem details.",
+      "Add login with roles for customer, kitchen and owner. Write the table of rights, and turn every row into a test, including access to the data of other people.",
+      "Send orders to the kitchen through an outbox and Kafka, or through an outbox table and a scheduled job if you want less to run. Make repeated events harmless.",
+      "Add the AI feature with Spring AI: message to draft order, with confirmation, and answers from a policy file with sources. Limit length and number of requests, and add a fallback.",
+      "Collect 20 messages and questions with expected results. Measure how many are right, and write the number in the README.",
+      "Create the Docker image and compose.yaml, and a workflow that tests every pull request and builds an image on main.",
+      "Add health, metrics, traces and one custom metric. Write the README, the list of decisions and a video of two minutes."
+    ],
+    "done": [
+      "A stranger starts everything with docker compose up and logs in with the test accounts from the README.",
+      "A customer cannot read the orders of another customer, neither through the API nor by asking the help desk. Tests prove the first, and a recorded try shows the second.",
+      "Orders placed while the queue or the job is stopped reach the kitchen later, and exactly one ticket exists for each.",
+      "With the model switched off, ordering still works and the help desk gives a clear message.",
+      "One order can be followed by its number in the logs, from the request to the kitchen ticket. A trace shows where the time of the request went. The workflow is green on main."
+    ],
+    "stretch": "Offer the platform to one real tiffin service or hostel mess for a week. Ask before you store any personal data, write down what they could not do, and fix the most common problem."
+  }
+]

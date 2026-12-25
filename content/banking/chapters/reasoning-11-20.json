@@ -1,0 +1,1220 @@
+[
+  {
+    "n": 11,
+    "goal": "work out the rule of a word or number machine from one sample and find any step for a new input.",
+    "lesson": [
+      "A machine input-output question shows a line of words or numbers called the input. A machine rearranges or changes this line step by step, by a fixed rule, until the last step. You see one worked sample. Then you get a new input and must find a step, an element or the number of steps. It is asked in Mains because it tests whether you can find a rule and apply it without a single slip.",
+      "Start with the last step of the sample, because it shows what the machine is aiming at: alphabetical order, ascending order or a calculated value. Then compare the input with Step I and see what moved or changed. Check your rule against Step II and Step III. Only then touch the new input. Write every step of the new input on paper, one below the other, before you read the five questions.",
+      "The 2026 Mains sets were mostly number-based. Each step did a different operation, such as interchanging the digits, adding the digits, or adding the first and last numbers, so the line became shorter with each step. There is no single rule to carry forward here. Find the rule of each step separately and test it on every number of the sample. If a rule fits two numbers but fails on the third, it is wrong."
+    ],
+    "topics": [
+      {
+        "name": "Word-based input-output",
+        "what": "The input has only words, and the machine places them in a fixed order.",
+        "explain": "The usual rule is alphabetical order, one word per step. Sample: input rupee note mint coin bond. Step I: bond rupee note mint coin. The word that comes first in the dictionary moved to the left end and the rest shifted right. Some machines sort by the number of letters or by the last letter of each word.",
+        "tip": "Read the last step first. If it is in dictionary order, the rule is alphabetical. If not, count the letters or look at the last letter of each word."
+      },
+      {
+        "name": "Number-based input-output",
+        "what": "The input has only numbers, which are arranged or changed by calculation.",
+        "explain": "Older sets only arranged the numbers in rising or falling order. The new Mains pattern changes the numbers. Sample: input 47 82 36. Step I: 74 28 63. Each number had its two digits interchanged. The next step may add digits or add neighbours, so the count of numbers can fall from six to three to one.",
+        "tip": "If a step has fewer numbers than the step before it, the machine has combined numbers. Try the sum, difference or product of pairs."
+      },
+      {
+        "name": "Mixed input-output",
+        "what": "The input has both words and numbers, and both get arranged together.",
+        "explain": "A common rule moves one number to the left end and one word to the right end in each step. Sample: input gold 42 army 17 zone 63 bank 35. Step I: 63 gold 42 17 zone bank 35 army. The largest number went left and the first word in dictionary order went right. Eight elements finish in four steps.",
+        "tip": "In a two-end machine, the number of steps is half the number of elements. Do not count one step for each element."
+      },
+      {
+        "name": "Ascending and descending arrangement",
+        "what": "Numbers get placed from smallest to largest, or from largest to smallest.",
+        "explain": "Ascending means rising: 17 35 42 63. Descending means falling: 63 42 35 17. Look at where each moved number lands. In the mixed sample above, 63 goes to the left end first and every later number is placed to its left. So the final order is ascending, even though the largest number moved first.",
+        "tip": "Do not judge the order from Step I alone. The last step tells you whether the final line is ascending or descending."
+      },
+      {
+        "name": "Alphabetical arrangement",
+        "what": "Words get placed in dictionary order, or in reverse dictionary order.",
+        "explain": "Compare first letters. If they match, compare second letters, and so on: bank comes before bond because a comes before o. Reverse order starts from z. If a word is already in its correct place, the machine does not spend a step on it. So six words may need only four steps.",
+        "tip": "Before counting steps, mark the words that are already in their final place. Each of them saves one step."
+      },
+      {
+        "name": "Shifting-based patterns",
+        "what": "Elements move by a fixed pattern of positions, not by size or alphabet.",
+        "explain": "Number the positions 1 to 6. Suppose input A B C D E F becomes Step I: F A B C D E. Every element moved one place to the right and the last one came to the front. The same shift is applied in every step. Other patterns swap pairs, such as positions 1 and 2, 3 and 4, 5 and 6.",
+        "tip": "Write position numbers above the input and track where positions 1, 2 and 3 go. A pure shifting machine has no natural last step, so the question names the step it wants."
+      },
+      {
+        "name": "Mathematical operations",
+        "what": "Each step calculates new numbers from the numbers of the step before.",
+        "explain": "Common operations: interchange the digits, add the digits, multiply the digits, find the difference of the digits, add the first and last numbers, or add neighbours. Sample: 28 46 59 63 74 82 becomes 110 120 122, because 28 plus 82, 46 plus 74 and 59 plus 63 were added.",
+        "tip": "Test a guessed operation on every number of the step. Sum of digits and product of digits are both 4 for the number 22, so one match proves nothing."
+      },
+      {
+        "name": "Conditional input-output",
+        "what": "The rule applied to an element depends on a condition it meets.",
+        "explain": "The machine treats elements differently by type. Example rule: if a number is even, halve it; if it is odd, add 1 to it. So 18 27 40 becomes 9 28 20. Conditions on words work the same way: if a word starts with a vowel, reverse its letters; otherwise leave it as it is.",
+        "tip": "When one rule does not fit all elements of a step, split them into odd and even, prime and non-prime, or vowel and consonant, and test each group separately."
+      },
+      {
+        "name": "Coded input-output",
+        "what": "Elements are replaced by codes while they are being arranged.",
+        "explain": "Along with moving an element, the machine changes it. Example: words are placed in alphabetical order, and the first letter of each placed word is replaced by the next letter of the alphabet, so bank becomes cank. Or each number is replaced by the sum of its digits when it is placed, so 47 becomes 11.",
+        "tip": "Separate the two jobs. First find the order in which elements are picked. Then find how a picked element is changed."
+      },
+      {
+        "name": "Step identification",
+        "what": "You are asked which step a given line is, or how many steps are needed.",
+        "explain": "Write all steps of the new input and match the given line. To find the last step, count only steps that change the line. In a one-word-per-step alphabetical machine, market value bank credit loan asset finishes in four steps, not five, because market and value fall into place on their own.",
+        "tip": "From a given step you can always go forward to later steps. You cannot go back to the input in an arranging machine, because many inputs lead to the same step."
+      },
+      {
+        "name": "Missing step identification",
+        "what": "One middle step is hidden and you must find it.",
+        "explain": "You get the input and a later step, with one step between them left blank. Apply the rule forward from the step just before the blank. Then apply the rule once more to your answer and check that it gives the step after the blank. If it does not, your rule or your working is wrong.",
+        "tip": "If the question gives only a middle step of an arranging machine and asks for the input, mark 'cannot be determined'."
+      }
+    ],
+    "example": {
+      "intro": "A number machine in which each step uses a different operation, the style seen in the 2026 Mains.",
+      "text": "Sample\nInput:    24 57 38 61 46\nStep I:   8 35 24 6 24\nStep II:  43 59 30 30\nStep III: 1 4 3 3\nStep IV:  4 9\nStep V:   13\n\nFind the rule of each step.\nStep I:   2x4=8, 5x7=35, 3x8=24. Product of the digits.\nStep II:  8+35=43, 35+24=59, 24+6=30. Sum of neighbours.\nStep III: 4-3=1, 9-5=4, 3-0=3. Difference of the digits.\nStep IV:  1x4=4, 3x3=9. Product of each pair.\nStep V:   4+9=13. Sum of the two numbers.\n\nNew input: 63 29 45 71 38\nStep I:   18 18 20 7 24\nStep II:  36 38 27 31\nStep III: 3 5 5 2\nStep IV:  15 10\nStep V:   25\nAnswer: the output of the last step is 25."
+    },
+    "shortcuts": [
+      "Read the last step of the sample first. It shows what the machine is trying to reach.",
+      "Two-end machine: steps needed are half the number of elements. One-end machine: at most one less than the number of elements.",
+      "When the line gets shorter by one number, neighbours were combined. When it becomes half, pairs were combined, either side by side or first with last.",
+      "Write all steps of the new input once. After that, all five questions are only lookups."
+    ],
+    "mistakes": [
+      "Counting a step for an element that is already in its final place.",
+      "Fixing the rule from Step I alone and not testing it on Step II and Step III.",
+      "Trying to work back to the input from a middle step of an arranging machine."
+    ],
+    "task": "Write an input of four words and four numbers, choose a two-end rule of your own and write every step. Then take the machine of the worked example, feed it the input 52 36 84 17 29 and write all five steps. Your last step must be 48. If it is not, find the step where you slipped.",
+    "questions": [
+      {
+        "passage": "A word machine rearranges an input line step by step by a fixed rule.\nInput: rupee note mint coin bond\nStep I: bond rupee note mint coin\nStep II: bond coin rupee note mint\nStep III: bond coin mint rupee note\nStep IV: bond coin mint note rupee\nStep IV is the last step of this input.",
+        "q": "How many steps does this machine need to finish the input 'market value bank credit loan asset'?",
+        "options": [
+          "Three",
+          "Four",
+          "Five",
+          "Six"
+        ],
+        "answer": 1,
+        "why": "One word is placed per step in alphabetical order from the left: asset, bank, credit, loan. After Step IV the line is asset bank credit loan market value, so market and value are already in place and need no step."
+      },
+      {
+        "passage": "A machine rearranges an input line of words and numbers step by step by a fixed rule.\nInput: gold 42 army 17 zone 63 bank 35\nStep I: 63 gold 42 17 zone bank 35 army\nStep II: 42 63 gold 17 zone 35 army bank\nStep III: 35 42 63 17 zone army bank gold\nStep IV: 17 35 42 63 army bank gold zone\nStep IV is the last step of this input.",
+        "q": "For the input 'loan 58 cash 26 unit 91 debt 44', which element is fourth from the left end in Step II?",
+        "options": [
+          "loan",
+          "44",
+          "unit",
+          "26"
+        ],
+        "answer": 3,
+        "why": "Each step sends the largest remaining number to the left end and the first remaining word in dictionary order to the right end. Step I: 91 loan 58 26 unit debt 44 cash. Step II: 58 91 loan 26 unit 44 cash debt. The fourth element from the left is 26."
+      },
+      {
+        "passage": "A machine rearranges an input line of words and numbers step by step by a fixed rule.\nInput: gold 42 army 17 zone 63 bank 35\nStep I: 63 gold 42 17 zone bank 35 army\nStep II: 42 63 gold 17 zone 35 army bank\nStep III: 35 42 63 17 zone army bank gold\nStep IV: 17 35 42 63 army bank gold zone\nStep IV is the last step of this input.",
+        "q": "For the input 'loan 58 cash 26 unit 91 debt 44', in which step do the elements '26 unit cash' appear next to each other in this order?",
+        "options": [
+          "Step I",
+          "Step II",
+          "Step III",
+          "Step IV"
+        ],
+        "answer": 2,
+        "why": "Step II is 58 91 loan 26 unit 44 cash debt and Step III is 44 58 91 26 unit cash debt loan. Only Step III has 26, unit and cash side by side in that order."
+      },
+      {
+        "passage": "A number machine changes an input line step by step. Each step uses its own rule.\nInput: 47 82 36 95 28 64\nStep I: 74 28 63 59 82 46\nStep II: 28 46 59 63 74 82\nStep III: 110 120 122\nStep IV: 2 3 5\nStep V: 10\nStep V is the last step of this input.",
+        "q": "For the input '38 61 92 15 47 73', which number is second from the left in Step III?",
+        "options": [
+          "103",
+          "99",
+          "88",
+          "111"
+        ],
+        "answer": 0,
+        "why": "Step I interchanges the digits: 83 16 29 51 74 37. Step II arranges them in ascending order: 16 29 37 51 74 83. Step III adds first and last, second and fifth, third and fourth: 99 103 88. The trap 111 comes from skipping Step I."
+      },
+      {
+        "passage": "A number machine changes an input line step by step. Each step uses its own rule.\nInput: 47 82 36 95 28 64\nStep I: 74 28 63 59 82 46\nStep II: 28 46 59 63 74 82\nStep III: 110 120 122\nStep IV: 2 3 5\nStep V: 10\nStep V is the last step of this input.",
+        "q": "For the input '38 61 92 15 47 73', what is the output of the last step?",
+        "options": [
+          "20",
+          "28",
+          "36",
+          "38"
+        ],
+        "answer": 3,
+        "why": "Step III is 99 103 88. Step IV adds the digits of each number: 18 4 16. Step V adds these three: 18 + 4 + 16 = 38."
+      }
+    ],
+    "prompt": "Give me a number-based machine input-output set at IBPS PO Mains level, with one sample and one new input. Wait for my steps, then show me the first step where my rule or my working went wrong."
+  },
+  {
+    "n": 12,
+    "goal": "check a candidate against a list of conditions and exceptions and reach the right decision in under a minute per case.",
+    "lesson": [
+      "A decision making set gives the rules a bank or company uses to select people, usually five conditions and two exceptions. Then it gives the details of five candidates. For each one you decide: select, reject, refer to a senior officer, or say that the data is not enough. It is asked in Mains because an officer applies written rules to real cases every day, such as loan requests and account requests.",
+      "Before reading any candidate, give each condition a one-word label, such as degree, age, test, experience and interview. Turn the age limit into a range of birth dates. Then make a small grid for each candidate and mark every condition with a tick, a cross or a question mark. All ticks means select. One cross sends you to the exceptions. A question mark with no cross means the data is not enough.",
+      "Mains makes the cases longer and hides the trap in one detail: an age that is over the limit by a few months, experience in the wrong kind of company, or a candidate who fails two conditions at once. An exception saves a candidate who fails only that one condition. If two conditions fail, reject, even when both exceptions seem to apply. And never fill a gap in the data with your own guess."
+    ],
+    "topics": [
+      {
+        "name": "Eligibility criteria",
+        "what": "The list of conditions a candidate must meet to be selected.",
+        "explain": "Each condition has a subject and a limit, such as 'graduate with at least 60 percent marks'. At least 60 means 60 or more, so exactly 60 passes. Not more than 30 years means 30 or less. Read each limit slowly and note it in short form, such as: degree 60 or more, age 21 to 30.",
+        "tip": "Underline 'at least', 'not more than', 'and' and 'or'. A single 'or' between two qualifications gives the candidate two ways to pass."
+      },
+      {
+        "name": "Selection and rejection",
+        "what": "Select when every condition is met; reject when one fails with no exception.",
+        "explain": "A candidate is selected only if all conditions get a tick. Suppose Meera meets four of five conditions but has 40 percent in the interview, where 45 is needed. If no exception covers the interview, she is rejected. Do not rescue a strong candidate who misses one limit by a small margin.",
+        "tip": "Check the condition most likely to fail first, usually age or marks. One clear failure with no exception ends the case and saves time."
+      },
+      {
+        "name": "Recruitment-based conditions",
+        "what": "Conditions used in hiring: degree, age, test marks, experience and interview.",
+        "explain": "Age is always counted on a fixed date. If the limit is 21 to 30 years as on 1 January 2027, the candidate must be born on or after 1 January 1997 and on or before 1 January 2006. Experience must be of the kind named: two years in a bank does not include two years in a school.",
+        "tip": "Convert the age limit to birth dates once, before you start. After that, each age check takes two seconds."
+      },
+      {
+        "name": "Exception-based conditions",
+        "what": "A second route for a candidate who fails exactly one named condition.",
+        "explain": "An exception reads: if the candidate meets all conditions except (iv), but has an MBA in Finance, refer the case to the General Manager. It works only when the candidate fails that one condition and also holds the substitute. The result is 'refer', not 'select'. A candidate who fails (iv) and has no MBA is rejected.",
+        "tip": "Match the failed condition to its own exception. An MBA cannot rescue a candidate who failed the age limit."
+      },
+      {
+        "name": "Case studies",
+        "what": "A paragraph about one candidate that mixes useful and useless details.",
+        "explain": "The case gives a name, birth date, marks, jobs and sometimes hobbies or family details. Only the details that match a condition matter. If the case does not mention something a condition needs, such as interview marks, you cannot assume it. When nothing has failed but something is missing, the answer is 'data not enough'.",
+        "tip": "Tick conditions in the order (i) to (v), not in the order the paragraph gives them. This is how you notice a missing detail."
+      },
+      {
+        "name": "Rule-based decision making",
+        "what": "Apply stated rules to a situation exactly as written, without your own opinion.",
+        "explain": "Some sets give office rules in place of hiring conditions. Example: a locker is allotted only to a customer who has held an account for one year and keeps a fixed deposit of Rs 50,000. Mr Das has a two-year-old account and a deposit of Rs 40,000. The second rule fails, so he gets no locker.",
+        "tip": "Your own sense of fairness has no place here. If the rule as written fails, the answer is no."
+      },
+      {
+        "name": "Conditional decision making",
+        "what": "Rules written with if, unless and only if decide the outcome.",
+        "explain": "'If' gives one way to qualify. 'Only if' names a must-have. 'Unless' means 'if not'. Example: a loan is sanctioned only if the applicant has a guarantor, unless the loan is below Rs 1 lakh. A loan of Rs 80,000 needs no guarantor. A loan of Rs 3 lakh without a guarantor is refused.",
+        "tip": "Rewrite 'unless' as 'if not' before applying the rule. 'Only if' never promises the result. It only names what cannot be missing."
+      }
+    ],
+    "example": {
+      "intro": "One candidate checked condition by condition, ending in an exception and a referral.",
+      "text": "A bank selects Relationship Managers. A candidate must:\n(i)   be a graduate with at least 55 percent marks.\n(ii)  be 23 to 32 years old as on 1 March 2027.\n(iii) have at least 3 years of sales experience.\n(iv)  have at least 60 percent in the selection test.\nIf all are met except (iii), but the candidate has an MBA\nin Marketing, refer the case to the Zonal Head.\n\nCase: Rohit Nair, born 12 August 1996, is a BCom with\n64 percent. He scored 66 percent in the selection test.\nHe has an MBA in Marketing and has worked in sales at an\ninsurance company since June 2025.\n\n(i)   Degree 64, needs 55         tick\n(ii)  Age on 1 March 2027 is 30   tick\n(iii) June 2025 to March 2027 is\n      1 year 9 months, needs 3    cross\n(iv)  Test 66, needs 60           tick\nOne cross, on (iii). Its exception needs an MBA in\nMarketing. Rohit has it.\nAnswer: refer the case to the Zonal Head."
+    },
+    "shortcuts": [
+      "Give each condition a one-word label and tick the conditions in order for every candidate.",
+      "At least means that much or more. Not more than means that much or less.",
+      "One cross: go to the exception for that condition. Two crosses: reject.",
+      "No cross but a missing detail: data not enough. A cross with no exception: reject, even if another detail is missing."
+    ],
+    "mistakes": [
+      "Selecting a candidate who qualifies through an exception, when the rule says to refer the case.",
+      "Assuming a missing detail, such as taking 'a graduate' to mean a graduate with 60 percent marks.",
+      "Counting age on today's date and not on the date named in the question."
+    ],
+    "task": "Write five conditions and two exceptions for selecting a branch cashier. Create six candidates so that two are selected, one is rejected, two are referred to different officers and one has missing data. Swap sets with a friend and solve each other's set in six minutes.",
+    "questions": [
+      {
+        "passage": "A bank wants to recruit Credit Officers. A candidate must:\n(i) be a graduate with at least 60 percent marks.\n(ii) be at least 21 years and not more than 30 years old as on 1 January 2027.\n(iii) have scored at least 50 percent marks in the written test.\n(iv) have at least 2 years of work experience in a bank.\n(v) have scored at least 45 percent marks in the interview.\nIf a candidate meets all the conditions except:\n(a) condition (iv), but has an MBA in Finance with at least 65 percent marks, the case is to be referred to the General Manager.\n(b) condition (i), but has at least 55 percent marks in graduation and at least 70 percent marks in the written test, the case is to be referred to the Chief Manager.\nDecide each case only on the information given. All details are as on 1 January 2027.",
+        "q": "Kavita Rao was born on 14 March 1999. She is a commerce graduate with 68 percent marks and has worked in a private bank for three years. She scored 62 percent in the written test and 50 percent in the interview. What is the decision?",
+        "options": [
+          "The candidate is not to be selected",
+          "The candidate is to be selected",
+          "The case is to be referred to the General Manager",
+          "The data given is not enough to decide"
+        ],
+        "answer": 1,
+        "why": "Kavita is 27 years old on 1 January 2027 and meets all five conditions: 68 percent in graduation, 62 in the written test, three years in a bank and 50 in the interview. So she is selected."
+      },
+      {
+        "passage": "A bank wants to recruit Credit Officers. A candidate must:\n(i) be a graduate with at least 60 percent marks.\n(ii) be at least 21 years and not more than 30 years old as on 1 January 2027.\n(iii) have scored at least 50 percent marks in the written test.\n(iv) have at least 2 years of work experience in a bank.\n(v) have scored at least 45 percent marks in the interview.\nIf a candidate meets all the conditions except:\n(a) condition (iv), but has an MBA in Finance with at least 65 percent marks, the case is to be referred to the General Manager.\n(b) condition (i), but has at least 55 percent marks in graduation and at least 70 percent marks in the written test, the case is to be referred to the Chief Manager.\nDecide each case only on the information given. All details are as on 1 January 2027.",
+        "q": "Imran Sheikh was born on 5 July 1997. He is a science graduate with 72 percent marks and has an MBA in Finance with 70 percent marks. He has worked in a bank for one year. He scored 58 percent in the written test and 48 percent in the interview. What is the decision?",
+        "options": [
+          "The candidate is to be selected",
+          "The candidate is not to be selected",
+          "The case is to be referred to the Chief Manager",
+          "The case is to be referred to the General Manager"
+        ],
+        "answer": 3,
+        "why": "Imran is 29 and fails only condition (iv), because he has one year of experience against two. He has an MBA in Finance with 70 percent, so exception (a) applies and the case goes to the General Manager."
+      },
+      {
+        "passage": "A bank wants to recruit Credit Officers. A candidate must:\n(i) be a graduate with at least 60 percent marks.\n(ii) be at least 21 years and not more than 30 years old as on 1 January 2027.\n(iii) have scored at least 50 percent marks in the written test.\n(iv) have at least 2 years of work experience in a bank.\n(v) have scored at least 45 percent marks in the interview.\nIf a candidate meets all the conditions except:\n(a) condition (iv), but has an MBA in Finance with at least 65 percent marks, the case is to be referred to the General Manager.\n(b) condition (i), but has at least 55 percent marks in graduation and at least 70 percent marks in the written test, the case is to be referred to the Chief Manager.\nDecide each case only on the information given. All details are as on 1 January 2027.",
+        "q": "Neha Kulkarni was born on 20 November 1995. She is an arts graduate with 75 percent marks and has worked in a public sector bank for six years. She scored 81 percent in the written test and 64 percent in the interview. What is the decision?",
+        "options": [
+          "The candidate is not to be selected",
+          "The candidate is to be selected",
+          "The case is to be referred to the General Manager",
+          "The data given is not enough to decide"
+        ],
+        "answer": 0,
+        "why": "Neha completed 31 years on 20 November 2026, so she is above the limit of 30 years on 1 January 2027. No exception covers age, so her high marks cannot help her."
+      },
+      {
+        "passage": "A bank wants to recruit Credit Officers. A candidate must:\n(i) be a graduate with at least 60 percent marks.\n(ii) be at least 21 years and not more than 30 years old as on 1 January 2027.\n(iii) have scored at least 50 percent marks in the written test.\n(iv) have at least 2 years of work experience in a bank.\n(v) have scored at least 45 percent marks in the interview.\nIf a candidate meets all the conditions except:\n(a) condition (iv), but has an MBA in Finance with at least 65 percent marks, the case is to be referred to the General Manager.\n(b) condition (i), but has at least 55 percent marks in graduation and at least 70 percent marks in the written test, the case is to be referred to the Chief Manager.\nDecide each case only on the information given. All details are as on 1 January 2027.",
+        "q": "Suresh Pillai was born on 1 February 2000. He is an arts graduate with 57 percent marks and has worked in a cooperative bank for four years. He scored 74 percent in the written test and 46 percent in the interview. What is the decision?",
+        "options": [
+          "The candidate is to be selected",
+          "The candidate is not to be selected",
+          "The case is to be referred to the Chief Manager",
+          "The case is to be referred to the General Manager"
+        ],
+        "answer": 2,
+        "why": "Suresh fails only condition (i), with 57 percent against 60. He has at least 55 percent in graduation and 74 percent in the written test, so exception (b) applies and the case goes to the Chief Manager."
+      },
+      {
+        "passage": "A bank wants to recruit Credit Officers. A candidate must:\n(i) be a graduate with at least 60 percent marks.\n(ii) be at least 21 years and not more than 30 years old as on 1 January 2027.\n(iii) have scored at least 50 percent marks in the written test.\n(iv) have at least 2 years of work experience in a bank.\n(v) have scored at least 45 percent marks in the interview.\nIf a candidate meets all the conditions except:\n(a) condition (iv), but has an MBA in Finance with at least 65 percent marks, the case is to be referred to the General Manager.\n(b) condition (i), but has at least 55 percent marks in graduation and at least 70 percent marks in the written test, the case is to be referred to the Chief Manager.\nDecide each case only on the information given. All details are as on 1 January 2027.",
+        "q": "Anjali Verma was born on 9 September 1998. She is a commerce graduate with 56 percent marks and has an MBA in Finance with 68 percent marks. She has worked in a bank for one year. She scored 72 percent in the written test and 52 percent in the interview. What is the decision?",
+        "options": [
+          "The case is to be referred to the General Manager",
+          "The candidate is not to be selected",
+          "The case is to be referred to the Chief Manager",
+          "The data given is not enough to decide"
+        ],
+        "answer": 1,
+        "why": "Anjali fails two conditions, (i) with 56 percent and (iv) with one year of experience. Each exception needs all the other conditions to be met, so neither applies and she is not selected."
+      }
+    ],
+    "prompt": "Give me a decision making set with five conditions, two exceptions and five candidates at IBPS PO Mains level. Wait for my five decisions, then show me the condition I misread in each case I got wrong."
+  },
+  {
+    "n": 13,
+    "goal": "find the unstated belief behind a statement and confirm it with the negation test in under a minute.",
+    "lesson": [
+      "An assumption is something the speaker takes for granted but does not say. Without it, the statement would make no sense. A statement is given, followed by two or three assumptions, and you decide which are implicit, which means hidden inside the statement. Banks ask this because officers read notices, proposals and customer letters every day and must see what the writer believes. In the 2026 Mains, assumption questions were a regular part of the critical reasoning sets.",
+      "First find what the speaker says or wants, and the reason given for it. Then take each option and apply the negation test: turn the option into its opposite and read the statement again. If the statement now falls apart or becomes pointless, the option is an assumption. If the statement still stands, the option is not needed, so it is not implicit. Never use your own knowledge of the topic.",
+      "Mains gives a short passage and options that all sound sensible. Wrong options are of four kinds. They repeat the statement. They go too far with words like all, only, best or always. They describe a result of the statement, not a belief behind it. Or they bring in a new subject. Negate each option in turn. Only the one whose negation breaks the argument is the assumption."
+    ],
+    "topics": [
+      {
+        "name": "Explicit and implicit assumptions",
+        "what": "Explicit is written in the statement; implicit is believed but left unsaid.",
+        "explain": "A notice says: 'Use the mobile app to avoid the queue at the branch.' That the bank has an app is explicit, because the notice says so. That customers dislike queues is implicit: the writer believes it but does not write it. Exam questions ask only for the implicit part.",
+        "tip": "An option that only repeats the statement in other words is not an assumption. An assumption is always something left unsaid."
+      },
+      {
+        "name": "Valid and invalid assumptions",
+        "what": "A valid assumption is needed by the statement; an invalid one is not.",
+        "explain": "An advertisement says: 'Buy Suraksha locks for a safe home.' Valid: people want their homes to be safe. Invalid: Suraksha is the best lock in India. The advertisement needs people to care about safety. It does not need the lock to be the best, only good enough to be worth buying.",
+        "tip": "Words like all, only, best, always and never usually make an assumption invalid, because a statement rarely needs that much."
+      },
+      {
+        "name": "Necessary assumptions",
+        "what": "A belief without which the statement or plan cannot stand.",
+        "explain": "Statement: the branch will open a second cash counter to cut waiting time. Necessary assumption: a second counter can serve customers faster. Negate it: a second counter will not cut waiting time. Now the plan is pointless. That collapse proves the assumption is necessary. This is the negation test, and it settles almost every question.",
+        "tip": "Negate by adding 'not', and no more. The opposite of 'some customers will come' is 'no customer will come', not 'all customers will come'."
+      },
+      {
+        "name": "Multiple assumption questions",
+        "what": "Three assumptions are given and any number of them may be implicit.",
+        "explain": "The options read: only I, only I and II, only II and III, all three, and so on. Test I, II and III separately with the negation test and write a tick or cross against each. Then find the option that matches your marks. Two assumptions can both be implicit even when they talk about different things.",
+        "tip": "Do not accept II just because I was right and they sound alike. Each assumption earns its own tick."
+      }
+    ],
+    "example": {
+      "intro": "A three-assumption question solved with the negation test.",
+      "text": "Statement: The municipal corporation of Indore has put\nup boards asking every shopkeeper to keep two dustbins,\none for wet waste and one for dry waste, or pay a fine\nof Rs 500.\nAssumptions:\nI.   Shopkeepers may obey to avoid paying the fine.\nII.  Shopkeepers can tell wet waste from dry waste.\nIII. Most shopkeepers in Indore throw waste on the road.\n\nNegate I: the fine will not make anyone obey.\nThen the fine is pointless. I is implicit.\nNegate II: shopkeepers cannot tell wet from dry.\nThen the two-bin order cannot work. II is implicit.\nNegate III: most shopkeepers do not throw waste on\nthe road. The order still makes sense, because it is\nabout separating waste. III is not implicit.\n\nAnswer: Only I and II are implicit."
+    },
+    "shortcuts": [
+      "Negation test: reverse the option. If the statement collapses, the option is an assumption.",
+      "Advice assumes the listener may follow it. A notice assumes people will read it. An advertisement assumes people want what it promises.",
+      "A plan assumes it can be carried out and that it will produce the result hoped for.",
+      "Too strong, repeated, a result, or a new subject: these four kinds of option are never the assumption."
+    ],
+    "mistakes": [
+      "Marking an option as implicit because it is true in real life, though the statement does not need it.",
+      "Choosing a result of the statement, such as what will happen after the decision, as the belief behind it.",
+      "Negating too strongly, for example turning 'some' into 'all' when the true opposite is 'none'."
+    ],
+    "task": "Collect five notices or advertisements you see today, from a bank, a shop or a bus. For each, write the conclusion in one line and two assumptions behind it. Then negate each assumption in writing and note whether the notice still makes sense.",
+    "questions": [
+      {
+        "q": "A notice at a bank branch says: 'Customers are requested to update their mobile number by 31 March to keep receiving transaction alerts.' Which of the following is an assumption implicit in the notice?",
+        "options": [
+          "All customers of the branch have changed their mobile numbers.",
+          "Customers are likely to read the notice and act on it.",
+          "Customers who do not update the number will have their accounts closed.",
+          "Transaction alerts are the best way to stop fraud."
+        ],
+        "answer": 1,
+        "why": "If nobody reads or acts on the notice, putting it up is pointless, so this is needed. The others are too wide (all), not said (closure) or too strong (best)."
+      },
+      {
+        "q": "Statement: Ritu told her brother Manav, 'If you want to clear the Mains, join a test series now.'\nAssumptions:\nI. A test series improves the chance of clearing the Mains.\nII. Manav cannot clear the Mains without joining a coaching class.\nWhich assumption is implicit?",
+        "options": [
+          "Only I",
+          "Only II",
+          "Both I and II",
+          "Neither I nor II"
+        ],
+        "answer": 0,
+        "why": "Negate I and the advice has no purpose, so I is implicit. II is about coaching classes, which Ritu never mentioned, and 'cannot' is stronger than anything her advice needs."
+      },
+      {
+        "q": "Statement: The state transport corporation of Kerala has decided to raise bus fares by 10 percent to cover its losses. Which of the following is an assumption implicit in the decision?",
+        "options": [
+          "Bus fares in Kerala are the lowest in the country.",
+          "The corporation has no other way at all to reduce its losses.",
+          "Passengers will not leave the buses in such numbers that fare income fails to rise.",
+          "Passengers will welcome the higher fares."
+        ],
+        "answer": 2,
+        "why": "Negate it: so many passengers leave that income does not rise. Then the hike cannot cover losses, so the decision collapses. The plan does not need fares to be the lowest, the hike to be the only way, or passengers to be happy."
+      },
+      {
+        "q": "Statement: A private bank's advertisement says, 'Open a salary account with us and get a personal loan approved in 10 minutes.'\nAssumptions:\nI. Some salaried people value quick approval of a loan.\nII. Every salary account holder will take a personal loan.\nIII. The bank is able to assess a loan request within 10 minutes.\nWhich assumptions are implicit?",
+        "options": [
+          "Only I",
+          "Only I and II",
+          "Only II and III",
+          "Only I and III"
+        ],
+        "answer": 3,
+        "why": "If nobody values quick approval, the offer attracts no one, so I is needed. If the bank cannot assess a request in 10 minutes, the promise is empty, so III is needed. II fails because the offer works even if only some holders take a loan."
+      },
+      {
+        "q": "Over two years, overdue farm loans at a district cooperative bank in Nashik doubled. The board has decided that recovery staff will now visit villages only in the weeks after harvest, when farmers have sold their crop, and not every month as before. The board expects overdue loans to fall within a year. Which of the following is an assumption on which the board's expectation depends?",
+        "options": [
+          "Farmers who have cash in hand after harvest are more likely to repay when asked at that time.",
+          "The overdue loans doubled only because the recovery staff were rude to farmers.",
+          "Crop prices next year will be higher than they were this year.",
+          "Monthly visits were costing the bank more than the amount recovered."
+        ],
+        "answer": 0,
+        "why": "Negate it: farmers with cash after harvest are no more likely to repay then. The new timing would achieve nothing, so the expectation collapses. Higher prices are not needed, cost of visits is a different issue, and 'only because' of rudeness is never suggested."
+      }
+    ],
+    "prompt": "Give me a short passage about a bank's decision with four possible assumptions, at IBPS PO Mains level. Wait for my answer, then apply the negation test to each option and show me which ones I judged wrongly."
+  },
+  {
+    "n": 14,
+    "goal": "judge whether an argument for or against a proposal is strong or weak using three quick checks.",
+    "lesson": [
+      "A statement and argument question asks 'Should something be done?' and then gives arguments that say yes or no, each with a reason. You decide which arguments are strong. A strong argument is one that a sensible decision maker would take seriously. Banks ask this because an officer must weigh the reasons for and against a proposal and must not be moved by loud but empty points.",
+      "Apply three checks in order. One: is the argument about the exact question asked? If not, it is irrelevant and weak. Two: does it give a reason, meaning a real benefit or harm that is likely to follow? A bare opinion gives none. Three: is that benefit or harm important, touching many people or a basic need? An argument that passes all three is strong, whether it says yes or no.",
+      "Mains turns this into a passage with a proposal and asks for the strongest argument for or against it. Several options will be relevant, so compare their weight. Prefer the option that shows the proposal will fail at its own aim, or will cause a harm larger than its benefit. Reject options that copy other countries, quote what some people feel, use words like only and never, or attack a point the proposal never made."
+    ],
+    "topics": [
+      {
+        "name": "Strong and weak arguments",
+        "what": "A strong argument gives a relevant, real and important reason; a weak one does not.",
+        "explain": "Question: should schools teach personal finance? Strong: yes, students will soon handle bank accounts and loans, and early knowledge prevents costly mistakes. Weak: yes, it is a good subject. The first names a likely benefit that matters. The second is only an opinion with no reason behind it.",
+        "tip": "A yes argument and a no argument can both be strong in the same question. Judge each alone and do not pick a side first."
+      },
+      {
+        "name": "Relevant and irrelevant arguments",
+        "what": "Relevant arguments speak to the exact question; irrelevant ones drift to another issue.",
+        "explain": "Question: should the retirement age of bank staff be raised to 62? 'No, it will delay jobs for young applicants' is relevant, because it is a direct result of the change. 'No, bank staff already get many holidays' is irrelevant. Holidays have nothing to do with the retirement age.",
+        "tip": "Ask: if this argument were true, would it matter to the decision on this exact question? If not, mark it weak."
+      },
+      {
+        "name": "Supporting arguments",
+        "what": "Arguments that say yes by showing a likely and important benefit.",
+        "explain": "A supporting argument is strong when it links the proposal to a clear gain. 'Yes, cameras at junctions will help trace vehicles that jump signals' is strong. 'Yes, many developed countries have cameras' is weak, because what suits another country may not suit ours. 'Yes, it is the need of the hour' is weak, because it gives no reason.",
+        "tip": "Phrases like 'need of the hour', 'other countries do it' and 'it is our tradition' are marks of a weak argument."
+      },
+      {
+        "name": "Opposing arguments",
+        "what": "Arguments that say no by showing a real harm, cost or failure.",
+        "explain": "An opposing argument is strong when it shows the proposal will cause serious harm or cannot work. 'No, the town has no trained staff to run the new machines' is strong. 'No, people will not like it' is weak, because dislike alone is not a reason. 'No, it will only waste money' is weak unless it says how.",
+        "tip": "An opposing argument that says 'there are better ways' without naming one is weak."
+      }
+    ],
+    "example": {
+      "intro": "Four arguments on one proposal, each put through the three checks.",
+      "text": "Statement: Should banks charge a fee for every cash\nwithdrawal from an ATM, starting from the first one?\nArguments:\nI.   Yes. Each ATM transaction costs the bank money,\n     and a fee would recover that cost.\nII.  No. Small customers who depend on cash would pay\n     the most and may stop using their accounts.\nIII. No. Customers will not like paying a fee.\nIV.  Yes. Banks in some other countries charge one.\n\nI:   on the question, gives a real reason     strong\nII:  on the question, likely harm to many     strong\nIII: only a dislike, no reason                weak\nIV:  copying others, no reason for India      weak\n\nAnswer: Only I and II are strong.\nNote that one strong argument says yes and the other\nsays no. That is normal."
+    },
+    "shortcuts": [
+      "Three checks: on the exact question, gives a reason, and the reason is important.",
+      "Weak on sight: copying other countries, tradition, 'need of the hour', what people like or dislike, and one person's example.",
+      "Words like only, never and the best way make an argument weak unless the statement supports them.",
+      "In 'strongest argument' questions, pick the option that hits the aim of the proposal itself."
+    ],
+    "mistakes": [
+      "Marking an argument strong because you agree with its side, without checking the reason it gives.",
+      "Assuming that only one of a yes argument and a no argument can be strong.",
+      "Treating a true but minor inconvenience as a strong argument against a proposal with a large benefit."
+    ],
+    "task": "Take three proposals from this week's newspaper editorials. For each, write one strong argument for it, one strong argument against it and two weak arguments. Label each weak argument with its fault: irrelevant, opinion, copying or minor.",
+    "questions": [
+      {
+        "q": "Statement: Should helmets be made compulsory for pillion riders in all cities?\nArguments:\nI. Yes. Head injury is a leading cause of death in two-wheeler accidents, and a helmet lowers that risk for the pillion rider too.\nII. No. Helmets spoil the hair and feel uncomfortable in summer.\nWhich argument is strong?",
+        "options": [
+          "Only I is strong",
+          "Only II is strong",
+          "Both I and II are strong",
+          "Neither I nor II is strong"
+        ],
+        "answer": 0,
+        "why": "I gives a relevant and important reason, saving lives. II is a small inconvenience that cannot be weighed against a risk to life, so it is weak."
+      },
+      {
+        "q": "Statement: Should bank branches stay open on all Saturdays? Which of the following is a strong argument?",
+        "options": [
+          "No. Bank staff in some other countries work only four days a week.",
+          "Yes. Banks are very important for the country.",
+          "Yes. Customers who work on weekdays would get a day to visit the branch for work that cannot be done online.",
+          "No. Nobody likes to work on a Saturday."
+        ],
+        "answer": 2,
+        "why": "It names a clear benefit to a large group and is directly about Saturday opening. The others copy other countries, make a vague statement or state a dislike with no reason."
+      },
+      {
+        "q": "Statement: Should all banks remove the minimum balance rule for savings accounts?\nArguments:\nI. Yes. The penalty for low balance falls mostly on poor customers, and removing it would keep them in the banking system.\nII. No. Keeping an account costs the bank money, and the balance rule helps the bank recover that cost.\nWhich argument is strong?",
+        "options": [
+          "Only I is strong",
+          "Only II is strong",
+          "Neither I nor II is strong",
+          "Both I and II are strong"
+        ],
+        "answer": 3,
+        "why": "I shows an important benefit for poor customers and II shows a real cost to banks. Both are on the question and give reasons, so both are strong."
+      },
+      {
+        "q": "Statement: Should coaching institutes for bank exams be closed down?\nArguments:\nI. Yes. One topper said in an interview that self-study was enough for her.\nII. No. Coaching institutes have been running for many years.\nWhich argument is strong?",
+        "options": [
+          "Only I is strong",
+          "Neither I nor II is strong",
+          "Only II is strong",
+          "Both I and II are strong"
+        ],
+        "answer": 1,
+        "why": "I rests on one person's experience, which proves nothing about all students. II says only that the institutes are old, which is no reason to keep them. Both are weak."
+      },
+      {
+        "q": "The transport department of a state plans to make all city buses free for women. It says the aim is to raise the number of women who travel to work. Which of the following is the strongest argument against the plan?",
+        "options": [
+          "Some men may not like the plan.",
+          "A neighbouring state started a similar scheme last year.",
+          "Women already travel a lot within the city.",
+          "The buses are already overcrowded and the department has no funds to add more, so travel may become harder for the same working women."
+        ],
+        "answer": 3,
+        "why": "It shows the plan may fail at its own aim, which is the strongest kind of opposing argument. The other options are a dislike, a copy of another state and a vague claim with no link to the aim."
+      }
+    ],
+    "prompt": "Give me a proposal about banking or public policy with five arguments for and against it. Wait for me to mark each one strong or weak, then tell me which of the three checks each of my wrong answers failed."
+  },
+  {
+    "n": 15,
+    "goal": "decide which conclusions must follow from a statement by asking whether they could be false.",
+    "lesson": [
+      "A conclusion is something that must be true if the statement is true. You are given a statement and two or more conclusions, and you decide which of them follow. Nothing outside the statement counts, even if you know it to be true in real life. Banks ask this to check that you can read a circular or a report and take from it exactly what it says, no more and no less.",
+      "Use the must-be-true test. Read the statement and accept it fully. Then, for each conclusion, ask: can the statement be true and this conclusion still be false? If yes, the conclusion does not follow. If you cannot build such a case, it follows. Watch the small words. All, only, every, always and never make a conclusion hard to prove. Some, may and at least make it easier.",
+      "Mains gives a passage of three or four sentences and asks which option can be concluded. Wrong options go one step too far. They give a cause the passage did not give, predict the future, turn 'some' into 'all', or reverse an if-then rule. From 'if A then B' you may conclude 'no B means no A'. You may not conclude 'B means A'. Stay with what the lines force you to accept."
+    ],
+    "topics": [
+      {
+        "name": "Direct conclusions",
+        "what": "A conclusion that restates part of the statement in other words.",
+        "explain": "Statement: the bank has put a cash deposit machine in each of its 12 branches in Mysuru. Conclusion: no branch of the bank in Mysuru is without a cash deposit machine. This is the same fact in different words, so it follows directly. No extra step and no outside fact is needed.",
+        "tip": "A direct conclusion often hides behind a double negative or a synonym. Turn it back into plain words and compare it with the statement."
+      },
+      {
+        "name": "Indirect conclusions",
+        "what": "A conclusion reached by joining two parts of the statement.",
+        "explain": "Statement: only staff with five years of service can join the housing loan scheme, and Lata has joined the scheme. Indirect conclusion: Lata has at least five years of service. No line says this, but the two parts together force it. If it were false, the statement itself would be false.",
+        "tip": "If you need a fact from outside the statement to reach the conclusion, it is not an indirect conclusion. It simply does not follow."
+      },
+      {
+        "name": "Logical conclusions",
+        "what": "A conclusion that follows by a rule of logic, such as if-then.",
+        "explain": "From 'if it rains, the match is cancelled' and 'the match was not cancelled', it follows that it did not rain. This reversed negative form always holds. But 'the match was cancelled, so it rained' does not follow, because the match could be cancelled for another reason, such as a strike.",
+        "tip": "'If A then B' gives you: not B means not A. It never gives you: B means A, or not A means not B."
+      },
+      {
+        "name": "Multiple conclusions",
+        "what": "Two or three conclusions are given, and you judge each one separately.",
+        "explain": "Options read: only I follows, only II follows, either I or II follows, neither follows, both follow. 'Either' is right only when the two conclusions are exact opposites that cover every case, such as 'the scheme will succeed' and 'the scheme will not succeed', and neither can be proved alone.",
+        "tip": "Mark each conclusion with a tick or a cross on paper before you look at the options. The options confuse a reader who decides while reading them."
+      }
+    ],
+    "example": {
+      "intro": "A statement with the word 'only', where one conclusion follows and its reverse does not.",
+      "text": "Statement: Only customers with a credit score above 750\nget the bank's lowest home loan rate. Deepak got the\nlowest home loan rate.\nConclusions:\nI.  Deepak's credit score is above 750.\nII. Every customer with a score above 750 gets the\n    lowest rate.\n\nTest I: can the statement be true and I false?\nIf Deepak's score were 750 or less, he could not get\nthe lowest rate. But he got it. So I cannot be false.\nI follows.\n\nTest II: can the statement be true and II false?\nYes. 'Only' says a score above 750 is needed. It does\nnot say it is enough. The bank may also look at income.\nII does not follow.\n\nAnswer: Only conclusion I follows."
+    },
+    "shortcuts": [
+      "Must-be-true test: if you can imagine the statement true and the conclusion false, the conclusion does not follow.",
+      "'Only A get B' means every B is an A. It does not mean every A gets B.",
+      "A conclusion that gives a cause, a prediction or a comparison not found in the statement does not follow.",
+      "Mild words such as some, may and at least one are easier to prove than all, always and never."
+    ],
+    "mistakes": [
+      "Accepting a conclusion because it is true in real life, though the statement does not force it.",
+      "Reversing an if-then statement and treating the reverse as proved.",
+      "Marking 'either I or II' when the two conclusions are not exact opposites."
+    ],
+    "task": "Take five sentences with 'if', 'only' or 'all' from any bank circular or news report. For each, write one conclusion that must follow and one tempting conclusion that does not. Next to the second, write a case in which the statement is true and the conclusion is false.",
+    "questions": [
+      {
+        "q": "Statement: In a survey of 500 commuters in Pune, 80 percent said they would shift to the metro if its stations had parking space.\nConclusions:\nI. For some commuters in Pune, the lack of parking at stations is a reason for not using the metro.\nII. The Pune metro is running at a loss.\nWhich conclusion follows?",
+        "options": [
+          "Only I follows",
+          "Only II follows",
+          "Both I and II follow",
+          "Neither I nor II follows"
+        ],
+        "answer": 0,
+        "why": "400 commuters said parking would make them shift, so its absence is holding them back, and I follows. The statement says nothing about the income or cost of the metro, so II does not follow."
+      },
+      {
+        "q": "Statement: Whenever the server of a bank branch is down, its passbook printer stops working. The passbook printer worked through the whole of Monday. Which of the following conclusions follows?",
+        "options": [
+          "Whenever the passbook printer stops, the server is down.",
+          "The passbook printer never develops a fault of its own.",
+          "The server was not down at any time on Monday.",
+          "The server was down on Tuesday."
+        ],
+        "answer": 2,
+        "why": "If the server had been down on Monday, the printer would have stopped, but it did not. The first option reverses the rule, and the other two bring in things the statement never mentions."
+      },
+      {
+        "q": "Statement: A company's notice says, 'Any employee who reaches office after 9.30 am three times in a month will lose one day of casual leave.'\nConclusions:\nI. Most employees of the company come late.\nII. Employees who are never late will get one extra day of leave.\nWhich conclusion follows?",
+        "options": [
+          "Only I follows",
+          "Only II follows",
+          "Both I and II follow",
+          "Neither I nor II follows"
+        ],
+        "answer": 3,
+        "why": "The notice sets a penalty for late coming. It does not say how many employees are late, so I fails, and it offers no reward for being on time, so II fails."
+      },
+      {
+        "q": "Statement: A regional office has 40 clerks. 25 of them know Hindi typing, 20 know English typing, and every clerk knows at least one of the two.\nConclusions:\nI. Exactly 5 clerks know both Hindi and English typing.\nII. Exactly 20 clerks know only Hindi typing.\nIII. More clerks know only English typing than only Hindi typing.\nWhich conclusions follow?",
+        "options": [
+          "Only I",
+          "Only I and II",
+          "Only I and III",
+          "All of I, II and III"
+        ],
+        "answer": 1,
+        "why": "25 + 20 - 40 = 5 know both, so I follows. Only Hindi is 25 - 5 = 20, so II follows. Only English is 20 - 5 = 15, which is less than 20, so III is false."
+      },
+      {
+        "q": "A public sector bank closed 60 rural branches last year and replaced each with a business correspondent, a local agent who offers basic banking services on the bank's behalf. In the same year, the number of new accounts opened in those villages rose, but the number of loan applications from those villages fell by half. Which of the following can be concluded from the passage?",
+        "options": [
+          "Villagers in those places no longer need loans.",
+          "The bank closed the branches because they were making losses.",
+          "Business correspondents serve rural customers better than branches do.",
+          "The change did not bring down the opening of new accounts in those villages."
+        ],
+        "answer": 3,
+        "why": "The passage states that new accounts rose, so account opening did not fall. The passage gives no reason for the closure, no proof that the need for loans ended, and loan applications falling goes against 'better service'."
+      }
+    ],
+    "prompt": "Give me a four-line passage about a bank or a government scheme with four possible conclusions. Wait for my choice, then for each option I got wrong, show me a case where the passage is true and that option is false."
+  },
+  {
+    "n": 16,
+    "goal": "grade an inference as definitely true, probably true, data inadequate or false by pointing to the line it rests on.",
+    "lesson": [
+      "An inference is something you work out from given facts. It differs from a conclusion in one way: the exam also asks how sure you can be. For a passage, each inference is graded as definitely true, probably true, data inadequate, probably false or definitely false. Banks ask this because officers read reports all day and must separate what is proved from what is only likely.",
+      "Use the find-the-line test. For each inference, put your finger on the line of the passage it comes from. If the line states it or forces it, mark definitely true. If the line states the opposite, mark definitely false. If the passage points towards it but leaves room for doubt, mark probably true, and probably false for the reverse. If no line touches the subject at all, mark data inadequate.",
+      "Mains options sit close to each other, mostly 'definitely' against 'probably'. A time link is not a proved cause: 'sales rose after the tax cut' makes 'the tax cut raised sales' probably true, not definitely true. A figure about a sample is not a figure about everyone. Small words carry hidden information too: even, still, only, at last, again. Read them as carefully as you read the numbers."
+    ],
+    "topics": [
+      {
+        "name": "Fact-based inference",
+        "what": "An inference worked out from numbers or facts in the statement.",
+        "explain": "Statement: of 200 loan applications received in May, 150 were approved. You can infer that 50 were not approved and that three out of every four were. You cannot infer that the 50 applicants had poor credit scores, because the statement gives no reason. Some of the 50 may only be pending.",
+        "tip": "Do the small sum. Examiners like inferences that need one subtraction or one percentage."
+      },
+      {
+        "name": "Passage-based inference",
+        "what": "Grade each inference from a passage on the five-point scale.",
+        "explain": "Passage: a town got its first bank branch in 2024, and savings deposits of its residents doubled in two years. 'Deposits rose after the branch opened' is definitely true. 'The branch made saving easier' is probably true. 'The branch makes a profit' is data inadequate. 'Residents saved less after 2024' is definitely false.",
+        "tip": "Decide between true and false first. Then decide between definitely and probably by asking whether the passage states it or only suggests it."
+      },
+      {
+        "name": "Implicit information",
+        "what": "Information that the words carry without stating it openly.",
+        "explain": "'Even the Kolhapur branch met its target' tells you this branch was not expected to. 'Prices rose again' tells you they had risen before. 'Only 20 percent use the app' tells you the writer finds 20 percent low. These hints are part of the passage, and you may use them like stated facts.",
+        "tip": "Circle even, still, again, only, yet and at last. Each one carries one unstated fact."
+      },
+      {
+        "name": "Valid and invalid inferences",
+        "what": "A valid inference stays inside the passage; an invalid one goes beyond it.",
+        "explain": "From 'most ATMs in the city were out of cash on Sunday', it is valid to infer that more than half of the city's ATMs could not give cash that day. It is invalid to infer that banks are careless, that every ATM was empty, or that Monday will be the same.",
+        "tip": "Invalid inferences usually add a cause, a blame, a prediction or the word all. Strike these out first."
+      }
+    ],
+    "example": {
+      "intro": "One passage and four inferences, each graded with the find-the-line test.",
+      "text": "Passage: Sales of electric scooters in Tamil Nadu rose\n60 percent this year, after the state cut road tax on\nthem. Charging points are still found mainly in Chennai\nand Coimbatore. Dealers in smaller towns say that many\nbuyers ask about charging before they decide.\n\n1. Smaller towns have fewer charging points than Chennai.\n   Sentence 2 says points are 'mainly' in two cities.\n   Definitely true.\n2. The cut in road tax helped the sales to rise.\n   Sentence 1 says 'after', not 'because of'. Likely, but\n   not proved. Probably true.\n3. Electric scooters cost less to run than petrol ones.\n   No sentence speaks of running cost. Data inadequate.\n4. Buyers in small towns do not care about charging.\n   Sentence 3 says many of them ask about it.\n   Definitely false."
+    },
+    "shortcuts": [
+      "Find the line. Stated or forced: definitely. Suggested: probably. No line at all: data inadequate.",
+      "'After' and 'at the same time' show a time link only. A cause built on them is probably true at best.",
+      "A survey of some people supports 'many' or 'some'. It does not support 'all' or 'everyone'.",
+      "In an EXCEPT question, three options are supported by lines. Look for the one with a new idea or a stronger word."
+    ],
+    "mistakes": [
+      "Marking 'definitely true' for an inference that is only likely, because it matches common sense.",
+      "Marking 'probably false' when the passage is silent on the subject and the right grade is 'data inadequate'.",
+      "Ignoring words like even, still and only, which carry part of the information."
+    ],
+    "task": "Take one short business news report of about 100 words. Write five inferences from it, one for each grade: definitely true, probably true, data inadequate, probably false and definitely false. Under each, copy the line of the report that decides its grade, or write 'no line'.",
+    "questions": [
+      {
+        "passage": "A survey of 2,000 households in Bhopal found that 70 percent now pay their electricity bill through a mobile app, up from 30 percent three years ago. The power company closed half of its cash counters during this period. Among households headed by a person above 65 years of age, only 20 percent use the app. The company plans to close its remaining cash counters next year.",
+        "q": "Inference: The share of surveyed households that pay the electricity bill by app has more than doubled in three years. How would you grade this inference?",
+        "options": [
+          "Probably true",
+          "Data inadequate",
+          "Definitely true",
+          "Definitely false"
+        ],
+        "answer": 2,
+        "why": "The passage gives the figures directly: 30 percent three years ago and 70 percent now. 70 is more than twice 30, so the inference is definitely true."
+      },
+      {
+        "passage": "A survey of 2,000 households in Bhopal found that 70 percent now pay their electricity bill through a mobile app, up from 30 percent three years ago. The power company closed half of its cash counters during this period. Among households headed by a person above 65 years of age, only 20 percent use the app. The company plans to close its remaining cash counters next year.",
+        "q": "Inference: Closing the remaining cash counters may cause difficulty to some elderly customers. How would you grade this inference?",
+        "options": [
+          "Definitely true",
+          "Probably true",
+          "Data inadequate",
+          "Definitely false"
+        ],
+        "answer": 1,
+        "why": "Only 20 percent of households headed by a person above 65 use the app, so many of them are likely to depend on counters. The passage does not say what other ways of payment they have, so it is probable, not certain."
+      },
+      {
+        "passage": "A survey of 2,000 households in Bhopal found that 70 percent now pay their electricity bill through a mobile app, up from 30 percent three years ago. The power company closed half of its cash counters during this period. Among households headed by a person above 65 years of age, only 20 percent use the app. The company plans to close its remaining cash counters next year.",
+        "q": "Inference: The power company earns a fee on every bill paid through the app. How would you grade this inference?",
+        "options": [
+          "Probably true",
+          "Definitely false",
+          "Probably false",
+          "Data inadequate"
+        ],
+        "answer": 3,
+        "why": "No line in the passage speaks of fees or of the company's income from the app. With nothing to lean on either way, the grade is data inadequate."
+      },
+      {
+        "q": "Statement: 'Even the Kolhapur branch, which had missed its deposit target five years in a row, crossed the target this year,' the regional head said. Which of the following can be inferred from the statement?",
+        "options": [
+          "The Kolhapur branch was not expected to cross its target easily.",
+          "Every branch in the region crossed its target this year.",
+          "The manager of the Kolhapur branch was changed this year.",
+          "The Kolhapur branch will cross its target next year as well."
+        ],
+        "answer": 0,
+        "why": "The word 'even' and the five missed years show that success here was unexpected. 'Every branch' is too strong, the change of manager is not mentioned, and next year is a prediction."
+      },
+      {
+        "q": "Gold loans given by banks grew 35 percent last year, faster than any other kind of retail loan. Bankers say borrowers prefer gold loans because they are approved within an hour and need no proof of income. In the same year, the share of gold loans not repaid on time rose slightly, and the regulator asked banks to review how they value the gold. All of the following can be inferred from the passage EXCEPT:",
+        "options": [
+          "Quick approval is one reason for the demand for gold loans.",
+          "No other kind of retail loan grew by 35 percent or more last year.",
+          "Most people who take gold loans have no regular income.",
+          "The regulator has some concern about the way banks value gold."
+        ],
+        "answer": 2,
+        "why": "'Need no proof of income' means the bank does not ask for the proof. It does not mean the borrowers have no income. The other three options rest directly on lines of the passage."
+      }
+    ],
+    "prompt": "Give me a 100-word passage on banking or the economy with five inferences. Wait for me to grade each as definitely true, probably true, data inadequate, probably false or definitely false, then show me the line that decides each one I got wrong."
+  },
+  {
+    "n": 17,
+    "goal": "pick the actions that solve a stated problem and are practical, and reject the ones that overreact.",
+    "lesson": [
+      "A course of action is a step that an authority should take to solve or reduce a problem. The statement describes a problem, and two or three actions are suggested. You decide which of them follow, which means which are sensible to take. Banks ask this because a manager faces problems daily, such as a fraud, a complaint or a system failure, and must choose a response that works and does not overreact.",
+      "Apply the two-check test. Check one: does the action solve the problem, reduce it, or attack its cause? An action that only talks about the problem fails. Check two: is it practical? The authority must have the power and the means to do it, and it must not create a bigger problem than the one it solves. An action follows only when it passes both checks.",
+      "Mains gives a passage with the cause of the problem buried in it and asks for the best action. First find that cause. The right option removes the cause at a fair cost. Wrong options punish someone without fixing anything, stop a useful service completely, shift the burden to the victims, or treat a side issue. For an emergency, immediate relief follows. When the cause is unknown, an inquiry follows."
+    ],
+    "topics": [
+      {
+        "name": "Problem identification",
+        "what": "Find the real problem and its cause before judging any action.",
+        "explain": "Statement: a branch gets many complaints of long queues, though its cash deposit machine lies unused because customers do not know how to use it. The problem is the queue. The cause is that customers do not know the machine. A good action teaches customers. Buying another machine misses the cause.",
+        "tip": "Say the problem and its cause in one sentence each. An action that touches neither of them is wrong."
+      },
+      {
+        "name": "Practical solutions",
+        "what": "Actions that work in the real world and fit the size of the problem.",
+        "explain": "For a broken water pipe in one colony, sending a repair team and water tankers is practical. Rebuilding the pipeline of the whole city is not. A practical action is in proportion to the problem. Awareness drives, repairs, extra staff, warnings and fines are usually accepted. Sweeping bans and closures are usually not.",
+        "tip": "Extreme words signal a wrong action: ban, close down, dismiss all, stop at once, cancel the scheme."
+      },
+      {
+        "name": "Feasibility of actions",
+        "what": "Whether the authority has the power, money and time to act.",
+        "explain": "A school principal can change the timetable but cannot change the board syllabus. A branch manager can add a counter but cannot change the rules of the regulator. If the action lies outside the power of the body named in the statement, or needs resources it clearly lacks, it does not follow, however good it sounds.",
+        "tip": "Check who is asked to act. The same action can be right for a state government and wrong for a branch manager."
+      },
+      {
+        "name": "Multiple courses of action",
+        "what": "Several actions are given, and more than one can follow together.",
+        "explain": "Two actions can both be right when they do different jobs, such as immediate relief and long-term prevention. After a flood, rescue and medical camps follow, and so does repairing the embankment. Judge each action alone. 'Either I or II' is correct only when both solve the same problem and doing one makes the other unnecessary.",
+        "tip": "Relief for the victims and prevention for the future are both valid. Do not drop one because the other already follows."
+      }
+    ],
+    "example": {
+      "intro": "Three suggested actions put through the two-check test.",
+      "text": "Statement: Three ATMs of a bank in Ranchi were broken\nopen at night within one month. None of the three had\na guard or a working camera.\nCourses of action:\nI.   The bank should fit working cameras and alarms at\n     all its ATMs in the city.\nII.  The bank should shut all its ATMs in Ranchi.\nIII. The bank should report each case to the police\n     and share whatever records it has.\n\nI:   attacks the cause (no camera), within the bank's\n     power. Follows.\nII:  stops the thefts but takes a needed service away\n     from every customer. Too extreme. Does not follow.\nIII: needed to trace the thieves and is the normal\n     duty after a theft. Follows.\n\nAnswer: Only I and III follow."
+    },
+    "shortcuts": [
+      "Two checks: does it solve or reduce the problem, and is it practical for the body named?",
+      "Emergency such as illness, flood or accident: immediate relief always follows.",
+      "Cause already stated in the passage: act on the cause. Cause unknown: an inquiry is a valid action.",
+      "Reject bans, closures and mass punishment unless the statement shows a danger to life that nothing smaller can stop."
+    ],
+    "mistakes": [
+      "Choosing a harsh action because the problem sounds serious, without asking what it would cost ordinary users.",
+      "Accepting an action that is sensible in general but does not touch the cause given in the statement.",
+      "Rejecting a second valid action because one action has already been accepted."
+    ],
+    "task": "Pick three local problems from today's newspaper, such as a road accident spot, a water shortage or a fraud. For each, write the problem, its cause, two actions that pass both checks and one tempting action that fails, with the check it fails.",
+    "questions": [
+      {
+        "q": "Statement: Many students of a government school in a village in Odisha fell ill after eating the mid-day meal on Monday.\nCourses of action:\nI. The sick students should be given medical treatment at once.\nII. The mid-day meal scheme should be stopped across the state.\nWhich course of action follows?",
+        "options": [
+          "Only I follows",
+          "Only II follows",
+          "Both I and II follow",
+          "Neither I nor II follows"
+        ],
+        "answer": 0,
+        "why": "Treatment is the immediate relief the situation demands, so I follows. Stopping a useful scheme in the whole state for a failure at one school is far out of proportion, so II does not."
+      },
+      {
+        "q": "A bank branch in Surat gets many complaints that customers wait over an hour to deposit cash. The cash deposit machine in its lobby stays unused, because most customers do not know how to use it. Which of the following is the most suitable course of action for the branch?",
+        "options": [
+          "Stop accepting cash deposits at the counter.",
+          "Ask customers to visit the branch at a less busy time.",
+          "Place a staff member near the machine for a few weeks to show customers how to use it.",
+          "Buy two more cash deposit machines for the lobby."
+        ],
+        "answer": 2,
+        "why": "The cause is that customers do not know the machine, and guiding them removes that cause at low cost. Stopping counter deposits is extreme, shifting the timing pushes the burden on customers, and more machines would also lie unused."
+      },
+      {
+        "q": "Statement: The reservoirs that supply water to Bengaluru have fallen to 30 percent of their capacity, two months before the monsoon.\nCourses of action:\nI. The civic body should restrict water for uses such as washing vehicles and watering lawns.\nII. The civic body should arrange tankers for areas where taps run dry.\nIII. All industries in the city should be shut until the monsoon arrives.\nWhich courses of action follow?",
+        "options": [
+          "Only I",
+          "Only III",
+          "All of I, II and III",
+          "Only I and II"
+        ],
+        "answer": 3,
+        "why": "I saves water and II gives relief, and both are within the civic body's power. Shutting every industry for two months would cost jobs and output on a scale far larger than the problem needs."
+      },
+      {
+        "q": "Statement: Road accidents involving delivery riders rose sharply in Hyderabad last year. Riders say they speed because they are paid per delivery and fined by their companies for delay.\nCourses of action:\nI. Delivery by two-wheeler should be banned in the city.\nII. Every rider who meets with an accident should be removed from work.\nWhich course of action follows?",
+        "options": [
+          "Only I follows",
+          "Neither I nor II follows",
+          "Only II follows",
+          "Both I and II follow"
+        ],
+        "answer": 1,
+        "why": "The stated cause is the pay and penalty system. A ban ends a useful service and thousands of jobs, and removing injured riders punishes the victims. Neither action touches the cause."
+      },
+      {
+        "q": "A regional rural bank finds that 40 percent of the loans it gave under a self-employment scheme in one district turned bad within two years. An internal check shows that most of these borrowers had no training in the business they started, and that field officers approved loans without visiting the business site because each officer handles over 600 accounts. Which of the following is the most effective course of action for the bank?",
+        "options": [
+          "Give loans under the scheme only after the borrower completes a short training course and the site is visited, and reduce the number of accounts per field officer.",
+          "Stop all lending under the scheme in that district.",
+          "Dismiss the field officers who approved the loans that turned bad.",
+          "Raise the interest rate on all loans under the scheme to cover the losses."
+        ],
+        "answer": 0,
+        "why": "The check found three causes: untrained borrowers, no site visits and overloaded officers, and this option acts on all three. Stopping the scheme defeats its purpose, dismissal ignores the overload, and a higher rate burdens good borrowers without reducing bad loans."
+      }
+    ],
+    "prompt": "Give me a short case about a problem at a bank branch with five possible courses of action. Wait for my choice of the actions that follow, then tell me which of the two checks each wrong choice failed."
+  },
+  {
+    "n": 18,
+    "goal": "decide whether two events are cause and effect, effects of a common cause or unrelated, using the because test.",
+    "lesson": [
+      "In a cause and effect question you get two statements, A and B, about two events. You decide how they are related. A may be the cause of B. B may be the cause of A. Both may be effects of one common cause. Or the two may have nothing to do with each other. Banks ask this to see whether you can tell a real link from two events that merely happen together.",
+      "Use the because test. Read 'B happened because A happened' and then 'A happened because B happened'. Keep the one that makes sense, and check that the cause comes earlier in time. If neither makes sense, look for a third event that could produce both, such as rain, a festival or a new law. If you find one, they are effects of a common cause. If not, they are independent.",
+      "Mains adds a third statement or a short passage and asks for the chain: which event started it, what followed and what came last. It also asks for a possible cause or a possible effect of a given event. Order the events by time first. An effect can become the cause of the next event. Reject options that sound true in real life but belong to another place, another period or another group."
+    ],
+    "topics": [
+      {
+        "name": "Direct cause and effect",
+        "what": "One of the two events directly produces the other.",
+        "explain": "A: the state doubled the fine for driving without a seat belt. B: more drivers in the state now wear seat belts. 'B because A' reads well, and A came first. So A is the cause and B is its effect. The cause must match the effect in place and time and be large enough to produce it.",
+        "tip": "A decision taken in response to something is the effect. A rule made after accidents rose is the effect of the accidents."
+      },
+      {
+        "name": "Independent causes",
+        "what": "Both statements are separate starting events with no link between them.",
+        "explain": "A: the government raised the import duty on gold. B: the school board added a third language to the syllabus. Both are fresh decisions, and each will cause its own results. Neither leads to the other, and no single event explains both. So both statements are independent causes.",
+        "tip": "Two unrelated decisions are independent causes. Two unrelated results are effects of independent causes. Check which word fits the statements."
+      },
+      {
+        "name": "Common causes",
+        "what": "Both statements are results of one event that is not stated.",
+        "explain": "A: many flights from Delhi were delayed on Sunday morning. B: several accidents were reported on highways around Delhi on Sunday morning. Delayed flights do not cause road accidents, and accidents do not delay flights. Dense fog explains both. So A and B are effects of a common cause.",
+        "tip": "Same place and same time, with no direct link between the two events, usually means a common cause."
+      },
+      {
+        "name": "Independent effects",
+        "what": "Both statements are results, each of its own separate cause.",
+        "explain": "A: the price of tomatoes in Kolkata doubled this month. B: the pass percentage in the Class 10 board exam of Rajasthan improved this year. Each is a result of something, but of different things in different places. No single event produces both. They are effects of independent causes.",
+        "tip": "Different place, different field and no link: think independent. Do not force a clever connection."
+      },
+      {
+        "name": "Multiple causes and effects",
+        "what": "One event can have several causes, and events can form a chain.",
+        "explain": "A fall in visits to bank branches may come from a new mobile app, more ATMs and doorstep banking together. Events also form chains: poor rain cuts the crop, the smaller crop raises prices, and high prices lead the government to allow imports. In a chain, the middle event is both an effect and a cause.",
+        "tip": "When asked for the order, find the event that needs no other given event to explain it. That is the first cause."
+      }
+    ],
+    "example": {
+      "intro": "Two statements tested both ways with the because test.",
+      "text": "Statement A: Many farmers in Vidarbha shifted from\ncotton to soybean this year.\nStatement B: Cotton prices fell sharply over the last\ntwo seasons.\n\nTime order: B covers the last two seasons. A happened\nthis year. So B came first.\n\nBecause test, first way:\n'Cotton prices fell because farmers shifted to soybean\nthis year.' Prices fell before the shift. No sense.\n\nBecause test, second way:\n'Farmers shifted to soybean because cotton prices had\nfallen.' Low prices cut income from cotton, so farmers\nmoved to another crop. Makes sense.\n\nAnswer: B is the cause and A is its effect."
+    },
+    "shortcuts": [
+      "Because test: read the pair both ways and keep the reading that makes sense.",
+      "The cause comes first in time. Words like 'last year', 'recently' and 'now' show the order.",
+      "Same place and time but no direct link: common cause. Different place and field: independent.",
+      "Decisions, rules and actions taken in response are usually effects. Natural events such as rain or drought are usually causes."
+    ],
+    "mistakes": [
+      "Calling the first statement the cause only because it is printed first.",
+      "Linking two events as cause and effect when a third event, such as heavy rain, explains both.",
+      "Mixing up 'independent causes' with 'effects of independent causes' in the options."
+    ],
+    "task": "Take ten headlines from the business page. Pair them in five pairs. For each pair, apply the because test both ways in writing and label the pair: A causes B, B causes A, common cause, or independent. For every common cause, name the third event.",
+    "questions": [
+      {
+        "q": "Statement A: Heavy rain flooded the railway tracks near Kurla on Monday morning.\nStatement B: Many local trains in Mumbai were cancelled on Monday.\nHow are the two statements related?",
+        "options": [
+          "B is the cause and A is its effect",
+          "A is the cause and B is its effect",
+          "Both are effects of independent causes",
+          "Both are independent causes"
+        ],
+        "answer": 1,
+        "why": "Trains were cancelled because the tracks were flooded, and the flooding came first. The reverse reading, that tracks flooded because trains were cancelled, makes no sense."
+      },
+      {
+        "q": "Statement A: The city police began fining two-wheeler riders without helmets from 1 June this year.\nStatement B: Deaths of two-wheeler riders from head injuries rose in the city last year.\nHow are the two statements related?",
+        "options": [
+          "A is the cause and B is its effect",
+          "Both are effects of a common cause",
+          "Both are effects of independent causes",
+          "B is the cause and A is its effect"
+        ],
+        "answer": 3,
+        "why": "The deaths rose last year and the fines began this year, so B came first. The police acted because of the deaths, which makes B the cause and A the effect."
+      },
+      {
+        "q": "Statement A: Hotels in Shimla were fully booked in the last week of December.\nStatement B: Traffic jams several kilometres long were reported on the Kalka-Shimla highway in the last week of December.\nHow are the two statements related?",
+        "options": [
+          "Both are effects of a common cause",
+          "A is the cause and B is its effect",
+          "B is the cause and A is its effect",
+          "Both are effects of independent causes"
+        ],
+        "answer": 0,
+        "why": "Full hotels do not block a highway, and a jam does not fill hotels. A rush of tourists in the holiday week explains both, so they are effects of a common cause."
+      },
+      {
+        "q": "Statement A: The price of tomatoes in Kolkata doubled this month.\nStatement B: The pass percentage in the Class 10 board exam of Rajasthan improved this year.\nHow are the two statements related?",
+        "options": [
+          "A is the cause and B is its effect",
+          "B is the cause and A is its effect",
+          "Both are effects of independent causes",
+          "Both are effects of a common cause"
+        ],
+        "answer": 2,
+        "why": "Both are results, but a vegetable price in Kolkata and an exam result in Rajasthan share no link and no common source. Each is the effect of its own separate cause."
+      },
+      {
+        "q": "Three events took place in a district in one year.\nA. Banks in the district allowed farmers more time to repay their crop loans.\nB. Monsoon rainfall in the district was 40 percent below normal.\nC. The output of the kharif crop in the district fell sharply.\nWhich of the following shows the correct order from first cause to last effect?",
+        "options": [
+          "A, B, C",
+          "B, C, A",
+          "C, B, A",
+          "B, A, C"
+        ],
+        "answer": 1,
+        "why": "Poor rain needs no other event to explain it, so B is first. Poor rain cut the crop (C), and farmers with a poor crop could not repay on time, so banks gave more time (A)."
+      }
+    ],
+    "prompt": "Give me five pairs of statements about the Indian economy and daily life for cause and effect practice. Wait for my answer on each pair, then run the because test both ways for every pair I got wrong."
+  },
+  {
+    "n": 19,
+    "goal": "break a short argument into premise, assumption and conclusion and then strengthen, weaken or evaluate it.",
+    "lesson": [
+      "Critical reasoning gives a short passage that argues for something and asks you to work on that argument: strengthen it, weaken it, find its assumption, resolve a paradox or draw a conclusion. It joins the skills of the last six chapters. The 2026 Mains papers leaned heavily on this block, so it is one of the first things to practise after puzzles. Each question stands alone and takes about a minute.",
+      "Break every passage into three parts. The conclusion is what the writer wants you to believe. The premises are the facts given in support. The assumption is the unstated link between them. Mark the conclusion first; words like so, therefore, hence and should point to it. Then read the question. To strengthen, support the link. To weaken, break the link. To evaluate, ask a question about the link.",
+      "Mains options are long, and all of them touch the topic. The right one touches the link between premise and conclusion. When the argument claims a cause, the standard attacks are another cause, a reversed cause and an unfair sample. A strengthener rules one of these out. Options that are true in life but do not change how likely the conclusion is are irrelevant. Read every option before marking, because two may help and one helps more."
+    ],
+    "topics": [
+      {
+        "name": "Strengthening arguments",
+        "what": "Add a fact that makes the conclusion more likely to be true.",
+        "explain": "Argument: late payments fell after the bank began SMS reminders, so reminders work. Strengthener: late payments fell only among customers who received the reminders, not among others. This closes the gap by ruling out another cause. A strengthener need not prove the conclusion. It only has to make it more likely.",
+        "tip": "The best strengthener often states the assumption openly or removes a rival explanation."
+      },
+      {
+        "name": "Weakening arguments",
+        "what": "Add a fact that makes the conclusion less likely to be true.",
+        "explain": "Take the same argument. Weakener: in the same month, the bank doubled its penalty for late payment. Now the fall may be due to the penalty, not the reminders. A weakener does not have to disprove the conclusion or deny the facts. It attacks the link between the facts and the conclusion.",
+        "tip": "Do not pick an option that simply calls the data false. Look for another cause, a reversed cause or an unfair comparison."
+      },
+      {
+        "name": "Identifying assumptions",
+        "what": "Find the unstated link that the argument needs.",
+        "explain": "Argument: this branch has the most staff, so it will give the fastest service. Assumption: more staff means faster service. Use the negation test from chapter 13: if more staff does not make service faster, the argument falls. The assumption is always something the writer needs and has not said.",
+        "tip": "Look for a new word in the conclusion that the premises never used. The assumption connects that word to the premises."
+      },
+      {
+        "name": "Identifying contradictions",
+        "what": "Find the option that cannot be true if the passage is true.",
+        "explain": "Passage: every loan above Rs 10 lakh at this bank is checked by two officers. A statement that a Rs 15 lakh loan at this bank was cleared by one officer alone contradicts it. A statement about a Rs 5 lakh loan does not, because the passage says nothing about smaller loans.",
+        "tip": "A contradiction must clash with a stated line. Something the passage is silent on is not a contradiction."
+      },
+      {
+        "name": "Resolving paradoxes",
+        "what": "Explain how two facts that seem to clash can both be true.",
+        "explain": "Paradox: a shop cut its prices, yet its total sales income fell. Resolution: a large mall opened next door in the same month and drew away its customers. The right option accepts both facts and adds a third that explains them together. An option that denies one of the two facts resolves nothing.",
+        "tip": "State the clash in your own words as 'X, yet Y'. The right answer explains the 'yet'."
+      },
+      {
+        "name": "Evaluating arguments",
+        "what": "Find the question whose answer would show whether the argument is sound.",
+        "explain": "Argument: free tablets will improve results because students can watch lessons at home. Useful question: do the students have internet at home? If yes, the argument gets stronger. If no, it gets weaker. That swing in both directions is the test. A question whose answer changes nothing either way is useless.",
+        "tip": "Answer the option's question with yes and then with no. If the argument moves in opposite directions, that option is the answer."
+      },
+      {
+        "name": "Drawing conclusions",
+        "what": "Find what must follow from the passage taken as a whole.",
+        "explain": "Passage: every clerk who cleared the internal test was promoted, and Ravi, a clerk, was not promoted. Conclusion: Ravi did not clear the internal test. Use the must-be-true test from chapter 15. The right option is usually modest in tone. Options with all, never or will certainly rarely follow.",
+        "tip": "Between two options that both seem to follow, choose the one that claims less."
+      },
+      {
+        "name": "Identifying the main idea",
+        "what": "Find the one point the whole passage is written to make.",
+        "explain": "The main idea covers all the sentences, not one of them. Suppose a passage describes rising digital fraud, gives two cases and ends by urging customers never to share an OTP, the one-time password sent to the phone. The main idea is that customers must guard the OTP. 'Technology is harmful' is too wide.",
+        "tip": "Reject options that are too narrow, covering one detail, or too wide, going beyond the passage. The last sentence often carries the main idea."
+      },
+      {
+        "name": "Fact, inference and judgement",
+        "what": "Sort statements into what is observed, what is derived and what is opinion.",
+        "explain": "A fact can be checked: 'the branch opened 400 accounts in May'. An inference is worked out from facts: 'at this rate it will cross its yearly target'. A judgement approves or disapproves: 'the branch is doing excellent work'. Words like good, bad, should, unfair and excellent mark a judgement.",
+        "tip": "Ask: can it be verified (fact), has it been reasoned out (inference), or is someone praising or blaming (judgement)?"
+      },
+      {
+        "name": "Passage-based logical reasoning",
+        "what": "One passage followed by several questions of different types.",
+        "explain": "A single passage of 100 to 150 words may carry an assumption question, a weaken question and an inference question together. Mark the conclusion and the premises once and reuse them for every question. Read each question with care: 'weakens', 'strengthens' and 'EXCEPT' change the answer completely.",
+        "tip": "Read the question before the passage. Knowing the task tells you what to look for while reading."
+      }
+    ],
+    "example": {
+      "intro": "One argument split into its parts, then weakened and strengthened.",
+      "text": "Passage: A bank began sending SMS reminders three days\nbefore each EMI date. In the next quarter, late EMI\npayments fell by 20 percent. The bank says the\nreminders caused the fall.\n\nPremise: reminders began; late payments then fell.\nConclusion: reminders caused the fall.\nAssumption: nothing else caused the fall.\n\nWhich option weakens the argument most?\n(a) Reminders cost the bank very little.\n(b) In the same quarter, the bank doubled the penalty\n    for late payment.\n(c) Customers find the reminders polite.\n(d) Late payments fell in every month of the quarter.\n\n(a) and (c) are about cost and tone, not about cause.\n(d) repeats the premise. (b) gives another cause for\nthe fall, so it breaks the assumption.\nAnswer: (b).\nTo strengthen instead: late payments fell only among\ncustomers who received the reminders."
+    },
+    "shortcuts": [
+      "Find the conclusion first. Everything else in the passage is support for it.",
+      "Cause claims are weakened by another cause, a reversed cause or an unfair sample, and strengthened by ruling these out.",
+      "Paradox: the answer keeps both facts and adds a third that explains them.",
+      "Evaluate: the right question swings the argument one way on yes and the other way on no.",
+      "Should, good, bad and unfair mark a judgement. A number that can be checked marks a fact."
+    ],
+    "mistakes": [
+      "Picking an option that is true and on the topic but does not touch the link between premise and conclusion.",
+      "Choosing a strengthener when the question asked for a weakener, or missing the word EXCEPT.",
+      "Resolving a paradox by choosing an option that denies one of the two facts."
+    ],
+    "task": "Take the editorial of any newspaper. Pick three paragraphs that argue for something. For each, write the conclusion, the premises and one assumption. Then write one fact that would strengthen it, one that would weaken it and one question that would help to evaluate it.",
+    "questions": [
+      {
+        "q": "Which of the following statements is a judgement, and not a fact or an inference?",
+        "options": [
+          "The bank opened 40 new branches last year.",
+          "Since deposits grew faster than loans, the bank probably has spare funds to lend.",
+          "The bank should not have opened so many branches in a single year.",
+          "The bank's deposits grew by 12 percent last year."
+        ],
+        "answer": 2,
+        "why": "'Should not have' expresses disapproval, which makes it a judgement. The first and last statements can be checked against records, so they are facts, and the second is reasoned from facts, so it is an inference."
+      },
+      {
+        "q": "A city replaced the traffic signals at ten junctions with roundabouts. In the following year, accidents at these ten junctions fell by one third. The traffic police conclude that roundabouts are safer than signals. Which of the following most strengthens this conclusion?",
+        "options": [
+          "At the city's other junctions, which kept their signals, accidents did not fall in the same year.",
+          "Roundabouts cost less to maintain than traffic signals.",
+          "Traffic at the ten junctions fell by half that year because a bypass road was opened.",
+          "Many drivers say they find roundabouts confusing."
+        ],
+        "answer": 0,
+        "why": "It rules out the rival explanation that accidents fell across the whole city for some other reason. The cost of upkeep is not about safety, the bypass weakens the conclusion, and the drivers' confusion does not support it."
+      },
+      {
+        "q": "At a coaching institute in Patna, students who attended the optional Sunday doubt class scored on average 15 marks more in the Mains than students who did not attend. The institute concludes that the Sunday class raises scores and that every student should attend it. Which of the following most weakens this conclusion?",
+        "options": [
+          "The Sunday class is held in a small room.",
+          "The institute charges no extra fee for the Sunday class.",
+          "A few students who attended the Sunday class scored below the institute's average.",
+          "The students who chose to attend the Sunday class were already scoring higher in tests before the class began."
+        ],
+        "answer": 3,
+        "why": "If the students who attended were stronger from the start, the 15 marks may come from them and not from the class. A few low scorers do not disturb a claim about an average, and room size and fee have nothing to do with the cause."
+      },
+      {
+        "q": "A bank cut the interest rate it pays on savings accounts. Yet the total money held in its savings accounts rose over the next six months. Which of the following best explains how both facts can be true?",
+        "options": [
+          "Customers generally prefer a higher rate of interest.",
+          "During those six months the bank became the salary account bank for two large state government departments.",
+          "The bank's home loan rate did not change in those six months.",
+          "The bank had also cut its savings rate once, two years earlier."
+        ],
+        "answer": 1,
+        "why": "A flood of new salary accounts brings in money regardless of the interest rate, so the balance can rise even after a rate cut. The first option makes the puzzle sharper, and the other two do not touch savings balances in these six months."
+      },
+      {
+        "q": "A state plans to give a free tablet to every Class 11 student in its government schools. Officials say this will improve Class 12 results, because students will be able to watch recorded lessons at home. Which of the following questions is most useful for evaluating the officials' claim?",
+        "options": [
+          "Which company will supply the tablets?",
+          "How many students study in private schools in the state?",
+          "Do these students have electricity and internet access at home to play the lessons?",
+          "Did Class 12 results in the state improve last year?"
+        ],
+        "answer": 2,
+        "why": "If the answer is yes, the claim gets stronger, and if it is no, the tablets cannot do what the officials expect. The answers to the other three questions leave the claim exactly where it was."
+      }
+    ],
+    "prompt": "Give me a 120-word argument about a bank's policy, followed by one strengthen, one weaken and one assumption question at IBPS PO Mains level. Wait for my answers, then show the premise, assumption and conclusion and explain each option I got wrong."
+  },
+  {
+    "n": 20,
+    "goal": "solve swapped-sign sums, word and sequence questions, odd one out and rule-following questions quickly and without slips.",
+    "lesson": [
+      "This chapter collects small question types that appear as one or two stand-alone questions in Prelims and inside bigger sets in Mains. They are sums with swapped signs, rearranging the letters of a word, putting words in a logical order, finding the odd one out, spotting a pattern and following a chain of conditions. Each takes under a minute, so they are safe marks once you know the routine.",
+      "The routine is the same for all six. First write what is given in your own short form. Then apply the rule slowly, one move at a time, on paper. For swapped signs, rewrite the whole sum with the real signs and then use BODMAS, which means brackets first, then division and multiplication, then addition and subtraction. For odd one out, find the property that three options share before you look for the stranger.",
+      "In Mains these ideas are joined to bigger topics. A coded inequality or a coded direction set uses symbols for operations. A number machine is a chain of conditions applied again and again. An odd one out may hide its rule inside pairs of numbers. The method does not change: decode first, then work. When you find a pattern, test it on every item given. A rule that fits only two items out of four is not the rule."
+    ],
+    "topics": [
+      {
+        "name": "Mathematical operations",
+        "what": "Signs are swapped or replaced by symbols, and you find the value.",
+        "explain": "Example: if + means x and - means +, find 6 + 3 - 4. Rewrite it with the real signs: 6 x 3 + 4. Now apply BODMAS: 18 + 4 = 22. Another form asks which two signs must be interchanged to make an equation correct. Try each option in turn and calculate.",
+        "tip": "Never calculate on the coded line. Rewrite the full sum with the true signs first, then solve. Most errors come from mixing the two."
+      },
+      {
+        "name": "Word rearrangement",
+        "what": "Letters of a word are rearranged, and you count or find letters.",
+        "explain": "Typical question: if the letters of BANKER are put in alphabetical order, how many letters stay in the same place? Write the word, and below it the sorted letters ABEKNR. Compare position by position. K is fourth in both and R is sixth in both, so the answer is two.",
+        "tip": "Write the two lines one under the other. Counting in your head is where marks are lost. Check whether the order asked for is alphabetical or reverse alphabetical."
+      },
+      {
+        "name": "Logical sequence of words",
+        "what": "Arrange given words in the order in which they naturally happen.",
+        "explain": "The order can be of time, size, rank or process. Seed, plant, flower, fruit is a time order. Village, district, state, country is a size order. For a process, ask what must happen before what: a loan is applied for, then examined, then sanctioned, then paid out, then repaid.",
+        "tip": "Fix the first and the last word, then strike out the options that do not match. Usually only one option is left."
+      },
+      {
+        "name": "Odd one out",
+        "what": "Three items share a property, and you pick the one that does not.",
+        "explain": "Items can be words, letter groups, numbers or number pairs. Example: 27, 64, 125, 144. The first three are the cubes of 3, 4 and 5. The number 144 is a square, not a cube, so it is the odd one. For letter groups, write the alphabet positions and look at the gaps.",
+        "tip": "Name the common property in words before you choose. If you cannot say what three items share, you have not found the rule yet."
+      },
+      {
+        "name": "Pattern recognition",
+        "what": "Find the rule that links numbers or letters in a row, grid or figure.",
+        "explain": "Numbers are placed in rows or around a shape with one missing. Test simple rules first: sum, difference, product, squares. Example: rows 3 4 12, then 5 2 10, then 6 7 and a blank. The third number is the product of the first two, so the blank is 42. The rule must fit every complete row.",
+        "tip": "If the rows do not work, try the columns. Examiners often build the rule downward to slow you."
+      },
+      {
+        "name": "Data flow and conditional reasoning",
+        "what": "Follow a chain of if-then rules step by step to reach the result.",
+        "explain": "You are given instructions such as: if the number is even, halve it; if it is odd, add 3; stop when it is below 5. Start with 14. It becomes 7, then 10, then 5, then 8, then 4, and you stop. Each move depends on the result of the move before.",
+        "tip": "Write every intermediate result in a line with arrows. Check the stop condition after each move, not only at the end."
+      }
+    ],
+    "example": {
+      "intro": "A number grid where the first rule that comes to mind fits one row and fails on the next.",
+      "text": "Find the missing number.\nRow 1:   4   7   33\nRow 2:   6   5   35\nRow 3:   8   9   ?\n\nTry rule A: (first + second) x 3\nRow 1: (4 + 7) x 3 = 33. Fits.\nRow 2: (6 + 5) x 3 = 33, not 35. Rule A fails.\n\nTry rule B: first x second + 5\nRow 1: 4 x 7 + 5 = 33. Fits.\nRow 2: 6 x 5 + 5 = 35. Fits.\n\nApply rule B to Row 3: 8 x 9 + 5 = 77.\nAnswer: 77.\n\nA rule that fits one row is only a guess.\nTest it on every complete row before you use it."
+    },
+    "shortcuts": [
+      "Swapped signs: rewrite the sum with the real signs, then apply BODMAS.",
+      "Rearranged word: write the word and the sorted letters in two lines and compare column by column.",
+      "Sequence of words: fix the first and the last item, then eliminate options.",
+      "Odd number out: check squares, cubes, primes, multiples and digit sums, in that order."
+    ],
+    "mistakes": [
+      "Solving a sum from left to right and ignoring BODMAS after the signs are replaced.",
+      "Choosing the odd one out from a rule that only two of the items share.",
+      "Forgetting to check the stop condition in a chain of rules and doing one move too many."
+    ],
+    "task": "Write ten swapped-sign sums and solve each in two lines: the rewritten sum and the answer. Then take ten words of six to eight letters from a newspaper, sort the letters of each in alphabetical order and count the letters that keep their place. Time yourself: all twenty in fifteen minutes.",
+    "questions": [
+      {
+        "q": "If + means x, x means -, - means ÷ and ÷ means +, what is the value of 18 ÷ 6 + 4 - 8 x 5?",
+        "options": [
+          "16",
+          "11",
+          "21",
+          "8"
+        ],
+        "answer": 0,
+        "why": "Rewrite with the real signs: 18 + 6 x 4 ÷ 8 - 5. By BODMAS, 6 x 4 ÷ 8 = 3, so the value is 18 + 3 - 5 = 16."
+      },
+      {
+        "q": "If the letters of the word DEPOSIT are arranged in alphabetical order from left to right, how many letters stay in the same position?",
+        "options": [
+          "Two",
+          "Three",
+          "Four",
+          "Five"
+        ],
+        "answer": 2,
+        "why": "The sorted order is D E I O P S T. Compared with D E P O S I T, the letters D, E, O and T keep their places, which makes four."
+      },
+      {
+        "q": "Arrange these stages of a bank loan in their logical order: 1. Disbursement 2. Application 3. Repayment 4. Sanction 5. Appraisal",
+        "options": [
+          "2, 4, 5, 1, 3",
+          "2, 5, 4, 1, 3",
+          "5, 2, 4, 1, 3",
+          "2, 5, 1, 4, 3"
+        ],
+        "answer": 1,
+        "why": "The borrower applies, the bank appraises the request, sanctions the loan, disburses the money and is then repaid. Appraisal, which means examining the request, must come before sanction, and sanction before disbursement."
+      },
+      {
+        "q": "Three of the following four number pairs follow the same rule. Which pair is the odd one out?",
+        "options": [
+          "(7, 50)",
+          "(9, 82)",
+          "(6, 37)",
+          "(8, 66)"
+        ],
+        "answer": 3,
+        "why": "In the other pairs the second number is the square of the first plus 1: 49 + 1, 81 + 1 and 36 + 1. For 8 this gives 65, not 66."
+      },
+      {
+        "q": "A number is changed by two rules used in turn. Rule 1: if the number is a multiple of 3, divide it by 3; otherwise add 5. Rule 2: if the number is even, halve it; otherwise subtract 1. Apply Rule 1, then Rule 2, then Rule 1 again, and so on. Stop as soon as the result is less than 10. If you start with 51, what is the final result?",
+        "options": [
+          "6",
+          "8",
+          "4",
+          "9"
+        ],
+        "answer": 1,
+        "why": "The chain is 51, 17, 16, 21, 20, 25, 24, 8. The last move is Rule 1 on 24, a multiple of 3, which gives 8, and 8 is below 10, so you stop."
+      }
+    ],
+    "prompt": "Give me ten quick questions: three on swapped mathematical signs, two on rearranging letters of a word, two on logical sequence, two odd one out and one on following a chain of rules. Wait for all my answers, then show the working for each one I got wrong."
+  }
+]

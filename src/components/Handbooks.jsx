@@ -6,7 +6,7 @@ import courseStyles from '../course-reader.css?raw'
 import paletteStyles from '../palettes.css?raw'
 import wandStyles from '../wand-cursor.css?raw'
 import '../wand-cursor.css'
-import { fetchHandbook, HANDBOOKS, handbookAssetPath, isCourse } from '../lib/handbooks'
+import { fetchHandbook, HANDBOOKS, handbookAssetPath, isBanking, isCourse } from '../lib/handbooks'
 import { loadHandbookContent } from '../lib/handbookBuiltIn'
 import { handbookCodeLabel } from '../lib/handbookCode'
 import { getReadingLocation, getReadingPath, markReadingAnchors, parseReadingPosition, restoreReadingPosition } from '../lib/handbookPosition'
@@ -16,7 +16,8 @@ import { updateWorkspace, useWorkspace } from '../lib/workspace'
 import { attachWandCursor } from '../lib/wandCursor'
 import { PageHeading } from './ui'
 
-const COURSES = HANDBOOKS.filter(isCourse)
+const COURSES = HANDBOOKS.filter((book) => isCourse(book) && !isBanking(book))
+const BANKING_COURSES = HANDBOOKS.filter(isBanking)
 const INTERVIEW_HANDBOOKS = HANDBOOKS.filter((book) => !isCourse(book))
 
 const HandbookTutor = lazy(() => import('./HandbookTutor'))
@@ -123,6 +124,8 @@ export function HandbookShelf({ onHome = false, autoScroll = true }) {
         <>
           <h2 className="library-heading">Courses</h2>
           <div className="course-grid">{COURSES.map((book) => <HandbookCard key={book.id} book={book} Heading={Heading} />)}</div>
+          <h2 className="library-heading">Banking exams</h2>
+          <div className="course-grid">{BANKING_COURSES.map((book) => <HandbookCard key={book.id} book={book} Heading={Heading} />)}</div>
           <h2 className="library-heading">Interview handbooks</h2>
           <div className="handbook-grid">{INTERVIEW_HANDBOOKS.map((book) => <HandbookCard key={book.id} book={book} Heading={Heading} />)}</div>
         </>

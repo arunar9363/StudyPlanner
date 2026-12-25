@@ -1,0 +1,521 @@
+= ai
+## Beginner
+1 | What AI engineering is and how to set up
+- The AI engineer role
+- Models, apps and systems
+- What a model call does
+- Quality, speed and cost
+- Python project setup with uv
+- API keys and secrets
+2 | Python basics for AI work
+- Variables and data types
+- Lists and dictionaries
+- Conditions and loops
+- Functions
+- Files and JSON
+- Errors and exceptions
+3 | Python for real projects
+- Type hints
+- Classes and dataclasses
+- Data validation with Pydantic
+- Async and await
+- HTTP requests
+- Testing with pytest
+4 | Working with data: NumPy, pandas and SQL
+- NumPy arrays
+- pandas DataFrames
+- Cleaning messy data
+- Grouping and joining
+- SQL queries
+- Charts that answer a question
+5 | The maths you really need
+- Vectors
+- Dot product and cosine similarity
+- Matrices
+- Probability
+- Mean, variance and spread
+- Loss and gradient descent
+6 | Machine learning basics
+- Features and labels
+- Training, validation and test data
+- Linear and logistic regression
+- Decision trees and random forests
+- Metrics that match the problem
+- Overfitting and data leakage
+## Intermediate
+7 | Neural networks with PyTorch
+- Neurons, layers and activations
+- Tensors
+- The training loop
+- Backpropagation
+- Batches, epochs and learning rate
+- Saving and loading a model
+8 | How large language models work
+- Tokens
+- Embeddings inside a model
+- Attention
+- The transformer
+- Pretraining and post-training
+- Sampling and temperature
+9 | Calling LLM APIs
+- Messages and roles
+- Choosing a model
+- Streaming
+- Token limits and usage
+- Errors, retries and timeouts
+- A small wrapper you control
+10 | Prompt engineering
+- Clear instructions
+- System prompts
+- Examples in the prompt
+- Separating data from instructions
+- Breaking a task into steps
+- Testing and versioning prompts
+11 | Structured output and tool calling
+- JSON output with a schema
+- Validating model output
+- Defining a tool
+- The tool calling loop
+- Tool errors
+- Safe actions and approval
+12 | Embeddings and vector search
+- What an embedding is
+- Creating embeddings
+- Similarity search
+- Vector databases and pgvector
+- Approximate search indexes
+- Keyword search still matters
+## Advanced
+13 | RAG: answers from your own documents
+- Why RAG is needed
+- Loading and cleaning documents
+- Chunking
+- Indexing
+- Retrieving and answering
+- Citing sources
+14 | Making RAG accurate
+- Measuring retrieval
+- Hybrid search
+- Reranking
+- Query rewriting
+- Metadata filters and permissions
+- Saying I do not know
+15 | Evals: measuring AI quality
+- Why evals come first
+- Building a test set
+- Checks written in code
+- LLM as a judge
+- Error analysis
+- Evals in every release
+16 | Context engineering and memory
+- The context budget
+- What to put in and leave out
+- Conversation history and summaries
+- Long-term memory
+- Prompt caching
+- Context that goes wrong
+17 | AI agents
+- Workflow or agent
+- The agent loop
+- Planning and state
+- Stopping rules and limits
+- Human approval
+- Agents that work together
+18 | MCP and agent frameworks
+- What MCP is
+- Tools, resources and prompts
+- Building an MCP server
+- Connecting an MCP client
+- MCP security
+- Choosing a framework
+## Expert
+19 | Images, documents and voice
+- Reading images
+- Extracting data from documents
+- Speech to text
+- Text to speech
+- Realtime voice apps
+- Generating images safely
+20 | Open models and fine-tuning
+- Open and closed models
+- Running a model on your computer
+- Quantization
+- When to fine-tune
+- LoRA and training data
+- Checking a fine-tuned model
+21 | Serving AI apps
+- An API with FastAPI
+- Streaming to the user
+- Background jobs
+- Caching
+- Docker
+- Deploying and scaling
+22 | Security, safety and the law
+- Prompt injection
+- Data leaks
+- Personal data
+- Guardrails
+- Bias and fairness
+- Laws and responsible use
+23 | Running AI in production
+- Traces and logs
+- Quality monitoring
+- Controlling cost
+- Reducing latency
+- Fallbacks and reliability
+- Safe releases
+24 | From idea to finished AI product
+- Choosing the right problem
+- Defining success
+- Building the smallest useful version
+- Feedback from users
+- Documenting your work
+- Keeping your skills current
+
+= fullstack
+## Beginner
+1 | How the web works and your setup
+- Browser, server and database
+- URLs, DNS and HTTP
+- Frontend, backend and full stack
+- Where AI fits in a web app
+- Editor, terminal and Node.js
+- Browser developer tools
+2 | HTML and accessible pages
+- Page structure
+- Text, links and images
+- Forms and labels
+- Semantic elements
+- Accessibility basics
+- Metadata and SEO basics
+3 | CSS and Tailwind
+- Selectors and the box model
+- Flexbox
+- Grid
+- Responsive design
+- Tailwind utility classes
+- Themes and dark mode
+4 | JavaScript basics
+- Variables and types
+- Functions
+- Arrays and objects
+- Conditions and loops
+- Array methods
+- Modules
+5 | JavaScript in the browser
+- The DOM and events
+- Promises
+- Async and await
+- Fetching data
+- Handling errors
+- Browser storage
+6 | TypeScript
+- Basic types
+- Objects and interfaces
+- Unions and narrowing
+- Generics
+- Types for API data
+- Runtime validation with Zod
+## Intermediate
+7 | Git and AI coding assistants
+- Commits and history
+- Branches and pull requests
+- Resolving conflicts
+- Giving an assistant good context
+- Reviewing AI-written code
+- What not to share
+8 | React basics
+- Components and JSX
+- Props
+- State
+- Events and forms
+- Lists and keys
+- Conditional rendering
+9 | React for real apps
+- Thinking in state
+- Effects and when to avoid them
+- Custom hooks
+- Sharing state
+- Loading, empty and error states
+- Performance and the React Compiler
+10 | Next.js foundations
+- Files, routes and layouts
+- Server and client components
+- Fetching data on the server
+- Server functions and forms
+- Caching
+- Images, fonts and metadata
+11 | Building APIs
+- REST and status codes
+- Route handlers
+- Validating input
+- Errors users can understand
+- Pagination and filtering
+- Rate limits
+12 | PostgreSQL and SQL
+- Tables and relations
+- Queries and joins
+- Indexes
+- Transactions
+- Using an ORM
+- Migrations
+## Advanced
+13 | Login and permissions
+- Authentication and authorization
+- Passwords and passkeys
+- Sessions and cookies
+- Sign in with Google
+- Roles and ownership checks
+- Protecting pages and APIs
+14 | Testing and code quality
+- What to test
+- Unit tests with Vitest
+- Component tests
+- End-to-end tests with Playwright
+- Linting and formatting
+- Type checks and CI
+15 | Adding an LLM to your app
+- How an LLM answers
+- Keeping the API key on the server
+- Your first AI call
+- System prompts
+- Tokens, limits and cost
+- Errors and timeouts
+16 | A streaming chat interface
+- Why streaming matters
+- The chat route
+- The chat screen
+- Showing Markdown safely
+- Stop, retry and edit
+- Saving conversations
+17 | Structured output, tools and generative UI
+- Structured output
+- Turning text into forms
+- Tools
+- Multi-step tool calls
+- Showing tool results as UI
+- Asking before acting
+18 | Search and RAG with pgvector
+- Embeddings
+- Storing vectors in PostgreSQL
+- Chunking documents
+- Retrieving the right text
+- Answers with sources
+- Improving weak answers
+## Expert
+19 | Agents and MCP in web apps
+- When an agent helps
+- An agent loop with limits
+- Long-running work
+- Using an MCP server
+- Publishing an MCP server
+- Showing progress and asking approval
+20 | Evals and monitoring
+- A small eval set
+- Automatic checks
+- LLM as a judge
+- Traces
+- User feedback
+- Watching quality and cost
+21 | Security for AI web apps
+- Common web attacks
+- Prompt injection
+- Safe tools
+- Private data and DPDP
+- Abuse and spending limits
+- Secrets and dependencies
+22 | Files, jobs, payments and email
+- File uploads
+- Reading files with AI
+- Background jobs
+- Payments and webhooks
+- Email and notifications
+- Usage limits and plans
+23 | Deployment, speed and cost
+- Environments and variables
+- Deploying a Next.js app
+- Docker
+- Database in production
+- Core Web Vitals
+- Costs and scaling
+24 | Design and launch your product
+- Choosing a problem
+- Designing an AI experience
+- Planning the build
+- Launch checklist
+- Learning from users
+- Growing as a developer
+
+= java
+## Beginner
+1 | Java, the JVM and your first program
+- What Java is used for
+- JDK, JRE and JVM
+- Installing Java 25 LTS
+- Your first program
+- Compile and run
+- Using an IDE
+2 | Variables, types and operators
+- Primitive types
+- Variables and constants
+- Type conversion
+- Operators
+- Reading input
+- Formatting output
+3 | Decisions, loops and methods
+- if and else
+- switch
+- for and while loops
+- Methods
+- Parameters and return values
+- Debugging
+4 | Arrays and strings
+- Arrays
+- Two-dimensional arrays
+- Strings are immutable
+- Useful String methods
+- StringBuilder
+- Text blocks
+5 | Classes and objects
+- Classes and objects
+- Fields and methods
+- Constructors
+- Encapsulation
+- static members
+- Packages
+6 | Inheritance, interfaces and good design
+- Inheritance
+- Method overriding
+- Polymorphism
+- Abstract classes
+- Interfaces
+- Composition over inheritance
+## Intermediate
+7 | Exceptions and files
+- What an exception is
+- try, catch and finally
+- Checked and unchecked exceptions
+- try-with-resources
+- Your own exceptions
+- Reading and writing files
+8 | Collections and generics
+- Generics
+- List
+- Set
+- Map
+- Queue and Deque
+- equals and hashCode
+9 | Lambdas and streams
+- Lambda expressions
+- Functional interfaces
+- Method references
+- Stream pipelines
+- Collecting and grouping
+- Optional
+10 | Modern Java
+- Records
+- Enums
+- Sealed types
+- Pattern matching
+- Switch expressions
+- Dates and times
+11 | Data structures and algorithms
+- Big O
+- Searching and sorting
+- Stacks and queues
+- Linked lists
+- Trees and graphs
+- Recursion
+12 | Maven, Git and unit testing
+- Project structure
+- Maven and dependencies
+- Gradle in brief
+- Git for daily work
+- Unit tests with JUnit
+- Mocks with Mockito
+## Advanced
+13 | Threads and concurrency
+- Threads
+- Race conditions
+- Locks and atomic values
+- Executors
+- CompletableFuture
+- Virtual threads
+14 | Memory and performance
+- Stack and heap
+- Garbage collection
+- Memory leaks
+- Measuring before changing
+- JVM tools
+- Common slow code
+15 | SQL and JDBC
+- Tables, keys and relations
+- Queries and joins
+- Indexes
+- Transactions
+- JDBC
+- Connection pools
+16 | Spring Boot foundations
+- What Spring Boot does
+- Starting a project
+- Dependency injection
+- Beans and components
+- Configuration and profiles
+- Layers of an application
+17 | REST APIs with Spring
+- Controllers
+- Request and response objects
+- Validation
+- Error responses
+- Pagination
+- API documentation
+18 | Databases with Spring Data JPA
+- Entities
+- Repositories
+- Relationships
+- Fetching and the N+1 problem
+- Transactions in Spring
+- Migrations with Flyway
+## Expert
+19 | Security with Spring
+- Authentication and authorization
+- The security filter chain
+- Password storage
+- JWT and sessions
+- Roles and method security
+- Common attacks
+20 | Testing Spring applications
+- Which test to write
+- Web layer tests
+- Data layer tests
+- Testcontainers
+- Testing security
+- Tests in CI
+21 | Caching and messaging
+- Why cache
+- Caching with Redis
+- Queues and events
+- Kafka basics
+- Retries and duplicate messages
+- The outbox pattern
+22 | System design and microservices
+- Monolith first
+- Service boundaries
+- Calling other services
+- Timeouts, retries and circuit breakers
+- Design patterns in daily use
+- Scaling and trade-offs
+23 | Docker, CI/CD and monitoring
+- Packaging the app
+- Docker images
+- Docker Compose
+- CI/CD pipelines
+- Logs, metrics and traces
+- Deploying safely
+24 | Spring AI and your final product
+- Calling an LLM from Java
+- Structured answers
+- Tools in Spring AI
+- Search over your documents
+- Limits and safety
+- Finishing and presenting a project

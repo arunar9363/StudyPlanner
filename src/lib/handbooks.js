@@ -1,5 +1,5 @@
 ﻿import {
-  AI_TRACK, BACKEND_TRACK, BUSINESS_ANALYSIS_TRACK, DATA_ANALYSIS_TRACK,
+  AI_TRACK, BACKEND_TRACK, BANKING_TRACK, BUSINESS_ANALYSIS_TRACK, DATA_ANALYSIS_TRACK,
   DATA_ENGINEERING_TRACK, DEVOPS_TRACK, DIGITAL_MARKETING_TRACK, FRONTEND_TRACK, QA_TRACK, SOFTWARE_TRACK,
 } from './tracks.js'
 
@@ -95,6 +95,54 @@ export const HANDBOOKS = [
     checks: 217,
   },
   {
+    id: 'course-ai-engineering',
+    kind: 'course',
+    title: 'AI Engineering',
+    track: AI_TRACK,
+    description: 'Python, machine learning, LLMs, RAG, agents and evals, from zero to a live AI product.',
+    practice: '24 chapters · 24 labs · 4 projects · 120 questions',
+    levels: ['Beginner', 'Intermediate', 'Advanced', 'Expert'],
+    chapters: 24,
+    plans: {
+      full: { title: '60-day course plan', length: 60, label: '60-day plan' },
+      short: { title: '14-day fast track', length: 14, label: '14-day fast track' },
+    },
+    storageKey: 'course-ai-engineering-v1',
+    checks: 223,
+  },
+  {
+    id: 'course-ai-full-stack',
+    kind: 'course',
+    title: 'AI Full Stack Developer',
+    track: AI_TRACK,
+    description: 'TypeScript, React, Next.js, databases and AI features, from your first web page to launch.',
+    practice: '24 chapters · 24 labs · 4 projects · 120 questions',
+    levels: ['Beginner', 'Intermediate', 'Advanced', 'Expert'],
+    chapters: 24,
+    plans: {
+      full: { title: '60-day course plan', length: 60, label: '60-day plan' },
+      short: { title: '14-day fast track', length: 14, label: '14-day fast track' },
+    },
+    storageKey: 'course-ai-full-stack-v1',
+    checks: 224,
+  },
+  {
+    id: 'course-java',
+    kind: 'course',
+    title: 'Java Software Engineering',
+    track: SOFTWARE_TRACK,
+    description: 'Java 25, SQL, Spring Boot, testing, Docker and Spring AI, from basics to a real backend.',
+    practice: '24 chapters · 24 labs · 4 projects · 120 questions',
+    levels: ['Beginner', 'Intermediate', 'Advanced', 'Expert'],
+    chapters: 24,
+    plans: {
+      full: { title: '60-day course plan', length: 60, label: '60-day plan' },
+      short: { title: '14-day fast track', length: 14, label: '14-day fast track' },
+    },
+    storageKey: 'course-java-v1',
+    checks: 223,
+  },
+  {
     id: 'digital-marketing',
     kind: 'course',
     title: 'Digital Marketing',
@@ -109,7 +157,62 @@ export const HANDBOOKS = [
     storageKey: 'digital-marketing-course-v1',
     checks: 222,
   },
+  {
+    id: 'bank-reasoning',
+    kind: 'course',
+    area: 'banking',
+    title: 'Reasoning Ability',
+    track: BANKING_TRACK,
+    description: 'Puzzles, seating, syllogism, coding and critical reasoning for IBPS and SBI exams.',
+    practice: '20 chapters · 100 questions · 13 timed mocks',
+    levels: ['Prelims', 'Mains'],
+    chapters: 20,
+    plans: {
+      full: { title: '60-day course plan', length: 60, label: '60-day plan' },
+      short: { title: '14-day revision plan', length: 14, label: '14-day revision' },
+    },
+    storageKey: 'bank-reasoning-course-v1',
+    checks: 195,
+  },
+  {
+    id: 'bank-awareness',
+    kind: 'course',
+    area: 'banking',
+    title: 'Banking Awareness',
+    track: BANKING_TRACK,
+    description: 'Banking, RBI, monetary policy, markets, laws, payments and government schemes.',
+    practice: '30 chapters · 150 questions · 7 timed mocks',
+    levels: ['Mains', 'Interview'],
+    chapters: 30,
+    plans: {
+      full: { title: '45-day course plan', length: 45, label: '45-day plan' },
+      short: { title: '14-day revision plan', length: 14, label: '14-day revision' },
+    },
+    storageKey: 'bank-awareness-course-v1',
+    checks: 380,
+  },
+  {
+    id: 'bank-static-gk',
+    kind: 'course',
+    area: 'banking',
+    title: 'Static GK and Current Affairs',
+    track: BANKING_TRACK,
+    description: 'Geography, culture, sports, defence and organisations, with a daily method for the news.',
+    practice: '48 chapters · 240 questions · 5 timed mocks',
+    levels: ['Mains'],
+    chapters: 48,
+    plans: {
+      full: { title: '40-day course plan', length: 40, label: '40-day plan' },
+      short: { title: '14-day revision plan', length: 14, label: '14-day revision' },
+    },
+    storageKey: 'bank-static-gk-course-v1',
+    checks: 286,
+  },
 ]
+
+export function isBanking(book) {
+  return book?.area === 'banking'
+}
 
 export function isCourse(book) {
   return book?.kind === 'course'

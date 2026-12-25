@@ -1,0 +1,481 @@
+{
+  "id": "reasoning-prelims-3",
+  "title": "Reasoning Prelims Mock 3",
+  "subject": "Reasoning",
+  "level": "Prelims",
+  "minutes": 20,
+  "count": 35,
+  "about": "Copies the recent Prelims papers of IBPS PO, SBI and RRB: a floor and flat set, a circle that faces both ways and a stack of nine boxes first, then a sentence coding set and the short topics.",
+  "groups": [
+    {
+      "topic": "Floor and flat puzzle",
+      "passage": "Eight people, Aarav, Bimal, Charu, Deepa, Eknath, Falguni, Girish and Hema, live in a building with four floors. The lowest floor is numbered 1 and the topmost floor is numbered 4. Each floor has two flats, Flat A and Flat B, and Flat A is to the west of Flat B. Each Flat A is exactly above the Flat A of the floor below, and the same is true for Flat B. Only one person lives in each flat. Deepa lives on an even-numbered floor in Flat B. Girish lives in the same type of flat as Deepa, and there is exactly one floor between their floors. Eknath lives immediately above Hema in the same type of flat. Aarav lives to the east of Eknath on the same floor. Falguni lives in the same type of flat as Aarav. Girish does not live on the same floor as Hema. Charu lives on a floor above Bimal.",
+      "questions": [
+        {
+          "q": "Who lives in Flat A on floor 4?",
+          "options": [
+            "Aarav",
+            "Bimal",
+            "Eknath",
+            "Hema",
+            "Charu"
+          ],
+          "answer": 4,
+          "why": "The final order, with Flat A first, is floor 4 Charu and Girish, floor 3 Eknath and Aarav, floor 2 Hema and Deepa, floor 1 Bimal and Falguni. If Deepa were on floor 4, Girish would be on floor 2 and Hema would be forced onto his floor, which is not allowed. So Deepa is on floor 2 and Girish on floor 4. Charu and Bimal fill the last two A flats, and Charu is above Bimal."
+        },
+        {
+          "q": "Who lives immediately below the person whose flat is to the west of the flat of Aarav?",
+          "options": [
+            "Deepa",
+            "Hema",
+            "Falguni",
+            "Bimal",
+            "Charu"
+          ],
+          "answer": 1,
+          "why": "The final order, with Flat A first, is floor 4 Charu and Girish, floor 3 Eknath and Aarav, floor 2 Hema and Deepa, floor 1 Bimal and Falguni. Eknath lives to the west of Aarav on floor 3, and Hema is in Flat A just below him."
+        },
+        {
+          "q": "Four of the following five are alike in a certain way based on the arrangement and so form a group. Which one does not belong to the group?",
+          "options": [
+            "Deepa",
+            "Eknath",
+            "Hema",
+            "Bimal",
+            "Charu"
+          ],
+          "answer": 0,
+          "why": "The final order, with Flat A first, is floor 4 Charu and Girish, floor 3 Eknath and Aarav, floor 2 Hema and Deepa, floor 1 Bimal and Falguni. Charu, Eknath, Hema and Bimal live in Flat A of their floors. Deepa lives in Flat B."
+        },
+        {
+          "q": "Which of the following statements is true?",
+          "options": [
+            "Exactly one floor lies between the floors of Charu and Eknath",
+            "Girish lives on floor 2",
+            "Aarav lives immediately above Hema in the same type of flat",
+            "Bimal and Falguni live on the same floor",
+            "Deepa lives to the west of Hema"
+          ],
+          "answer": 3,
+          "why": "The final order, with Flat A first, is floor 4 Charu and Girish, floor 3 Eknath and Aarav, floor 2 Hema and Deepa, floor 1 Bimal and Falguni. Bimal and Falguni share floor 1. Each of the other statements breaks this order."
+        },
+        {
+          "q": "If Aarav and Bimal exchange their flats and nobody else moves, who will live on the same floor as Falguni?",
+          "options": [
+            "Eknath",
+            "Aarav",
+            "Bimal",
+            "Hema",
+            "Charu"
+          ],
+          "answer": 1,
+          "why": "The final order, with Flat A first, is floor 4 Charu and Girish, floor 3 Eknath and Aarav, floor 2 Hema and Deepa, floor 1 Bimal and Falguni. Bimal shares floor 1 with Falguni now. After the exchange Aarav takes his flat, so Aarav lives on her floor."
+        }
+      ]
+    },
+    {
+      "topic": "Circular seating arrangement",
+      "passage": "Eight people, Ishaan, Jyoti, Kabir, Leela, Mohit, Nandini, Ojas and Pallavi, sit around a circular table at equal distances. Some of them face the centre and the others face outside, away from the centre. Kabir sits second to the left of Ishaan. Mohit sits third to the right of Kabir. Both immediate neighbours of Kabir face the direction opposite to Kabir. Pallavi sits second to the right of Nandini. Jyoti sits second to the left of Mohit. Ojas sits to the immediate left of Jyoti. Leela and Mohit face the same direction. Leela sits exactly opposite Ishaan, but the two do not face the same direction. Ishaan faces the centre. Exactly four people face the centre.",
+      "questions": [
+        {
+          "q": "Who sits third to the left of Pallavi?",
+          "options": [
+            "Ojas",
+            "Mohit",
+            "Ishaan",
+            "Jyoti",
+            "Nandini"
+          ],
+          "answer": 2,
+          "why": "Going clockwise the circle is Ishaan (centre), Nandini (outside), Kabir (centre), Pallavi (outside), Leela (outside), Jyoti (centre), Ojas (centre), Mohit (outside). Pallavi faces outside, so her left is anticlockwise. Count Kabir, Nandini, Ishaan."
+        },
+        {
+          "q": "What is the position of Ojas with respect to Nandini?",
+          "options": [
+            "Second to the left",
+            "Third to the left",
+            "Fourth to the left",
+            "Third to the right",
+            "Second to the right"
+          ],
+          "answer": 1,
+          "why": "Going clockwise the circle is Ishaan (centre), Nandini (outside), Kabir (centre), Pallavi (outside), Leela (outside), Jyoti (centre), Ojas (centre), Mohit (outside). Nandini faces outside, so her left is anticlockwise. Count Ishaan, Mohit, Ojas, which is three places."
+        },
+        {
+          "q": "Four of the following five are alike in a certain way based on the arrangement and so form a group. Which one does not belong to the group?",
+          "options": [
+            "Leela",
+            "Kabir",
+            "Ishaan",
+            "Ojas",
+            "Jyoti"
+          ],
+          "answer": 0,
+          "why": "Going clockwise the circle is Ishaan (centre), Nandini (outside), Kabir (centre), Pallavi (outside), Leela (outside), Jyoti (centre), Ojas (centre), Mohit (outside). Kabir, Ishaan, Ojas and Jyoti face the centre. Leela faces outside."
+        },
+        {
+          "q": "How many people sit between Leela and Nandini when counted from the left of Leela?",
+          "options": [
+            "None",
+            "One",
+            "Four",
+            "Three",
+            "Two"
+          ],
+          "answer": 4,
+          "why": "Going clockwise the circle is Ishaan (centre), Nandini (outside), Kabir (centre), Pallavi (outside), Leela (outside), Jyoti (centre), Ojas (centre), Mohit (outside). Leela faces outside, so her left is anticlockwise. Pallavi and Kabir come before Nandini, so two people."
+        },
+        {
+          "q": "Which of the following statements is true?",
+          "options": [
+            "Kabir faces outside",
+            "Mohit sits exactly opposite Nandini",
+            "The two immediate neighbours of Ojas face opposite directions",
+            "Jyoti is an immediate neighbour of Mohit",
+            "Pallavi sits to the immediate right of Leela"
+          ],
+          "answer": 2,
+          "why": "Going clockwise the circle is Ishaan (centre), Nandini (outside), Kabir (centre), Pallavi (outside), Leela (outside), Jyoti (centre), Ojas (centre), Mohit (outside). Ojas sits between Jyoti, who faces the centre, and Mohit, who faces outside. Pallavi is on the left of Leela, not the right, because Leela faces outside."
+        }
+      ]
+    },
+    {
+      "topic": "Box stacking puzzle",
+      "passage": "Nine boxes, D, E, F, G, H, J, K, L and M, are kept one above another in a single stack. Exactly three boxes are kept between box D and box L. Box M is kept immediately below box D. Exactly two boxes are kept between box K and box H, and box K is above box H. The number of boxes above box D is the same as the number of boxes between box H and box F. Box E is kept immediately above box L. Box F is kept somewhere below box M. Box K is kept somewhere above box M. Box G is kept somewhere above box J.",
+      "questions": [
+        {
+          "q": "Which box is kept at the top of the stack?",
+          "options": [
+            "Box K",
+            "Box D",
+            "Box J",
+            "Box M",
+            "Box G"
+          ],
+          "answer": 4,
+          "why": "From top to bottom the stack is G, K, D, M, H, E, L, F, J. K is above M, so it is above D too. Try D at each place: only the third place from the top fits the clues about L, H and F. Then K is second, and G, which is above J, takes the top."
+        },
+        {
+          "q": "How many boxes are kept between box M and box F?",
+          "options": [
+            "Three",
+            "Two",
+            "One",
+            "Four",
+            "Five"
+          ],
+          "answer": 0,
+          "why": "From top to bottom the stack is G, K, D, M, H, E, L, F, J. Boxes H, E and L are between M and F, so three boxes."
+        },
+        {
+          "q": "If all the boxes are rearranged in alphabetical order from top to bottom, how many boxes will stay at the same place?",
+          "options": [
+            "None",
+            "Three",
+            "Two",
+            "One",
+            "Four"
+          ],
+          "answer": 3,
+          "why": "From top to bottom the stack is G, K, D, M, H, E, L, F, J. In alphabetical order the stack is D, E, F, G, H, J, K, L, M. Only box H is fifth from the top in both."
+        },
+        {
+          "q": "Four of the following five are alike in a certain way based on the arrangement and so form a group. Which one does not belong to the group?",
+          "options": [
+            "M and E",
+            "H and E",
+            "K and D",
+            "L and F",
+            "F and J"
+          ],
+          "answer": 0,
+          "why": "From top to bottom the stack is G, K, D, M, H, E, L, F, J. In the other four pairs the second box is immediately below the first. Box H lies between M and E."
+        },
+        {
+          "q": "Which of the following statements is true?",
+          "options": [
+            "Exactly three boxes are kept above box H",
+            "Box F is kept immediately above box L",
+            "Only one box is kept between box G and box M",
+            "Box J is kept at the bottom of the stack",
+            "Box E is kept above box M"
+          ],
+          "answer": 3,
+          "why": "From top to bottom the stack is G, K, D, M, H, E, L, F, J. Box J is ninth from the top, which is the bottom. Four boxes are above H, F is below L, two boxes are between G and M, and E is below M."
+        }
+      ]
+    },
+    {
+      "topic": "Coding-decoding",
+      "passage": "In a certain code language, 'rate cut helps buyers' is written as 'no zi pe ga', 'buyers want lower rate' is written as 'wu pe hu zi', 'lower rate helps growth' is written as 'ga ky zi wu' and 'growth needs buyers today' is written as 'da pe ti ky'. The code words in a sentence are not in the same order as the words.",
+      "questions": [
+        {
+          "q": "What is the code for 'lower'?",
+          "options": [
+            "zi",
+            "hu",
+            "ga",
+            "pe",
+            "wu"
+          ],
+          "answer": 4,
+          "why": "'lower' and 'rate' are the common words of the second and third sentences, with codes 'wu' and 'zi'. 'rate' is also in the first sentence, where only 'zi' appears, so 'lower' is 'wu'."
+        },
+        {
+          "q": "Which word does the code 'hu' stand for?",
+          "options": [
+            "rate",
+            "buyers",
+            "want",
+            "lower",
+            "cut"
+          ],
+          "answer": 2,
+          "why": "In the second sentence rate is 'zi', buyers is 'pe' and lower is 'wu'. The code left is 'hu' and the word left is want."
+        },
+        {
+          "q": "Which of these can be the code for 'cut lower cost'?",
+          "options": [
+            "no wu zi",
+            "no wu xe",
+            "ga wu xe",
+            "no ky xe",
+            "hu wu xe"
+          ],
+          "answer": 1,
+          "why": "cut is 'no' and lower is 'wu'. cost is a new word, so it needs a code that is not used so far, such as 'xe'."
+        },
+        {
+          "q": "If 'growth needs time' is written as 'ky lo ti' in the same language, what is the code for 'today'?",
+          "options": [
+            "ti",
+            "ky",
+            "lo",
+            "da",
+            "pe"
+          ],
+          "answer": 3,
+          "why": "In the fourth sentence growth is 'ky' and buyers is 'pe', so needs and today share 'da' and 'ti'. The new sentence has 'ti' but not 'da', so needs is 'ti' and today is 'da'."
+        }
+      ]
+    },
+    {
+      "topic": "Inequality",
+      "questions": [
+        {
+          "q": "Statements: A ≥ B = C > D; E < D; F ≥ A. Conclusions: I. F > E. II. C > E.",
+          "options": [
+            "Only conclusion I follows",
+            "Only conclusion II follows",
+            "Either conclusion I or conclusion II follows",
+            "Neither conclusion I nor conclusion II follows",
+            "Both conclusions I and II follow"
+          ],
+          "answer": 4,
+          "why": "F ≥ A ≥ B = C > D > E has a strict sign, so F > E follows. C > D > E gives C > E, so II follows too."
+        },
+        {
+          "q": "Statements: W < X ≥ Y; Z > X. Conclusions: I. W ≥ Y. II. W < Y.",
+          "options": [
+            "Only conclusion I follows",
+            "Only conclusion II follows",
+            "Either conclusion I or conclusion II follows",
+            "Neither conclusion I nor conclusion II follows",
+            "Both conclusions I and II follow"
+          ],
+          "answer": 2,
+          "why": "W and Y are both linked only to X, and the signs turn around at X, so no relation between them is fixed. But W must be either at least Y or less than Y, so one of the two conclusions must be true."
+        },
+        {
+          "q": "Statements: J > K ≥ L; M = L; N ≤ M; P < J. Conclusions: I. P < K. II. K ≥ N.",
+          "options": [
+            "Only conclusion I follows",
+            "Only conclusion II follows",
+            "Either conclusion I or conclusion II follows",
+            "Neither conclusion I nor conclusion II follows",
+            "Both conclusions I and II follow"
+          ],
+          "answer": 1,
+          "why": "P and K are both below J, so their relation is not fixed and I does not follow. K ≥ L = M ≥ N gives K ≥ N, so II follows."
+        },
+        {
+          "q": "Which symbol should replace the blank in 'G ≥ H _ I = J ≥ K' so that G > K is definitely true?",
+          "options": [
+            "=",
+            "≥",
+            ">",
+            "≤",
+            "<"
+          ],
+          "answer": 2,
+          "why": "The chain needs one strict sign and no sign that turns around. With >, G ≥ H > I = J ≥ K gives G > K. With ≥ or = the chain gives only G ≥ K, and with < or ≤ it turns around."
+        }
+      ]
+    },
+    {
+      "topic": "Syllogism",
+      "questions": [
+        {
+          "q": "Statements: Only a few trains are buses. All buses are trucks. No truck is a cycle. Conclusions: I. Some trains are not cycles. II. All trains being trucks is a possibility.",
+          "options": [
+            "Only conclusion I follows",
+            "Only conclusion II follows",
+            "Either conclusion I or conclusion II follows",
+            "Neither conclusion I nor conclusion II follows",
+            "Both conclusions I and II follow"
+          ],
+          "answer": 4,
+          "why": "The trains that are buses are also trucks, and no truck is a cycle, so I follows. The trains that are not buses may still be trucks, so all trains can be trucks and II follows."
+        },
+        {
+          "q": "Statements: Only apples are fruits. No apple is a mango. All mangoes are sweets. Conclusions: I. No fruit is a mango. II. Some sweets are fruits.",
+          "options": [
+            "Only conclusion I follows",
+            "Only conclusion II follows",
+            "Either conclusion I or conclusion II follows",
+            "Neither conclusion I nor conclusion II follows",
+            "Both conclusions I and II follow"
+          ],
+          "answer": 0,
+          "why": "Only apples are fruits means that all fruits are apples. No apple is a mango, so no fruit is a mango and I follows. The sweets known to exist are mangoes, and these are not fruits, so II is not sure."
+        },
+        {
+          "q": "Statements: Some lamps are fans. Only a few fans are coolers. All coolers are heaters. Conclusions: I. No lamp is a heater. II. Some lamps are heaters.",
+          "options": [
+            "Only conclusion I follows",
+            "Only conclusion II follows",
+            "Either conclusion I or conclusion II follows",
+            "Neither conclusion I nor conclusion II follows",
+            "Both conclusions I and II follow"
+          ],
+          "answer": 2,
+          "why": "The fans that are lamps and the fans that are coolers may be different, so neither is sure alone. But I and II are a no and some pair on the same two terms, so one of them must be true."
+        },
+        {
+          "q": "Statements: All roads are bridges. Some bridges are tunnels. Only a few tunnels are canals. Conclusions: I. Some roads are tunnels. II. All bridges being canals is a possibility.",
+          "options": [
+            "Only conclusion I follows",
+            "Only conclusion II follows",
+            "Either conclusion I or conclusion II follows",
+            "Neither conclusion I nor conclusion II follows",
+            "Both conclusions I and II follow"
+          ],
+          "answer": 1,
+          "why": "The bridges that are tunnels may not be roads, so I is not sure. The tunnels that are not canals need not be bridges, so all bridges can be canals and II follows."
+        }
+      ]
+    },
+    {
+      "topic": "Direction and distance",
+      "questions": [
+        {
+          "q": "Rashmi starts from her office and walks 7 m south. She turns left and walks 12 m. She turns left again and walks 23 m. She turns left once more, walks 24 m and stops. How far and in which direction is she from her office?",
+          "options": [
+            "20 m, north-west",
+            "20 m, north-east",
+            "20 m, south-west",
+            "28 m, north-west",
+            "16 m, north-west"
+          ],
+          "answer": 0,
+          "why": "Facing south, left is east. She ends 24 - 12 = 12 m west and 23 - 7 = 16 m north of the office. The distance is the square root of 144 + 256, which is 20 m, and the direction is north-west."
+        },
+        {
+          "q": "Point B is 14 m to the north of point A. Point C is 9 m to the east of point B. Point D is 20 m to the south of point C. Point E is 15 m to the west of point D. In which direction is point A with respect to point E?",
+          "options": [
+            "South-west",
+            "North-west",
+            "South-east",
+            "North-east",
+            "North"
+          ],
+          "answer": 3,
+          "why": "Point D is 9 m east and 6 m south of A. Point E is 15 m west of D, so it is 6 m west and 6 m south of A. Seen from E, point A lies to the north-east."
+        },
+        {
+          "q": "One evening, shortly before sunset, Nakul stood in a field and saw that his shadow fell exactly to his left. He then turned 90 degrees to his right. Which direction is he facing now?",
+          "options": [
+            "East",
+            "West",
+            "North",
+            "South",
+            "North-west"
+          ],
+          "answer": 1,
+          "why": "In the evening the sun is in the west, so shadows fall to the east. East is on the left of Nakul when he faces south. A right turn from south makes him face west."
+        }
+      ]
+    },
+    {
+      "topic": "Blood relations",
+      "questions": [
+        {
+          "q": "Pointing to a man in a photograph, Varsha said, 'He is the only son of the father-in-law of my mother.' How is the man related to Varsha?",
+          "options": [
+            "Uncle",
+            "Grandfather",
+            "Father",
+            "Brother",
+            "Cousin"
+          ],
+          "answer": 2,
+          "why": "The father-in-law of Varsha's mother is the father of Varsha's father. His only son is the husband of her mother, so the man is the father of Varsha."
+        },
+        {
+          "q": "Pallavi is the sister of Suresh. Suresh is the father of Ritu. Mohan is the brother of Ritu. Tanuja is the mother of Mohan. How is Pallavi related to Tanuja?",
+          "options": [
+            "Niece",
+            "Sister",
+            "Mother-in-law",
+            "Daughter",
+            "Sister-in-law"
+          ],
+          "answer": 4,
+          "why": "Mohan and Ritu are brother and sister, so their parents are Suresh and Tanuja. Pallavi is the sister of the husband of Tanuja, so she is her sister-in-law."
+        }
+      ]
+    },
+    {
+      "topic": "Alphanumeric series",
+      "passage": "Study this series and answer the questions. Count every letter, number and symbol as one element.\nK 5 # T 2 8 @ A M 7 $ 3 E R % 6 U & 9 J D 4 * B 1 W + H",
+      "questions": [
+        {
+          "q": "How many numbers in the series have a symbol immediately before them and a letter immediately after them?",
+          "options": [
+            "One",
+            "Two",
+            "Four",
+            "Three",
+            "Five"
+          ],
+          "answer": 3,
+          "why": "The numbers that fit are 3 ($ 3 E), 6 (% 6 U) and 9 (& 9 J). No other number has a symbol just before it."
+        },
+        {
+          "q": "Which element is fifth to the left of the twelfth element from the right end?",
+          "options": [
+            "3",
+            "M",
+            "R",
+            "$",
+            "E"
+          ],
+          "answer": 0,
+          "why": "The series has 28 elements, so the twelfth from the right is the seventeenth from the left, which is U. Five places to its left is the twelfth element, which is 3."
+        },
+        {
+          "q": "If all the symbols are removed from the series, which element is sixth to the right of A?",
+          "options": [
+            "U",
+            "9",
+            "E",
+            "6",
+            "R"
+          ],
+          "answer": 3,
+          "why": "Without symbols the part after A reads M, 7, 3, E, R, 6, U. The sixth element after A is 6."
+        }
+      ]
+    }
+  ]
+}

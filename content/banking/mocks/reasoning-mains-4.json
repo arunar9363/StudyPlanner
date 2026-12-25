@@ -1,0 +1,416 @@
+{
+  "id": "reasoning-mains-4",
+  "title": "Reasoning Mains Mock 4",
+  "subject": "Reasoning",
+  "level": "Mains",
+  "minutes": 35,
+  "count": 30,
+  "about": "It copies recent PO and Clerk Mains papers: family seating, a bank staff puzzle, dates with weekdays, a word machine, coded distances, data sufficiency, reverse syllogism and critical reasoning, 30 questions in 35 minutes.",
+  "groups": [
+    {
+      "topic": "Blood relation seating puzzle",
+      "passage": "Eight members of a family of three generations - A, B, C, D, E, F, G and H - sit around a circular table. All the males face the centre and all the females face outside. The family has three married couples: the grandparents, and their two children with their spouses. The two grandchildren are unmarried.\nC is the sister of B and the wife of A. H is the mother-in-law of F. F is the mother of G, who is the grandson of D. E is the niece of B.\nD sits opposite his daughter. Only one person sits between A and G. H sits to the immediate left of her son. E sits second to the left of her father. A sits third to the right of his wife.",
+      "questions": [
+        {
+          "q": "How is the one who sits second to the right of E related to A?",
+          "options": [
+            "Sister-in-law",
+            "Mother",
+            "Wife",
+            "Mother-in-law",
+            "Daughter"
+          ],
+          "answer": 3,
+          "why": "Clockwise, the seats are D, E, B, H, C, G, F and A. E is a female and faces outside, so her right is the clockwise side. H sits second to her right. H is the mother of C, who is the wife of A, so H is A's mother-in-law."
+        },
+        {
+          "q": "How many people sit between D and G when counted from the left of D?",
+          "options": [
+            "Two",
+            "Three",
+            "One",
+            "Four",
+            "Five"
+          ],
+          "answer": 3,
+          "why": "Clockwise, the seats are D, E, B, H, C, G, F and A. D is a male and faces the centre, so his left is the clockwise side. E, B, H and C come before G on that side."
+        },
+        {
+          "q": "Four of the following five pairs are alike in a certain way based on the arrangement. Which pair does not belong to the group?",
+          "options": [
+            "A and D",
+            "C and G",
+            "B and E",
+            "A and F",
+            "B and H"
+          ],
+          "answer": 0,
+          "why": "Every pair sits side by side. In the other four pairs one person faces the centre and the other faces outside. A and D are both males, so both face the centre."
+        },
+        {
+          "q": "If F and H interchange their places, who will sit to the immediate right of the husband of C?",
+          "options": [
+            "H",
+            "D",
+            "F",
+            "E",
+            "G"
+          ],
+          "answer": 0,
+          "why": "A is the husband of C. He faces the centre, so his immediate right is the next seat on the anticlockwise side. F sits there at first, so H sits there after the change."
+        },
+        {
+          "q": "Which of the following statements is true?",
+          "options": [
+            "B sits opposite D",
+            "E sits opposite G",
+            "H sits third to the right of C",
+            "C is the mother of G",
+            "The husband of F sits to the immediate left of D"
+          ],
+          "answer": 1,
+          "why": "Clockwise, the seats are D, E, B, H, C, G, F and A, so E and G are four seats apart. F is the mother of G, C sits opposite D, A sits third to the right of C, and E sits to the immediate left of D."
+        }
+      ]
+    },
+    {
+      "topic": "Category puzzle",
+      "passage": "Eight employees of a bank - Harish, Jyoti, Qadir, Ritika, Sunil, Tanvi, Uday and Vani - work in three departments: Forex, Operations and Recovery. At least two and at most three of them work in each department. Each holds a different post. From the senior-most to the junior-most, the posts are General Manager, Deputy General Manager, Assistant General Manager, Chief Manager, Senior Manager, Manager, Assistant Manager and Clerk.\nAs many people are senior to Vani as are junior to Qadir. Harish works in Operations only with the Manager. Uday and Sunil work in the same department, but Vani does not work with them. Exactly two people hold posts between those of Uday and Qadir. Sunil is junior to Qadir but is not the Clerk. The General Manager and the Clerk work in the same department, which is not Recovery. The Senior Manager works in Recovery. Jyoti and the Chief Manager work in the same department. Exactly one person holds a post between those of Ritika and Harish. Qadir does not work with Jyoti.",
+      "questions": [
+        {
+          "q": "Who work in the same department as the Chief Manager?",
+          "options": [
+            "Only Ritika",
+            "Sunil and Uday",
+            "Only Harish",
+            "Jyoti and Ritika",
+            "Jyoti and Qadir"
+          ],
+          "answer": 3,
+          "why": "The posts from the top are Ritika, Uday, Harish, Vani, Qadir, Tanvi, Sunil and Jyoti. Vani is the Chief Manager. She works in Forex with Ritika, the General Manager, and Jyoti, the Clerk."
+        },
+        {
+          "q": "How many people are junior to the person who works with Harish?",
+          "options": [
+            "Two",
+            "Three",
+            "Five",
+            "Four",
+            "One"
+          ],
+          "answer": 0,
+          "why": "Harish works in Operations only with the Manager, who is Tanvi. Only Sunil, the Assistant Manager, and Jyoti, the Clerk, are junior to her."
+        },
+        {
+          "q": "Which of the following combinations is correct?",
+          "options": [
+            "Vani - Recovery - Chief Manager",
+            "Tanvi - Operations - Assistant Manager",
+            "Harish - Operations - Chief Manager",
+            "Uday - Forex - Deputy General Manager",
+            "Qadir - Recovery - Senior Manager"
+          ],
+          "answer": 4,
+          "why": "Three people are senior to Vani and three are junior to Qadir, so Vani is the Chief Manager and Qadir is the Senior Manager. The Senior Manager works in Recovery. Uday also works in Recovery, Tanvi is the Manager, and Harish is the Assistant General Manager."
+        },
+        {
+          "q": "Which post does Sunil hold?",
+          "options": [
+            "General Manager",
+            "Manager",
+            "Deputy General Manager",
+            "Assistant Manager",
+            "Clerk"
+          ],
+          "answer": 3,
+          "why": "Qadir is the Senior Manager, and Sunil is junior to him but is not the Clerk. The Manager works in Operations only with Harish, but Sunil works with Uday, so Sunil cannot be the Manager. He is the Assistant Manager."
+        }
+      ]
+    },
+    {
+      "topic": "Year-based puzzle",
+      "passage": "Eight bank officers - Bhanu, Charu, Deepak, Esha, Farhan, Gauri, Harsh and Ila - attend an online training session on eight different dates of 2027. The sessions are held on the 8th and the 19th of four months: March, April, July and September. Only one officer attends on each date. For your reference, 8 March 2027 is a Monday. March and July have 31 days, and April and September have 30 days.\nIla's session is held exactly 20 days after Charu's. Bhanu's session and Deepak's session fall on the same day of the week. Gauri's session is held on a Thursday. As many sessions are held before Charu's as after Esha's. Exactly two sessions are held between those of Deepak and Esha. Farhan and Gauri have sessions on the same date of different months.",
+      "questions": [
+        {
+          "q": "On which day of the week is Harsh's session held?",
+          "options": [
+            "Friday",
+            "Thursday",
+            "Monday",
+            "Sunday",
+            "Wednesday"
+          ],
+          "answer": 3,
+          "why": "Harsh gets the last date, 19 September. From 8 March to 19 September is 195 days, which is 27 weeks and 6 days. Six days after a Monday is a Sunday."
+        },
+        {
+          "q": "Deepak's session is held how many days after Farhan's session?",
+          "options": [
+            "43 days",
+            "53 days",
+            "42 days",
+            "31 days",
+            "41 days"
+          ],
+          "answer": 2,
+          "why": "Farhan's session is on 8 March and Deepak's is on 19 April. From 8 March to 8 April is 31 days, and 11 more days reach 19 April, so the gap is 42 days."
+        },
+        {
+          "q": "Who attends the session held immediately after Gauri's session?",
+          "options": [
+            "Ila",
+            "Esha",
+            "Deepak",
+            "Harsh",
+            "Bhanu"
+          ],
+          "answer": 4,
+          "why": "The order is Farhan, Charu, Ila, Deepak, Gauri, Bhanu, Esha and Harsh. Gauri attends on 8 July and Bhanu on 19 July."
+        },
+        {
+          "q": "Which of the following pairs of officers attend their sessions in the same month?",
+          "options": [
+            "Charu and Ila",
+            "Deepak and Gauri",
+            "Farhan and Gauri",
+            "Bhanu and Esha",
+            "Deepak and Ila"
+          ],
+          "answer": 4,
+          "why": "The only two dates that are 20 days apart are 19 March and 8 April, so Charu has 19 March and Ila has 8 April. Deepak has 19 April, so Ila and Deepak share April."
+        }
+      ]
+    },
+    {
+      "topic": "Input-output",
+      "passage": "A word machine takes an input line of five words and changes it step by step, following fixed rules. An input and its steps are shown below.\nInput: grape storm eight cloud paint\nStep I: storm paint grape eight cloud\nStep II: mtors tainp erapg tighe dlouc\nStep III: lspqr sbjmo fqbof sjfgf ckpvb\nStep IV: lsqr sbmo fqof sjgf ckvb\nStep V: 30 34 12 25 5\nStep V is the final output. Use the same rules on the input given below and answer the questions.\nInput: bread lunar tiger ocean flame",
+      "questions": [
+        {
+          "q": "Which word is third from the left in Step III?",
+          "options": [
+            "runal",
+            "qvmbk",
+            "fkble",
+            "mbfbp",
+            "qtmzk"
+          ],
+          "answer": 1,
+          "why": "Step I puts the words in reverse dictionary order: tiger ocean lunar flame bread. Step II interchanges the first and last letters: riget nceao runal elamf dreab. Step III changes each vowel to the next letter and each consonant to the previous letter, so runal becomes qvmbk."
+        },
+        {
+          "q": "How many words in Step IV have at least one vowel?",
+          "options": [
+            "One",
+            "Two",
+            "None",
+            "Four",
+            "Three"
+          ],
+          "answer": 1,
+          "why": "Step III is qjffs mbfbp qvmbk fkble cqfba. Step IV drops the middle letter: qjfs mbbp qvbk fkle cqba. Only fkle and cqba have a vowel."
+        },
+        {
+          "q": "What is the sum of the highest and the lowest numbers in Step V?",
+          "options": [
+            "65",
+            "36",
+            "33",
+            "47",
+            "40"
+          ],
+          "answer": 4,
+          "why": "Step V adds the alphabet positions of the first and last letters of each word in Step IV. The words qjfs, mbbp, qvbk, fkle and cqba give 36, 29, 28, 11 and 4. So the sum is 36 + 4 = 40."
+        },
+        {
+          "q": "How many letters are there in the English alphabet between the first letter of the first word and the last letter of the fourth word in Step II?",
+          "options": [
+            "11",
+            "13",
+            "12",
+            "9",
+            "10"
+          ],
+          "answer": 0,
+          "why": "Step II is riget nceao runal elamf dreab. The first word starts with r, the 18th letter, and the fourth word ends with f, the 6th letter. There are 18 - 6 - 1 = 11 letters between them."
+        }
+      ]
+    },
+    {
+      "topic": "Coded direction and distance",
+      "passage": "Points are related by the following code, where n is a number.\nP @ n Q means P is (n + 3) m to the north of Q.\nP # n Q means P is (n - 2) m to the south of Q.\nP $ n Q means P is (2 x n) m to the east of Q.\nP % n Q means P is (n + 1) m to the west of Q.\nGiven: A @ 17 B, C $ 7 A, D # 7 C, E % 5 D, F # 29 E.",
+      "questions": [
+        {
+          "q": "What is the shortest distance between point B and point E?",
+          "options": [
+            "20 m",
+            "15 m",
+            "17 m",
+            "23 m",
+            "25 m"
+          ],
+          "answer": 2,
+          "why": "Take B as the start. A is 20 m north of B, C is 14 m east of A, D is 5 m south of C, and E is 6 m west of D. So E is 8 m east and 15 m north of B. The distance is the square root of 64 + 225, which is 17 m."
+        },
+        {
+          "q": "If G % 7 B, what is the shortest distance between point G and point F?",
+          "options": [
+            "14 m",
+            "16 m",
+            "20 m",
+            "12 m",
+            "25 m"
+          ],
+          "answer": 2,
+          "why": "F is 27 m south of E, so F is 8 m east and 12 m south of B. G is 7 + 1 = 8 m west of B. The points are 16 m apart from west to east and 12 m apart from north to south, so the distance is 20 m."
+        },
+        {
+          "q": "Which of the following places a new point H exactly midway between A and B?",
+          "options": [
+            "H @ 13 B",
+            "H # 10 A",
+            "H # 8 A",
+            "H @ 10 B",
+            "H @ 7 B"
+          ],
+          "answer": 4,
+          "why": "A is 17 + 3 = 20 m north of B, so the midpoint is 10 m north of B. The code @ adds 3, so 7 gives 10 m. The code # takes away 2, so H # 10 A is only 8 m south of A."
+        }
+      ]
+    },
+    {
+      "topic": "Data sufficiency",
+      "questions": [
+        {
+          "q": "The question is followed by two statements, I and II. Decide whether the data in the statements is sufficient to answer it.\nIn a code language, each word has one fixed code and the codes may be written in any order. What is the code for 'green'?\nI. 'green field crop' is written as 'ka mi to', and 'tall green tree' is written as 'pe mi zu'.\nII. 'fresh green leaf' is written as 'ra so mi', and 'fresh leaf falls early' is written as 'so vi ra du'.",
+          "options": [
+            "Statements I and II together are not sufficient",
+            "Either statement I alone or statement II alone is sufficient",
+            "Both statements I and II together are needed",
+            "Statement II alone is sufficient, but statement I alone is not",
+            "Statement I alone is sufficient, but statement II alone is not"
+          ],
+          "answer": 1,
+          "why": "In I, 'green' is the only common word and 'mi' is the only common code. In II, 'fresh' and 'leaf' take 'ra' and 'so', so the code left for 'green' is 'mi'. Each statement gives the answer without the other."
+        },
+        {
+          "q": "The question is followed by two statements, I and II. Decide whether the data in the statements is sufficient to answer it.\nPriya, Qasim, Reena, Sohan, Tarun and Usha scored different marks in a test. Who got the third highest marks?\nI. Priya scored more than Reena, and exactly two people scored between them. Tarun scored more than Sohan.\nII. Reena scored more than only Qasim. Sohan scored more than Usha.",
+          "options": [
+            "Either statement I alone or statement II alone is sufficient",
+            "Statement I alone is sufficient, but statement II alone is not",
+            "Both statements I and II together are needed",
+            "Statements I and II together are not sufficient",
+            "Statement II alone is sufficient, but statement I alone is not"
+          ],
+          "answer": 2,
+          "why": "From II, Reena is fifth and Qasim is sixth. Adding I, Priya is second. Tarun, Sohan and Usha take the first, third and fourth places in that order, so Sohan is third. Either statement without the other leaves several orders."
+        },
+        {
+          "q": "The question is followed by two statements, I and II. Decide whether the data in the statements is sufficient to answer it.\nAsif, Babita, Chetna, Dinesh, Ela and Faisal sit around a circular table facing the centre. Who sits opposite Asif?\nI. Babita sits to the immediate right of Asif. Chetna sits exactly between Dinesh and Ela.\nII. Dinesh sits second to the left of Asif, and Faisal is an immediate neighbour of both of them. Ela sits opposite Faisal, and Babita is not an immediate neighbour of Dinesh.",
+          "options": [
+            "Statement I alone is sufficient, but statement II alone is not",
+            "Either statement I alone or statement II alone is sufficient",
+            "Statement II alone is sufficient, but statement I alone is not",
+            "Statements I and II together are not sufficient",
+            "Both statements I and II together are needed"
+          ],
+          "answer": 2,
+          "why": "In II, going left from Asif, the seats are Faisal, Dinesh, an empty seat, Ela and another empty seat. Babita cannot sit next to Dinesh, so she takes the seat next to Asif, and Chetna sits opposite Asif. In I, Chetna may sit opposite Asif or two seats away from him, so I is not enough."
+        }
+      ]
+    },
+    {
+      "topic": "Reverse syllogism",
+      "questions": [
+        {
+          "q": "Conclusions:\nI. Some nurses are drivers.\nII. No teacher is a pilot.\nFrom which of the following sets of statements do both conclusions definitely follow?",
+          "options": [
+            "Some nurses are drivers. No driver is a pilot. Some teachers are drivers.",
+            "All teachers are nurses. All nurses are drivers. No driver is a pilot.",
+            "All nurses are teachers. No teacher is a pilot. Some teachers are drivers.",
+            "All drivers are nurses. No nurse is a pilot. Some pilots are teachers.",
+            "All teachers are drivers. No driver is a pilot. Some pilots are nurses."
+          ],
+          "answer": 1,
+          "why": "When all teachers are nurses and all nurses are drivers, every teacher is a driver, and no driver is a pilot, so no teacher is a pilot. All nurses are drivers, so some nurses are drivers. If only some teachers are drivers, the other teachers may be pilots, and if some pilots are teachers, II is false. If the drivers are linked only to teachers, no nurse has to be a driver, so I fails."
+        },
+        {
+          "q": "Two conclusions are followed by three sets of statements.\nHere, 'only a few A are B' means that some A are B and some A are not B.\nConclusions:\nI. Some rivers are not lakes.\nII. All lakes being ponds is a possibility.\nStatements:\nSet 1. Only a few rivers are lakes. All lakes are canals. Some canals are ponds.\nSet 2. All rivers are canals. No canal is a lake. Only a few lakes are ponds.\nSet 3. Some rivers are canals. No canal is a lake. All ponds are lakes.\nFrom which set or sets do both conclusions follow?",
+          "options": [
+            "Set 1, Set 2 and Set 3",
+            "Both Set 1 and Set 2",
+            "Both Set 1 and Set 3",
+            "Only Set 1",
+            "Only Set 3"
+          ],
+          "answer": 2,
+          "why": "Conclusion I follows from every set. In Set 1 and Set 3 nothing stops all lakes from being ponds, so II also follows. In Set 2, only a few lakes are ponds, so some lakes are surely not ponds and II fails."
+        }
+      ]
+    },
+    {
+      "topic": "Critical reasoning",
+      "questions": [
+        {
+          "q": "Statement I: The number of dengue patients in the hospitals of a district between July and September this year was far lower than in the same months last year.\nStatement II: In May and June this year, the town councils of the district cleared stagnant water and treated open drains to stop mosquitoes from breeding, which they had not done last year.\nWhich of the following best describes the relation between the two statements?",
+          "options": [
+            "Both statements are effects of independent causes",
+            "Both statements are independent causes",
+            "Both statements are effects of one common cause",
+            "Statement II is the cause and Statement I is its effect",
+            "Statement I is the cause and Statement II is its effect"
+          ],
+          "answer": 3,
+          "why": "Dengue spreads through mosquitoes that breed in standing water. The cleaning came first and removed breeding places, and the fall in patients came after it. A fall in July cannot cause work done in May."
+        },
+        {
+          "q": "The education department of a state has decided to keep village school libraries open on Sundays, so that children who have no books at home get a chance to read for pleasure. Which of the following is an assumption implicit in this decision?",
+          "options": [
+            "At least some children who have no books at home will be able and willing to come to the school on a Sunday",
+            "No village in the state has any other library",
+            "Teachers will agree to work on Sundays without extra pay",
+            "Children who have books at home do not read for pleasure",
+            "Reading for pleasure will raise the examination marks of these children"
+          ],
+          "answer": 0,
+          "why": "If none of these children could or would come on a Sunday, the decision would serve no purpose, so the department must be assuming that some will. The aim is reading for pleasure, not marks, and the plan can work even if other libraries exist or the staff are paid."
+        },
+        {
+          "q": "In a town market last month, UPI payments made up 40 percent of the number of sales but only 15 percent of the total value of sales. All other sales were paid for in cash or by card. Which of the following can be inferred from this?",
+          "options": [
+            "Card sales had a higher total value than cash sales",
+            "The average value of a UPI sale was lower than the average value of a sale paid for in cash or by card",
+            "More than half of the shops in the market do not accept UPI",
+            "Most customers in the market prefer cash to UPI",
+            "The total value of UPI sales in the market will rise next month"
+          ],
+          "answer": 1,
+          "why": "UPI had 40 percent of the sales but only 15 percent of the value, so an average UPI sale was smaller than the overall average, and the other sales were larger. The data says nothing about what customers prefer, how many shops accept UPI, next month, or cash against card."
+        },
+        {
+          "q": "An agriculture officer says that drip irrigation raised the groundnut yield in a block. As proof, the officer points out that farmers who installed drip pipes last year harvested 25 percent more per acre than the farmers who did not. Which of the following, if true, most strengthens the officer's claim?",
+          "options": [
+            "Many farmers in the next block have applied for drip pipes",
+            "The state will continue its subsidy on drip pipes for three more years",
+            "The farmers who installed drip pipes had also bought better seeds last year",
+            "Drip irrigation uses much less water than flooding the field",
+            "In the years before the pipes were installed, both groups of farmers had almost equal yields, and last year they used the same seeds and fertiliser"
+          ],
+          "answer": 4,
+          "why": "The claim is weak if the two groups were already different. Equal yields earlier, with the same seeds and fertiliser last year, leave the drip pipes as the likely reason. Better seeds would weaken the claim, and the other facts do not explain the yield."
+        },
+        {
+          "q": "Many passengers at a large bus stand miss their buses. The platform of a bus is often changed at the last minute, and the change is announced only once, on loudspeakers that are faulty and hard to hear.\nCourses of action:\nI. The bus stand should show platform changes on display boards and send them by SMS to passengers who have booked.\nII. The bus stand should cancel every bus whose platform has to be changed.\nIII. The bus stand should repair the loudspeakers and repeat each announcement.\nWhich of the courses of action logically follow?",
+          "options": [
+            "Only I and III",
+            "Only II and III",
+            "I, II and III",
+            "Only II",
+            "Only I"
+          ],
+          "answer": 0,
+          "why": "Passengers miss buses because news of the change does not reach them. Boards, SMS, working loudspeakers and repeated announcements all deal with that cause. Cancelling the buses would hurt the same passengers even more."
+        }
+      ]
+    }
+  ]
+}

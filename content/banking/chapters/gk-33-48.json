@@ -1,0 +1,3371 @@
+[
+  {
+    "n": 33,
+    "goal": "match every command of the Army, Navy and Air Force to its headquarters and tell the main missiles and defence bodies apart.",
+    "lesson": [
+      "Defence questions in bank exams are mostly matching questions. You get the name of a command, a missile, a training academy or a defence body, and you pick its headquarters, type or founding year. One or two such questions appear in the general awareness section, usually tied to a news item such as a new ship, a missile test or a defence day. The facts are fixed, so this is a safe scoring area.",
+      "Learn the area in four small lists. First, the three services with their days and mottos. Second, the commands, grouped by service: seven for the Army, three for the Navy, seven for the Air Force, and the joint ones. Third, missiles sorted by type, such as surface-to-surface or surface-to-air. Fourth, defence bodies with city and year. Revise each list by covering one column and saying it aloud.",
+      "Mains questions mix the lists. The examiner gives four pairs and asks which one is wrong, or uses two commands with the same direction word, such as Eastern Command of the Army and Eastern Air Command. Always read the service name before the direction. For news items, such as a new chief or a new theatre command, check the Ministry of Defence releases on pib.gov.in in the last six months before your exam."
+    ],
+    "topics": [
+      {
+        "name": "Army",
+        "what": "The land force of India, with its headquarters in New Delhi.",
+        "explain": "The Indian Army is the largest of the three services. Army Day is 15 January, the day in 1949 when K M Cariappa became the first Indian Commander-in-Chief. Its highest rank is Field Marshal, and Sam Manekshaw was the first to hold it. The main battle tank made in India is the Arjun.",
+        "tip": "Army Day comes first in the year, 15 January. Link it to Cariappa, not to Manekshaw."
+      },
+      {
+        "name": "Navy",
+        "what": "The sea force of India, which guards the coast and sea routes.",
+        "explain": "Navy Day is 4 December. It marks Operation Trident, the attack on Karachi harbour in the 1971 war. The Navy motto is Sham No Varunah, which means may the lord of the water be good to us. INS Vikrant, built at Cochin Shipyard and commissioned in 2022, is the first aircraft carrier built in India.",
+        "tip": "INS before a name means Indian Naval Ship. INS Arihant is a nuclear submarine, not an aircraft carrier."
+      },
+      {
+        "name": "Air Force",
+        "what": "The air arm of India, formed on 8 October 1932.",
+        "explain": "Air Force Day is 8 October, its founding day. The motto is Nabhah Sprisham Diptam, which means touch the sky with glory. The highest rank is Marshal of the Air Force, held only by Arjan Singh. Tejas is the light combat aircraft made in India by Hindustan Aeronautics Limited, which is based in Bengaluru.",
+        "tip": "Remember the order of the days through the year: Army in January, Air Force in October, Navy in December."
+      },
+      {
+        "name": "Commands and headquarters",
+        "what": "Each service is split into commands, and each command has a headquarters city.",
+        "explain": "The Army has seven commands, the Navy three and the Air Force seven. Example: the Army's Northern Command is at Udhampur, but the Air Force's Western Air Command is at New Delhi. The Andaman and Nicobar Command at Port Blair is a tri-service command, which means all three forces work under one commander.",
+        "tip": "The same direction word gives different cities for different services. Eastern is Kolkata for the Army, Visakhapatnam for the Navy and Shillong for the Air Force."
+      },
+      {
+        "name": "Missiles",
+        "what": "Missiles are sorted by where they are fired from and what they hit.",
+        "explain": "Agni and Prithvi are surface-to-surface ballistic missiles. Akash is surface-to-air. Nag is an anti-tank missile. Astra is air-to-air. BrahMos is a supersonic cruise missile made with Russia, and its name joins the rivers Brahmaputra and Moskva. The Integrated Guided Missile Development Programme of 1983 was led by A P J Abdul Kalam.",
+        "tip": "Akash means sky, so it goes from ground to sky. Nag is a snake on the ground, so it hits tanks."
+      },
+      {
+        "name": "Defence organisations",
+        "what": "Bodies that research, build and train for the armed forces.",
+        "explain": "DRDO, the Defence Research and Development Organisation, was set up in 1958 and is based in New Delhi. Hindustan Aeronautics and Bharat Electronics are in Bengaluru, and Bharat Dynamics is in Hyderabad. The National Defence Academy is at Khadakwasla near Pune, and the Indian Military Academy is at Dehradun. The Indian Coast Guard works under the Ministry of Defence.",
+        "tip": "The Border Security Force and other central armed police forces are under the Ministry of Home Affairs, not the Ministry of Defence."
+      }
+    ],
+    "example": {
+      "intro": "A command question solved by removing the cities you know belong to the Army.",
+      "text": "Q. Which city is NOT the headquarters of an Indian Army\ncommand?\n(a) Udhampur (b) Chandimandir (c) Shillong (d) Jaipur\n\nStep 1. Recall the Army list: Udhampur, Chandimandir,\nKolkata, Pune, Lucknow, Jaipur, Shimla.\nStep 2. Udhampur is Northern Command. Remove (a).\nStep 3. Chandimandir is Western Command. Remove (b).\nStep 4. Jaipur is South Western Command. Remove (d).\nStep 5. Shillong is left. It is the headquarters of the\nEastern Air Command, which belongs to the Air Force.\n\nAnswer: (c) Shillong.\nTrap: Shillong is a real defence city, so it looks right.\nCheck the service, not only the city."
+    },
+    "table": {
+      "title": "Commands and their headquarters",
+      "head": [
+        "Command",
+        "Service",
+        "Headquarters"
+      ],
+      "rows": [
+        [
+          "Northern Command",
+          "Army",
+          "Udhampur"
+        ],
+        [
+          "Western Command",
+          "Army",
+          "Chandimandir"
+        ],
+        [
+          "Eastern Command",
+          "Army",
+          "Kolkata"
+        ],
+        [
+          "Southern Command",
+          "Army",
+          "Pune"
+        ],
+        [
+          "Central Command",
+          "Army",
+          "Lucknow"
+        ],
+        [
+          "South Western Command",
+          "Army",
+          "Jaipur"
+        ],
+        [
+          "Army Training Command",
+          "Army",
+          "Shimla"
+        ],
+        [
+          "Western Naval Command",
+          "Navy",
+          "Mumbai"
+        ],
+        [
+          "Eastern Naval Command",
+          "Navy",
+          "Visakhapatnam"
+        ],
+        [
+          "Southern Naval Command",
+          "Navy",
+          "Kochi"
+        ],
+        [
+          "Western Air Command",
+          "Air Force",
+          "New Delhi"
+        ],
+        [
+          "Eastern Air Command",
+          "Air Force",
+          "Shillong"
+        ],
+        [
+          "Central Air Command",
+          "Air Force",
+          "Prayagraj"
+        ],
+        [
+          "Southern Air Command",
+          "Air Force",
+          "Thiruvananthapuram"
+        ],
+        [
+          "South Western Air Command",
+          "Air Force",
+          "Gandhinagar"
+        ],
+        [
+          "Training Command",
+          "Air Force",
+          "Bengaluru"
+        ],
+        [
+          "Maintenance Command",
+          "Air Force",
+          "Nagpur"
+        ],
+        [
+          "Andaman and Nicobar Command",
+          "Tri-service",
+          "Port Blair"
+        ]
+      ]
+    },
+    "shortcuts": [
+      "Command counts are 7, 3 and 7 for the Army, Navy and Air Force.",
+      "The President of India is the Supreme Commander of the armed forces.",
+      "Training commands: Army at Shimla, Navy at Kochi (Southern Naval Command), Air Force at Bengaluru.",
+      "The five missiles of the 1983 programme are Prithvi, Agni, Trishul, Akash and Nag.",
+      "Do not learn the names of service chiefs from this course. Check pib.gov.in close to your exam."
+    ],
+    "mistakes": [
+      "Giving the Army city for an Air Force command with the same direction word.",
+      "Calling BrahMos a ballistic missile. It is a cruise missile made with Russia.",
+      "Placing the Coast Guard under the Ministry of Home Affairs. It is under the Ministry of Defence."
+    ],
+    "task": "On one sheet, draw three columns for Army, Navy and Air Force. Write every command and its headquarters from memory, then check with the table. Repeat next day until you get all 18 right without looking.",
+    "questions": [
+      {
+        "q": "Who is the Supreme Commander of the Indian armed forces?",
+        "options": [
+          "The Prime Minister",
+          "The Defence Minister",
+          "The President",
+          "The Chief of Defence Staff"
+        ],
+        "answer": 2,
+        "why": "The Constitution vests the supreme command of the armed forces in the President of India."
+      },
+      {
+        "q": "The headquarters of the Southern Command of the Indian Army is at",
+        "options": [
+          "Pune",
+          "Chennai",
+          "Kochi",
+          "Bengaluru"
+        ],
+        "answer": 0,
+        "why": "The Army's Southern Command is at Pune. Kochi is the Southern Naval Command and Bengaluru is the Air Force Training Command."
+      },
+      {
+        "q": "BrahMos, the supersonic cruise missile, is a joint venture of India and which country?",
+        "options": [
+          "France",
+          "Israel",
+          "United States",
+          "Russia"
+        ],
+        "answer": 3,
+        "why": "BrahMos is made by India and Russia. The name joins the rivers Brahmaputra and Moskva."
+      },
+      {
+        "q": "Which of these is a surface-to-air missile?",
+        "options": [
+          "Prithvi",
+          "Akash",
+          "Agni",
+          "Nag"
+        ],
+        "answer": 1,
+        "why": "Akash is fired from the ground at targets in the air. Prithvi and Agni are surface-to-surface and Nag is an anti-tank missile."
+      },
+      {
+        "q": "Which pair is correctly matched?",
+        "options": [
+          "Eastern Naval Command - Kochi",
+          "Eastern Command of the Army - Shillong",
+          "Eastern Air Command - Shillong",
+          "Southern Naval Command - Visakhapatnam"
+        ],
+        "answer": 2,
+        "why": "Eastern Air Command is at Shillong. Eastern Naval Command is at Visakhapatnam, the Army's Eastern Command is at Kolkata and Southern Naval Command is at Kochi."
+      }
+    ],
+    "prompt": "Quiz me on Indian defence commands. Give me a command name with its service, wait for my headquarters city, and after ten questions list only the ones I got wrong with a memory aid for each."
+  },
+  {
+    "n": 34,
+    "goal": "place the main ISRO centres, launch vehicles and missions correctly and answer space questions linked to a news item.",
+    "lesson": [
+      "Space questions come from a small, fixed pool: where an ISRO centre is, which mission did what, which rocket carried it, and which year a first happened. Bank exams ask them because space launches are regular news, and the examiner links the news to a static fact. A recent launch in the news often brings a question on the launch site or on an older mission of the same series.",
+      "Build a timeline first, then a map. The timeline runs from Aryabhata in 1975 to Rakesh Sharma in 1984, Chandrayaan-1 in 2008, the Mars Orbiter Mission in 2013 and Chandrayaan-3 in 2023. The map has the centres: Bengaluru, Sriharikota, Thiruvananthapuram, Ahmedabad and Hassan. Add the rocket family from small to large: SSLV, PSLV, GSLV and LVM3. Fix each mission to one line: year, target and one result.",
+      "At Mains level the options are closer. You may get four statements about one mission, or two centres in the same state. The examiner also swaps launch year and arrival year, as with the Mars Orbiter Mission. Learn both dates where they differ. For launches after this course was written, read the mission page on isro.gov.in and note the rocket, the date and the purpose."
+    ],
+    "topics": [
+      {
+        "name": "ISRO",
+        "what": "The Indian Space Research Organisation, India's national space agency.",
+        "explain": "ISRO was formed on 15 August 1969 and its headquarters is in Bengaluru. It works under the Department of Space, which was set up in 1972. Vikram Sarabhai is called the father of the Indian space programme. The main launch site is the Satish Dhawan Space Centre at Sriharikota in Andhra Pradesh.",
+        "tip": "Sriharikota is in Andhra Pradesh, not Tamil Nadu, though it is close to Chennai."
+      },
+      {
+        "name": "NASA",
+        "what": "The National Aeronautics and Space Administration, the space agency of the United States.",
+        "explain": "NASA was set up in 1958 and its headquarters is in Washington DC. Its Apollo 11 mission put the first humans on the Moon in 1969, and Neil Armstrong was the first to step out. The Hubble Space Telescope went up in 1990 and the James Webb Space Telescope in December 2021.",
+        "tip": "NASA's headquarters is Washington DC. Houston and Florida have NASA centres, so they appear as wrong options."
+      },
+      {
+        "name": "Satellites",
+        "what": "Man-made objects placed in orbit for communication, weather, mapping and navigation.",
+        "explain": "Aryabhata, launched on 19 April 1975 by the Soviet Union, was India's first satellite. Rohini was the first satellite put in orbit by an Indian rocket, in 1980. INSAT and GSAT satellites serve communication, and the IRS series does remote sensing, which means studying the earth from space. NavIC is India's own regional navigation system.",
+        "tip": "Sputnik 1 of the Soviet Union, in 1957, was the first artificial satellite in the world."
+      },
+      {
+        "name": "Launch vehicles",
+        "what": "Rockets that carry satellites from the ground into orbit.",
+        "explain": "India's first launch vehicle was the SLV-3. The PSLV, or Polar Satellite Launch Vehicle, is called the workhorse of ISRO because it has flown most often. The GSLV carries heavier satellites to higher orbits. LVM3, earlier called GSLV Mk III, is the heaviest and launched Chandrayaan-3. The SSLV is for small satellites.",
+        "tip": "PSLV launched both Chandrayaan-1 and the Mars Orbiter Mission. LVM3 launched Chandrayaan-2 and Chandrayaan-3."
+      },
+      {
+        "name": "Missions",
+        "what": "Named projects to the Moon, Mars, the Sun or with astronauts.",
+        "explain": "Chandrayaan-1 went to the Moon in 2008. The Mars Orbiter Mission, or Mangalyaan, was launched in 2013 and entered Mars orbit in 2014, on India's first attempt. Chandrayaan-3 soft-landed near the lunar south pole on 23 August 2023, now marked as National Space Day. Aditya-L1, launched in 2023, studies the Sun. Gaganyaan is the human spaceflight programme.",
+        "tip": "For Gaganyaan and other missions still in progress, do not guess dates. Check isro.gov.in before the exam."
+      },
+      {
+        "name": "Scientific institutions",
+        "what": "Research bodies in India and the cities where they are based.",
+        "explain": "The Bhabha Atomic Research Centre and the Tata Institute of Fundamental Research are in Mumbai. The Indian Institute of Science is in Bengaluru. The Physical Research Laboratory is in Ahmedabad. CSIR, the Council of Scientific and Industrial Research, is based in New Delhi. National Science Day is 28 February, the day C V Raman announced the Raman effect in 1928.",
+        "tip": "Bengaluru holds ISRO, IISc and the Raman Research Institute. Ahmedabad holds the Space Applications Centre and the Physical Research Laboratory."
+      }
+    ],
+    "example": {
+      "intro": "A location question where two nearby states are used as traps.",
+      "text": "Q. The Satish Dhawan Space Centre is in which state?\n(a) Kerala (b) Karnataka (c) Andhra Pradesh (d) Tamil Nadu\n\nStep 1. Kerala has the Vikram Sarabhai Space Centre at\nThiruvananthapuram. That is a rocket design centre, not\nthe launch site. Remove (a).\nStep 2. Karnataka has ISRO headquarters at Bengaluru and\nthe Master Control Facility at Hassan. Remove (b).\nStep 3. The launch site is on Sriharikota island. It is\nnear Chennai, but it lies in Andhra Pradesh. Remove (d).\n\nAnswer: (c) Andhra Pradesh.\nTrap: Tamil Nadu is the popular wrong answer because\nChennai is the nearest big city."
+    },
+    "table": {
+      "title": "Space facts asked most often",
+      "head": [
+        "Item",
+        "Fact"
+      ],
+      "rows": [
+        [
+          "ISRO formed",
+          "15 August 1969"
+        ],
+        [
+          "ISRO headquarters",
+          "Bengaluru"
+        ],
+        [
+          "Satish Dhawan Space Centre",
+          "Sriharikota, Andhra Pradesh"
+        ],
+        [
+          "Vikram Sarabhai Space Centre",
+          "Thiruvananthapuram"
+        ],
+        [
+          "Space Applications Centre",
+          "Ahmedabad"
+        ],
+        [
+          "Master Control Facility",
+          "Hassan, Karnataka"
+        ],
+        [
+          "Aryabhata",
+          "First Indian satellite, 1975"
+        ],
+        [
+          "Rakesh Sharma",
+          "First Indian in space, 1984"
+        ],
+        [
+          "Chandrayaan-1",
+          "First Indian Moon mission, 2008"
+        ],
+        [
+          "Mars Orbiter Mission",
+          "Launched 2013, Mars orbit 2014"
+        ],
+        [
+          "Chandrayaan-3",
+          "Soft landing on 23 August 2023"
+        ],
+        [
+          "Aditya-L1",
+          "First Indian Sun mission, launched 2023"
+        ],
+        [
+          "National Space Day",
+          "23 August"
+        ],
+        [
+          "NASA",
+          "Set up 1958, Washington DC"
+        ],
+        [
+          "Apollo 11",
+          "First humans on the Moon, 1969"
+        ],
+        [
+          "Sputnik 1",
+          "First artificial satellite, 1957"
+        ],
+        [
+          "Yuri Gagarin",
+          "First human in space, 1961"
+        ],
+        [
+          "European Space Agency",
+          "Headquarters in Paris"
+        ],
+        [
+          "BARC and TIFR",
+          "Mumbai"
+        ],
+        [
+          "Indian Institute of Science",
+          "Bengaluru"
+        ]
+      ]
+    },
+    "shortcuts": [
+      "Rocket size order: SSLV, PSLV, GSLV, LVM3.",
+      "Mars Orbiter Mission: launched 2013, reached 2014. Learn both years.",
+      "Aryabhata was Indian made but launched from the Soviet Union.",
+      "23 August links two facts: the Chandrayaan-3 landing and National Space Day."
+    ],
+    "mistakes": [
+      "Marking Tamil Nadu as the state of Sriharikota.",
+      "Saying Aryabhata was launched by an Indian rocket. Rohini in 1980 was the first on an Indian rocket.",
+      "Mixing Rakesh Sharma, the first Indian in space, with Kalpana Chawla, the first woman of Indian origin in space."
+    ],
+    "task": "Draw a timeline from 1957 to 2023 on paper and place twelve events on it from memory: Sputnik, Gagarin, Apollo 11, ISRO, Aryabhata, Rohini, Rakesh Sharma, Chandrayaan-1, Mars Orbiter launch, Mars orbit, Chandrayaan-3 and Aditya-L1. Check the years with the table.",
+    "questions": [
+      {
+        "q": "Where is the headquarters of ISRO?",
+        "options": [
+          "Bengaluru",
+          "Thiruvananthapuram",
+          "Sriharikota",
+          "Ahmedabad"
+        ],
+        "answer": 0,
+        "why": "ISRO is headquartered in Bengaluru. The other three cities host ISRO centres, not the headquarters."
+      },
+      {
+        "q": "What was the name of India's first satellite?",
+        "options": [
+          "Rohini",
+          "Bhaskara",
+          "Aryabhata",
+          "INSAT-1A"
+        ],
+        "answer": 2,
+        "why": "Aryabhata was launched on 19 April 1975 with Soviet help. Rohini and Bhaskara came later."
+      },
+      {
+        "q": "Chandrayaan-3 made its soft landing on the Moon on",
+        "options": [
+          "15 August 2019",
+          "22 July 2019",
+          "14 July 2023",
+          "23 August 2023"
+        ],
+        "answer": 3,
+        "why": "Chandrayaan-3 was launched on 14 July 2023 and landed on 23 August 2023, which is now National Space Day."
+      },
+      {
+        "q": "Which launch vehicle is known as the workhorse of ISRO?",
+        "options": [
+          "GSLV",
+          "PSLV",
+          "SSLV",
+          "SLV-3"
+        ],
+        "answer": 1,
+        "why": "The PSLV has flown the largest number of ISRO missions, including Chandrayaan-1 and the Mars Orbiter Mission."
+      },
+      {
+        "q": "Which of these statements is correct?",
+        "options": [
+          "Aryabhata was launched from Sriharikota",
+          "The Vikram Sarabhai Space Centre is in Ahmedabad",
+          "The Mars Orbiter Mission entered Mars orbit in 2014",
+          "NASA has its headquarters in Houston"
+        ],
+        "answer": 2,
+        "why": "The Mars Orbiter Mission was launched in 2013 and entered orbit in 2014. Aryabhata went up from the Soviet Union, the Vikram Sarabhai centre is in Thiruvananthapuram and NASA is headquartered in Washington DC."
+      }
+    ],
+    "prompt": "Ask me ten questions on ISRO centres, rockets and missions, one at a time. After each answer tell me if I am right, and if I am wrong give me the fact with one line to remember it."
+  },
+  {
+    "n": 35,
+    "goal": "recall the founding year, headquarters city and purpose of the main world bodies and know where to check their current head and member count.",
+    "lesson": [
+      "Questions on world bodies ask for one of five things: when it was set up, where its headquarters is, how many members it has, what it does, and who heads it. Bank exams like the economic bodies most, such as the IMF, the World Bank, the WTO and the ADB, because their reports and loans are in the news. The headquarters city is the single most asked fact.",
+      "Group the bodies by city, not by alphabet. Put Geneva, Washington DC, New York, Paris, Vienna and Rome as headings and list the bodies under each. Then add the founding year to each name. For the head, learn the title only, such as Managing Director for the IMF and President for the World Bank. Learn the name of the person only from current affairs in the last six months.",
+      "Mains questions join two facts. The examiner may ask which body, set up in 1944, lends for long-term development, or may give four pairs with one wrong city. Member counts also change when a country joins. So learn the stable number, note the date you learnt it, and confirm the current count and the current head on the body's own site, such as un.org, imf.org, worldbank.org or wto.org."
+    ],
+    "topics": [
+      {
+        "name": "Establishment",
+        "what": "The year, and sometimes the exact date, when a body was set up.",
+        "explain": "The United Nations came into being on 24 October 1945, which is why that date is United Nations Day. The IMF and the World Bank were both planned at the Bretton Woods conference in 1944. The WTO started on 1 January 1995 and replaced GATT, the General Agreement on Tariffs and Trade.",
+        "tip": "The ILO, set up in 1919, is older than the United Nations. It is a favourite oldest-body question."
+      },
+      {
+        "name": "Headquarters",
+        "what": "The city where the main office of the body sits.",
+        "explain": "Geneva hosts the WTO, WHO and ILO. Washington DC hosts the IMF and the World Bank. New York hosts the United Nations and UNICEF. Paris hosts UNESCO and the OECD. Vienna hosts the IAEA and OPEC. Rome hosts the FAO. The International Court of Justice sits at The Hague in the Netherlands.",
+        "tip": "UNEP in Nairobi is the best known United Nations body with its headquarters in Africa."
+      },
+      {
+        "name": "Members",
+        "what": "The countries that belong to a body and the special groups inside it.",
+        "explain": "The United Nations has 193 member states. Its Security Council has 15 members. Five are permanent: China, France, Russia, the United Kingdom and the United States. Ten are elected for two-year terms. India is a founding member of the United Nations, the IMF and the World Bank, but not a permanent member of the Security Council.",
+        "tip": "Member counts of the IMF, World Bank and WTO change when countries join. Check the body's site for the current number."
+      },
+      {
+        "name": "Objectives",
+        "what": "The main job each body was created to do.",
+        "explain": "The IMF helps countries with balance of payments problems, which means a shortage of foreign currency to pay for imports. The World Bank lends for long-term development. The WTO sets rules for trade between countries. The WHO works on health, the ILO on workers' rights, and the FAO on food and farming.",
+        "tip": "IMF is for short-term currency trouble and the World Bank is for long-term projects. Examiners swap these two."
+      },
+      {
+        "name": "Heads",
+        "what": "The title of the top officer and how that person is chosen.",
+        "explain": "The United Nations is led by a Secretary-General, appointed by the General Assembly on the Security Council's recommendation. The IMF has a Managing Director and the World Bank has a President. The WTO, WHO and ILO each have a Director-General. Names change, so this course gives the titles only.",
+        "tip": "Before the exam, check each body's site for the current head and note the country that person comes from."
+      }
+    ],
+    "example": {
+      "intro": "A headquarters question solved by placing each option city with the bodies it hosts.",
+      "text": "Q. Where is the seat of the International Court of Justice?\n(a) Geneva (b) New York (c) The Hague (d) Vienna\n\nStep 1. Geneva hosts the WTO, WHO and ILO. No court is on\nthat list. Remove (a).\nStep 2. New York hosts the United Nations headquarters.\nFive of its six main organs sit there, but the court does\nnot. Remove (b).\nStep 3. Vienna hosts the IAEA and OPEC. Remove (d).\nStep 4. The court sits in the Peace Palace at The Hague,\nin the Netherlands.\n\nAnswer: (c) The Hague.\nTrap: New York looks right because the court is a main\norgan of the United Nations."
+    },
+    "table": {
+      "title": "World bodies: year and headquarters",
+      "head": [
+        "Body",
+        "Set up",
+        "Headquarters"
+      ],
+      "rows": [
+        [
+          "United Nations",
+          "1945",
+          "New York"
+        ],
+        [
+          "International Monetary Fund",
+          "1944",
+          "Washington DC"
+        ],
+        [
+          "World Bank (IBRD)",
+          "1944",
+          "Washington DC"
+        ],
+        [
+          "World Trade Organization",
+          "1995",
+          "Geneva"
+        ],
+        [
+          "World Health Organization",
+          "1948",
+          "Geneva"
+        ],
+        [
+          "International Labour Organization",
+          "1919",
+          "Geneva"
+        ],
+        [
+          "UNCTAD",
+          "1964",
+          "Geneva"
+        ],
+        [
+          "UNESCO",
+          "1945",
+          "Paris"
+        ],
+        [
+          "OECD",
+          "1961",
+          "Paris"
+        ],
+        [
+          "Financial Action Task Force",
+          "1989",
+          "Paris"
+        ],
+        [
+          "UNICEF",
+          "1946",
+          "New York"
+        ],
+        [
+          "Food and Agriculture Organization",
+          "1945",
+          "Rome"
+        ],
+        [
+          "International Atomic Energy Agency",
+          "1957",
+          "Vienna"
+        ],
+        [
+          "OPEC",
+          "1960",
+          "Vienna"
+        ],
+        [
+          "UN Environment Programme",
+          "1972",
+          "Nairobi"
+        ],
+        [
+          "International Court of Justice",
+          "1945",
+          "The Hague"
+        ],
+        [
+          "Asian Development Bank",
+          "1966",
+          "Manila"
+        ],
+        [
+          "Asian Infrastructure Investment Bank",
+          "Began work 2016",
+          "Beijing"
+        ],
+        [
+          "New Development Bank",
+          "Agreed 2014",
+          "Shanghai"
+        ],
+        [
+          "Bank for International Settlements",
+          "1930",
+          "Basel"
+        ]
+      ]
+    },
+    "shortcuts": [
+      "Geneva trio for bank exams: WTO, WHO, ILO.",
+      "Bretton Woods twins: IMF and World Bank, both 1944, both Washington DC.",
+      "Vienna pair: IAEA for atoms, OPEC for oil.",
+      "The World Bank Group has five arms: IBRD, IDA, IFC, MIGA and ICSID. India is not a member of ICSID."
+    ],
+    "mistakes": [
+      "Placing UNESCO in Geneva. It is in Paris.",
+      "Saying the WTO was set up in 1948. That is GATT. The WTO began in 1995.",
+      "Learning the name of a head from an old book and not checking the current one."
+    ],
+    "task": "Make six boxes on paper for Geneva, Washington DC, New York, Paris, Vienna and Rome. Without looking, write every body you can under its city with its year. Then mark the ones you missed from the table and rewrite only those.",
+    "questions": [
+      {
+        "q": "The headquarters of the World Trade Organization is at",
+        "options": [
+          "New York",
+          "Washington DC",
+          "Paris",
+          "Geneva"
+        ],
+        "answer": 3,
+        "why": "The WTO is based in Geneva, Switzerland, along with the WHO and the ILO."
+      },
+      {
+        "q": "United Nations Day is observed on 24 October because on that day in 1945",
+        "options": [
+          "the United Nations Charter came into force",
+          "the first General Assembly met",
+          "the Bretton Woods conference ended",
+          "India joined the United Nations"
+        ],
+        "answer": 0,
+        "why": "The United Nations officially came into being on 24 October 1945 when its Charter came into force."
+      },
+      {
+        "q": "Which of these bodies does NOT have its headquarters in Geneva?",
+        "options": [
+          "World Health Organization",
+          "International Labour Organization",
+          "UNESCO",
+          "World Trade Organization"
+        ],
+        "answer": 2,
+        "why": "UNESCO is headquartered in Paris. The other three are in Geneva."
+      },
+      {
+        "q": "How many permanent members does the United Nations Security Council have?",
+        "options": [
+          "10",
+          "5",
+          "15",
+          "7"
+        ],
+        "answer": 1,
+        "why": "The Council has 15 members in all, of which 5 are permanent: China, France, Russia, the United Kingdom and the United States."
+      },
+      {
+        "q": "Which pair is wrongly matched?",
+        "options": [
+          "UN Environment Programme - New York",
+          "International Atomic Energy Agency - Vienna",
+          "Food and Agriculture Organization - Rome",
+          "Asian Development Bank - Manila"
+        ],
+        "answer": 0,
+        "why": "The UN Environment Programme is headquartered in Nairobi, Kenya. The other three pairs are correct."
+      }
+    ],
+    "prompt": "Give me the name of an international organisation and ask for its headquarters and founding year. Wait for my answer each time. After twelve rounds, group my wrong answers by city so I can see my weak city."
+  },
+  {
+    "n": 36,
+    "goal": "give the headquarters, founding year and main job of India's key national bodies and say who chairs the ex officio ones.",
+    "lesson": [
+      "National organisation questions test the same four facts as world bodies: headquarters, year, function and head. Bank exams lean towards financial bodies such as NABARD, SIDBI, NPCI and LIC, and towards bodies in the news such as NITI Aayog or the Election Commission. Most of these bodies sit in either New Delhi or Mumbai, so the exceptions are what the examiner picks.",
+      "Start with the exceptions, because they are few. SIDBI is in Lucknow, IRDAI in Hyderabad, ISRO in Bengaluru and the National Dairy Development Board in Anand. Then split the rest into a Mumbai list of money bodies and a New Delhi list of government bodies. Add the founding year beside each. Last, learn which posts are held ex officio, which means by virtue of another office.",
+      "In Mains the question often joins the body to its law or to what it replaced. NITI Aayog replaced the Planning Commission in 2015. SEBI was set up in 1988 but got legal powers in 1992. Learn such double dates together. Never rely on a book for the name of a chairperson. Check the body's own site or pib.gov.in in the weeks before the exam."
+    ],
+    "topics": [
+      {
+        "name": "Headquarters",
+        "what": "The city where a national body has its main office.",
+        "explain": "Financial bodies are mostly in Mumbai: RBI, SEBI, NABARD, EXIM Bank, NPCI and LIC. Government and constitutional bodies are mostly in New Delhi: NITI Aayog, the Election Commission, UPSC, CBI and UIDAI. The well-known exceptions are SIDBI in Lucknow, IRDAI in Hyderabad and the National Housing Bank, a financial body that sits in New Delhi.",
+        "tip": "If you must guess, pick Mumbai for a money body and New Delhi for a government body, after ruling out the known exceptions."
+      },
+      {
+        "name": "Establishment",
+        "what": "The year a body was created, and the law or order behind it.",
+        "explain": "NITI Aayog was formed on 1 January 2015 by a Cabinet resolution, so it is not a constitutional or statutory body. The Election Commission was set up on 25 January 1950, now National Voters' Day. LIC came in 1956, CBI in 1963, the Food Corporation of India in 1965 and NABARD in 1982.",
+        "tip": "A statutory body is made by an Act of Parliament. A constitutional body is named in the Constitution itself."
+      },
+      {
+        "name": "Functions",
+        "what": "The main work a body does, in one line.",
+        "explain": "NITI Aayog is the policy think tank of the government. NPCI runs retail payment systems such as UPI and RuPay. UIDAI issues Aadhaar numbers. The Food Corporation of India buys and stores food grains. TRAI regulates telecom, and the Competition Commission of India checks unfair business practices.",
+        "tip": "NPCI operates payment systems, but the RBI regulates them. Do not call NPCI a regulator."
+      },
+      {
+        "name": "Chairpersons",
+        "what": "Who heads a body, especially when the post comes with another office.",
+        "explain": "Some bodies are always chaired by the holder of another post. The Prime Minister chairs NITI Aayog and the National Disaster Management Authority. The Union Finance Minister chairs the GST Council and the Financial Stability and Development Council. The Vice President is the Chairman of the Rajya Sabha. These rules stay the same when the person changes.",
+        "tip": "Learn the post, not the person. For appointed heads, check the body's site or pib.gov.in before the exam."
+      }
+    ],
+    "example": {
+      "intro": "A headquarters question where the two usual cities are both wrong.",
+      "text": "Q. The headquarters of IRDAI is located at\n(a) Mumbai (b) New Delhi (c) Hyderabad (d) Chennai\n\nStep 1. IRDAI regulates insurance, so Mumbai looks right\nbecause LIC and GIC are there. But IRDAI is one of the\nknown exceptions. Hold (a) as doubtful.\nStep 2. New Delhi was its first home. It moved out in\n2001. Remove (b).\nStep 3. Chennai hosts no major financial regulator.\nRemove (d).\nStep 4. From the exception list: SIDBI is Lucknow, IRDAI\nis Hyderabad. Remove (a).\n\nAnswer: (c) Hyderabad.\nTrap: the examiner counts on you choosing Mumbai for\nevery financial body."
+    },
+    "table": {
+      "title": "National bodies: year and headquarters",
+      "head": [
+        "Body",
+        "Set up",
+        "Headquarters"
+      ],
+      "rows": [
+        [
+          "NITI Aayog",
+          "2015",
+          "New Delhi"
+        ],
+        [
+          "Election Commission of India",
+          "1950",
+          "New Delhi"
+        ],
+        [
+          "Central Bureau of Investigation",
+          "1963",
+          "New Delhi"
+        ],
+        [
+          "National Human Rights Commission",
+          "1993",
+          "New Delhi"
+        ],
+        [
+          "Food Corporation of India",
+          "1965",
+          "New Delhi"
+        ],
+        [
+          "UIDAI",
+          "2009",
+          "New Delhi"
+        ],
+        [
+          "TRAI",
+          "1997",
+          "New Delhi"
+        ],
+        [
+          "National Housing Bank",
+          "1988",
+          "New Delhi"
+        ],
+        [
+          "DRDO",
+          "1958",
+          "New Delhi"
+        ],
+        [
+          "Life Insurance Corporation",
+          "1956",
+          "Mumbai"
+        ],
+        [
+          "NABARD",
+          "1982",
+          "Mumbai"
+        ],
+        [
+          "EXIM Bank",
+          "1982",
+          "Mumbai"
+        ],
+        [
+          "SEBI",
+          "1988, statutory 1992",
+          "Mumbai"
+        ],
+        [
+          "NPCI",
+          "2008",
+          "Mumbai"
+        ],
+        [
+          "Bombay Stock Exchange",
+          "1875",
+          "Mumbai"
+        ],
+        [
+          "National Stock Exchange",
+          "1992",
+          "Mumbai"
+        ],
+        [
+          "SIDBI",
+          "1990",
+          "Lucknow"
+        ],
+        [
+          "IRDAI",
+          "1999",
+          "Hyderabad"
+        ],
+        [
+          "ISRO",
+          "1969",
+          "Bengaluru"
+        ],
+        [
+          "National Dairy Development Board",
+          "1965",
+          "Anand"
+        ]
+      ]
+    },
+    "shortcuts": [
+      "Exceptions first: SIDBI Lucknow, IRDAI Hyderabad, ISRO Bengaluru, NDDB Anand.",
+      "NABARD and EXIM Bank share a year, 1982, and a city, Mumbai.",
+      "Prime Minister chairs NITI Aayog. Finance Minister chairs the GST Council.",
+      "The Planning Commission, set up in 1950, was replaced by NITI Aayog in 2015."
+    ],
+    "mistakes": [
+      "Calling NITI Aayog a constitutional body. It was created by a Cabinet resolution.",
+      "Putting the National Housing Bank in Mumbai. It is in New Delhi.",
+      "Writing the name of a chairperson from memory without checking a current source."
+    ],
+    "task": "Write the 20 bodies from the table in a jumbled order on paper. Against each, write city and year from memory in two minutes. Mark your score, wait a day and repeat until you score 20.",
+    "questions": [
+      {
+        "q": "NITI Aayog replaced which body in 2015?",
+        "options": [
+          "Finance Commission",
+          "Planning Commission",
+          "National Development Council",
+          "Inter-State Council"
+        ],
+        "answer": 1,
+        "why": "NITI Aayog was formed on 1 January 2015 in place of the Planning Commission, which dated from 1950."
+      },
+      {
+        "q": "Where is the headquarters of NABARD?",
+        "options": [
+          "Mumbai",
+          "New Delhi",
+          "Lucknow",
+          "Hyderabad"
+        ],
+        "answer": 0,
+        "why": "NABARD, set up in 1982, is headquartered in Mumbai."
+      },
+      {
+        "q": "The headquarters of SIDBI is at",
+        "options": [
+          "Mumbai",
+          "New Delhi",
+          "Lucknow",
+          "Kolkata"
+        ],
+        "answer": 2,
+        "why": "SIDBI, set up in 1990 for small industries, is based in Lucknow, one of the few financial bodies outside Mumbai."
+      },
+      {
+        "q": "Who is the ex officio chairperson of the GST Council?",
+        "options": [
+          "The Prime Minister",
+          "The RBI Governor",
+          "The Vice President",
+          "The Union Finance Minister"
+        ],
+        "answer": 3,
+        "why": "Under Article 279A the Union Finance Minister chairs the GST Council, whoever holds that post."
+      },
+      {
+        "q": "Which of these bodies was set up the earliest?",
+        "options": [
+          "Central Bureau of Investigation",
+          "Life Insurance Corporation",
+          "Food Corporation of India",
+          "National Human Rights Commission"
+        ],
+        "answer": 1,
+        "why": "LIC was set up in 1956. CBI came in 1963, the Food Corporation of India in 1965 and the National Human Rights Commission in 1993."
+      }
+    ],
+    "prompt": "Test me on Indian national organisations. Name a body, and I will give its headquarters, founding year and one function. Correct me gently, and at the end tell me which of the three facts I miss most often."
+  },
+  {
+    "n": 37,
+    "goal": "list the members, founding year and secretariat of the eight groupings that bank exams ask about and spot which country does not belong.",
+    "lesson": [
+      "A grouping is a club of countries that meets to work on trade, security or regional issues. Bank exams ask about groupings every year because their summits are news. The question is usually simple: which country is or is not a member, where the secretariat is, when it was formed, or which country hosted a summit. The host and the summit number are current affairs, but the rest is static.",
+      "For each grouping, learn four things in one line: the year, the member count, the secretariat city and one special point. Then learn the members as a list you can say aloud. Next, mark India's position. India is a member of the G20, BRICS, SAARC, SCO, BIMSTEC and QUAD. India is not a member of the G7 or ASEAN. Most odd-one-out questions are built on this.",
+      "Mains questions compare two groupings. You may be asked which country is in BIMSTEC but not in SAARC, or which grouping has no permanent secretariat. Membership has also grown in recent years in BRICS, the SCO, the G20 and ASEAN. Learn the original members and the year of each expansion, then confirm the current list and the current chair on the grouping's site or on mea.gov.in."
+    ],
+    "topics": [
+      {
+        "name": "G20",
+        "what": "A forum of the world's major economies, formed in 1999.",
+        "explain": "The G20 began in 1999 as a meeting of finance ministers after the Asian financial crisis. Leaders' summits started in 2008. It has 19 countries, the European Union and the African Union, which was admitted at the New Delhi summit in 2023 under India's presidency. It has no permanent secretariat, and the presidency rotates every year.",
+        "tip": "The past, present and next presidents work together as the troika. Check g20.org for the country holding the presidency this year."
+      },
+      {
+        "name": "G7",
+        "what": "A group of seven advanced economies that meets every year.",
+        "explain": "The G7 members are Canada, France, Germany, Italy, Japan, the United Kingdom and the United States. It started in 1975 as six countries, and Canada joined in 1976. Russia joined later to make it the G8 but was suspended in 2014. The European Union attends, and India is invited as a guest in some years.",
+        "tip": "India, China and Russia are not G7 members. All three are common wrong options."
+      },
+      {
+        "name": "BRICS",
+        "what": "A grouping of large emerging economies, first named BRIC in 2001.",
+        "explain": "The name comes from Brazil, Russia, India, China and South Africa. The first summit was held in 2009, and South Africa joined in 2010. BRICS created the New Development Bank, which has its headquarters in Shanghai. From 2024 the group took in new members, including Egypt, Ethiopia, Iran and the United Arab Emirates.",
+        "tip": "The list of new members is still changing. Learn the five original members firmly and check the current list before the exam."
+      },
+      {
+        "name": "ASEAN",
+        "what": "The Association of Southeast Asian Nations, formed on 8 August 1967.",
+        "explain": "ASEAN was created by the Bangkok Declaration. The five founders were Indonesia, Malaysia, the Philippines, Singapore and Thailand. Its secretariat is in Jakarta, Indonesia. For many years it had ten members, and Timor-Leste was admitted as the eleventh in 2025. India is not a member but is a dialogue partner.",
+        "tip": "ASEAN was founded in Bangkok, but its secretariat is in Jakarta. Examiners offer Bangkok as the trap."
+      },
+      {
+        "name": "SAARC",
+        "what": "The South Asian Association for Regional Cooperation, formed in 1985.",
+        "explain": "SAARC was set up on 8 December 1985 in Dhaka. Its secretariat is in Kathmandu, Nepal. It has eight members: Afghanistan, Bangladesh, Bhutan, India, the Maldives, Nepal, Pakistan and Sri Lanka. Afghanistan was the last to join, in 2007. No summit has been held since the one at Kathmandu in 2014.",
+        "tip": "SAARC was born in Dhaka and lives in Kathmandu. BIMSTEC is the reverse kind of trap, because its secretariat is in Dhaka."
+      },
+      {
+        "name": "SCO",
+        "what": "The Shanghai Cooperation Organisation, a Eurasian security and economic grouping.",
+        "explain": "The SCO was formed in 2001 in Shanghai by China, Russia, Kazakhstan, Kyrgyzstan, Tajikistan and Uzbekistan. Its secretariat is in Beijing. India and Pakistan became full members in 2017. Iran joined in 2023 and Belarus in 2024. Its anti-terror body, called RATS, is based in Tashkent.",
+        "tip": "Named after Shanghai, headquartered in Beijing. Do not pick Shanghai for the secretariat."
+      },
+      {
+        "name": "BIMSTEC",
+        "what": "A grouping of seven countries around the Bay of Bengal, formed in 1997.",
+        "explain": "BIMSTEC stands for the Bay of Bengal Initiative for Multi-Sectoral Technical and Economic Cooperation. It was formed by the Bangkok Declaration of 1997. Its secretariat is in Dhaka. The members are Bangladesh, Bhutan, India, Nepal and Sri Lanka from South Asia, and Myanmar and Thailand from Southeast Asia.",
+        "tip": "BIMSTEC is SAARC minus Pakistan, Afghanistan and the Maldives, plus Myanmar and Thailand."
+      },
+      {
+        "name": "QUAD",
+        "what": "A four-country dialogue of India, the United States, Japan and Australia.",
+        "explain": "QUAD is short for the Quadrilateral Security Dialogue. It began in 2007 and was revived in 2017. It works on a free and open Indo-Pacific region, and also on health, technology and climate. It is not a military alliance and has no secretariat. The summit host changes each time.",
+        "tip": "The four QUAD navies also take part in Exercise Malabar. South Korea and the United Kingdom are not in QUAD."
+      }
+    ],
+    "example": {
+      "intro": "An odd-one-out membership question solved by reciting the member list.",
+      "text": "Q. Which of these countries is NOT a member of the G7?\n(a) Canada (b) Italy (c) Russia (d) Japan\n\nStep 1. Say the G7 list: Canada, France, Germany, Italy,\nJapan, United Kingdom, United States.\nStep 2. Canada is on the list. It joined in 1976.\nRemove (a).\nStep 3. Italy and Japan are on the list. Remove (b), (d).\nStep 4. Russia was part of the G8 for some years but\nwas suspended in 2014. It is not in the G7.\n\nAnswer: (c) Russia.\nTrap: Russia's old G8 link makes it feel like a member.\nIf India had been an option, it would also be a non-member."
+    },
+    "table": {
+      "title": "Groupings in one line each",
+      "head": [
+        "Fact",
+        "Answer"
+      ],
+      "rows": [
+        [
+          "G20 formed",
+          "1999; leaders' summits from 2008"
+        ],
+        [
+          "G20 make-up",
+          "19 countries, EU and African Union"
+        ],
+        [
+          "African Union joined G20",
+          "2023, New Delhi summit"
+        ],
+        [
+          "G7 members",
+          "Canada, France, Germany, Italy, Japan, UK, USA"
+        ],
+        [
+          "BRICS first summit",
+          "2009"
+        ],
+        [
+          "South Africa joined BRICS",
+          "2010"
+        ],
+        [
+          "New Development Bank",
+          "Shanghai"
+        ],
+        [
+          "ASEAN formed",
+          "8 August 1967, Bangkok Declaration"
+        ],
+        [
+          "ASEAN secretariat",
+          "Jakarta"
+        ],
+        [
+          "SAARC formed",
+          "8 December 1985, Dhaka"
+        ],
+        [
+          "SAARC secretariat",
+          "Kathmandu"
+        ],
+        [
+          "SAARC members",
+          "8, Afghanistan joined last in 2007"
+        ],
+        [
+          "SCO formed",
+          "2001, Shanghai"
+        ],
+        [
+          "SCO secretariat",
+          "Beijing"
+        ],
+        [
+          "India joined SCO",
+          "2017, with Pakistan"
+        ],
+        [
+          "BIMSTEC formed",
+          "1997, Bangkok Declaration"
+        ],
+        [
+          "BIMSTEC secretariat",
+          "Dhaka"
+        ],
+        [
+          "BIMSTEC members",
+          "7"
+        ],
+        [
+          "QUAD members",
+          "India, USA, Japan, Australia"
+        ],
+        [
+          "No permanent secretariat",
+          "G20, G7, BRICS, QUAD"
+        ]
+      ]
+    },
+    "shortcuts": [
+      "India is out of only two of the eight: the G7 and ASEAN.",
+      "Secretariat cities: ASEAN Jakarta, SAARC Kathmandu, SCO Beijing, BIMSTEC Dhaka.",
+      "Two Bangkok Declarations: ASEAN in 1967 and BIMSTEC in 1997.",
+      "For this year's host, chair and summit number, use current affairs, not this chapter."
+    ],
+    "mistakes": [
+      "Counting Pakistan as a BIMSTEC member. It is in SAARC and the SCO, not BIMSTEC.",
+      "Choosing Shanghai as the SCO secretariat or Bangkok as the ASEAN secretariat.",
+      "Saying the G20 has 20 countries. It has 19 countries and two regional unions."
+    ],
+    "task": "Draw two overlapping circles for SAARC and BIMSTEC and write each member country in the right region. Then write the members of the G7 and the five original BRICS countries from memory, and check all four lists.",
+    "questions": [
+      {
+        "q": "The secretariat of SAARC is located in",
+        "options": [
+          "Dhaka",
+          "New Delhi",
+          "Kathmandu",
+          "Colombo"
+        ],
+        "answer": 2,
+        "why": "SAARC was founded at Dhaka in 1985, but its secretariat is in Kathmandu, Nepal."
+      },
+      {
+        "q": "Which of these countries is NOT a member of QUAD?",
+        "options": [
+          "Japan",
+          "Australia",
+          "India",
+          "South Korea"
+        ],
+        "answer": 3,
+        "why": "QUAD has four members: India, the United States, Japan and Australia. South Korea is not one of them."
+      },
+      {
+        "q": "Where is the secretariat of BIMSTEC?",
+        "options": [
+          "Dhaka",
+          "Bangkok",
+          "Kathmandu",
+          "Colombo"
+        ],
+        "answer": 0,
+        "why": "BIMSTEC was formed by the Bangkok Declaration of 1997, but its secretariat is in Dhaka, Bangladesh."
+      },
+      {
+        "q": "Which country is a member of BIMSTEC but not of SAARC?",
+        "options": [
+          "Nepal",
+          "Thailand",
+          "Bhutan",
+          "Sri Lanka"
+        ],
+        "answer": 1,
+        "why": "Thailand and Myanmar are in BIMSTEC but not in SAARC. Nepal, Bhutan and Sri Lanka are in both."
+      },
+      {
+        "q": "The African Union became a permanent member of the G20 at the summit hosted by",
+        "options": [
+          "India",
+          "Indonesia",
+          "Brazil",
+          "Italy"
+        ],
+        "answer": 0,
+        "why": "The African Union was admitted at the New Delhi summit in September 2023, during India's G20 presidency."
+      }
+    ],
+    "prompt": "Name a country and ask me which of these groupings it belongs to: G20, G7, BRICS, ASEAN, SAARC, SCO, BIMSTEC, QUAD. Wait for my answer, correct me, and repeat with ten different countries."
+  },
+  {
+    "n": 38,
+    "goal": "match each major report and index to the body that publishes it and explain what the index measures.",
+    "lesson": [
+      "Report and index questions have one main form: who publishes it. A second form asks India's rank in the latest edition, and a third asks which country came first. Bank exams ask these in Mains because a new edition comes out every year and makes news. The publisher is a static fact that rarely changes. The rank and the top country change every year.",
+      "Learn publishers in families. The IMF brings out the World Economic Outlook and the Global Financial Stability Report. The World Bank brings out the World Development Report and Global Economic Prospects. The World Economic Forum brings out the Gender Gap, Competitiveness and Risks reports. UNDP brings out the Human Development Report. Then add the single-report publishers one by one, such as Transparency International for corruption.",
+      "For Mains, keep a one-page rank sheet that you update yourself. When a report is released, write the date, India's rank, the number of countries, the top country and the bottom country. Do this only for the last six to eight months before your exam. This course does not print ranks because they go out of date. Also learn what each index measures, because method questions are static."
+    ],
+    "topics": [
+      {
+        "name": "Publishing organisations",
+        "what": "The body that prepares and releases a report or index.",
+        "explain": "Each report has a fixed publisher. The Human Development Report comes from UNDP, the World Investment Report from UNCTAD, and the Global Innovation Index from WIPO. The Global Hunger Index is published by two private aid bodies, Concern Worldwide and Welthungerhilfe. In India, the Economic Survey comes from the Ministry of Finance and the Financial Stability Report from the RBI.",
+        "tip": "World Economic Outlook is IMF, World Economic Forum is a separate body. Similar words, different publishers."
+      },
+      {
+        "name": "India's rank",
+        "what": "India's position in the latest edition of an index.",
+        "explain": "Ranks change with every edition, so no rank is printed here. Track the rank from the publisher's own site or from pib.gov.in when the report is released. Note the rank together with the total number of countries. A rank of 100 means different things among 120 countries and among 190.",
+        "tip": "Write last year's rank beside this year's rank. Examiners often give last year's rank as a wrong option."
+      },
+      {
+        "name": "Leading countries",
+        "what": "The country ranked first, and sometimes last, in an index.",
+        "explain": "The top country can change each year, so learn it from the latest edition only. A stable pattern helps you guess. Nordic countries such as Norway, Finland, Iceland and Denmark often lead indices on human development, happiness, gender equality and clean government. Still, confirm the name on the publisher's site.",
+        "tip": "Learn the first and the last country together for each new edition. The last-ranked country is also asked."
+      },
+      {
+        "name": "Methodology",
+        "what": "The indicators an index uses to give each country a score.",
+        "explain": "The Human Development Index uses three dimensions: health, measured by life expectancy; education, measured by years of schooling; and living standard, measured by income per person. The Global Hunger Index uses four indicators: undernourishment, child stunting, child wasting and child mortality. The Corruption Perceptions Index scores from 0, highly corrupt, to 100, very clean.",
+        "tip": "Stunting is low height for age and wasting is low weight for height. The exam may swap the two meanings."
+      }
+    ],
+    "example": {
+      "intro": "A publisher question solved by recalling the report family of each option.",
+      "text": "Q. The World Economic Outlook is released by the\n(a) World Bank (b) IMF (c) World Economic Forum (d) WTO\n\nStep 1. World Bank family: World Development Report and\nGlobal Economic Prospects. Not this one. Remove (a).\nStep 2. World Economic Forum family: Global Gender Gap,\nGlobal Competitiveness, Global Risks. The words World\nEconomic match, but the report is not theirs. Remove (c).\nStep 3. The WTO publishes trade reports. Remove (d).\nStep 4. IMF family: World Economic Outlook and Global\nFinancial Stability Report.\n\nAnswer: (b) IMF.\nTrap: option (c) shares two words with the report name."
+    },
+    "table": {
+      "title": "Reports and their publishers",
+      "head": [
+        "Report or index",
+        "Published by"
+      ],
+      "rows": [
+        [
+          "Human Development Report",
+          "UNDP"
+        ],
+        [
+          "World Economic Outlook",
+          "IMF"
+        ],
+        [
+          "Global Financial Stability Report",
+          "IMF"
+        ],
+        [
+          "World Development Report",
+          "World Bank"
+        ],
+        [
+          "Global Economic Prospects",
+          "World Bank"
+        ],
+        [
+          "Global Gender Gap Report",
+          "World Economic Forum"
+        ],
+        [
+          "Global Competitiveness Report",
+          "World Economic Forum"
+        ],
+        [
+          "Global Risks Report",
+          "World Economic Forum"
+        ],
+        [
+          "Global Hunger Index",
+          "Concern Worldwide and Welthungerhilfe"
+        ],
+        [
+          "Corruption Perceptions Index",
+          "Transparency International"
+        ],
+        [
+          "World Press Freedom Index",
+          "Reporters Without Borders"
+        ],
+        [
+          "Global Innovation Index",
+          "WIPO"
+        ],
+        [
+          "World Investment Report",
+          "UNCTAD"
+        ],
+        [
+          "Global Peace Index",
+          "Institute for Economics and Peace"
+        ],
+        [
+          "Democracy Index",
+          "Economist Intelligence Unit"
+        ],
+        [
+          "Emissions Gap Report",
+          "UNEP"
+        ],
+        [
+          "World Energy Outlook",
+          "International Energy Agency"
+        ],
+        [
+          "Economic Survey of India",
+          "Ministry of Finance"
+        ],
+        [
+          "Financial Stability Report (India)",
+          "Reserve Bank of India"
+        ],
+        [
+          "SDG India Index",
+          "NITI Aayog"
+        ]
+      ]
+    },
+    "shortcuts": [
+      "Outlook and Stability are IMF. Development and Prospects are World Bank.",
+      "Gender, Competitiveness and Risks all belong to the World Economic Forum.",
+      "The World Bank's Ease of Doing Business report was discontinued in 2021. Its replacement is called Business Ready.",
+      "The RBI publishes its Financial Stability Report twice a year."
+    ],
+    "mistakes": [
+      "Crediting the Global Hunger Index to the FAO or the United Nations.",
+      "Quoting a rank from an old edition as the current rank.",
+      "Mixing the IMF's Global Financial Stability Report with the RBI's Financial Stability Report."
+    ],
+    "task": "Rule a page into five columns: report, publisher, release month, India's rank, top country. Fill the first two columns from memory for 15 reports. Fill the last three from the publishers' sites for the latest editions, and write the date you checked.",
+    "questions": [
+      {
+        "q": "The Human Development Index is published by",
+        "options": [
+          "UNDP",
+          "World Bank",
+          "UNESCO",
+          "World Economic Forum"
+        ],
+        "answer": 0,
+        "why": "The Human Development Report, which carries the index, is published by the United Nations Development Programme."
+      },
+      {
+        "q": "Which organisations jointly publish the Global Hunger Index?",
+        "options": [
+          "FAO and WHO",
+          "UNICEF and World Bank",
+          "Concern Worldwide and Welthungerhilfe",
+          "World Food Programme and UNDP"
+        ],
+        "answer": 2,
+        "why": "The Global Hunger Index is brought out by Concern Worldwide of Ireland and Welthungerhilfe of Germany, not by a United Nations body."
+      },
+      {
+        "q": "The Corruption Perceptions Index is released by",
+        "options": [
+          "Amnesty International",
+          "Transparency International",
+          "World Bank",
+          "Reporters Without Borders"
+        ],
+        "answer": 1,
+        "why": "Transparency International publishes the Corruption Perceptions Index every year, scoring countries from 0 to 100."
+      },
+      {
+        "q": "Which of these reports is NOT published by the World Economic Forum?",
+        "options": [
+          "Global Gender Gap Report",
+          "Global Risks Report",
+          "Global Competitiveness Report",
+          "World Investment Report"
+        ],
+        "answer": 3,
+        "why": "The World Investment Report is published by UNCTAD. The other three come from the World Economic Forum."
+      },
+      {
+        "q": "Which indicator is NOT used directly in the Human Development Index?",
+        "options": [
+          "Life expectancy at birth",
+          "Infant mortality rate",
+          "Expected years of schooling",
+          "Gross national income per person"
+        ],
+        "answer": 1,
+        "why": "The index uses life expectancy, mean and expected years of schooling, and income per person. Infant mortality is not one of its indicators."
+      }
+    ],
+    "prompt": "Give me the name of a report or index and ask who publishes it and what it measures. Do not tell me any ranks. After each answer, tell me which other reports the same publisher brings out."
+  },
+  {
+    "n": 39,
+    "goal": "state the main Census 2011 figures for India and name the top and bottom states for population, literacy, sex ratio and density.",
+    "lesson": [
+      "A census is a count of all the people of a country, done in India once every ten years. Bank exams ask census questions as highest and lowest: which state has the most people, the best literacy or the lowest sex ratio. All figures in this chapter are from Census 2011, the last census with published results. Always read them with that label.",
+      "Learn five national figures first: population, growth, literacy, sex ratio and density. Then make a small grid with four rows, one for each measure, and two columns for the highest and the lowest state. That gives you eight state names, and several repeat. Kerala and Bihar each appear more than once. Add the Union Territory answers in a second colour, because questions say state or Union Territory with care.",
+      "Mains questions give statements and ask which are true, or ask for the second highest. Some figures have two versions, because provisional numbers were released first and final numbers later. If your answer is not in the options, try the other version. The next census has been scheduled after a long delay. When its results are published on censusindia.gov.in, they will replace every figure given here."
+    ],
+    "topics": [
+      {
+        "name": "Population",
+        "what": "The total number of people counted in the country or a state.",
+        "explain": "Census 2011 counted about 121.08 crore people in India. The growth over the ten years from 2001 was 17.7 percent. Uttar Pradesh was the most populous state and Sikkim the least. Among Union Territories, Delhi had the most people and Lakshadweep the fewest. About 68.8 percent of people lived in rural areas.",
+        "tip": "1921 is called the Year of the Great Divide, because 1911 to 1921 was the only decade in which India's population fell."
+      },
+      {
+        "name": "Literacy",
+        "what": "The share of people aged seven and above who can read and write.",
+        "explain": "A person is literate if he or she is aged seven or more and can read and write with understanding in any language. The Census 2011 literacy rate was 74.04 percent in the provisional data and 73.0 percent in the final data. Male literacy was higher than female literacy. Kerala was the highest state and Bihar the lowest.",
+        "tip": "Most exam keys use 74.04 percent. If you see 73 percent in the options and not 74.04, mark 73."
+      },
+      {
+        "name": "Sex ratio",
+        "what": "The number of females for every 1000 males.",
+        "explain": "In Census 2011 the sex ratio of India was 943 in the final data, and 940 in the provisional data. Kerala was the highest state with 1084 females per 1000 males. Haryana was the lowest state. The child sex ratio counts only children up to six years of age, and it was lower than the overall ratio.",
+        "tip": "In India the sex ratio is females per 1000 males. Some world reports use males per 100 females, so read the question."
+      },
+      {
+        "name": "Density",
+        "what": "The number of people living on each square kilometre of land.",
+        "explain": "Density is population divided by land area. The Census 2011 density of India was 382 persons per square kilometre. Bihar was the most densely populated state and Arunachal Pradesh the least, with 17 persons per square kilometre. If Union Territories are counted too, Delhi had the highest density in the country.",
+        "tip": "Most people is Uttar Pradesh, most crowded is Bihar. Population and density have different toppers."
+      },
+      {
+        "name": "State-wise statistics",
+        "what": "How to read and compare census figures across states and Union Territories.",
+        "explain": "State-wise questions use the same four measures and add a twist such as second highest, or only among Union Territories. In Census 2011, Maharashtra was the second most populous state. The census is run by the Registrar General and Census Commissioner, under the Ministry of Home Affairs, and follows the Census Act of 1948.",
+        "tip": "Census 2011 listed 28 states and 7 Union Territories. The map has changed since, so old tables will not show Telangana or Ladakh."
+      }
+    ],
+    "example": {
+      "intro": "A lowest-density question where small population and low density are easy to mix up.",
+      "text": "Q. As per Census 2011, which state had the lowest\npopulation density?\n(a) Sikkim (b) Mizoram (c) Arunachal Pradesh (d) Rajasthan\n\nStep 1. Density is people per square kilometre. It is\nnot the same as total population.\nStep 2. Sikkim had the smallest population, but it is\nalso a very small state. Remove (a).\nStep 3. Rajasthan has the largest area and much desert,\nbut it also has many people. Remove (d).\nStep 4. Between Mizoram and Arunachal Pradesh, recall\nthe figure: Arunachal Pradesh had only 17 per sq km.\n\nAnswer: (c) Arunachal Pradesh.\nTrap: Sikkim is the answer for least population."
+    },
+    "table": {
+      "title": "Census 2011 at a glance",
+      "head": [
+        "Census 2011 item",
+        "Figure or state"
+      ],
+      "rows": [
+        [
+          "Total population",
+          "About 121.08 crore"
+        ],
+        [
+          "Decadal growth 2001 to 2011",
+          "17.7 percent"
+        ],
+        [
+          "Density",
+          "382 per sq km"
+        ],
+        [
+          "Sex ratio",
+          "943 final, 940 provisional"
+        ],
+        [
+          "Literacy rate",
+          "74.04 provisional, 73.0 final"
+        ],
+        [
+          "Rural share of population",
+          "About 68.8 percent"
+        ],
+        [
+          "Most populous state",
+          "Uttar Pradesh"
+        ],
+        [
+          "Least populous state",
+          "Sikkim"
+        ],
+        [
+          "Most populous Union Territory",
+          "Delhi"
+        ],
+        [
+          "Least populous Union Territory",
+          "Lakshadweep"
+        ],
+        [
+          "Highest literacy, state",
+          "Kerala"
+        ],
+        [
+          "Lowest literacy, state",
+          "Bihar"
+        ],
+        [
+          "Highest sex ratio, state",
+          "Kerala, 1084"
+        ],
+        [
+          "Lowest sex ratio, state",
+          "Haryana"
+        ],
+        [
+          "Highest density, state",
+          "Bihar"
+        ],
+        [
+          "Lowest density, state",
+          "Arunachal Pradesh, 17"
+        ],
+        [
+          "Highest density overall",
+          "Delhi"
+        ],
+        [
+          "First census in India",
+          "1872; first complete one in 1881"
+        ],
+        [
+          "Census Act",
+          "1948"
+        ],
+        [
+          "Year of the Great Divide",
+          "1921"
+        ]
+      ]
+    },
+    "shortcuts": [
+      "Kerala tops two lists: literacy and sex ratio.",
+      "Bihar is on two lists: lowest literacy and highest density.",
+      "Round figures to hold: 121 crore people, 382 density, 943 sex ratio, 74 percent literacy.",
+      "Census 2011 was the 15th census of India and the 7th after independence.",
+      "Label every figure Census 2011 until the next census results are published."
+    ],
+    "mistakes": [
+      "Answering Sikkim for lowest density. Sikkim is least populous; Arunachal Pradesh is least dense.",
+      "Forgetting to check whether the question says state or Union Territory.",
+      "Treating newer population estimates from other reports as census figures."
+    ],
+    "task": "Draw a grid with four rows (population, literacy, sex ratio, density) and four columns (highest state, lowest state, India figure, your own state's figure). Fill the first three columns from memory. Look up your own state's Census 2011 figures on censusindia.gov.in.",
+    "questions": [
+      {
+        "q": "According to Census 2011, the population of India was about",
+        "options": [
+          "102 crore",
+          "121 crore",
+          "135 crore",
+          "140 crore"
+        ],
+        "answer": 1,
+        "why": "Census 2011 counted about 121.08 crore people. About 102 crore was the Census 2001 figure."
+      },
+      {
+        "q": "Which state had the highest literacy rate in Census 2011?",
+        "options": [
+          "Kerala",
+          "Mizoram",
+          "Goa",
+          "Tamil Nadu"
+        ],
+        "answer": 0,
+        "why": "Kerala had the highest literacy rate among the states in Census 2011."
+      },
+      {
+        "q": "What was the population density of India in Census 2011?",
+        "options": [
+          "325 per sq km",
+          "943 per sq km",
+          "1084 per sq km",
+          "382 per sq km"
+        ],
+        "answer": 3,
+        "why": "The density was 382 persons per square kilometre. 943 and 1084 are sex ratio figures, placed here as traps."
+      },
+      {
+        "q": "Which state had the lowest sex ratio in Census 2011?",
+        "options": [
+          "Punjab",
+          "Bihar",
+          "Haryana",
+          "Uttar Pradesh"
+        ],
+        "answer": 2,
+        "why": "Haryana had the lowest sex ratio among the states in Census 2011. Kerala had the highest."
+      },
+      {
+        "q": "Which statement about Census 2011 is correct?",
+        "options": [
+          "Bihar had the highest population density among the states",
+          "Arunachal Pradesh had the highest population density",
+          "Kerala had the lowest sex ratio",
+          "Uttar Pradesh had the highest literacy rate"
+        ],
+        "answer": 0,
+        "why": "Bihar was the most densely populated state. Arunachal Pradesh was the least dense, Kerala had the highest sex ratio, and Kerala also led in literacy."
+      }
+    ],
+    "prompt": "Ask me Census 2011 questions on population, literacy, sex ratio and density, mixing states and Union Territories. Always say Census 2011 in the question. After my answer, tell me which state I confused it with if I am wrong."
+  },
+  {
+    "n": 40,
+    "goal": "name the headquarters and founding year of every public sector bank and the main private banks, and recall which banks merged into which.",
+    "lesson": [
+      "Bank headquarters questions are the most direct static questions in a bank exam: a bank's name is given and you pick its head office city, its tagline or its founding year. They also come up in interviews. After the mergers of 2019 and 2020, India has 12 public sector banks, so the list is short. Many old books still show banks that no longer exist.",
+      "Learn the 12 public sector banks by city. Mumbai has four: State Bank of India, Bank of India, Union Bank of India and Central Bank of India. Chennai has two: Indian Bank and Indian Overseas Bank. New Delhi has two: Punjab National Bank and Punjab and Sind Bank. The last four have one city each: Vadodara, Bengaluru, Kolkata and Pune. Then add the main private banks.",
+      "Mains questions use the mergers. You may be asked which bank took over Syndicate Bank, or which merged bank had its head office in Kolkata. Learn each merger as a small family with one anchor bank. Taglines change when a bank rebrands, and the names of chairpersons and managing directors change often. Confirm both on the bank's own site shortly before the exam."
+    ],
+    "topics": [
+      {
+        "name": "Headquarters",
+        "what": "The city where a bank has its head office.",
+        "explain": "Among public sector banks, Bank of Baroda is at Vadodara, Canara Bank at Bengaluru, UCO Bank at Kolkata and Bank of Maharashtra at Pune. Among private banks, HDFC Bank, ICICI Bank and Axis Bank are in Mumbai. Federal Bank is at Aluva in Kerala, South Indian Bank at Thrissur and Bandhan Bank at Kolkata.",
+        "tip": "A bank's name can mislead. Indian Overseas Bank is in Chennai, and Central Bank of India is in Mumbai, not New Delhi."
+      },
+      {
+        "name": "Taglines",
+        "what": "The short slogan a bank uses in its advertising.",
+        "explain": "Some long-used taglines are: Punjab National Bank, 'The Name You Can Bank Upon'; Bank of Baroda, 'India's International Bank'; Canara Bank, 'Together We Can'; Union Bank of India, 'Good People to Bank With'; Bank of India, 'Relationship Beyond Banking'; UCO Bank, 'Honours Your Trust'; Indian Bank, 'Your Own Bank'; Central Bank of India, 'Central to You Since 1911'.",
+        "tip": "Look for a word from the bank's name inside the tagline, such as Can in Canara or Central in Central Bank."
+      },
+      {
+        "name": "Establishment years",
+        "what": "The year a bank was founded.",
+        "explain": "Punjab National Bank, founded in 1894, is the oldest of today's public sector banks. Bank of India and Canara Bank both date from 1906, and Bank of Baroda and Punjab and Sind Bank from 1908. State Bank of India was formed in 1955 from the Imperial Bank of India. HDFC Bank and ICICI Bank were both set up in 1994.",
+        "tip": "Central Bank of India, 1911, was the first commercial bank wholly owned and managed by Indians."
+      },
+      {
+        "name": "Leadership",
+        "what": "The top posts in a bank and how they are filled.",
+        "explain": "State Bank of India is headed by a Chairman. Other public sector banks are headed by a Managing Director and Chief Executive Officer. The government appoints them on the advice of the Financial Services Institutions Bureau, which replaced the Banks Board Bureau in 2022. In a private bank, the board chooses the head and the RBI must approve.",
+        "tip": "Do not learn names from this course. Check the bank's site or pib.gov.in for the current head before the exam."
+      }
+    ],
+    "example": {
+      "intro": "A headquarters question where three of the four banks share one city.",
+      "text": "Q. Which of these banks has its headquarters in Pune?\n(a) Bank of India (b) Bank of Maharashtra\n(c) Central Bank of India (d) Union Bank of India\n\nStep 1. Recall the Mumbai four: State Bank of India,\nBank of India, Union Bank of India, Central Bank of\nIndia.\nStep 2. Options (a), (c) and (d) are all in that list.\nRemove them.\nStep 3. Bank of Maharashtra is the only public sector\nbank with its head office in Pune.\n\nAnswer: (b) Bank of Maharashtra.\nTrap: Mumbai is the capital of Maharashtra, so some\nreaders place Bank of Maharashtra in Mumbai."
+    },
+    "table": {
+      "title": "Banks, head offices and founding years",
+      "head": [
+        "Bank",
+        "Headquarters",
+        "Founded"
+      ],
+      "rows": [
+        [
+          "State Bank of India",
+          "Mumbai",
+          "1955"
+        ],
+        [
+          "Punjab National Bank",
+          "New Delhi",
+          "1894"
+        ],
+        [
+          "Bank of Baroda",
+          "Vadodara",
+          "1908"
+        ],
+        [
+          "Canara Bank",
+          "Bengaluru",
+          "1906"
+        ],
+        [
+          "Union Bank of India",
+          "Mumbai",
+          "1919"
+        ],
+        [
+          "Bank of India",
+          "Mumbai",
+          "1906"
+        ],
+        [
+          "Indian Bank",
+          "Chennai",
+          "1907"
+        ],
+        [
+          "Central Bank of India",
+          "Mumbai",
+          "1911"
+        ],
+        [
+          "Indian Overseas Bank",
+          "Chennai",
+          "1937"
+        ],
+        [
+          "UCO Bank",
+          "Kolkata",
+          "1943"
+        ],
+        [
+          "Bank of Maharashtra",
+          "Pune",
+          "1935"
+        ],
+        [
+          "Punjab and Sind Bank",
+          "New Delhi",
+          "1908"
+        ],
+        [
+          "HDFC Bank",
+          "Mumbai",
+          "1994"
+        ],
+        [
+          "ICICI Bank",
+          "Mumbai",
+          "1994"
+        ],
+        [
+          "Axis Bank",
+          "Mumbai",
+          "1993"
+        ],
+        [
+          "Federal Bank",
+          "Aluva, Kerala",
+          "1931"
+        ],
+        [
+          "South Indian Bank",
+          "Thrissur",
+          "1929"
+        ],
+        [
+          "Karnataka Bank",
+          "Mangaluru",
+          "1924"
+        ],
+        [
+          "Jammu and Kashmir Bank",
+          "Srinagar",
+          "1938"
+        ],
+        [
+          "Bandhan Bank",
+          "Kolkata",
+          "2015"
+        ]
+      ]
+    },
+    "shortcuts": [
+      "PNB family: Oriental Bank of Commerce and United Bank of India merged into Punjab National Bank in 2020.",
+      "Union family: Andhra Bank and Corporation Bank merged into Union Bank of India in 2020.",
+      "Syndicate Bank went into Canara Bank and Allahabad Bank into Indian Bank, both in 2020.",
+      "Vijaya Bank and Dena Bank merged into Bank of Baroda in 2019.",
+      "Public sector bank count by city: Mumbai 4, Chennai 2, New Delhi 2, and one each in Vadodara, Bengaluru, Kolkata and Pune."
+    ],
+    "mistakes": [
+      "Listing merged banks such as Syndicate Bank, Dena Bank or Allahabad Bank as banks that exist today.",
+      "Placing Bank of Baroda in Mumbai. Its head office is in Vadodara, Gujarat.",
+      "Mixing the taglines of Union Bank of India and Indian Overseas Bank, which both begin with Good People."
+    ],
+    "task": "Write the 12 public sector banks in a column from memory. Add head office, founding year and the banks that merged into each. Then draw a line under the list and add eight private banks with their cities. Check against the table and shortcuts.",
+    "questions": [
+      {
+        "q": "The headquarters of Canara Bank is in",
+        "options": [
+          "Mangaluru",
+          "Chennai",
+          "Mumbai",
+          "Bengaluru"
+        ],
+        "answer": 3,
+        "why": "Canara Bank was founded in Mangaluru in 1906, but its head office is in Bengaluru."
+      },
+      {
+        "q": "In which city is the head office of Bank of Baroda?",
+        "options": [
+          "Mumbai",
+          "Vadodara",
+          "Ahmedabad",
+          "Surat"
+        ],
+        "answer": 1,
+        "why": "Bank of Baroda, founded in 1908, has its head office in Vadodara, the city earlier called Baroda."
+      },
+      {
+        "q": "Which public sector bank has its headquarters in Kolkata?",
+        "options": [
+          "UCO Bank",
+          "Indian Bank",
+          "Bank of India",
+          "Punjab and Sind Bank"
+        ],
+        "answer": 0,
+        "why": "UCO Bank is headquartered in Kolkata. Indian Bank is in Chennai, Bank of India in Mumbai and Punjab and Sind Bank in New Delhi."
+      },
+      {
+        "q": "Syndicate Bank was merged in 2020 into",
+        "options": [
+          "Union Bank of India",
+          "Indian Bank",
+          "Canara Bank",
+          "Punjab National Bank"
+        ],
+        "answer": 2,
+        "why": "Syndicate Bank merged into Canara Bank from 1 April 2020."
+      },
+      {
+        "q": "Which pair of bank and headquarters is correctly matched?",
+        "options": [
+          "Indian Overseas Bank - Mumbai",
+          "Indian Bank - Chennai",
+          "Bank of Maharashtra - Mumbai",
+          "Union Bank of India - Kolkata"
+        ],
+        "answer": 1,
+        "why": "Indian Bank is in Chennai. Indian Overseas Bank is also in Chennai, Bank of Maharashtra is in Pune and Union Bank of India is in Mumbai."
+      }
+    ],
+    "prompt": "Quiz me on the 12 public sector banks and ten private banks of India. Ask for head office, founding year or the banks merged into it, one fact at a time, and keep a score out of 20."
+  },
+  {
+    "n": 41,
+    "goal": "say which regulator looks after which part of the financial system and give its founding year, Act and headquarters.",
+    "lesson": [
+      "A regulator is a body that makes rules for one part of the financial system and checks that firms follow them. India has four main financial regulators: the RBI for banking, SEBI for the securities market, IRDAI for insurance and PFRDA for pensions. Bank exams ask which regulator covers a given product, and the year, Act and city of each. This topic also overlaps with banking awareness.",
+      "Make one card for each body with five lines: full name, year set up, the Act behind it, headquarters and what it regulates. Start with the four regulators. Then add the All India Financial Institutions, which are NABARD, SIDBI, EXIM Bank, the National Housing Bank and NaBFID. These five give refinance or long-term loans, and the RBI regulates them. Refinance means lending to the lenders.",
+      "Mains questions test the edges. Who regulates a mutual fund, a pension fund, a housing finance company or a commodity exchange? Some answers changed over time. Commodity markets moved to SEBI in 2015, and housing finance companies moved from the National Housing Bank to the RBI in 2019. Learn the current position with the year of change. For new rules and limits, read the regulator's own site."
+    ],
+    "topics": [
+      {
+        "name": "RBI",
+        "what": "The Reserve Bank of India, the central bank of the country.",
+        "explain": "The RBI was set up on 1 April 1935 under the Reserve Bank of India Act, 1934, on the advice of the Hilton Young Commission. It was nationalised on 1 January 1949. Its central office moved from Kolkata to Mumbai in 1937. It issues currency, runs monetary policy and regulates banks, non-banking finance companies and payment systems.",
+        "tip": "Act in 1934, started in 1935, nationalised in 1949. All three years appear together as options."
+      },
+      {
+        "name": "SEBI",
+        "what": "The Securities and Exchange Board of India, regulator of the securities market.",
+        "explain": "SEBI was set up in 1988 and became a statutory body on 30 January 1992 under the SEBI Act, 1992. Its headquarters is in Mumbai. It regulates stock exchanges, brokers, mutual funds and listed companies, and protects investors. The Forward Markets Commission, which regulated commodity markets, was merged into SEBI in 2015.",
+        "tip": "Mutual funds are regulated by SEBI, not the RBI, even when a bank sells them."
+      },
+      {
+        "name": "IRDAI",
+        "what": "The Insurance Regulatory and Development Authority of India.",
+        "explain": "IRDAI was created under the IRDA Act of 1999, following the report of the Malhotra Committee on insurance reforms. Its headquarters is in Hyderabad. It licenses and regulates life insurers, general insurers, health insurers and insurance agents. Example: a complaint against an insurance company goes to the insurer first, and then to the Insurance Ombudsman.",
+        "tip": "IRDAI is the main financial regulator outside Mumbai and Delhi. Hyderabad is the answer."
+      },
+      {
+        "name": "PFRDA",
+        "what": "The Pension Fund Regulatory and Development Authority.",
+        "explain": "PFRDA was first set up in 2003 and got statutory status under the PFRDA Act, 2013. Its headquarters is in New Delhi. It regulates the National Pension System, called NPS, and administers the Atal Pension Yojana. The Employees' Provident Fund is not under PFRDA. It is run by a separate body, the EPFO.",
+        "tip": "NPS and Atal Pension Yojana point to PFRDA. Provident fund points to EPFO."
+      },
+      {
+        "name": "NABARD",
+        "what": "The National Bank for Agriculture and Rural Development.",
+        "explain": "NABARD was set up on 12 July 1982 under the NABARD Act, 1981, on the advice of the Shivaraman Committee. Its headquarters is in Mumbai. It gives refinance to banks for farm and rural loans, runs the Rural Infrastructure Development Fund and supervises regional rural banks and cooperative banks.",
+        "tip": "NABARD supervises regional rural banks, but the RBI is still their regulator. Read whether the question says supervise or regulate."
+      },
+      {
+        "name": "Other financial institutions",
+        "what": "SIDBI, NHB, EXIM Bank, NaBFID and other bodies in the financial system.",
+        "explain": "SIDBI, set up in 1990 at Lucknow, serves small industries. The National Housing Bank, 1988, New Delhi, supports housing finance. EXIM Bank, 1982, Mumbai, finances exports and imports. NaBFID, 2021, Mumbai, funds infrastructure. The Deposit Insurance and Credit Guarantee Corporation, a subsidiary of the RBI formed in 1978, insures bank deposits.",
+        "tip": "The deposit insurance limit is revised from time to time. Check the current cover on dicgc.org.in."
+      }
+    ],
+    "example": {
+      "intro": "A committee-and-body question solved by linking each committee to its own subject.",
+      "text": "Q. NABARD was set up on the recommendation of which\ncommittee?\n(a) Narasimham (b) Shivaraman (c) Malhotra (d) Tarapore\n\nStep 1. The Narasimham Committee dealt with reforms of\nthe banking sector in the 1990s. NABARD is older, 1982.\nRemove (a).\nStep 2. The Malhotra Committee was on insurance. It led\nto IRDAI. Remove (c).\nStep 3. The Tarapore Committee was on capital account\nconvertibility. Remove (d).\nStep 4. The Shivaraman Committee studied rural credit\nand proposed a national bank for it.\n\nAnswer: (b) Shivaraman.\nTrap: Narasimham is the most famous banking name, so\nit pulls guesses."
+    },
+    "table": {
+      "title": "Financial regulators and institutions",
+      "head": [
+        "Body",
+        "Set up and headquarters",
+        "Main job"
+      ],
+      "rows": [
+        [
+          "RBI",
+          "1935, Mumbai",
+          "Central bank; regulates banks"
+        ],
+        [
+          "SEBI",
+          "1988, statutory 1992, Mumbai",
+          "Securities market"
+        ],
+        [
+          "IRDAI",
+          "1999, Hyderabad",
+          "Insurance"
+        ],
+        [
+          "PFRDA",
+          "2003, Act 2013, New Delhi",
+          "Pensions and NPS"
+        ],
+        [
+          "NABARD",
+          "1982, Mumbai",
+          "Farm and rural credit"
+        ],
+        [
+          "SIDBI",
+          "1990, Lucknow",
+          "Small industry finance"
+        ],
+        [
+          "National Housing Bank",
+          "1988, New Delhi",
+          "Housing finance"
+        ],
+        [
+          "EXIM Bank",
+          "1982, Mumbai",
+          "Export and import finance"
+        ],
+        [
+          "NaBFID",
+          "2021, Mumbai",
+          "Infrastructure finance"
+        ],
+        [
+          "DICGC",
+          "1978, Mumbai",
+          "Insures bank deposits"
+        ],
+        [
+          "IBBI",
+          "2016, New Delhi",
+          "Insolvency process"
+        ],
+        [
+          "IFSCA",
+          "2020, GIFT City, Gandhinagar",
+          "International financial centres"
+        ],
+        [
+          "Competition Commission of India",
+          "2003, New Delhi",
+          "Fair competition"
+        ],
+        [
+          "FSDC",
+          "2010, chaired by Finance Minister",
+          "Coordination among regulators"
+        ]
+      ]
+    },
+    "shortcuts": [
+      "Four regulators, four words: RBI banks, SEBI shares, IRDAI insurance, PFRDA pensions.",
+      "Five All India Financial Institutions under the RBI: NABARD, SIDBI, EXIM Bank, NHB and NaBFID.",
+      "SEBI has two years, 1988 and 1992. PFRDA has two years, 2003 and 2013.",
+      "RBI policy rates as of December 2026: repo rate 6.00%, Standing Deposit Facility 5.75%, Marginal Standing Facility and Bank Rate 6.25%. Check rbi.org.in for later changes."
+    ],
+    "mistakes": [
+      "Saying the RBI regulates mutual funds or insurance sold by banks. SEBI and IRDAI do.",
+      "Giving 1934 as the year the RBI started work. That is the year of the Act.",
+      "Saying the National Housing Bank still regulates housing finance companies. That role moved to the RBI in 2019."
+    ],
+    "task": "Make ten small cards, one for each of RBI, SEBI, IRDAI, PFRDA, NABARD, SIDBI, NHB, EXIM Bank, NaBFID and DICGC. On the back write year, Act if any, city and job. Shuffle and test yourself until you get all ten right twice in a row.",
+    "questions": [
+      {
+        "q": "The Reserve Bank of India was established on",
+        "options": [
+          "1 January 1949",
+          "26 January 1950",
+          "1 April 1935",
+          "1 April 1934"
+        ],
+        "answer": 2,
+        "why": "The RBI began work on 1 April 1935 under the RBI Act of 1934. It was nationalised on 1 January 1949."
+      },
+      {
+        "q": "SEBI was given statutory powers in which year?",
+        "options": [
+          "1992",
+          "1988",
+          "1999",
+          "2003"
+        ],
+        "answer": 0,
+        "why": "SEBI was set up in 1988 and became a statutory body under the SEBI Act, 1992."
+      },
+      {
+        "q": "The headquarters of IRDAI is in",
+        "options": [
+          "Mumbai",
+          "New Delhi",
+          "Chennai",
+          "Hyderabad"
+        ],
+        "answer": 3,
+        "why": "IRDAI, the insurance regulator, is based in Hyderabad."
+      },
+      {
+        "q": "The National Pension System is regulated by",
+        "options": [
+          "RBI",
+          "PFRDA",
+          "SEBI",
+          "EPFO"
+        ],
+        "answer": 1,
+        "why": "PFRDA regulates the National Pension System. EPFO runs the provident fund, which is a different scheme."
+      },
+      {
+        "q": "Which of these is NOT an All India Financial Institution regulated by the RBI?",
+        "options": [
+          "NABARD",
+          "SIDBI",
+          "Life Insurance Corporation",
+          "EXIM Bank"
+        ],
+        "answer": 2,
+        "why": "LIC is an insurer and comes under IRDAI. NABARD, SIDBI and EXIM Bank are All India Financial Institutions under the RBI."
+      }
+    ],
+    "prompt": "Describe a financial product or firm, such as a mutual fund, a term insurance plan or a housing finance company, and ask me which body regulates it. Wait for my answer, then explain in two lines why."
+  },
+  {
+    "n": 42,
+    "goal": "link the committees that shaped Indian banking and finance to their subject and their best known recommendation.",
+    "lesson": [
+      "A committee is a group of experts asked by the government or the RBI to study one problem and suggest changes. It is known by the name of its chairperson. Bank exams ask which committee dealt with which subject, or which committee's report led to a body such as NABARD or to a rule such as inflation targeting. The chairpersons here are historical, so the names do not change.",
+      "Learn each committee as a three-part line: name, subject, result. For example: Shivaraman, rural credit, NABARD. Sort the lines into four heaps: banking reform, financial inclusion and payments, monetary and fiscal policy, and poverty and governance. Revise one heap a day. Say the name and recall the subject, then say the subject and recall the name, because the exam asks in both directions.",
+      "Mains questions ask for the recommendation, not only the subject. You may be asked which committee suggested the 4 percent inflation target, or which one suggested a Banks Board Bureau. Some chairpersons headed more than one committee, such as Narasimham and Rangarajan, so read the year in the question. For new committees formed in the last six months, note the chairperson and purpose from rbi.org.in and pib.gov.in."
+    ],
+    "topics": [
+      {
+        "name": "Chairpersons",
+        "what": "The person who headed a committee, whose name the committee carries.",
+        "explain": "M Narasimham chaired two committees on reform, in 1991 and 1998. Urjit Patel chaired the 2014 committee on the monetary policy framework before he became RBI Governor. Nachiket Mor chaired the committee on financial services for small businesses and low-income households. Bimal Jalan chaired the 2019 panel on the RBI's capital reserves.",
+        "tip": "When one name has two committees, the year in the question decides the subject. Narasimham 1991 is the financial system, 1998 is banking sector reforms."
+      },
+      {
+        "name": "Objectives",
+        "what": "The problem a committee was asked to study.",
+        "explain": "Each committee has one subject. Malhotra studied insurance reforms. Tarapore studied capital account convertibility, which means freedom to change rupees into foreign currency for investment. P J Nayak studied the governance of bank boards. Tendulkar and Rangarajan studied how to measure poverty. Kelkar studied tax reforms. N K Singh reviewed the fiscal responsibility law.",
+        "tip": "Tie the first letter where you can: Tarapore for transfer of capital, Tendulkar for the poverty threshold."
+      },
+      {
+        "name": "Major recommendations",
+        "what": "The best known change each committee proposed.",
+        "explain": "The Urjit Patel Committee proposed that the RBI target consumer price inflation at 4 percent, with a band of 2 percent on either side. The Nachiket Mor Committee proposed payments banks. The Nayak Committee proposed a Banks Board Bureau. The Narasimham Committee of 1991 proposed cutting the cash reserve ratio and statutory liquidity ratio and setting up asset reconstruction funds.",
+        "tip": "Learn the result as one noun: NABARD, IRDAI, payments banks, inflation target, Banks Board Bureau."
+      }
+    ],
+    "example": {
+      "intro": "A committee question solved by giving each option its own subject.",
+      "text": "Q. The Tarapore Committee is associated with\n(a) insurance sector reforms\n(b) capital account convertibility\n(c) poverty estimation\n(d) customer service in banks\n\nStep 1. Insurance reforms belong to the Malhotra\nCommittee. Remove (a).\nStep 2. Poverty estimation belongs to the Tendulkar and\nRangarajan committees. Remove (c).\nStep 3. Customer service in banks belongs to the\nGoiporia and Damodaran committees. Remove (d).\nStep 4. S S Tarapore chaired the committees on capital\naccount convertibility.\n\nAnswer: (b) capital account convertibility.\nTrap: Tarapore and Tendulkar start with the same letter."
+    },
+    "table": {
+      "title": "Committees and their subjects",
+      "head": [
+        "Committee",
+        "Subject",
+        "Remember"
+      ],
+      "rows": [
+        [
+          "Narasimham I",
+          "Financial system reforms",
+          "1991"
+        ],
+        [
+          "Narasimham II",
+          "Banking sector reforms",
+          "1998"
+        ],
+        [
+          "Shivaraman",
+          "Rural credit",
+          "Led to NABARD"
+        ],
+        [
+          "Malhotra",
+          "Insurance reforms",
+          "Led to IRDAI"
+        ],
+        [
+          "Tarapore",
+          "Capital account convertibility",
+          "1997 and 2006"
+        ],
+        [
+          "Urjit Patel",
+          "Monetary policy framework",
+          "Inflation targeting, 2014"
+        ],
+        [
+          "Nachiket Mor",
+          "Financial inclusion",
+          "Payments banks"
+        ],
+        [
+          "P J Nayak",
+          "Governance of bank boards",
+          "Banks Board Bureau"
+        ],
+        [
+          "Bimal Jalan",
+          "RBI economic capital framework",
+          "2019"
+        ],
+        [
+          "Deepak Mohanty",
+          "Financial inclusion path",
+          "2015"
+        ],
+        [
+          "Goiporia",
+          "Customer service in banks",
+          "Early 1990s"
+        ],
+        [
+          "Damodaran",
+          "Customer service in banks",
+          "Later review"
+        ],
+        [
+          "Tendulkar",
+          "Poverty estimation",
+          "2009"
+        ],
+        [
+          "Rangarajan",
+          "Poverty line review",
+          "2014"
+        ],
+        [
+          "Kelkar",
+          "Tax reforms",
+          "2002"
+        ],
+        [
+          "N K Singh",
+          "Review of the FRBM Act",
+          "Fiscal rules"
+        ],
+        [
+          "Watal",
+          "Digital payments",
+          "2016"
+        ],
+        [
+          "Nandan Nilekani",
+          "Deepening digital payments",
+          "2019"
+        ],
+        [
+          "Balwant Rai Mehta",
+          "Panchayati Raj",
+          "Three-tier system"
+        ],
+        [
+          "Sarkaria",
+          "Centre-state relations",
+          "1980s"
+        ]
+      ]
+    },
+    "shortcuts": [
+      "Body builders: Shivaraman built NABARD, Malhotra built IRDAI, Nayak built the Banks Board Bureau.",
+      "Poverty pair in time order: Tendulkar, then Rangarajan.",
+      "Digital payments pair in time order: Watal, then Nilekani.",
+      "The Banks Board Bureau was itself replaced by the Financial Services Institutions Bureau in 2022."
+    ],
+    "mistakes": [
+      "Linking the Narasimham Committee to NABARD. NABARD came from the Shivaraman Committee.",
+      "Mixing Tarapore, on capital account convertibility, with Tendulkar, on poverty.",
+      "Crediting inflation targeting to the Bimal Jalan panel. It came from the Urjit Patel Committee."
+    ],
+    "task": "Copy the 20 committee names on the left of a page and the 20 subjects, jumbled, on the right. Draw matching lines without looking at the table. Then write the one-noun result for at least eight of them.",
+    "questions": [
+      {
+        "q": "The Urjit Patel Committee of 2014 dealt with",
+        "options": [
+          "insurance sector reforms",
+          "the monetary policy framework",
+          "poverty estimation",
+          "tax reforms"
+        ],
+        "answer": 1,
+        "why": "The Urjit Patel Committee reviewed the monetary policy framework and proposed inflation targeting based on consumer prices."
+      },
+      {
+        "q": "The Narasimham Committee reports are related to",
+        "options": [
+          "banking and financial sector reforms",
+          "centre-state relations",
+          "Panchayati Raj",
+          "digital payments"
+        ],
+        "answer": 0,
+        "why": "M Narasimham chaired the 1991 committee on the financial system and the 1998 committee on banking sector reforms."
+      },
+      {
+        "q": "Which committee's report on insurance reforms led to the creation of the insurance regulator?",
+        "options": [
+          "Kelkar Committee",
+          "Tarapore Committee",
+          "Shivaraman Committee",
+          "Malhotra Committee"
+        ],
+        "answer": 3,
+        "why": "The Malhotra Committee recommended opening up insurance and setting up a regulator, which became IRDAI."
+      },
+      {
+        "q": "The idea of payments banks came from the committee headed by",
+        "options": [
+          "Bimal Jalan",
+          "P J Nayak",
+          "Nachiket Mor",
+          "Deepak Mohanty"
+        ],
+        "answer": 2,
+        "why": "The Nachiket Mor Committee on financial services for small businesses and low-income households proposed payments banks."
+      },
+      {
+        "q": "Which body was set up on the recommendation of the P J Nayak Committee?",
+        "options": [
+          "Banks Board Bureau",
+          "NABARD",
+          "Monetary Policy Committee",
+          "National Payments Corporation of India"
+        ],
+        "answer": 0,
+        "why": "The Nayak Committee on governance of bank boards proposed a Banks Board Bureau to advise on top appointments in public sector banks."
+      }
+    ],
+    "prompt": "Give me a committee name and ask for its subject and main recommendation. Then reverse it: give a subject and ask for the committee. Mix both ways for twelve questions and list my misses at the end."
+  },
+  {
+    "n": 43,
+    "goal": "match the important national and international days to their dates and reasons, and track the yearly themes the right way.",
+    "lesson": [
+      "Important days questions give a date and ask for the day, or give a day and ask for the date, the reason or the theme. Bank exams ask them because a day that falls just before the exam counts as current affairs. Dates and reasons are fixed. Themes change every year, so a theme question is always about the latest observance.",
+      "Learn the days month by month, not as one long list. For each month, pick five or six days and tie each to a person or event. For example, 28 February is National Science Day because C V Raman announced the Raman effect on that day. A date with a reason stays in memory longer than a bare date. Give extra time to the months just before your exam.",
+      "In Mains the examiner asks the theme, the body that set it, or the year a day was first observed. Themes for United Nations days are announced on un.org and on the site of the agency concerned, such as who.int for World Health Day. Indian days are covered on pib.gov.in. Note each theme in your own diary on the day itself. Also watch for pairs with close names, such as National Youth Day and International Youth Day."
+    ],
+    "topics": [
+      {
+        "name": "National days",
+        "what": "Days observed in India, mostly tied to a person or event.",
+        "explain": "Many national days mark a birth anniversary. National Youth Day on 12 January is for Swami Vivekananda. National Sports Day on 29 August is for Major Dhyan Chand. Teachers' Day on 5 September is for S Radhakrishnan. National Mathematics Day on 22 December is for Srinivasa Ramanujan. Constitution Day on 26 November marks the adoption of the Constitution in 1949.",
+        "tip": "If you know the person, you know the reason. Learn the day and the person as one unit."
+      },
+      {
+        "name": "International days",
+        "what": "Days observed around the world, many declared by the United Nations.",
+        "explain": "Key dates are International Women's Day on 8 March, World Health Day on 7 April, World Environment Day on 5 June, the International Day of Yoga on 21 June, World Population Day on 11 July and Human Rights Day on 10 December. United Nations Day on 24 October marks the day the United Nations Charter came into force in 1945.",
+        "tip": "World Health Day, 7 April, is the founding day of the WHO. Many days are simply the founding day of a body."
+      },
+      {
+        "name": "Themes",
+        "what": "The yearly message chosen for a day by the body that leads it.",
+        "explain": "A theme is a short line that sets the focus for that year. It is new each year, so this course does not list any. The lead agency announces it: the WHO for World Health Day, UNEP for World Environment Day, and the Government of India for the International Day of Yoga and most national days.",
+        "tip": "World Environment Day also has a host country each year. Note the host along with the theme."
+      },
+      {
+        "name": "Significance",
+        "what": "Why a day is observed and when it was first observed.",
+        "explain": "Significance questions ask for the reason behind a date. The International Day of Yoga was first observed in 2015, after the United Nations accepted India's proposal in 2014. National Voters' Day on 25 January is the founding day of the Election Commission. Navy Day on 4 December marks Operation Trident in the 1971 war.",
+        "tip": "2 October is both Gandhi Jayanti in India and the International Day of Non-Violence worldwide."
+      }
+    ],
+    "example": {
+      "intro": "A person-and-day question solved by giving each person his own day.",
+      "text": "Q. National Statistics Day, 29 June, marks the birth\nanniversary of\n(a) C V Raman (b) P C Mahalanobis\n(c) Srinivasa Ramanujan (d) M Visvesvaraya\n\nStep 1. C V Raman is linked to National Science Day,\n28 February. Remove (a).\nStep 2. Ramanujan is linked to National Mathematics\nDay, 22 December. Remove (c).\nStep 3. Visvesvaraya is linked to Engineers' Day,\n15 September. Remove (d).\nStep 4. P C Mahalanobis founded the Indian Statistical\nInstitute. His birthday is 29 June.\n\nAnswer: (b) P C Mahalanobis.\nTrap: statistics and mathematics sound alike, so\nRamanujan is the common wrong pick."
+    },
+    "table": {
+      "title": "Days and dates asked most often",
+      "head": [
+        "Date",
+        "Day",
+        "Reason or link"
+      ],
+      "rows": [
+        [
+          "12 January",
+          "National Youth Day",
+          "Swami Vivekananda"
+        ],
+        [
+          "15 January",
+          "Army Day",
+          "First Indian army chief, 1949"
+        ],
+        [
+          "25 January",
+          "National Voters' Day",
+          "Election Commission founded"
+        ],
+        [
+          "28 February",
+          "National Science Day",
+          "Raman effect, 1928"
+        ],
+        [
+          "8 March",
+          "International Women's Day",
+          "Women's rights"
+        ],
+        [
+          "22 March",
+          "World Water Day",
+          "Fresh water"
+        ],
+        [
+          "7 April",
+          "World Health Day",
+          "WHO founded, 1948"
+        ],
+        [
+          "24 April",
+          "National Panchayati Raj Day",
+          "73rd Amendment in force"
+        ],
+        [
+          "5 June",
+          "World Environment Day",
+          "Led by UNEP"
+        ],
+        [
+          "21 June",
+          "International Day of Yoga",
+          "First held in 2015"
+        ],
+        [
+          "29 June",
+          "National Statistics Day",
+          "P C Mahalanobis"
+        ],
+        [
+          "11 July",
+          "World Population Day",
+          "Population issues"
+        ],
+        [
+          "29 August",
+          "National Sports Day",
+          "Major Dhyan Chand"
+        ],
+        [
+          "5 September",
+          "Teachers' Day",
+          "S Radhakrishnan"
+        ],
+        [
+          "8 October",
+          "Air Force Day",
+          "Air Force formed, 1932"
+        ],
+        [
+          "24 October",
+          "United Nations Day",
+          "UN Charter in force, 1945"
+        ],
+        [
+          "26 November",
+          "Constitution Day",
+          "Constitution adopted, 1949"
+        ],
+        [
+          "4 December",
+          "Navy Day",
+          "Operation Trident, 1971"
+        ],
+        [
+          "10 December",
+          "Human Rights Day",
+          "Universal Declaration, 1948"
+        ],
+        [
+          "22 December",
+          "National Mathematics Day",
+          "Srinivasa Ramanujan"
+        ]
+      ]
+    },
+    "shortcuts": [
+      "Learn by month, and learn the three months before your exam twice.",
+      "Youth has two days: national on 12 January, international on 12 August.",
+      "Teachers have two days: India on 5 September, the world on 5 October.",
+      "Never learn a theme from a book. Take it from un.org, the agency's site or pib.gov.in for the current year."
+    ],
+    "mistakes": [
+      "Writing last year's theme for this year's day.",
+      "Mixing National Science Day, 28 February, with National Technology Day, 11 May.",
+      "Mixing Constitution Day, 26 November, with Republic Day, 26 January."
+    ],
+    "task": "Take a blank calendar page for each of the three months before your exam. Mark every important day in those months with its reason. Leave a blank line under each for the theme, and fill it from an official site when the day arrives.",
+    "questions": [
+      {
+        "q": "National Science Day is observed in India on",
+        "options": [
+          "11 May",
+          "5 June",
+          "28 February",
+          "22 December"
+        ],
+        "answer": 2,
+        "why": "National Science Day is on 28 February, the day C V Raman announced the Raman effect in 1928."
+      },
+      {
+        "q": "World Environment Day is observed every year on",
+        "options": [
+          "5 June",
+          "22 April",
+          "22 March",
+          "16 September"
+        ],
+        "answer": 0,
+        "why": "World Environment Day is on 5 June. 22 April is Earth Day and 22 March is World Water Day."
+      },
+      {
+        "q": "National Voters' Day is observed on 25 January because it is the",
+        "options": [
+          "day of the first general election",
+          "founding day of the Election Commission of India",
+          "day the voting age was lowered to 18",
+          "eve of Republic Day"
+        ],
+        "answer": 1,
+        "why": "The Election Commission of India was set up on 25 January 1950, and the day has been marked as National Voters' Day since 2011."
+      },
+      {
+        "q": "The International Day of Yoga was first observed in which year?",
+        "options": [
+          "2012",
+          "2013",
+          "2014",
+          "2015"
+        ],
+        "answer": 3,
+        "why": "The United Nations adopted the resolution in December 2014, and the first International Day of Yoga was held on 21 June 2015."
+      },
+      {
+        "q": "National Sports Day, 29 August, marks the birth anniversary of",
+        "options": [
+          "Milkha Singh",
+          "K D Jadhav",
+          "Major Dhyan Chand",
+          "P T Usha"
+        ],
+        "answer": 2,
+        "why": "National Sports Day honours hockey player Major Dhyan Chand, who was born on 29 August 1905."
+      }
+    ],
+    "prompt": "Pick a month and quiz me on its important national and international days. Ask date to day and day to date, and ask the reason each time. Do not ask themes, but remind me where to check the current theme."
+  },
+  {
+    "n": 44,
+    "goal": "recall the key dates of the Constitution, the six fundamental rights, the structure of Parliament and the articles that bank exams ask most.",
+    "lesson": [
+      "Polity is the study of how the country is governed under the Constitution. Bank exams ask only the basics: important dates, the article number of a right or a body, the parts of Parliament, and which bodies are constitutional. Questions often follow a news item, such as a new Finance Commission or a session of Parliament. A small set of articles covers most of what is asked.",
+      "Learn in this order. First, the dates: adopted on 26 November 1949, in force on 26 January 1950. Second, the Parts: Part III for fundamental rights, Part IV for directive principles, Part IVA for fundamental duties. Third, the six rights with their article ranges. Fourth, about twenty single articles tied to bodies and powers. Write the article number and subject on a strip and read it daily.",
+      "At Mains level the examiner tests the difference between types of bodies. A constitutional body is named in the Constitution, like the Election Commission. A statutory body is created by an Act, like the National Human Rights Commission. NITI Aayog is neither. Amendments are also asked by number, such as the 42nd, 44th, 73rd and 101st. Learn each with the one change it is known for."
+    ],
+    "topics": [
+      {
+        "name": "Constitution",
+        "what": "The supreme law of India, adopted in 1949 and in force from 1950.",
+        "explain": "The Constituent Assembly first met on 9 December 1946. Dr Rajendra Prasad was its President and Dr B R Ambedkar chaired the Drafting Committee. The Constitution was adopted on 26 November 1949 and came into force on 26 January 1950. It began with 395 articles and 8 schedules, and it has 12 schedules today.",
+        "tip": "The words socialist, secular and integrity were added to the Preamble by the 42nd Amendment in 1976."
+      },
+      {
+        "name": "Fundamental rights",
+        "what": "Basic rights of people, given in Part III, Articles 12 to 35.",
+        "explain": "There are six fundamental rights: equality (Articles 14 to 18), freedom (19 to 22), against exploitation (23 and 24), freedom of religion (25 to 28), cultural and educational rights (29 and 30) and constitutional remedies (32). The right to property was removed from this list by the 44th Amendment in 1978 and is now a legal right under Article 300A.",
+        "tip": "Dr Ambedkar called Article 32 the heart and soul of the Constitution. That phrase is asked as it is."
+      },
+      {
+        "name": "Parliament",
+        "what": "The law-making body: the President, the Lok Sabha and the Rajya Sabha.",
+        "explain": "Under Article 79, Parliament has three parts: the President and the two Houses. The Lok Sabha is elected directly by the people for five years. The Rajya Sabha is a permanent House. Its members serve six years, and one third retire every two years. A Money Bill, defined in Article 110, can be introduced only in the Lok Sabha.",
+        "tip": "The Speaker decides whether a bill is a Money Bill. The Rajya Sabha can delay a Money Bill for only 14 days."
+      },
+      {
+        "name": "Constitutional bodies",
+        "what": "Bodies that the Constitution itself creates and names.",
+        "explain": "The main constitutional bodies are the Election Commission (Article 324), the Union Public Service Commission (Article 315), the Comptroller and Auditor General (Article 148), the Finance Commission (Article 280), the Attorney General (Article 76) and the GST Council (Article 279A). The Finance Commission is formed every five years to share tax revenue between the Centre and the states.",
+        "tip": "NITI Aayog, the CBI and the National Human Rights Commission are not constitutional bodies."
+      },
+      {
+        "name": "Important articles",
+        "what": "Single articles tied to a well-known power, right or procedure.",
+        "explain": "Article 21 protects life and personal liberty, and Article 21A gives the right to education for children aged 6 to 14. Article 112 covers the annual Budget. Article 123 lets the President issue ordinances. Articles 352, 356 and 360 cover national emergency, President's rule in a state and financial emergency. Article 368 covers amendment.",
+        "tip": "Emergency trio in rising order: 352 national, 356 state, 360 financial."
+      }
+    ],
+    "example": {
+      "intro": "An article question solved by placing each number with its right.",
+      "text": "Q. The Right to Constitutional Remedies is given in\nwhich Article?\n(a) Article 19 (b) Article 21 (c) Article 32 (d) Article 44\n\nStep 1. Article 19 gives the six freedoms, such as\nspeech and movement. Remove (a).\nStep 2. Article 21 protects life and personal liberty.\nRemove (b).\nStep 3. Article 44 is a directive principle on a uniform\ncivil code. It is not even in Part III. Remove (d).\nStep 4. Article 32 lets a person move the Supreme Court\nto enforce fundamental rights.\n\nAnswer: (c) Article 32.\nTrap: Article 21 is the most quoted right, so it is\nthe usual wrong guess."
+    },
+    "table": {
+      "title": "Articles to remember",
+      "head": [
+        "Article",
+        "Subject"
+      ],
+      "rows": [
+        [
+          "14",
+          "Equality before law"
+        ],
+        [
+          "17",
+          "Abolition of untouchability"
+        ],
+        [
+          "19",
+          "Six freedoms"
+        ],
+        [
+          "21",
+          "Life and personal liberty"
+        ],
+        [
+          "21A",
+          "Right to education, ages 6 to 14"
+        ],
+        [
+          "32",
+          "Constitutional remedies"
+        ],
+        [
+          "44",
+          "Uniform civil code (directive principle)"
+        ],
+        [
+          "51A",
+          "Fundamental duties"
+        ],
+        [
+          "76",
+          "Attorney General of India"
+        ],
+        [
+          "108",
+          "Joint sitting of both Houses"
+        ],
+        [
+          "110",
+          "Definition of Money Bill"
+        ],
+        [
+          "112",
+          "Annual financial statement (Budget)"
+        ],
+        [
+          "123",
+          "President's power to issue ordinances"
+        ],
+        [
+          "148",
+          "Comptroller and Auditor General"
+        ],
+        [
+          "279A",
+          "GST Council"
+        ],
+        [
+          "280",
+          "Finance Commission"
+        ],
+        [
+          "315",
+          "Public Service Commissions"
+        ],
+        [
+          "324",
+          "Election Commission"
+        ],
+        [
+          "352, 356, 360",
+          "National, state and financial emergency"
+        ],
+        [
+          "368",
+          "Amendment of the Constitution"
+        ]
+      ]
+    },
+    "shortcuts": [
+      "Parts in order: III rights, IV directive principles, IVA duties.",
+      "Amendments: 42nd changed the Preamble and added duties, 44th removed the right to property, 73rd gave Panchayati Raj, 101st brought GST.",
+      "Money articles: 110 Money Bill, 112 Budget, 280 Finance Commission, 279A GST Council.",
+      "Six rights today, not seven. Property left the list in 1978."
+    ],
+    "mistakes": [
+      "Mixing the adoption date, 26 November 1949, with the date of coming into force, 26 January 1950.",
+      "Listing the right to property as a fundamental right.",
+      "Calling NITI Aayog or the National Human Rights Commission a constitutional body."
+    ],
+    "task": "Cut a sheet into 20 strips. Write an article number on one side and its subject on the other, using the table. Shuffle, test yourself both ways, and set aside the strips you miss. Repeat with only those strips.",
+    "questions": [
+      {
+        "q": "The Constitution of India came into force on",
+        "options": [
+          "15 August 1947",
+          "26 November 1949",
+          "9 December 1946",
+          "26 January 1950"
+        ],
+        "answer": 3,
+        "why": "The Constitution was adopted on 26 November 1949 and came into force on 26 January 1950, which is Republic Day."
+      },
+      {
+        "q": "Fundamental rights are contained in which Part of the Constitution?",
+        "options": [
+          "Part II",
+          "Part III",
+          "Part IV",
+          "Part IVA"
+        ],
+        "answer": 1,
+        "why": "Part III, Articles 12 to 35, contains the fundamental rights. Part IV has directive principles and Part IVA has fundamental duties."
+      },
+      {
+        "q": "Which Article of the Constitution defines a Money Bill?",
+        "options": [
+          "Article 110",
+          "Article 112",
+          "Article 123",
+          "Article 280"
+        ],
+        "answer": 0,
+        "why": "Article 110 defines a Money Bill. Article 112 is the Budget, 123 is ordinances and 280 is the Finance Commission."
+      },
+      {
+        "q": "The Finance Commission is constituted under which Article?",
+        "options": [
+          "Article 148",
+          "Article 324",
+          "Article 280",
+          "Article 315"
+        ],
+        "answer": 2,
+        "why": "Article 280 provides for a Finance Commission. Article 148 is the Comptroller and Auditor General, 324 the Election Commission and 315 the Public Service Commissions."
+      },
+      {
+        "q": "Which of these is NOT a constitutional body?",
+        "options": [
+          "Election Commission of India",
+          "NITI Aayog",
+          "Finance Commission",
+          "Union Public Service Commission"
+        ],
+        "answer": 1,
+        "why": "NITI Aayog was created by a Cabinet resolution in 2015. The other three are set up by Articles 324, 280 and 315."
+      }
+    ],
+    "prompt": "Ask me the subject of an article number, or the article number of a subject, from the 20 most asked articles for bank exams. After each wrong answer, give me a short link to remember the number."
+  },
+  {
+    "n": 45,
+    "goal": "describe the national emblem, flag, anthem and song with their dates and creators, and name the other national symbols of India.",
+    "lesson": [
+      "National symbols are the signs that stand for India: the flag, the emblem, the anthem, the song, and a chosen animal, bird, flower, tree and more. Bank exams ask one-line facts on them, most often around 26 January and 15 August. The facts do not change, and the full set is small, so a single careful reading can earn a sure mark.",
+      "Split the symbols into two groups. The first group has four with history: flag, emblem, anthem and song. For each, learn the date of adoption, the creator or source, and two details, such as 24 spokes or 52 seconds. The second group is a plain list: tiger, peacock, lotus, banyan, mango, Ganga, river dolphin and elephant. Learn that list as pairs of title and name.",
+      "Mains questions go into detail. You may be asked which animals appear on the base of the emblem, the ratio of the flag, the language in which the anthem was first written, or the first month of the national calendar. Dates are the main trap: the flag was adopted on 22 July 1947, the anthem on 24 January 1950 and the emblem on 26 January 1950. Learn the three together."
+    ],
+    "topics": [
+      {
+        "name": "National emblem",
+        "what": "The official seal of India, taken from the Lion Capital of Ashoka at Sarnath.",
+        "explain": "The emblem was adopted on 26 January 1950. The original capital has four lions standing back to back, but only three can be seen in the emblem. On the base, a wheel is in the centre, with a bull on the right and a horse on the left. Below are the words Satyameva Jayate, from the Mundaka Upanishad.",
+        "tip": "Satyameva Jayate means truth alone triumphs. It is written in Devanagari script and is the national motto."
+      },
+      {
+        "name": "National flag",
+        "what": "The tricolour of saffron, white and green with a navy blue wheel.",
+        "explain": "The Constituent Assembly adopted the flag on 22 July 1947. Saffron is at the top, white in the middle and green at the bottom. The Ashoka Chakra in the centre has 24 spokes. The ratio of length to height is 3 to 2. The design is based on a flag by Pingali Venkayya. The Flag Code of India, 2002, governs its use.",
+        "tip": "The ratio is 3 to 2, length first. Options often show 2 to 3 to catch you."
+      },
+      {
+        "name": "National anthem",
+        "what": "Jana Gana Mana, written by Rabindranath Tagore.",
+        "explain": "Jana Gana Mana was first written in Bengali. It was first sung on 27 December 1911 at the Calcutta session of the Indian National Congress, and adopted as the national anthem on 24 January 1950. The full version takes about 52 seconds to play. A short version of the first and last lines takes about 20 seconds.",
+        "tip": "The national song is different: Vande Mataram by Bankim Chandra Chatterjee, from his novel Anandamath."
+      },
+      {
+        "name": "National animal and bird",
+        "what": "The tiger is the national animal and the Indian peacock the national bird.",
+        "explain": "The tiger, Panthera tigris, became the national animal in 1973, the year Project Tiger began. Before that the lion held the title. The Indian peacock, Pavo cristatus, was chosen as the national bird in 1963. The national aquatic animal is the Ganges river dolphin, and the national heritage animal is the elephant.",
+        "tip": "The lion is on the emblem, but the tiger is the national animal. Do not mix the two."
+      },
+      {
+        "name": "National flower",
+        "what": "The lotus, a water flower that is sacred in Indian culture.",
+        "explain": "The national flower is the lotus, with the scientific name Nelumbo nucifera. It grows in still, shallow water and has a long place in Indian art and stories. It also appears in awards: the Padma awards take their name from padma, the Sanskrit word for lotus. The Bharat Ratna medal, in contrast, is shaped like a peepal leaf.",
+        "tip": "Lotus is the flower, banyan is the tree and mango is the fruit. Examiners mix these three plant symbols."
+      },
+      {
+        "name": "Other national symbols",
+        "what": "The national tree, fruit, river, calendar and currency symbol.",
+        "explain": "The national tree is the banyan and the national fruit is the mango. The Ganga was declared the national river in 2008. The national calendar is based on the Saka era, with Chaitra as its first month, and has been in official use since 22 March 1957. The rupee symbol, designed by D Udaya Kumar, was adopted in 2010.",
+        "tip": "The Saka calendar is 78 years behind the Gregorian calendar. It is not the same as the Vikram calendar."
+      }
+    ],
+    "example": {
+      "intro": "A detail question on the anthem where two real figures are both offered.",
+      "text": "Q. About how long does the full version of the national\nanthem take to play?\n(a) 20 seconds (b) 52 seconds (c) 60 seconds (d) 90 seconds\n\nStep 1. 20 seconds is a real figure, but it is for the\nshort version, which has only the first and last lines.\nThe question says full version. Remove (a).\nStep 2. 60 and 90 seconds are round numbers with no link\nto the anthem. Remove (c) and (d).\nStep 3. The full version takes about 52 seconds.\n\nAnswer: (b) 52 seconds.\nTrap: both 20 and 52 are true facts about the anthem.\nThe word full or short in the question decides."
+    },
+    "table": {
+      "title": "National symbols and key facts",
+      "head": [
+        "Symbol",
+        "Fact"
+      ],
+      "rows": [
+        [
+          "National flag adopted",
+          "22 July 1947"
+        ],
+        [
+          "Flag ratio",
+          "3 to 2, length to height"
+        ],
+        [
+          "Ashoka Chakra",
+          "24 spokes, navy blue"
+        ],
+        [
+          "National emblem adopted",
+          "26 January 1950"
+        ],
+        [
+          "Source of emblem",
+          "Lion Capital of Ashoka, Sarnath"
+        ],
+        [
+          "National motto",
+          "Satyameva Jayate, Mundaka Upanishad"
+        ],
+        [
+          "National anthem",
+          "Jana Gana Mana, Rabindranath Tagore"
+        ],
+        [
+          "Anthem adopted",
+          "24 January 1950"
+        ],
+        [
+          "Anthem playing time",
+          "About 52 seconds"
+        ],
+        [
+          "National song",
+          "Vande Mataram, Bankim Chandra Chatterjee"
+        ],
+        [
+          "National animal",
+          "Tiger"
+        ],
+        [
+          "National bird",
+          "Indian peacock"
+        ],
+        [
+          "National flower",
+          "Lotus"
+        ],
+        [
+          "National tree",
+          "Banyan"
+        ],
+        [
+          "National fruit",
+          "Mango"
+        ],
+        [
+          "National river",
+          "Ganga"
+        ],
+        [
+          "National aquatic animal",
+          "Ganges river dolphin"
+        ],
+        [
+          "National heritage animal",
+          "Elephant"
+        ],
+        [
+          "National calendar",
+          "Saka era, first month Chaitra"
+        ],
+        [
+          "Rupee symbol",
+          "Designed by D Udaya Kumar, 2010"
+        ]
+      ]
+    },
+    "shortcuts": [
+      "Three dates in order: flag 22 July 1947, anthem 24 January 1950, emblem 26 January 1950.",
+      "Emblem base: bull on the right, horse on the left, wheel in the middle.",
+      "Tagore wrote the anthem. Bankim Chandra Chatterjee wrote the song.",
+      "Numbers to hold: 24 spokes, 3 to 2 ratio, 52 seconds."
+    ],
+    "mistakes": [
+      "Saying four lions are visible in the emblem. Only three can be seen.",
+      "Giving 26 January 1950 as the date the anthem was adopted. It was 24 January 1950.",
+      "Calling the lion the national animal because it appears on the emblem."
+    ],
+    "task": "Draw the national flag and the emblem from memory and label every part with its fact: colours in order, number of spokes, ratio, the animals on the base and the motto. Then list the eight other symbols beside your drawing.",
+    "questions": [
+      {
+        "q": "Who wrote the national anthem of India?",
+        "options": [
+          "Rabindranath Tagore",
+          "Bankim Chandra Chatterjee",
+          "Sarojini Naidu",
+          "Muhammad Iqbal"
+        ],
+        "answer": 0,
+        "why": "Rabindranath Tagore wrote Jana Gana Mana. Bankim Chandra Chatterjee wrote the national song, Vande Mataram."
+      },
+      {
+        "q": "How many spokes does the Ashoka Chakra on the national flag have?",
+        "options": [
+          "12",
+          "18",
+          "24",
+          "32"
+        ],
+        "answer": 2,
+        "why": "The Ashoka Chakra in the centre of the flag is navy blue and has 24 spokes."
+      },
+      {
+        "q": "The words Satyameva Jayate on the national emblem are taken from the",
+        "options": [
+          "Rig Veda",
+          "Mundaka Upanishad",
+          "Bhagavad Gita",
+          "Arthashastra"
+        ],
+        "answer": 1,
+        "why": "Satyameva Jayate, meaning truth alone triumphs, comes from the Mundaka Upanishad."
+      },
+      {
+        "q": "Which is the national aquatic animal of India?",
+        "options": [
+          "Olive ridley turtle",
+          "Gharial",
+          "Blue whale",
+          "Ganges river dolphin"
+        ],
+        "answer": 3,
+        "why": "The Ganges river dolphin is the national aquatic animal of India."
+      },
+      {
+        "q": "Which of these statements is correct?",
+        "options": [
+          "The national anthem was adopted on 26 January 1950",
+          "The national calendar is based on the Vikram era",
+          "The national flag was adopted on 22 July 1947",
+          "The ratio of the flag's length to its height is 2 to 3"
+        ],
+        "answer": 2,
+        "why": "The flag was adopted on 22 July 1947. The anthem was adopted on 24 January 1950, the calendar uses the Saka era, and the flag ratio is 3 to 2."
+      }
+    ],
+    "prompt": "Ask me fifteen quick questions on India's national symbols, including dates, creators and small details such as the animals on the emblem. Give me the right answer after each one and a final score."
+  },
+  {
+    "n": 46,
+    "goal": "recall the most asked firsts in India and the world and tell an Indian first from a world first in the same field.",
+    "lesson": [
+      "A first is the earliest person or thing to do or be something: the first President, the first satellite, the first woman in space. Bank exams ask firsts as single-line questions with four names as options. The examiner likes this area because each fact is fixed, and because a new first in the news can be linked to an older first in the same field.",
+      "Sort firsts into four boxes: posts in India, women achievers, science and space, and banking. Inside each box, learn the Indian first and the world first side by side. For example, Yuri Gagarin was the first human in space and Rakesh Sharma was the first Indian in space. Learning pairs guards you against the most common trap, which is an option that is right for the other half of the pair.",
+      "Mains questions add a qualifier, and the qualifier changes the answer. First woman judge of the Supreme Court and first woman judge of a High Court are different people. First Governor of the RBI and first Indian Governor of the RBI are different people. Underline every qualifier in the question: Indian, woman, independent India, world. For firsts from the last six months, rely on your current affairs notes."
+    ],
+    "topics": [
+      {
+        "name": "Important achievements",
+        "what": "Firsts in mountaineering, space travel, sport and national milestones.",
+        "explain": "Edmund Hillary and Tenzing Norgay were the first to climb Mount Everest, in 1953. Junko Tabei of Japan was the first woman to do so, in 1975, and Bachendri Pal was the first Indian woman, in 1984. Rakesh Sharma was the first Indian in space in 1984. India's first railway ran from Mumbai to Thane in 1853.",
+        "tip": "Check whether the question says first woman or first Indian woman. Junko Tabei and Bachendri Pal are always offered together."
+      },
+      {
+        "name": "Discoveries",
+        "what": "Who first found or invented something, and when.",
+        "explain": "Alexander Fleming discovered penicillin in 1928. Wilhelm Roentgen discovered X-rays in 1895. Edward Jenner developed the first vaccine, against smallpox. C V Raman discovered the Raman effect in 1928 and won the Nobel Prize in Physics in 1930. Vasco da Gama found the sea route from Europe to India in 1498, landing near Kozhikode.",
+        "tip": "A discovery finds what already exists, like X-rays. An invention makes something new, like the telephone by Graham Bell."
+      },
+      {
+        "name": "Appointments",
+        "what": "The first person to hold a high post.",
+        "explain": "Dr Rajendra Prasad was the first President, Jawaharlal Nehru the first Prime Minister and Dr S Radhakrishnan the first Vice President. Sukumar Sen was the first Chief Election Commissioner. Sir Osborne Smith was the first Governor of the RBI, and C D Deshmukh was the first Indian to hold that post. Sam Manekshaw was the first Field Marshal.",
+        "tip": "Lord Mountbatten was the first Governor-General of independent India. C Rajagopalachari was the first and only Indian Governor-General."
+      },
+      {
+        "name": "Records",
+        "what": "Firsts by women, in awards and in sport that are asked as records.",
+        "explain": "Indira Gandhi was the first woman Prime Minister and Pratibha Patil the first woman President. Sarojini Naidu was the first woman Governor of a state, and Sucheta Kripalani the first woman Chief Minister. Rabindranath Tagore was the first Indian Nobel winner, in 1913. Abhinav Bindra won India's first individual Olympic gold medal, in 2008.",
+        "tip": "Sarojini Naidu and Sucheta Kripalani both held their posts in Uttar Pradesh. One state, two women firsts."
+      }
+    ],
+    "example": {
+      "intro": "A first-woman question where three options are true for a narrower title.",
+      "text": "Q. Who was the first woman to climb Mount Everest?\n(a) Bachendri Pal (b) Junko Tabei\n(c) Santosh Yadav (d) Arunima Sinha\n\nStep 1. Read the qualifier. It says first woman, not\nfirst Indian woman. So this is a world first.\nStep 2. Bachendri Pal was the first Indian woman, in\n1984. Remove (a).\nStep 3. Santosh Yadav was the first woman to climb\nEverest twice. Remove (c).\nStep 4. Arunima Sinha was the first woman amputee to\nclimb it. Remove (d).\nStep 5. Junko Tabei of Japan climbed Everest in 1975.\n\nAnswer: (b) Junko Tabei.\nTrap: three Indian names push you towards Bachendri Pal."
+    },
+    "table": {
+      "title": "Firsts to remember",
+      "head": [
+        "First",
+        "Name or fact"
+      ],
+      "rows": [
+        [
+          "First President of India",
+          "Dr Rajendra Prasad"
+        ],
+        [
+          "First Prime Minister",
+          "Jawaharlal Nehru"
+        ],
+        [
+          "First woman Prime Minister",
+          "Indira Gandhi"
+        ],
+        [
+          "First woman President",
+          "Pratibha Patil"
+        ],
+        [
+          "First woman Governor",
+          "Sarojini Naidu"
+        ],
+        [
+          "First woman Chief Minister",
+          "Sucheta Kripalani"
+        ],
+        [
+          "First woman Supreme Court judge",
+          "Fathima Beevi"
+        ],
+        [
+          "First Chief Election Commissioner",
+          "Sukumar Sen"
+        ],
+        [
+          "First Speaker of the Lok Sabha",
+          "G V Mavalankar"
+        ],
+        [
+          "First Governor of the RBI",
+          "Sir Osborne Smith"
+        ],
+        [
+          "First Indian Governor of the RBI",
+          "C D Deshmukh"
+        ],
+        [
+          "First Field Marshal",
+          "Sam Manekshaw"
+        ],
+        [
+          "First Indian Nobel winner",
+          "Rabindranath Tagore, 1913"
+        ],
+        [
+          "First Indian in space",
+          "Rakesh Sharma, 1984"
+        ],
+        [
+          "First human in space",
+          "Yuri Gagarin, 1961"
+        ],
+        [
+          "First person on the Moon",
+          "Neil Armstrong, 1969"
+        ],
+        [
+          "First to climb Everest",
+          "Hillary and Tenzing, 1953"
+        ],
+        [
+          "First Indian woman on Everest",
+          "Bachendri Pal, 1984"
+        ],
+        [
+          "First Indian satellite",
+          "Aryabhata, 1975"
+        ],
+        [
+          "First railway line in India",
+          "Mumbai to Thane, 1853"
+        ]
+      ]
+    },
+    "shortcuts": [
+      "Learn firsts in pairs: world first and Indian first in the same field.",
+      "1984 gave two Indian firsts: Rakesh Sharma in space and Bachendri Pal on Everest.",
+      "Nobel firsts for India: Tagore for Literature in 1913, C V Raman for Physics in 1930.",
+      "Banking firsts: Bank of Hindustan, 1770, was the first bank in India. Punjab National Bank, 1894, is the oldest of today's public sector banks."
+    ],
+    "mistakes": [
+      "Ignoring the qualifier and marking the world first when the Indian first is asked.",
+      "Naming C D Deshmukh as the first Governor of the RBI. He was the first Indian Governor.",
+      "Mixing Kalpana Chawla, the first woman of Indian origin in space, with Rakesh Sharma, the first Indian citizen in space."
+    ],
+    "task": "Make two columns headed World and India. Write ten fields down the side, such as space, Everest, Nobel Prize and woman head of government. Fill both columns from memory, then circle each box where you wrote the wrong half of a pair.",
+    "questions": [
+      {
+        "q": "Who was the first Indian to travel to space?",
+        "options": [
+          "Kalpana Chawla",
+          "Rakesh Sharma",
+          "Sunita Williams",
+          "Vikram Sarabhai"
+        ],
+        "answer": 1,
+        "why": "Rakesh Sharma flew on a Soviet mission in 1984 and was the first Indian in space."
+      },
+      {
+        "q": "Who was the first woman Prime Minister of India?",
+        "options": [
+          "Indira Gandhi",
+          "Sarojini Naidu",
+          "Pratibha Patil",
+          "Sucheta Kripalani"
+        ],
+        "answer": 0,
+        "why": "Indira Gandhi became Prime Minister in 1966. Pratibha Patil was the first woman President."
+      },
+      {
+        "q": "Who was the first Indian to win a Nobel Prize?",
+        "options": [
+          "C V Raman",
+          "Mother Teresa",
+          "Amartya Sen",
+          "Rabindranath Tagore"
+        ],
+        "answer": 3,
+        "why": "Rabindranath Tagore won the Nobel Prize in Literature in 1913. C V Raman won in 1930."
+      },
+      {
+        "q": "Who was the first Indian Governor of the Reserve Bank of India?",
+        "options": [
+          "Sir Osborne Smith",
+          "Sir James Taylor",
+          "C D Deshmukh",
+          "Benegal Rama Rau"
+        ],
+        "answer": 2,
+        "why": "C D Deshmukh was the first Indian Governor. Sir Osborne Smith was the first Governor of the RBI."
+      },
+      {
+        "q": "Who was the first woman judge of the Supreme Court of India?",
+        "options": [
+          "Fathima Beevi",
+          "Anna Chandy",
+          "Leila Seth",
+          "Ruma Pal"
+        ],
+        "answer": 0,
+        "why": "Fathima Beevi became the first woman judge of the Supreme Court in 1989. Anna Chandy was the first woman High Court judge."
+      }
+    ],
+    "prompt": "Ask me first-in-India and first-in-the-world questions in pairs from the same field. If I mix up the two, stop and make me say the qualifier in the question aloud before moving on."
+  },
+  {
+    "n": 47,
+    "goal": "name the largest, longest and highest features of India and the world and read the qualifier that decides the answer.",
+    "lesson": [
+      "Superlative questions ask for the biggest, longest, highest, deepest or smallest of something. Bank exams ask them on rivers, lakes, peaks, dams, states, bridges and buildings. Natural records are fixed. Man-made records can change when a new bridge, tunnel or statue opens, and that is exactly when the examiner asks them. So this chapter has a stable half and a half you must keep updating.",
+      "Learn geography records in pairs of India and world: longest river, highest peak, largest desert, largest lake. Then learn the India-only list of states, dams and lakes. For every record, say the qualifier with the answer. Do not learn Wular alone. Learn Wular, largest freshwater lake of India. Without the qualifier, Wular, Chilika and Sambhar all look like the largest lake.",
+      "In Mains the qualifier gets finer. Highest dam and longest dam are different. Longest river and longest river of peninsular India are different. For infrastructure, the question may ask the river a bridge crosses or the two places it joins. For records set in recent months, confirm on pib.gov.in. If a new project has taken a record given in this chapter, trust the newer official source."
+    ],
+    "topics": [
+      {
+        "name": "India geographical records",
+        "what": "The largest, longest and highest natural features and states of India.",
+        "explain": "Rajasthan is the largest state by area and Goa the smallest. The Ganga is the longest river, and the Godavari is the longest in peninsular India. Kangchenjunga is the highest peak standing in India. Wular is the largest freshwater lake, Chilika the largest brackish water lagoon and Sambhar the largest inland salt lake.",
+        "tip": "If an option says K2 or Godwin Austen for highest peak of India, check the wording. K2 lies in territory under Pakistani occupation, and some keys accept it."
+      },
+      {
+        "name": "World geographical records",
+        "what": "The largest, longest, highest and deepest natural features of the world.",
+        "explain": "Asia is the largest continent and the Pacific the largest ocean. Mount Everest is the highest peak. The Nile is taken as the longest river, and the Amazon carries the most water. The Sahara is the largest hot desert. Greenland is the largest island, Russia the largest country and Vatican City the smallest.",
+        "tip": "Largest lake is the Caspian Sea, largest freshwater lake by area is Lake Superior, and deepest lake is Baikal."
+      },
+      {
+        "name": "Architectural records",
+        "what": "Record-holding buildings, statues and monuments.",
+        "explain": "The Statue of Unity in Gujarat, a statue of Sardar Vallabhbhai Patel that is 182 metres high, is the tallest statue in the world. Burj Khalifa in Dubai is the tallest building. In India, Gol Gumbaz at Vijayapura has the largest dome, Buland Darwaza at Fatehpur Sikri is the highest gateway and Qutub Minar is the tallest brick minaret.",
+        "tip": "Buland Darwaza was built by Akbar. Gol Gumbaz is the tomb of Muhammad Adil Shah."
+      },
+      {
+        "name": "Infrastructure records",
+        "what": "Record-holding dams, bridges, roads, tunnels and railway works.",
+        "explain": "Tehri Dam in Uttarakhand is India's highest dam, and Hirakud Dam on the Mahanadi in Odisha is its longest. National Highway 44, from Srinagar to Kanyakumari, is the longest highway. Atal Setu in Mumbai is the longest sea bridge in India. The Chenab Bridge in Jammu and Kashmir is the highest railway bridge in the world.",
+        "tip": "Bridge and tunnel records change as new projects open. Recheck them on pib.gov.in before the exam."
+      }
+    ],
+    "example": {
+      "intro": "A largest-lake question where every option is the largest of some kind.",
+      "text": "Q. Which is the largest brackish water lagoon in India?\n(a) Wular (b) Sambhar (c) Chilika (d) Vembanad\n\nStep 1. Read the qualifier: brackish water lagoon.\nBrackish means a mix of fresh water and sea water.\nStep 2. Wular, in Jammu and Kashmir, is the largest\nfreshwater lake. Remove (a).\nStep 3. Sambhar, in Rajasthan, is the largest inland\nsalt lake. It is far from the sea. Remove (b).\nStep 4. Vembanad, in Kerala, is the longest lake in\nIndia. Remove (d).\nStep 5. Chilika, on the Odisha coast, is the largest\nbrackish water lagoon.\n\nAnswer: (c) Chilika.\nTrap: all four hold a record. Only the qualifier decides."
+    },
+    "table": {
+      "title": "Records of India and the world",
+      "head": [
+        "Record",
+        "Answer"
+      ],
+      "rows": [
+        [
+          "Largest state of India by area",
+          "Rajasthan"
+        ],
+        [
+          "Smallest state of India by area",
+          "Goa"
+        ],
+        [
+          "Longest river of India",
+          "Ganga"
+        ],
+        [
+          "Longest river of peninsular India",
+          "Godavari"
+        ],
+        [
+          "Largest freshwater lake of India",
+          "Wular"
+        ],
+        [
+          "Largest brackish lagoon of India",
+          "Chilika"
+        ],
+        [
+          "Highest dam of India",
+          "Tehri, Uttarakhand"
+        ],
+        [
+          "Longest dam of India",
+          "Hirakud, Odisha"
+        ],
+        [
+          "Longest national highway",
+          "NH 44, Srinagar to Kanyakumari"
+        ],
+        [
+          "Largest river island of India",
+          "Majuli, Assam"
+        ],
+        [
+          "Highest peak of the world",
+          "Mount Everest"
+        ],
+        [
+          "Longest river of the world",
+          "Nile"
+        ],
+        [
+          "Largest ocean",
+          "Pacific"
+        ],
+        [
+          "Largest hot desert",
+          "Sahara"
+        ],
+        [
+          "Largest island",
+          "Greenland"
+        ],
+        [
+          "Deepest lake",
+          "Baikal, Russia"
+        ],
+        [
+          "Highest waterfall",
+          "Angel Falls, Venezuela"
+        ],
+        [
+          "Tallest statue",
+          "Statue of Unity, 182 m"
+        ],
+        [
+          "Tallest building",
+          "Burj Khalifa, Dubai"
+        ],
+        [
+          "Largest dome of India",
+          "Gol Gumbaz, Vijayapura"
+        ]
+      ]
+    },
+    "shortcuts": [
+      "Lakes of India: Wular fresh, Chilika brackish, Sambhar salt, Vembanad longest.",
+      "Dams: Tehri is tall, Hirakud is long.",
+      "Rivers: Nile longest, Amazon largest by water. Ganga longest in India, Godavari longest in the south.",
+      "The Bhupen Hazarika Setu in Assam, about 9 km long, crosses the Lohit river, not the main Brahmaputra.",
+      "Recheck every man-made record. Natural records stay the same."
+    ],
+    "mistakes": [
+      "Dropping the qualifier and answering largest lake with any one of Wular, Chilika or Sambhar.",
+      "Swapping Tehri and Hirakud for highest and longest dam.",
+      "Giving the Amazon as the longest river. It is the largest by volume of water."
+    ],
+    "task": "Write 20 records from the table as questions on one side of a page, each with its full qualifier underlined. Answer them a day later without notes. For the man-made records, look up on pib.gov.in whether any has changed.",
+    "questions": [
+      {
+        "q": "Which is the largest state of India by area?",
+        "options": [
+          "Madhya Pradesh",
+          "Maharashtra",
+          "Rajasthan",
+          "Uttar Pradesh"
+        ],
+        "answer": 2,
+        "why": "Rajasthan is the largest state by area. Uttar Pradesh is the largest by population in Census 2011."
+      },
+      {
+        "q": "Which river is generally taken as the longest in the world?",
+        "options": [
+          "Nile",
+          "Amazon",
+          "Yangtze",
+          "Mississippi"
+        ],
+        "answer": 0,
+        "why": "The Nile is the standard answer for the longest river. The Amazon is the largest by volume of water."
+      },
+      {
+        "q": "Which is the highest dam in India?",
+        "options": [
+          "Hirakud Dam",
+          "Bhakra Dam",
+          "Sardar Sarovar Dam",
+          "Tehri Dam"
+        ],
+        "answer": 3,
+        "why": "Tehri Dam on the Bhagirathi in Uttarakhand is the highest dam in India. Hirakud is the longest."
+      },
+      {
+        "q": "What is the height of the Statue of Unity?",
+        "options": [
+          "152 metres",
+          "182 metres",
+          "208 metres",
+          "93 metres"
+        ],
+        "answer": 1,
+        "why": "The Statue of Unity in Gujarat is 182 metres tall and is the tallest statue in the world."
+      },
+      {
+        "q": "The Bhupen Hazarika Setu, also called the Dhola-Sadiya bridge, is built over which river?",
+        "options": [
+          "Lohit",
+          "Brahmaputra",
+          "Barak",
+          "Teesta"
+        ],
+        "answer": 0,
+        "why": "The bridge crosses the Lohit, a tributary of the Brahmaputra, in Assam. Many candidates wrongly mark the Brahmaputra."
+      }
+    ],
+    "prompt": "Ask me largest, longest and highest questions on India and the world. Change one qualifier at a time, such as freshwater to salt water, so I learn to read it. Tell me which qualifier I missed when I am wrong."
+  },
+  {
+    "n": 48,
+    "goal": "expand the abbreviations used most in banking, the economy, government, science and world bodies without mixing similar ones.",
+    "lesson": [
+      "An abbreviation is a short form made from the first letters of a longer name, such as NEFT. Bank exams ask the full form, or ask what one letter stands for. They test abbreviations because bankers use them all day, and because the same short forms fill the awareness section. Knowing the full form also tells you what the thing does, so this chapter supports every other chapter.",
+      "Do not learn full forms as bare strings. Learn each with one line on what it is. NEFT is National Electronic Funds Transfer, a system that moves money between bank accounts. Group the short forms by field, and inside each field put look-alikes next to each other: NEFT with RTGS and IMPS, CRR with SLR, CPI with WPI, FDI with FPI. Write them out by hand once.",
+      "Mains questions pick the one word people get wrong. Is the S in SLR statutory or standard? Is the M in MCLR marginal or minimum? Is the F in IFSC financial or fund? When you revise, cover the full form and say it word by word, not as a blur. New short forms from schemes and RBI circulars appear each year, so add them to your list from rbi.org.in and pib.gov.in."
+    ],
+    "topics": [
+      {
+        "name": "Banking and finance",
+        "what": "Short forms for payment systems, ratios, codes and banking laws.",
+        "explain": "NEFT is National Electronic Funds Transfer and RTGS is Real Time Gross Settlement. IFSC is Indian Financial System Code, an 11-character code for a bank branch. MICR is Magnetic Ink Character Recognition, a 9-digit code on a cheque. NPA is Non-Performing Asset, a loan on which the borrower has stopped paying. KYC is Know Your Customer.",
+        "tip": "IFSC has the word System, not Service. MICR ends in Recognition, not Reader."
+      },
+      {
+        "name": "Economy",
+        "what": "Short forms for national income, prices, investment and fiscal terms.",
+        "explain": "GDP is Gross Domestic Product, the value of all goods and services made in a country in a year. CPI is Consumer Price Index and WPI is Wholesale Price Index. FDI is Foreign Direct Investment and FPI is Foreign Portfolio Investment. MSP is Minimum Support Price. FRBM is Fiscal Responsibility and Budget Management.",
+        "tip": "The RBI's inflation target uses CPI, not WPI. FDI builds a business, while FPI buys shares and bonds."
+      },
+      {
+        "name": "Government",
+        "what": "Short forms for government bodies, schemes and systems.",
+        "explain": "NITI in NITI Aayog is National Institution for Transforming India. UIDAI is Unique Identification Authority of India. DBT is Direct Benefit Transfer, which sends subsidy money straight to a bank account. PMJDY is Pradhan Mantri Jan Dhan Yojana. GST is Goods and Services Tax. VVPAT is Voter Verifiable Paper Audit Trail.",
+        "tip": "NITI is itself a short form, so NITI Aayog is not a Hindi word pair. This is asked directly."
+      },
+      {
+        "name": "Science",
+        "what": "Short forms from space, defence, technology and biology.",
+        "explain": "ISRO is Indian Space Research Organisation and DRDO is Defence Research and Development Organisation. PSLV is Polar Satellite Launch Vehicle. NavIC is Navigation with Indian Constellation. DNA is Deoxyribonucleic Acid. LASER is Light Amplification by Stimulated Emission of Radiation. RADAR is Radio Detection and Ranging. LED is Light Emitting Diode.",
+        "tip": "LASER and RADAR are written as plain words today, but each letter still stands for a word."
+      },
+      {
+        "name": "International organisations",
+        "what": "Short forms for world bodies and groupings.",
+        "explain": "IMF is International Monetary Fund. IBRD is International Bank for Reconstruction and Development, the main arm of the World Bank. UNESCO is United Nations Educational, Scientific and Cultural Organization. OPEC is Organization of the Petroleum Exporting Countries. BIMSTEC is Bay of Bengal Initiative for Multi-Sectoral Technical and Economic Cooperation.",
+        "tip": "UNICEF is now United Nations Children's Fund. The letters I and E come from its older name, which had International and Emergency."
+      }
+    ],
+    "example": {
+      "intro": "A single-letter question solved by testing each option against what the term does.",
+      "text": "Q. In MCLR, what does the letter M stand for?\n(a) Minimum (b) Marginal (c) Monetary (d) Market\n\nStep 1. Recall what MCLR is: the lending rate a bank\nworks out from the cost of its newest funds.\nStep 2. The cost of the newest or extra unit is called\nthe marginal cost in economics. That fits.\nStep 3. Minimum sounds right, because the rate acts as\na floor, but the name does not use it. Remove (a).\nStep 4. Monetary and Market are not in the name.\nRemove (c) and (d).\nFull form: Marginal Cost of Funds based Lending Rate.\n\nAnswer: (b) Marginal.\nTrap: Minimum is a true idea but the wrong word."
+    },
+    "table": {
+      "title": "Short forms and full forms",
+      "head": [
+        "Short form",
+        "Full form"
+      ],
+      "rows": [
+        [
+          "NEFT",
+          "National Electronic Funds Transfer"
+        ],
+        [
+          "RTGS",
+          "Real Time Gross Settlement"
+        ],
+        [
+          "IMPS",
+          "Immediate Payment Service"
+        ],
+        [
+          "UPI",
+          "Unified Payments Interface"
+        ],
+        [
+          "NPCI",
+          "National Payments Corporation of India"
+        ],
+        [
+          "NACH",
+          "National Automated Clearing House"
+        ],
+        [
+          "CTS",
+          "Cheque Truncation System"
+        ],
+        [
+          "IFSC",
+          "Indian Financial System Code"
+        ],
+        [
+          "MICR",
+          "Magnetic Ink Character Recognition"
+        ],
+        [
+          "CRR",
+          "Cash Reserve Ratio"
+        ],
+        [
+          "SLR",
+          "Statutory Liquidity Ratio"
+        ],
+        [
+          "MCLR",
+          "Marginal Cost of Funds based Lending Rate"
+        ],
+        [
+          "NBFC",
+          "Non-Banking Financial Company"
+        ],
+        [
+          "CASA",
+          "Current Account Savings Account"
+        ],
+        [
+          "CBDC",
+          "Central Bank Digital Currency"
+        ],
+        [
+          "FEMA",
+          "Foreign Exchange Management Act"
+        ],
+        [
+          "SWIFT",
+          "Society for Worldwide Interbank Financial Telecommunication"
+        ],
+        [
+          "MUDRA",
+          "Micro Units Development and Refinance Agency"
+        ],
+        [
+          "SIDBI",
+          "Small Industries Development Bank of India"
+        ],
+        [
+          "NABARD",
+          "National Bank for Agriculture and Rural Development"
+        ]
+      ]
+    },
+    "shortcuts": [
+      "Payment trio: NEFT works in batches, RTGS is real time for large values, IMPS is instant for small values.",
+      "SARFAESI is Securitisation and Reconstruction of Financial Assets and Enforcement of Security Interest. Learn it in three chunks.",
+      "ECS, the Electronic Clearing Service, has been replaced by NACH.",
+      "If a short form has India in it, check whether the I is Indian or India: IFSC has Indian, NPCI has of India."
+    ],
+    "mistakes": [
+      "Writing Indian Financial Service Code for IFSC. The word is System.",
+      "Writing National Electronic Fund Transfer. The word is Funds, with an s.",
+      "Expanding SLR as Standard Liquidity Ratio. The word is Statutory, which means required by law."
+    ],
+    "task": "Write 30 short forms from this chapter down the left side of a page. Next to each, write the full form and five words on what it does. Mark the ones where you got even one word wrong and write those three times.",
+    "questions": [
+      {
+        "q": "What is the full form of IFSC?",
+        "options": [
+          "Indian Financial System Code",
+          "Indian Financial Service Code",
+          "International Financial System Code",
+          "Indian Fund Settlement Code"
+        ],
+        "answer": 0,
+        "why": "IFSC stands for Indian Financial System Code. It is an 11-character code that identifies a bank branch."
+      },
+      {
+        "q": "In SLR, the letter S stands for",
+        "options": [
+          "Standard",
+          "Standing",
+          "Secured",
+          "Statutory"
+        ],
+        "answer": 3,
+        "why": "SLR is Statutory Liquidity Ratio. Statutory means required by law."
+      },
+      {
+        "q": "NACH, which replaced the Electronic Clearing Service, stands for",
+        "options": [
+          "National Automatic Cheque House",
+          "National Automated Clearing House",
+          "National Account Clearing Hub",
+          "New Automated Clearing House"
+        ],
+        "answer": 1,
+        "why": "NACH is the National Automated Clearing House, run by NPCI for bulk payments such as salaries and loan instalments."
+      },
+      {
+        "q": "What does MICR stand for?",
+        "options": [
+          "Magnetic Ink Code Reader",
+          "Magnetic Ink Cheque Recognition",
+          "Magnetic Ink Character Recognition",
+          "Machine Ink Character Reader"
+        ],
+        "answer": 2,
+        "why": "MICR is Magnetic Ink Character Recognition, the technology used to read the 9-digit code on cheques."
+      },
+      {
+        "q": "In BIMSTEC, the letter T stands for",
+        "options": [
+          "Trade",
+          "Technical",
+          "Transport",
+          "Territorial"
+        ],
+        "answer": 1,
+        "why": "BIMSTEC is the Bay of Bengal Initiative for Multi-Sectoral Technical and Economic Cooperation."
+      }
+    ],
+    "prompt": "Give me a banking or economy abbreviation and ask for its full form word by word. If I get one word wrong, show me only that word corrected and ask the same one again three questions later."
+  }
+]

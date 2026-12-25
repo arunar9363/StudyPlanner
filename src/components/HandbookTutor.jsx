@@ -3,6 +3,7 @@ import { createPortal } from 'react-dom'
 import { BookOpen, ListChecks, MessageCircle, Send, X } from 'lucide-react'
 import { formatBuiltInHandbookReply } from '../lib/handbookBuiltIn'
 import { recentTutorHistory, TUTOR_QUESTION_LIMIT } from '../lib/handbookTutor'
+import { BANKING_TRACK } from '../lib/tracks'
 import { requestHandbookTutor } from '../services/studyApi'
 import { RevisionBookmark } from './HandbookRevision'
 
@@ -185,7 +186,7 @@ export default function HandbookTutor({ chapter, bookId, track, course = false, 
                 <label htmlFor={panelId + '-question'}>Ask a follow-up</label>
                 <textarea id={panelId + '-question'} ref={followUp} value={draft} onChange={(event) => setDraft(event.target.value)}
                   disabled={pending?.action === 'chat'} maxLength={TUTOR_QUESTION_LIMIT} rows={2}
-                  placeholder="What would this look like in a real project?" required />
+                  placeholder={track === BANKING_TRACK ? 'Which step should I explain again?' : 'What would this look like in a real project?'} required />
                 <div className="chapter-tutor-form-actions">
                   <small>Chapter context and chat messages are sent to Groq.</small>
                   <button className="chapter-tutor-send" type="submit" disabled={Boolean(pending) || isCoolingDown || !draft.trim()}>

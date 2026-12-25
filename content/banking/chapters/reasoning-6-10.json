@@ -1,0 +1,1025 @@
+[
+  {
+    "n": 6,
+    "goal": "place people in a row, circle or square from clues and answer five questions on the arrangement in under six minutes.",
+    "lesson": [
+      "A seating arrangement question gives you a group of people, a shape (a row, two rows, a circle, a square) and a set of clues about who sits where. You draw the arrangement, then answer three to five questions from that one drawing. Banks ask it because the job needs you to hold many conditions in your head without mixing them up. In Prelims, two or three such sets can carry 10 to 15 of the 35 marks.",
+      "Draw the empty seats first. Read every clue once and sort them. A fixed clue names a seat ('R sits at the left end'). A linked clue joins two people ('C sits third to the right of A'). A negative clue says what is not true. Start with a fixed clue, or with the person named in the most clues. When a clue allows two places, draw both as Case 1 and Case 2. Strike off a case the moment two people need the same seat.",
+      "Mains sets add a second layer: people face different directions, the table is a square, the number of people is not told, some seats are empty, or each person also has a city, age or colour. The method does not change. Fix the facing direction before you use any left or right clue. Keep the extra variable in a small table beside the drawing. If a set still has three open cases after two minutes, skip it and come back, because a wrong answer costs one fourth of a mark."
+    ],
+    "topics": [
+      {
+        "name": "Single linear seating arrangement",
+        "what": "People sit in one row and all face the same way.",
+        "explain": "When everyone faces north, their left is your left on the page and their right is your right. Number the seats 1 to 5 from the left. 'Q sits second to the right of P' means Q is two seats after P. If P is in seat 1, Q is in seat 3.",
+        "tip": "'Second to the right' means one person sits between them. Count the jump, not the people in between."
+      },
+      {
+        "name": "Double parallel rows",
+        "what": "Two rows sit face to face, one facing south and one facing north.",
+        "explain": "Draw Row 1 on top facing south and Row 2 below facing north, so each person looks at one person in the other row. For Row 2, right is your right. For Row 1, right is your left, because they face you. 'A faces P' means A and P are in the same column.",
+        "tip": "Write a small arrow beside each row to show its right side before you read the clues."
+      },
+      {
+        "name": "Multiple-row arrangements",
+        "what": "Three or more rows, or rows with different numbers of seats.",
+        "explain": "Example: Row 1 has three seats, Row 2 has four and Row 3 has three, all facing north. Clues link the rows with words like 'behind', 'in front of' and 'in the same column'. Draw a grid and label every row and column. Treat each row as a small linear set, then use the cross-row clues to lock the rows together.",
+        "tip": "Check which row is called the front row. 'Behind X' means the same column in the next row back, not any seat in that row."
+      },
+      {
+        "name": "North and south-facing arrangements",
+        "what": "One row, but some people face north and others face south.",
+        "explain": "A person facing south has left and right swapped on your page: their right is your left. Clues like 'both neighbours of M face the same direction' tell you the facing. Mark an up or down arrow over each seat as soon as you know it, and use a left or right clue only after the arrow is drawn.",
+        "tip": "If X sits to the immediate left of Y and Y sits to the immediate left of X, the two face opposite directions."
+      },
+      {
+        "name": "Circular seating arrangement",
+        "what": "People sit around a round table, usually all facing the centre.",
+        "explain": "Facing the centre, a person's left is the clockwise side and their right is the anticlockwise side. Draw eight dashes around a circle and place the first person anywhere, because a circle has no first seat. With eight people, the opposite seat is the fourth seat in either direction.",
+        "tip": "Memory aid for people facing the centre: left is clockwise. Both words carry the letter L."
+      },
+      {
+        "name": "Inward and outward-facing arrangements",
+        "what": "Some people at the round table face the centre and others face outside.",
+        "explain": "For a person facing outside, everything flips: left is anticlockwise and right is clockwise. So you cannot use a left or right clue until you know which way that person faces. Start with clues that give a facing direction, or with clues like 'opposite' and 'immediate neighbour', which do not depend on facing.",
+        "tip": "Draw an arrow at each seat, pointing in for centre and out for outside. Never trust memory for facing."
+      },
+      {
+        "name": "Square seating arrangement",
+        "what": "Eight people sit at a square table, four at corners and four at side middles.",
+        "explain": "The usual rule is that corner people face the centre and people at the middle of the sides face outside, or the reverse. Draw the square with eight seats and write the facing at each seat first. A clue like 'V sits at a corner' cuts the choices by half. Corner and middle seats always alternate.",
+        "tip": "Moving an odd number of seats from a corner always lands on a middle seat. Use this to test clues fast."
+      },
+      {
+        "name": "Rectangular seating arrangement",
+        "what": "Seats lie on the long and short sides of a rectangular table.",
+        "explain": "A common set has three people on each long side and one on each short side. The clue 'sits on the same side as' matters here. People on opposite long sides face each other like two parallel rows. Draw the rectangle large and mark how many seats each side has before you place anyone.",
+        "tip": "Count the seats on each side first. The person opposite a short-side seat is on the other short side."
+      },
+      {
+        "name": "Triangular seating arrangement",
+        "what": "People sit at the corners and the side middles of a triangular table.",
+        "explain": "Six people sit at a triangle: three at the corners and three at the middle of the sides. The seats still form a closed loop of six, so solve it like a circle of six with one extra label, corner or middle. In a common version, corner people face the centre and the others face outside.",
+        "tip": "In a triangle of six, the seat opposite a corner is the middle of the far side."
+      },
+      {
+        "name": "Polygon-based arrangement",
+        "what": "Tables with five, six or more sides, one person at each corner or side.",
+        "explain": "A pentagon or hexagon table is a circle with a different name. Count the seats, draw them as a loop and apply the facing rule given. With an odd number of seats, such as five, no one sits exactly opposite anyone. So the examiner uses 'second to the left' and 'immediate neighbour' clues instead.",
+        "tip": "With five seats, second to the left is the same seat as third to the right. Turn long jumps into short ones."
+      },
+      {
+        "name": "Uncertain number of persons",
+        "what": "The row has an unknown number of people, and you find it from clues.",
+        "explain": "Clues give positions from both ends: 'R is fourth from the left end, five people sit between R and T, V is sixth from the right end'. Draw a long line with gaps, place the named people and add the known counts. Total equals position from the left plus position from the right minus one.",
+        "tip": "Only the named people are placed, the rest stay as blanks. Do not assume the named people are the only ones in the row."
+      },
+      {
+        "name": "Vacant seat arrangement",
+        "what": "There are more seats than people, so some seats stay empty.",
+        "explain": "Example: two rows of six seats with five people in each, so one seat in each row is vacant. Treat the vacant seat as one more item to place. Clues such as 'the vacant seat is not at an end' or 'P faces a vacant seat' then work like any other clue.",
+        "tip": "Read whether an empty seat counts as an immediate neighbour. Most sets say a person next to a vacant seat has only one neighbour."
+      },
+      {
+        "name": "Mixed-direction seating",
+        "what": "Facing direction changes from person to person within the same set.",
+        "explain": "Two rows where some face north and some face south, or a circle where three face in and five face out. Solve positions with the clues that do not need facing first: ends, opposite, neighbours, number of people between. Then use the left and right clues to fix each person's facing.",
+        "tip": "A person at the right end of your drawing who has someone on their own right must be facing south. Ends reveal facing quickly."
+      },
+      {
+        "name": "Seating arrangement with additional variables",
+        "what": "Each person also has a city, colour, age or profession.",
+        "explain": "Clues mix the two layers: 'the one who likes red sits second to the left of B'. Draw the seats and write the variable under each seat. Keep a list of unused values. When a clue names a value and not a person, place the value on a seat and leave the name blank until later.",
+        "tip": "Place a 'the one who' clue as a value on a seat. Do not guess the name to fill the gap."
+      },
+      {
+        "name": "Advanced mains-level seating arrangements",
+        "what": "Long sets that join two or three twists in one arrangement.",
+        "explain": "A Mains set may have a square table, mixed facing and ages for all eight people, with ten or more clues. Some clues use arithmetic, like 'the one whose age is a perfect square sits opposite T'. Spend the first minute sorting the clues. Expect three or four cases and kill them one by one.",
+        "tip": "Give a Mains set four minutes at most on the first pass. Return to it only after the easier marks are safe."
+      }
+    ],
+    "example": {
+      "intro": "A circular set of eight people solved with two cases, where one case is killed by a seat clash.",
+      "text": "Eight friends A, B, C, D, E, F, G and H sit around a round\ntable, facing the centre.\n1. C sits third to the right of A.\n2. Only one person sits between C and F.\n3. B sits to the immediate right of F.\n4. E sits opposite B.\n5. G sits second to the left of E.\n6. D is not an immediate neighbour of A.\nWho sits to the immediate left of A?\n\nFacing the centre: left = clockwise, right = anticlockwise.\nNumber the seats 1 to 8 clockwise.\n\nStep 1. Pick the first clue. A is in clue 1, which leads to\nC, and C leads to F in clue 2. Put A in seat 1 (any seat\nworks in a circle). Third to the right = 3 seats\nanticlockwise. C is in seat 6.\n\nStep 2. Clue 2 gives two places for F. Draw two cases.\nCase 1: F in seat 4.   Case 2: F in seat 8.\n\nStep 3. Clue 3: B is one seat anticlockwise from F.\nCase 1: B in seat 3.   Case 2: B in seat 7.\n\nStep 4. Clue 4: opposite = 4 seats away.\nCase 1: E in seat 7.   Case 2: E in seat 3.\n\nStep 5. Clue 5: G is 2 seats clockwise from E.\nCase 1: G needs seat 1, but A is there. Case 1 is dead.\nCase 2: G in seat 5. Seats 2 and 4 are left for D and H.\n\nStep 6. Clue 6: seat 2 is next to A, so D takes seat 4\nand H takes seat 2.\n\nFinal, clockwise from seat 1: A, H, E, D, G, C, B, F.\nImmediate left of A = next seat clockwise = H."
+    },
+    "table": {
+      "title": "Left and right by facing direction",
+      "head": [
+        "Shape and facing",
+        "Left is",
+        "Right is"
+      ],
+      "rows": [
+        [
+          "Row, facing north",
+          "Your left",
+          "Your right"
+        ],
+        [
+          "Row, facing south",
+          "Your right",
+          "Your left"
+        ],
+        [
+          "Circle, facing centre",
+          "Clockwise",
+          "Anticlockwise"
+        ],
+        [
+          "Circle, facing outside",
+          "Anticlockwise",
+          "Clockwise"
+        ],
+        [
+          "Square, facing centre",
+          "Clockwise",
+          "Anticlockwise"
+        ],
+        [
+          "Square, facing outside",
+          "Anticlockwise",
+          "Clockwise"
+        ]
+      ]
+    },
+    "shortcuts": [
+      "Facing the centre, left is clockwise. Facing outside, left is anticlockwise. Facing north, left is your left. Facing south, left is your right.",
+      "'Third to the left' is a jump of three seats. 'Three people sit between' is a jump of four seats.",
+      "In a circle of eight, third to the left is the same seat as fifth to the right.",
+      "Start with the person named in the most clues. Each placement then unlocks another clue.",
+      "For a row of unknown size: total = position from the left + position from the right - 1."
+    ],
+    "mistakes": [
+      "Using your own left and right for people who face south or face outside the circle.",
+      "Reading 'A sits second to the right of B' as B being to the right of A. The person named after 'of' is the starting point.",
+      "Keeping only one case and forcing later clues to fit it. Draw every case a clue allows and let the clues kill them."
+    ],
+    "task": "Solve the worked example again on paper without looking at the steps, but start with clue 4 and clue 3 before you use clue 1. Count how many cases you need. Then write one line on why starting with A needed fewer cases.",
+    "questions": [
+      {
+        "q": "Five friends P, Q, R, S and T sit in a row facing north. R sits exactly in the middle. P sits at one of the extreme ends. Q sits to the immediate right of P. S is not an immediate neighbour of R. Who sits to the immediate left of S?",
+        "options": [
+          "Q",
+          "R",
+          "T",
+          "P"
+        ],
+        "answer": 2,
+        "why": "Q is to the right of P, so P is at the left end and Q is second. R is third. S cannot sit next to R, so S is fifth and T is fourth, to the immediate left of S."
+      },
+      {
+        "passage": "Eight people sit in two parallel rows of four. A, B, C and D sit in Row 1 and face south. P, Q, R and S sit in Row 2 and face north. Each person in Row 1 faces one person in Row 2. S sits second to the right of P. The one who faces S is an immediate neighbour of B. C sits to the immediate right of A. A faces Q. D does not sit at an extreme end.",
+        "q": "Who sits to the immediate left of D?",
+        "options": [
+          "B",
+          "A",
+          "C",
+          "Cannot be determined"
+        ],
+        "answer": 0,
+        "why": "From the west end, Row 2 is P, Q, S, R and Row 1 is C, A, D, B. No other order fits all the clues. D faces south, so D's left is the east side, where B sits."
+      },
+      {
+        "passage": "Six friends P, Q, R, S, T and U sit around a circular table. Some face the centre and some face outside. P faces the centre. Q sits second to the right of P. S sits to the immediate left of Q. S and Q face opposite directions. T sits second to the left of S. U sits to the immediate right of T. R sits to the immediate left of U, and U sits to the immediate left of R.",
+        "q": "How many of the six friends face outside?",
+        "options": [
+          "One",
+          "Two",
+          "Three",
+          "Four"
+        ],
+        "answer": 1,
+        "why": "Clockwise the order is P, R, U, T, Q, S, with P, Q, T and R facing the centre. S faces opposite to Q, and U faces opposite to R because each is to the other's immediate left. So only S and U face outside."
+      },
+      {
+        "q": "A certain number of people sit in a row facing north. R sits fourth from the left end. Five people sit between R and T. V sits exactly in the middle of R and T. V is sixth from the right end. How many people sit in the row?",
+        "options": [
+          "15",
+          "13",
+          "11",
+          "12"
+        ],
+        "answer": 3,
+        "why": "T cannot be to the left of R, so T is 10th from the left and V is 7th. V is also 6th from the right, so the total is 7 + 6 - 1 = 12."
+      },
+      {
+        "passage": "Eight people S, T, U, V, W, X, Y and Z sit around a square table. Four sit at the corners and face the centre. Four sit at the middle of the sides and face outside. V sits at a corner. W sits third to the left of V. X sits second to the right of W. Y sits opposite X. S is an immediate neighbour of both W and X. Z sits to the immediate right of V. T is not an immediate neighbour of Z.",
+        "q": "Who sits third to the right of Y?",
+        "options": [
+          "U",
+          "T",
+          "S",
+          "Z"
+        ],
+        "answer": 2,
+        "why": "Clockwise from V the order is V, Y, T, W, S, X, U, Z. Y sits at the middle of a side and faces outside, so its right is clockwise. Three seats clockwise from Y is S."
+      }
+    ],
+    "prompt": "Give me a circular seating set of eight people where some face the centre and some face outside, with five questions. Wait for my arrangement. Then show me the first clue where my deduction went wrong and how I should have drawn the cases."
+  },
+  {
+    "n": 7,
+    "goal": "sort a puzzle's people and variables into one table, test cases quickly and solve a five-question set in about six minutes.",
+    "lesson": [
+      "A puzzle gives you a group of people and one or more things to match with them: a floor, a box position, a month, a day, a city, a colour. The clues never give the full answer directly. You build one table that fits every clue, then answer five questions from it. Puzzles and seating together carry more than half of the reasoning marks in Prelims and a large share in Mains, so this chapter decides your score more than any other.",
+      "First draw the frame: floors 1 to 7 in a column, or Monday to Friday in a row. Mark each clue as fixed, linked or negative. Place the fixed clues. Then take the linked clue that touches a placed person and draw every position it allows as a separate case. Carry each case through the remaining clues. A case dies when a slot is needed twice, a person has no slot left or a negative clue is broken. Tick each clue once it is used.",
+      "Mains puzzles add variables, so you match three or four things at once, and the clues turn indirect: 'the one who likes mango lives two floors above the doctor'. Some puzzles use dates, years and ages, where you must calculate before placing. Use a wider table with one column for each variable. Join clues that share a value into blocks before you place anything. If you cannot place a single block in ninety seconds, leave the set and return after the short questions."
+    ],
+    "topics": [
+      {
+        "name": "Floor-based puzzles",
+        "what": "People live on different floors of one building, one person on each floor.",
+        "explain": "The lowest floor is number 1 and the top floor has the highest number, unless the set says otherwise. 'Two people live between G and B' means a jump of three floors. 'A lives immediately above B' means the very next floor. Draw the floors as a column with the top floor at the top.",
+        "tip": "'Above' means any higher floor. 'Immediately above' means the next floor only. The examiner swaps these two to trap you."
+      },
+      {
+        "name": "Floor and flat-based puzzles",
+        "what": "Each floor has two or more flats, so each person has a floor and a flat.",
+        "explain": "Example: four floors with Flat A in the west and Flat B in the east, eight people. Draw a grid with floors as rows and flats as columns. 'V lives to the west of P' means the same floor, with V in Flat A. 'S lives immediately above R' means the same flat type, one floor up.",
+        "tip": "Read the set's own note on what 'immediately above' and 'west of' mean before you place anyone."
+      },
+      {
+        "name": "Box-based puzzles",
+        "what": "Boxes are stacked one above another, often with colours or items inside.",
+        "explain": "Solve it like a floor puzzle: the bottom box is position 1. 'Three boxes are kept below D' puts D at position 4. Newer sets do not tell the number of boxes, and you find it from clues like 'four boxes are kept between A and the top box'. The stack grows as you add clues.",
+        "tip": "When the number of boxes is unknown, draw the stack with gaps and do not close the top or bottom until a clue fixes it."
+      },
+      {
+        "name": "Month-based puzzles",
+        "what": "People are matched with different months of the same year.",
+        "explain": "Write the given months in calendar order. Know the days: January, March, May, July, August, October and December have 31. April, June, September and November have 30. February has 28 or 29. A clue like 'P was born in a month with 30 days' leaves only three or four choices.",
+        "tip": "'Born before' means earlier in the year, so that person is older when the year is the same."
+      },
+      {
+        "name": "Day-based puzzles",
+        "what": "Events are placed on the days of one week.",
+        "explain": "Check whether the week in the set starts on Monday or Sunday. 'E attends two days after A' is a jump of two days, with one day between them. With five people on Monday to Friday, a pair with a fixed jump has very few places, so use that clue first.",
+        "tip": "'Two days after' and 'two days between' are different. The first is a jump of two, the second a jump of three."
+      },
+      {
+        "name": "Date and year-based puzzles",
+        "what": "People are matched with dates of a month or with birth years.",
+        "explain": "In a year-based set, people are born in years like 1975, 1984, 1992 and 2001, and ages are counted from a base year such as 2027. Work out every age first and write it beside the year. A date-based set uses two dates in each of several months, which makes a grid like floors and flats.",
+        "tip": "An earlier birth year means an older person. Convert all years to ages once, at the start."
+      },
+      {
+        "name": "Age-based puzzles",
+        "what": "People have different ages, given through sums, differences and multiples.",
+        "explain": "Clues read: 'B is 4 years older than D', 'the sum of the ages of A and C is 50', 'E's age is a multiple of 7'. List the allowed ages, then test the arithmetic clues. A clue with a square, a cube or a prime number cuts the list fastest, so begin there.",
+        "tip": "Write the ages in rising order across the top of your table. Comparison clues then become simple left and right clues."
+      },
+      {
+        "name": "Scheduling puzzles",
+        "what": "Classes, meetings or exams are fitted into time slots.",
+        "explain": "Six lectures are held from Monday to Saturday, or in morning and evening slots over three days. The table has slots as columns. Clues say 'Maths is held immediately after English' or 'two lectures are held between Hindi and Science'. A holiday or an empty slot is treated as one more item to place.",
+        "tip": "When each day has two slots, 'immediately after' may cross to the next day. Number the slots 1 to 6 in time order to be safe."
+      },
+      {
+        "name": "Designation and hierarchy puzzles",
+        "what": "People hold different posts in a bank or company, ranked from top to bottom.",
+        "explain": "The set always states its own order of posts, for example General Manager, Deputy General Manager, Assistant General Manager, Manager, Assistant Manager, Probationary Officer and Clerk. Copy it as a column. 'Senior to' means higher in the column. After that it is a floor puzzle with posts in place of floors.",
+        "tip": "Many sets add a second variable such as years of experience. The senior person need not have more experience."
+      },
+      {
+        "name": "Distribution-based puzzles",
+        "what": "Items are shared out among people or groups with a fixed total.",
+        "explain": "Example: 15 chocolates are shared among five children so that each gets a different number and at least one. The only split is 1, 2, 3, 4 and 5. Now the puzzle is to match children to numbers using the clues. Always find the possible splits of the total before you read the matching clues.",
+        "tip": "Clues like 'at least two' and 'not more than five' shrink the list of splits. Use them before any other clue."
+      },
+      {
+        "name": "Selection-based puzzles",
+        "what": "A team is chosen from a larger group under given conditions.",
+        "explain": "Example: choose four out of seven people where 'A and B always go together', 'C and D never go together' and 'if E is chosen, F must be chosen'. Do not draw a table. Write each rule in short form, then test each answer option against the rules and strike off the options that break one.",
+        "tip": "'If E then F' does not mean 'if F then E'. F can be chosen without E."
+      },
+      {
+        "name": "Classification puzzles",
+        "what": "People are put into groups such as departments, teams or cars.",
+        "explain": "Eight people work in three departments, with at least two and at most three in each. First fix the group sizes: 3, 3 and 2 is the only split here. Then use clues like 'B and D are not in the same department' to fill the groups, starting with the smallest group.",
+        "tip": "The phrase 'A works with only C' fixes a group of exactly two. Look for it first."
+      },
+      {
+        "name": "Comparison puzzles",
+        "what": "People or things are ranked by height, weight, marks or price.",
+        "explain": "Write the clues as a chain: A > C > E. Join chains that share a name. 'Only two people are taller than B' gives B rank 3 directly. If the tallest is 180 cm and another person is 15 cm shorter, write the numbers on the chain. Not every pair will be fixed by the clues.",
+        "tip": "If two people cannot be ordered from the clues, do not order them. The questions ask only about what is certain."
+      },
+      {
+        "name": "Appointment-based puzzles",
+        "what": "People have appointments or interviews at fixed clock times.",
+        "explain": "Example: five patients meet a doctor at 9 am, 10 am, 11 am, 2 pm and 4 pm. Clues use hours: 'R meets the doctor two hours after P'. The slots are not equally spaced. Two hours after 9 am is 11 am, two slots later, but two hours after 2 pm is 4 pm, the very next slot.",
+        "tip": "Use clock arithmetic, not slot counting, when the slots are unevenly spaced."
+      },
+      {
+        "name": "City and profession-based puzzles",
+        "what": "Each person is matched with a city and a profession.",
+        "explain": "Make a table with people as rows and two columns, city and profession. A clue such as 'the doctor is from Pune' joins two values without a name, so write it at the side as a block: doctor-Pune. When you later learn that Ravi is the doctor, the city comes with it.",
+        "tip": "Keep a side list of blocks that have no name yet. Half the puzzle is fitting those blocks into rows."
+      },
+      {
+        "name": "Colour and object-based puzzles",
+        "what": "Each person likes a colour and owns an object, flower or fruit.",
+        "explain": "This is the same two-column table with different labels. The extra trap is the negative clue: 'the one who likes blue does not own a watch'. Mark it as a cross against that pair. When only one value is left without a cross for a person, that value is fixed.",
+        "tip": "Negative clues do little at the start. Use them last, to choose between the final two cases."
+      },
+      {
+        "name": "Parallel and overlapping puzzles",
+        "what": "Two arrangements run together, or some people belong to two groups.",
+        "explain": "Example: the same seven people are ranked by floor and also by salary, with clues that link the two orders: 'the one on floor 5 earns the second highest salary'. Draw the two orders side by side and join them with lines. In overlapping sets, a person can be in two groups, so draw circles that cross.",
+        "tip": "Solve the order that has more fixed clues first. It feeds the other one."
+      },
+      {
+        "name": "Variable-based puzzles",
+        "what": "One base arrangement plus one extra variable for each person.",
+        "explain": "Seven people on seven floors each like a different fruit. The floors are the frame, and the fruit is written beside each floor. Clues may name the fruit and not the person: 'the one who likes guava lives on an odd-numbered floor'. Place the fruit on the frame and fill in the name when it comes.",
+        "tip": "Each slot of the frame holds two things, a name and a value. Leave either one blank rather than guessing."
+      },
+      {
+        "name": "Conditional puzzles",
+        "what": "A clue applies only when a stated condition is true.",
+        "explain": "Example: 'If A lives on an odd-numbered floor, then B lives immediately below A. If not, B lives on the top floor.' The condition splits the puzzle into two cases by itself. Draw both, apply the matching half of the rule to each case and continue. Some sets also apply a rule after the arrangement, such as a swap.",
+        "tip": "When people swap places after the arrangement, check whether each question asks about before or after the swap."
+      },
+      {
+        "name": "Multiple-variable puzzles",
+        "what": "Three or more variables for each person, such as floor, city, colour and age.",
+        "explain": "Use one wide table with one row for each person and one column for each variable. Before placing anything, join clues that share a value into chains: 'the Delhi person likes red' plus 'the one who likes red is 30' gives Delhi-red-30. Long chains have few places to go, so place the longest chain first.",
+        "tip": "Do not start with a person who appears in one clue. Start with the value or person that appears in three or more."
+      },
+      {
+        "name": "Advanced mains-level puzzles",
+        "what": "Long puzzles with unknown counts, calculations and many indirect clues.",
+        "explain": "A Mains puzzle may hide the number of people, use birth years and link everything through arithmetic: 'the difference between the ages of the persons on floors 2 and 5 is a multiple of 6'. In 2026 Mains, category, year-based and floor puzzles were common. Expect three to five cases and about fifteen clues.",
+        "tip": "Choose sets by look. A set with several fixed clues is solvable. A set with only negative and conditional clues should wait till the end."
+      }
+    ],
+    "example": {
+      "intro": "A seven-floor puzzle solved with two cases and two sub-cases, showing which clue to start with and how each case dies.",
+      "text": "Seven people A, B, C, D, E, F and G live on seven floors of\na building. The lowest floor is 1 and the top floor is 7.\n1. G lives on floor 4.\n2. Two people live between G and B.\n3. Only one person lives between B and A.\n4. E lives on an odd-numbered floor above A.\n5. F lives immediately above C.\n6. As many people live between E and D as between F and G.\nWho lives on floor 6?\n\nStep 1. Start with the fixed clue. Clue 1: G = 4.\n\nStep 2. Take the clue that touches G. Clue 2: two people\nbetween is a jump of 3 floors. B = 1 or B = 7. Two cases.\nCase 1: B = 1.   Case 2: B = 7.\n\nStep 3. Clue 3: a jump of 2 floors from B.\nCase 1: A = 3.   Case 2: A = 5.\n\nStep 4. Clue 4: E is on an odd floor above A.\nCase 2: the only odd floor above 5 is 7, and B is there.\nCase 2 is dead.\nCase 1: E = 5 or E = 7. Two sub-cases.\n\nStep 5. Clue 5: C and F need two free floors in a row.\n1a (E = 5): free floors 2, 6, 7. C = 6, F = 7, so D = 2.\n1b (E = 7): free floors 2, 5, 6. C = 5, F = 6, so D = 2.\n\nStep 6. Clue 6 decides.\n1a: between E (5) and D (2) = 2 people.\n    between F (7) and G (4) = 2 people. Equal. 1a fits.\n1b: between E (7) and D (2) = 4 people.\n    between F (6) and G (4) = 1 person. 1b is dead.\n\nFinal: 7 F, 6 C, 5 E, 4 G, 3 A, 2 D, 1 B.\nFloor 6 = C."
+    },
+    "table": {
+      "title": "Clue words and what they mean",
+      "head": [
+        "The clue says",
+        "It means"
+      ],
+      "rows": [
+        [
+          "Two people live between X and Y",
+          "A jump of 3 places, either way"
+        ],
+        [
+          "X is immediately above Y",
+          "X is exactly one place higher"
+        ],
+        [
+          "X is above Y",
+          "X is anywhere higher"
+        ],
+        [
+          "Only two people are below X",
+          "X is third from the bottom"
+        ],
+        [
+          "As many above X as below Y",
+          "Count both sides, they must match"
+        ],
+        [
+          "The one who likes red",
+          "A value with no name yet"
+        ],
+        [
+          "X is not next to Y",
+          "Use it last, to kill a case"
+        ]
+      ]
+    },
+    "shortcuts": [
+      "Two people with k others between them are k + 1 places apart.",
+      "Place the widest pair first. On seven floors, two people with four others between them can only be on floors 1 and 6 or floors 2 and 7.",
+      "Join clues that share a name into one block before placing them.",
+      "When two cases stay alive, look for the unused clue that names the people who differ between the cases.",
+      "Answer the questions from your final table only. Do not re-read the clues at the question stage."
+    ],
+    "mistakes": [
+      "Counting floor 1 as the top floor, or reading 'two people between' as a jump of two.",
+      "Dropping a case because it looks unlikely. A case dies only when a clue breaks.",
+      "Leaving one clue unused and then finding two valid answers. Tick each clue as you use it."
+    ],
+    "task": "Solve the worked example again on paper, taking the clues in the order 6, 5, 4, 3, 2, 1, and count how many cases you are forced to draw. Then pick a floor puzzle with a second variable from a previous paper, time yourself and write down the clue where your first case died.",
+    "questions": [
+      {
+        "q": "Anil, Bina, Chand, Deepa and Eshan each attend an interview on a different day from Monday to Friday. Deepa attends on Wednesday. Eshan attends exactly two days after Anil. Bina attends on one of the days before Chand. Who attends on Friday?",
+        "options": [
+          "Eshan",
+          "Bina",
+          "Anil",
+          "Chand"
+        ],
+        "answer": 3,
+        "why": "Anil and Eshan need a jump of two days without using Wednesday, so Anil is on Tuesday and Eshan on Thursday. Monday and Friday remain, and Bina is before Chand, so Chand attends on Friday."
+      },
+      {
+        "q": "Six boxes A, B, C, D, E and F are stacked one above another. Three boxes are kept below box D. Two boxes are kept between D and A. Box B is kept immediately above box C. Only one box is kept between F and B. Which box is at the top?",
+        "options": [
+          "E",
+          "F",
+          "B",
+          "D"
+        ],
+        "answer": 0,
+        "why": "D is 4th from the bottom and A is 1st, so C and B take places 2 and 3 or 5 and 6. With B at 6, F would need place 4, where D is, so B is at 3 and F at 5. From the bottom the stack is A, C, B, D, F, E."
+      },
+      {
+        "passage": "Six people P, Q, R, S, T and U were born in six different months of the same year: January, March, April, June, September and December. P was born in a month that has 30 days. Two people were born between P and S. T was born immediately before S. Q was born in a month that has 31 days, but not in January. Only one person was born between Q and R. U was born in a month that has 31 days.",
+        "q": "In which month was T born?",
+        "options": [
+          "June",
+          "March",
+          "September",
+          "December"
+        ],
+        "answer": 2,
+        "why": "Two cases fit the first three clues: P April, T September, S December, or P September, T January, S March. R is in June in both, and U gets January in the first case and April in the second. U needs 31 days, so the first case holds and T was born in September."
+      },
+      {
+        "passage": "Eight people P, Q, R, S, T, U, V and W live in a building of four floors, numbered 1 (lowest) to 4 (top). Each floor has two flats: Flat A in the west and Flat B in the east. One person lives in each flat. 'Immediately above' and 'immediately below' mean the same flat type on the next floor. T lives on an even-numbered floor in Flat B. P lives immediately below T. V lives to the west of P on the same floor. R lives two floors above V. S lives immediately above R. W lives to the west of T on the same floor. U lives to the west of R on the same floor.",
+        "q": "Who lives in Flat A on floor 4?",
+        "options": [
+          "S",
+          "Q",
+          "U",
+          "W"
+        ],
+        "answer": 1,
+        "why": "R is two floors above V, and V is on P's floor just below T, so V is on floor 1 and T on floor 2. R is in Flat B on floor 3 with U to its west, and S is in Flat B on floor 4. W is in Flat A on floor 2, so the one flat left, Flat A on floor 4, is Q's."
+      },
+      {
+        "passage": "Eight people P, Q, R, S, T, U, V and W live in a building of four floors, numbered 1 (lowest) to 4 (top). Each floor has two flats: Flat A in the west and Flat B in the east. One person lives in each flat. 'Immediately above' and 'immediately below' mean the same flat type on the next floor. T lives on an even-numbered floor in Flat B. P lives immediately below T. V lives to the west of P on the same floor. R lives two floors above V. S lives immediately above R. W lives to the west of T on the same floor. U lives to the west of R on the same floor.",
+        "q": "Which of these statements is true?",
+        "options": [
+          "R lives in Flat A.",
+          "S and U live on the same floor.",
+          "U lives immediately above W.",
+          "P lives on floor 2."
+        ],
+        "answer": 2,
+        "why": "With Flat A written first, the grid is floor 4: Q, S; floor 3: U, R; floor 2: W, T; floor 1: V, P. U in Flat A on floor 3 is immediately above W in Flat A on floor 2."
+      }
+    ],
+    "prompt": "Give me a floor puzzle with eight people and one extra variable, at Mains level, with five questions. Wait for my arrangement, then show where my first wrong deduction was and which clue I should have started with."
+  },
+  {
+    "n": 8,
+    "goal": "decide whether the given statements are enough to answer a question, without wasting time on working out the answer itself.",
+    "lesson": [
+      "A data sufficiency question asks something, then gives two or three statements. You do not report the answer to the question. You report which statements are enough to reach one definite answer. It tests whether you know what information a problem needs, which is what a banker does when checking a loan file. Mains papers ask three to five of these, built on blood relations, directions, ranking, coding, seating and puzzles.",
+      "Follow a fixed order. Read the question and note exactly what is asked. Cover statement II and test statement I alone. Then cover statement I and test statement II alone. Only if both fail alone do you join them. A statement is sufficient when it gives exactly one answer. For a yes or no question, a definite 'no' is also sufficient. Stop working the moment you see that the answer is fixed. You never need the full arrangement.",
+      "In Mains there are three statements, and the options list sets such as 'I and II together' or 'all three together'. You must test each single statement, then each pair. The question behind it is a small puzzle or seating set, so a pair often leaves two arrangements that give the same answer, which still counts as sufficient. The other trap is carrying a fact from statement I into your test of statement II. Test each one fresh."
+    ],
+    "topics": [
+      {
+        "name": "Two-statement data sufficiency",
+        "what": "A question followed by statements I and II, with five fixed answer options.",
+        "explain": "The five standard options are: I alone is sufficient, II alone is sufficient, either one alone is sufficient, both together are needed, and even both together are not sufficient. The order of these options changes from paper to paper, so read them in every set. Decide in this order: I alone, II alone, then both.",
+        "tip": "If I alone works, you must still test II alone, because the answer could be 'either alone'. Only the 'together' step can be skipped."
+      },
+      {
+        "name": "Three-statement data sufficiency",
+        "what": "Three statements, and you choose the smallest set that answers the question.",
+        "explain": "Options read 'I and II together', 'II and III together', 'all three are needed' and so on. Test the singles first, then the three pairs. If two different pairs both work, the answer is an option like 'either I and II, or II and III'. Pick 'all three' only when every pair fails.",
+        "tip": "A statement that repeats what another one says adds nothing. Spot such a spare statement and the right pair becomes clear."
+      },
+      {
+        "name": "Blood relation-based questions",
+        "what": "The question asks how two people are related.",
+        "explain": "Draw a small family tree for each statement. The usual gap is gender. 'K is the brother of T and T is the daughter of M' makes M a parent of K, but not father or mother. A second statement, 'M is the wife of R', fills the gap. Each fails alone, and both together work.",
+        "tip": "Before marking sufficient, check that you know the gender of the person the question asks about."
+      },
+      {
+        "name": "Direction-based questions",
+        "what": "The question asks the direction or distance of one point from another.",
+        "explain": "Sketch each statement with north at the top. To fix a direction you need a chain that joins the two points. 'P is north of R and R is north of Q' joins P to Q. A statement that gives only a distance, like 'P is 4 km from Q', places P anywhere on a circle around Q.",
+        "tip": "Distance alone never gives direction, and direction alone never gives distance. Check which one is asked."
+      },
+      {
+        "name": "Ranking-based questions",
+        "what": "The question asks a rank, the total, or who is tallest or heaviest.",
+        "explain": "For 'Who is the tallest among five?', the statements must put one person above all four others. 'P is taller than Q and R but shorter than T' leaves S open, so it fails alone. For rank questions use: total = rank from the top + rank from the bottom - 1.",
+        "tip": "Count how many people the statement leaves unplaced. Even one unplaced person could be the tallest."
+      },
+      {
+        "name": "Coding-decoding-based questions",
+        "what": "The question asks the code for one word in a code language.",
+        "explain": "A statement gives coded sentences. A word's code is fixed only when you can isolate it: it is the only word common to two sentences, or the only word left after the others are matched. If 'heavy rain today' is 'ta ko mi' and 'rain is good' is 'pe ko su', then 'rain' is 'ko'.",
+        "tip": "One coded sentence alone almost never fixes a word, unless the sentence has only that word."
+      },
+      {
+        "name": "Seating arrangement-based questions",
+        "what": "The question asks about one seat in a row or circle.",
+        "explain": "You need only the seat that is asked, not the full arrangement. For 'Who sits in the middle of five?', the pair 'D sits second to the left of B' and 'D sits at an end' already puts B in the middle. The seats of the other three stay unknown, and that does not matter.",
+        "tip": "Stop as soon as the asked seat is the same in every possible arrangement. Other open seats do not make the data insufficient."
+      },
+      {
+        "name": "Puzzle-based questions",
+        "what": "The question asks one cell of a floor, day or box puzzle.",
+        "explain": "Each statement holds two or three clues. Run a quick case test for each statement. If all the cases agree on the cell that is asked, the statement is sufficient, even when the cases differ elsewhere. If the cases give two different people for that cell, it is not sufficient.",
+        "tip": "Draw the cases small and fast. You are counting how many answers exist, not building a neat table."
+      },
+      {
+        "name": "Logical data sufficiency",
+        "what": "Yes or no questions and number questions with no arrangement behind them.",
+        "explain": "Example: 'Is X an even number?' Statement I says X is a multiple of 4, so the answer is a definite yes. Statement II says X is a multiple of 3, which allows both 3 and 6, so there is no fixed answer. A definite no would also be sufficient. Only 'sometimes yes, sometimes no' is insufficient.",
+        "tip": "For a yes or no question, try to build one yes case and one no case. If you can build both, the statement fails."
+      }
+    ],
+    "example": {
+      "intro": "A floor-based question where each statement fails alone and the two together fix the answer without fixing the whole arrangement.",
+      "text": "A, B, C, D and E live on five floors, one on each. Floor 1\nis the lowest and floor 5 is the top.\nWho lives on floor 3?\nI.  A lives exactly two floors above C.\nII. D lives on floor 1 and B lives on an even-numbered\n    floor.\n\nStep 1. Test I alone.\n(C, A) can be (1, 3), (2, 4) or (3, 5).\nFloor 3 could hold A, C or someone else.\nI alone is not sufficient.\n\nStep 2. Test II alone. Forget statement I completely.\nD = 1 and B = 2 or 4. Floor 3 could hold A, C or E.\nII alone is not sufficient.\n\nStep 3. Join them.\nD = 1, so (C, A) is (2, 4) or (3, 5).\nIf C = 2 and A = 4, B has no even floor left. Dead.\nSo C = 3 and A = 5. B and E share floors 2 and 4.\n\nStep 4. Is the answer fixed?\nB could be on floor 2 or floor 4, so the full arrangement\nis not known. But floor 3 is C in both cases.\nThe question is answered.\n\nAnswer: both statements together are needed.\n\nTrap: do not mark 'not sufficient' just because B and E\nare still open. Only the floor that is asked must be fixed."
+    },
+    "table": {
+      "title": "Which option to mark",
+      "head": [
+        "What you find",
+        "Mark"
+      ],
+      "rows": [
+        [
+          "I works alone, II fails alone",
+          "I alone is sufficient"
+        ],
+        [
+          "II works alone, I fails alone",
+          "II alone is sufficient"
+        ],
+        [
+          "I works alone and II works alone",
+          "Either I or II alone"
+        ],
+        [
+          "Both fail alone, together they work",
+          "Both together are needed"
+        ],
+        [
+          "Together they still give two answers",
+          "Not sufficient even together"
+        ],
+        [
+          "A yes or no question gets a sure 'no'",
+          "Sufficient"
+        ]
+      ]
+    },
+    "shortcuts": [
+      "Test order: I alone, II alone, both together. Never start by reading both together.",
+      "Sufficient means exactly one answer. Two possible answers means not sufficient, however close they look.",
+      "A definite 'no' answers a yes or no question, so it is sufficient.",
+      "You need the asked item only. Stop when it is fixed."
+    ],
+    "mistakes": [
+      "Using a fact from statement I while testing statement II alone.",
+      "Marking 'both together' when each statement alone was already enough. That case is 'either alone'.",
+      "Solving the whole puzzle to the end. The question only asks whether one answer exists, so the extra work costs time and gains nothing."
+    ],
+    "task": "Write the five standard options on a card. Take ten two-statement questions from any previous Mains paper. For each one, write three short lines on paper: the result of I alone, the result of II alone and the result of both. Mark the option only after the three lines are written.",
+    "questions": [
+      {
+        "q": "Among five friends P, Q, R, S and T, each of a different height, who is the tallest? Statement I: P is taller than Q and R but shorter than T. Statement II: S is taller than R but shorter than T.",
+        "options": [
+          "Statement I alone is sufficient",
+          "Statement II alone is sufficient",
+          "Both statements together are needed",
+          "Even both statements together are not sufficient"
+        ],
+        "answer": 2,
+        "why": "I leaves S unplaced, so T or S could be the tallest. II leaves P and Q unplaced. Together, T is taller than P and S, and P is taller than Q and R, so T is the tallest."
+      },
+      {
+        "q": "In which direction is village P from village Q? Statement I: P is to the north of R, and R is to the north of Q. Statement II: P is 4 km away from Q.",
+        "options": [
+          "Statement I alone is sufficient",
+          "Statement II alone is sufficient",
+          "Both statements together are needed",
+          "Even both statements together are not sufficient"
+        ],
+        "answer": 0,
+        "why": "I gives a straight chain Q, R, P going north, so P is to the north of Q. II gives only a distance, so P could be in any direction."
+      },
+      {
+        "q": "How is M related to K? Statement I: K is the brother of T, and T is the daughter of M. Statement II: M is the wife of R.",
+        "options": [
+          "Statement I alone is sufficient",
+          "Statement II alone is sufficient",
+          "Both statements together are needed",
+          "Even both statements together are not sufficient"
+        ],
+        "answer": 2,
+        "why": "I makes M a parent of K but does not give M's gender. II gives M's gender but no link to K. Together, M is the mother of K."
+      },
+      {
+        "q": "In a code language, what is the code for 'rain'? Statement I: 'heavy rain today' is written as 'ta ko mi' and 'rain is good' is written as 'pe ko su'. Statement II: 'rain today' is written as 'ko mi' and 'today heavy' is written as 'mi ta'.",
+        "options": [
+          "Statement I alone is sufficient",
+          "Statement II alone is sufficient",
+          "Both statements together are needed",
+          "Each statement alone is sufficient"
+        ],
+        "answer": 3,
+        "why": "In I, 'rain' is the only common word and 'ko' is the only common code. In II, 'today' is the common word with code 'mi', so 'rain' is 'ko'. Each statement alone fixes the code."
+      },
+      {
+        "q": "Five people A, B, C, D and E sit in a row facing north. Who sits exactly in the middle? Statement I: C sits to the immediate right of B. Statement II: D sits second to the left of B. Statement III: D sits at one of the extreme ends.",
+        "options": [
+          "I and II together are sufficient",
+          "II and III together are sufficient",
+          "I and III together are sufficient",
+          "All three together are needed"
+        ],
+        "answer": 1,
+        "why": "From II and III, D is at the left end and B is two seats to its right, in the middle. I with II gives the block D, blank, B, C, which fits seats 1 to 4 or 2 to 5, so the middle is not fixed. I with III does not place B."
+      }
+    ],
+    "prompt": "Ask me a three-statement data sufficiency question based on a floor puzzle. Wait for my answer and my reason for each statement. Then tell me which statement I tested wrongly and what the smallest sufficient set is."
+  },
+  {
+    "n": 9,
+    "goal": "read a chain of inequality signs, decide which conclusions are definitely true and finish five questions in about two minutes.",
+    "lesson": [
+      "An inequality question gives statements such as A > B ≥ C = D and two conclusions such as A > D. You decide whether each conclusion is definitely true. It needs no drawing and no long reading, so it is the fastest set in the paper: five marks in about two minutes. Most Prelims papers have one set of three to five questions, and Mains uses the coded and reverse forms.",
+      "Join the statements into one chain through the common letter. To test a conclusion, walk along the chain from one letter to the other. If every sign on the path points the same way (only >, ≥ and =, or only <, ≤ and =), the relation is definite. If even one sign on the path is strict (> or <), the result is strict. If none is strict, the result keeps 'or equal to'. If the signs change direction on the path, nothing definite can be said.",
+      "Mains hides the signs behind symbols such as @ and #, with meanings given in words like 'A is neither greater than nor equal to B'. Decode every symbol first and write the plain chain. The reverse form gives the conclusion and asks which statement makes it true, or which sign fills a blank. Test the options one by one. When two conclusions both fail, check for an either-or pair before you mark 'neither'."
+    ],
+    "topics": [
+      {
+        "name": "Direct inequality",
+        "what": "Statements use the plain signs >, <, ≥, ≤ and =.",
+        "explain": "Take P > Q ≥ R = S. From P to S the signs are >, ≥ and =, all pointing the same way, and one is strict, so P > S. From Q to S the signs are ≥ and =, so Q ≥ S. A conclusion Q > S is not definite, because Q can be equal to S.",
+        "tip": "One strict sign on the path makes the result strict. No strict sign means the result keeps 'or equal to'."
+      },
+      {
+        "name": "Coded inequality",
+        "what": "Symbols such as @, #, $ and % stand for the five signs.",
+        "explain": "The set says, for example, 'A @ B means A is not smaller than B'. Not smaller means greater or equal, so @ is ≥. Make a key of five lines before the first question, then rewrite each statement with real signs. The same key serves all five questions of the set.",
+        "tip": "'Not greater than' is ≤. 'Not smaller than' is ≥. 'Neither greater nor smaller' is =."
+      },
+      {
+        "name": "Mathematical symbols",
+        "what": "The meaning of each sign, read from both sides.",
+        "explain": "A > B read from the other side is B < A. A ≥ B means A is greater than or equal to B, so B ≤ A. 'Neither greater than nor equal to' leaves only smaller, so it is <. 'Neither smaller than nor equal to' leaves only greater, so it is >. Practise until this is automatic.",
+        "tip": "For a 'neither X nor Y' phrase, cross out X and Y from greater, smaller and equal. The one left is the sign."
+      },
+      {
+        "name": "Combined statements",
+        "what": "Two or three separate statements are joined through a common letter.",
+        "explain": "Given A ≥ B > C and D ≤ C, flip the second to C ≥ D and attach it: A ≥ B > C ≥ D. Now A > D is clear. The letter C appears in both statements, so it is the bridge. If two statements share no letter, no conclusion can link them.",
+        "tip": "Rewrite all the statements as one line through the bridge letter. Do not test conclusions from scattered statements."
+      },
+      {
+        "name": "Multiple conclusions",
+        "what": "Two to four conclusions are tested against the same statements.",
+        "explain": "Test each conclusion on its own. The options are then 'only I', 'only II', 'both', 'neither' or 'either'. In Mains, one question may list four conclusions and ask which of them follow. The method is the same, but put a tick or a cross beside each conclusion before you look at the options.",
+        "tip": "Do not let one true conclusion make you careless about the next. Each one needs its own path check."
+      },
+      {
+        "name": "Either-or cases",
+        "what": "Two failed conclusions that together cover every possibility.",
+        "explain": "Statement: A ≥ B = C. Conclusions: A > C, and A = C. Neither is definite alone. But A ≥ C is definite, and ≥ means 'greater or equal', so one of the two must be true. The answer is 'either I or II'. Both conclusions must be about the same two letters.",
+        "tip": "Either-or pairs are (>, =) when the truth is ≥, (<, =) when the truth is ≤, and pairs like (>, ≤) or (<, ≥) when no relation is known."
+      },
+      {
+        "name": "Neither-nor cases",
+        "what": "Both conclusions fail and they do not cover every possibility.",
+        "explain": "Statement: A > B ≤ C. Conclusions: A > C, and A = C. The path from A to C changes direction, so A can be greater than, equal to or smaller than C. The two conclusions leave out A < C, so they do not cover all cases. The answer is 'neither I nor II'.",
+        "tip": "Before marking 'either', list the cases still possible: greater, equal, smaller. The pair must cover all of them."
+      },
+      {
+        "name": "Reverse inequality",
+        "what": "The conclusion is given, and you choose the statement that makes it true.",
+        "explain": "The question reads: 'In which expression is M > T definitely true?' Each option is a chain. Walk from M to T in every option. Reject a chain where the signs change direction or where no strict sign appears. M ≥ N > S = T works. M = N ≥ S ≥ T gives only M ≥ T.",
+        "tip": "First reject the options that change direction between the two letters. Usually only one or two options survive."
+      },
+      {
+        "name": "Missing symbol inequality",
+        "what": "A blank in the chain must be filled so that given conclusions hold.",
+        "explain": "Example: P ≥ Q ? R = S < T, and both P ≥ S and T > Q must be true. Try each sign in the blank. With =, the chain gives P ≥ S and T > S = Q, so both hold. With >, T and Q lose their link. Some questions have two blanks.",
+        "tip": "To make a conclusion with 'or equal to' true, no strict sign may sit on its path."
+      },
+      {
+        "name": "Possibility-based inequality",
+        "what": "The question asks what can be true, not what must be true.",
+        "explain": "Statement: A > B ≥ C. 'C = B is a possibility' is true, because ≥ allows equal. 'C > A is a possibility' is false, because A > C is definite. Find the definite relation first. Anything that contradicts it is impossible, and anything else is possible.",
+        "tip": "When no relation exists between two letters, every relation between them is possible."
+      }
+    ],
+    "example": {
+      "intro": "One combined chain tested against three conclusions, followed by an either-or pair.",
+      "text": "Statements: A ≥ B = C > D ≤ E;  F < D\nConclusions:\nI.   A > F\nII.  E > F\nIII. A > E\n\nStep 1. Join the statements. F < D is D > F.\nAttach it at D:\nA ≥ B = C > D > F   and   D ≤ E\n\nStep 2. Conclusion I. Path A to F: ≥, =, >, >.\nAll point the same way and one is strict.\nA > F is true.\n\nStep 3. Conclusion II. Path E to F: E ≥ D, D > F.\nSame way, one strict sign. E > F is true.\n\nStep 4. Conclusion III. Path A to E: A is above D, but\nD ≤ E turns the other way. The direction changes at D.\nA may be more than, equal to or less than E.\nIII is not definite.\n\nAnswer: only I and II follow.\n\nEither-or check\nStatement: P ≥ Q = R\nConclusions: I. P > R   II. P = R\nPath P to R: ≥, =. So P ≥ R is definite.\nNeither P > R nor P = R is definite alone, but ≥ means\none of them must hold.\nAnswer: either I or II follows."
+    },
+    "table": {
+      "title": "Coded phrases and their signs",
+      "head": [
+        "Words in the question",
+        "Sign"
+      ],
+      "rows": [
+        [
+          "A is greater than B",
+          "A > B"
+        ],
+        [
+          "A is not greater than B",
+          "A ≤ B"
+        ],
+        [
+          "A is not smaller than B",
+          "A ≥ B"
+        ],
+        [
+          "A is neither greater than nor equal to B",
+          "A < B"
+        ],
+        [
+          "A is neither smaller than nor equal to B",
+          "A > B"
+        ],
+        [
+          "A is neither greater nor smaller than B",
+          "A = B"
+        ]
+      ]
+    },
+    "shortcuts": [
+      "Same direction on the whole path: a definite conclusion exists. Direction change: no definite conclusion.",
+      "One strict sign on the path gives > or <. No strict sign gives ≥ or ≤.",
+      "Two failed conclusions on the same two letters: check whether together they cover every case. If yes, mark either-or.",
+      "Decode coded symbols once, as a five-line key, before the first question."
+    ],
+    "mistakes": [
+      "Marking A ≥ D as following when the chain gives A > D. Bank exams accept a conclusion only when it matches the derived sign.",
+      "Marking 'either-or' for any two failed conclusions, without checking that they are about the same two letters.",
+      "Flipping a statement carelessly. E ≥ D flips to D ≤ E, not to D < E."
+    ],
+    "task": "Write the chain M ≥ N > O = P ≤ Q < R on paper. List every pair of letters, 15 pairs in all, and beside each pair write the definite relation or 'none'. Then check yourself by putting numbers in place of the letters.",
+    "questions": [
+      {
+        "q": "Statements: P > Q ≥ R = S; T < S. Conclusions: I. P > T. II. Q = S. Which conclusion follows?",
+        "options": [
+          "Only I follows",
+          "Only II follows",
+          "Both I and II follow",
+          "Neither I nor II follows"
+        ],
+        "answer": 0,
+        "why": "The chain is P > Q ≥ R = S > T, all one way with a strict sign, so P > T. Between Q and S the definite relation is Q ≥ S, so Q = S alone is not certain."
+      },
+      {
+        "q": "In a code, 'A @ B' means A is not smaller than B, 'A # B' means A is neither greater than nor equal to B, 'A % B' means A is neither smaller than nor equal to B, and 'A & B' means A is neither greater nor smaller than B. Statements: K @ L, L % M, M & N. Conclusions: I. K % N. II. N # L. Which conclusion follows?",
+        "options": [
+          "Only I follows",
+          "Only II follows",
+          "Both I and II follow",
+          "Neither I nor II follows"
+        ],
+        "answer": 2,
+        "why": "Decoded, the chain is K ≥ L > M = N. So K > N, which is K % N, and N < L, which is N # L. Both follow."
+      },
+      {
+        "q": "Statements: D ≥ E = F > G; H = D. Conclusions: I. H > F. II. H = F. Which conclusion follows?",
+        "options": [
+          "Only I follows",
+          "Only II follows",
+          "Either I or II follows",
+          "Neither I nor II follows"
+        ],
+        "answer": 2,
+        "why": "H = D ≥ E = F gives H ≥ F. Neither H > F nor H = F is certain alone, but one of them must be true."
+      },
+      {
+        "q": "Which sign should replace the question mark in P ≥ Q ? R = S < T so that both 'P ≥ S' and 'T > Q' are definitely true?",
+        "options": [
+          ">",
+          "<",
+          "≥",
+          "="
+        ],
+        "answer": 3,
+        "why": "With =, the chain is P ≥ Q = R = S < T, which gives P ≥ S and T > Q. With > or ≥, the path from Q to T changes direction, and with <, the path from P to S changes direction."
+      },
+      {
+        "q": "In which of these expressions is 'M > T' definitely true?",
+        "options": [
+          "M > N ≤ S = T",
+          "M ≥ N > S = T",
+          "M ≥ N ≤ S > T",
+          "M = N ≥ S ≥ T"
+        ],
+        "answer": 1,
+        "why": "In M ≥ N > S = T every sign points the same way and one is strict, so M > T. The first and third change direction, and the fourth gives only M ≥ T."
+      }
+    ],
+    "prompt": "Give me five coded inequality questions with three statements each, at Mains level. Wait for my answers. For each wrong one, show me the path between the two letters and the exact sign where my reasoning broke."
+  },
+  {
+    "n": 10,
+    "goal": "draw a quick Venn diagram for any set of statements and judge definite and possibility conclusions correctly.",
+    "lesson": [
+      "A syllogism gives two to four statements about groups, such as 'All pens are books' and 'Some books are bags', and asks which conclusions follow. You must accept the statements as true even when they clash with real life. The question tests whether you can separate what is certain from what is only possible. Prelims has one set of three to five questions. Mains uses 'only a few', possibility conclusions and the reverse form.",
+      "Draw circles. 'All A are B' puts circle A inside circle B. 'Some A are B' makes the circles overlap. 'No A is B' keeps them apart. Draw the simplest diagram that fits all the statements. A definite conclusion must be true in every diagram you could draw, so try to draw one diagram that breaks it. If you cannot break it, it follows. A possibility conclusion needs just one valid diagram in which it is true.",
+      "Mains wording carries the difficulty. 'Only a few A are B' means some A are B and some A are not B, so 'all A are B' is no longer possible. 'Only A are B' means all B are A. In reverse syllogism, the conclusions are given and you pick the set of statements that produces them, or the set from which they do not follow. Test each option with a quick diagram. Always check for an either-or pair before you mark 'neither follows'."
+    ],
+    "topics": [
+      {
+        "name": "Basic Venn diagrams",
+        "what": "Circles that show how two or more groups relate.",
+        "explain": "One circle stands for one group. A circle inside another shows 'all'. Two circles that cross show 'some'. Two circles apart show 'no'. For three statements, add one circle at a time and keep the drawing minimal: do not let two circles touch unless a statement forces them to.",
+        "tip": "The minimal diagram answers definite conclusions. Redraw with extra overlaps only to test possibilities."
+      },
+      {
+        "name": "All, Some, No and Some Not",
+        "what": "The four standard statement types.",
+        "explain": "'All A are B': every A is a B, but B may have other members. 'Some A are B': at least one A is a B, and it could even be all. 'No A is B': nothing is common. 'Some A are not B': at least one A lies outside B. 'Some A are B' also means 'Some B are A'.",
+        "tip": "'All A are B' does not give 'All B are A'. It gives only 'Some B are A'."
+      },
+      {
+        "name": "Definite conclusions",
+        "what": "Conclusions that are true in every possible diagram.",
+        "explain": "From 'All A are B' and 'All B are C' you get 'All A are C'. From 'Some A are B' and 'All B are C' you get 'Some A are C'. From 'All A are B' and 'No B is C' you get 'No A is C'. Two 'some' statements in a row give no definite conclusion.",
+        "tip": "Some + Some gives nothing. Some + No gives Some Not. All + No gives No."
+      },
+      {
+        "name": "Possibility-based conclusions",
+        "what": "Conclusions that end with 'is a possibility' or 'can be'.",
+        "explain": "A possibility is true when at least one valid diagram allows it. From 'Some A are B', the conclusion 'All A being B is a possibility' is true, because nothing blocks it. A possibility is false when it clashes with a definite fact: after 'No A is B', 'Some A being B is a possibility' is false.",
+        "tip": "For a possibility, try to draw it. If the drawing breaks no statement, the possibility holds."
+      },
+      {
+        "name": "Only and Only a Few",
+        "what": "Two phrases that look alike and mean very different things.",
+        "explain": "'Only A are B' means nothing other than A can be B, so all B are A. Flip it before you draw. 'Only a few A are B' means some A are B and also some A are not B. So 'All A are B' can never be true, not even as a possibility. But 'All B are A' stays possible.",
+        "tip": "Only a few A are B = Some A are B + Some A are not B. Write both parts on paper each time."
+      },
+      {
+        "name": "A Few and Few",
+        "what": "'A few' means some, while 'few' is usually treated as only a few.",
+        "explain": "'A few A are B' is the same as 'Some A are B' and carries no negative part, so 'All A are B' stays possible. Most bank exam answer keys treat 'Few A are B' like 'Only a few A are B', which adds 'Some A are not B'. Read the exact word, because the single letter 'a' changes the answer.",
+        "tip": "A few = some. Few = only a few. If the paper's instructions define the words differently, follow the paper."
+      },
+      {
+        "name": "Either-or conclusions",
+        "what": "Two uncertain conclusions of which at least one must be true.",
+        "explain": "Statements: Some cups are plates. No plate is a spoon. Conclusions: 'Some cups are spoons' and 'No cup is a spoon'. Neither is definite. But they are opposites about the same two groups, so one of them has to be true. The answer is 'either I or II'. The rule applies only when both conclusions fail alone.",
+        "tip": "Three checks for either-or: same two groups, both conclusions fail alone, and the two form a complementary pair."
+      },
+      {
+        "name": "Complementary pairs",
+        "what": "Pairs of conclusions that cover all cases between them.",
+        "explain": "The pairs are: 'Some A are B' with 'No A is B', 'All A are B' with 'Some A are not B', and 'Some A are B' with 'Some A are not B'. In each pair at least one must be true. 'All A are B' with 'No A is B' is not a pair, because both can be false together.",
+        "tip": "Memory aid: Some-No, All-Some Not, Some-Some Not. All-No is never a pair."
+      },
+      {
+        "name": "Reverse syllogism",
+        "what": "Conclusions are given and you choose the statements that lead to them.",
+        "explain": "The question lists two conclusions and four or five sets of statements. Take each set, draw its minimal diagram and test both conclusions. A variant asks for the set from which the conclusions do not follow. It was common in 2026 Mains. It takes longer than a normal syllogism, so attempt it after the direct questions.",
+        "tip": "Kill options fast: a set that has only 'All' and 'Some' statements can never give a 'No' or 'Some not' conclusion."
+      },
+      {
+        "name": "Coded syllogism",
+        "what": "Symbols replace the words All, Some, No and Only a few.",
+        "explain": "The set defines, for example, 'A @ B' as 'All A are B', 'A # B' as 'Some A are B' and 'A $ B' as 'No A is B'. Statements then read 'P @ Q, Q $ R'. Decode each one into words, draw the diagram and solve as usual. The reasoning is ordinary, only the reading is slower.",
+        "tip": "Write the decoded statements in full words before drawing. Solving straight from symbols causes direction mistakes."
+      },
+      {
+        "name": "Multiple-statement syllogism",
+        "what": "Three or four statements, and conclusions that link far-apart groups.",
+        "explain": "With statements linking A to B, B to C and C to D, a conclusion about A and D needs every link on the way to hold. 'All A are B, All B are C, Some C are D' gives nothing definite about A and D, because the C that are D need not be the ones that are A.",
+        "tip": "Follow the chain link by link. A 'some' that comes after an 'all' breaks a definite conclusion."
+      },
+      {
+        "name": "Advanced syllogism",
+        "what": "Mains sets that mix only a few, possibilities and negative conclusions.",
+        "explain": "Mains joins several twists in one question: an 'only a few' statement, a negative statement and three conclusions of mixed type. Handle them in a fixed order. Split every 'only a few' into its two parts, draw the minimal diagram, test the definite conclusions on it, then redraw to test each possibility. The worked example follows this order.",
+        "tip": "Mark the 'some are not' part of every 'only a few' with a cross in the diagram. Most wrong answers come from forgetting it."
+      }
+    ],
+    "example": {
+      "intro": "A three-statement Mains question with 'only a few', one definite conclusion and two possibility conclusions.",
+      "text": "Statements:\n1. Only a few pens are pencils.\n2. All pencils are erasers.\n3. No eraser is a sharpener.\nConclusions:\nI.   Some pens are not sharpeners.\nII.  All pens being pencils is a possibility.\nIII. All sharpeners being pens is a possibility.\n\nStep 1. Split 'only a few'.\nStatement 1 = Some pens are pencils\n            + Some pens are not pencils.\n\nStep 2. Draw the minimal diagram.\nPens and pencils overlap. The pencil circle lies inside\nthe eraser circle. The sharpener circle touches no eraser,\nso it touches no pencil either.\n\nStep 3. Conclusion I (definite).\nThe pens that are pencils are erasers (statement 2).\nNo eraser is a sharpener (statement 3). So those pens are\nnot sharpeners. Try to break it: you cannot. I follows.\n\nStep 4. Conclusion II (possibility).\n'All pens are pencils' clashes with 'Some pens are not\npencils' from Step 1. II does not follow.\n\nStep 5. Conclusion III (possibility).\nCan the sharpener circle sit fully inside pens? Yes,\ninside the part of pens that is outside erasers.\nNo statement breaks. III follows.\n\nAnswer: only I and III follow."
+    },
+    "table": {
+      "title": "Statement types and what they give",
+      "head": [
+        "Statement",
+        "Draw",
+        "Also true"
+      ],
+      "rows": [
+        [
+          "All A are B",
+          "A inside B",
+          "Some A are B, Some B are A"
+        ],
+        [
+          "Some A are B",
+          "A and B overlap",
+          "Some B are A"
+        ],
+        [
+          "No A is B",
+          "A and B apart",
+          "No B is A, Some A are not B"
+        ],
+        [
+          "Some A are not B",
+          "Part of A outside B",
+          "Nothing more"
+        ],
+        [
+          "Only A are B",
+          "B inside A",
+          "All B are A"
+        ],
+        [
+          "Only a few A are B",
+          "Overlap, part of A outside B",
+          "Some A are B, Some A are not B"
+        ],
+        [
+          "A few A are B",
+          "A and B overlap",
+          "Some B are A"
+        ]
+      ]
+    },
+    "shortcuts": [
+      "All + All = All. All + No = No. Some + All = Some. Some + No = Some Not. Some + Some = no conclusion.",
+      "Only A are B = All B are A. Only a few A are B = Some A are B + Some A are not B.",
+      "Definite conclusion: try to draw one diagram that breaks it. Possibility: try to draw one diagram that allows it.",
+      "Either-or needs the same two groups, both conclusions failing alone and a complementary pair."
+    ],
+    "mistakes": [
+      "Using real-world knowledge. If the statement says 'All cats are dogs', it is true for the question.",
+      "Turning 'All A are B' around into 'All B are A'.",
+      "Marking 'All A being B is a possibility' as true after an 'only a few A are B' statement."
+    ],
+    "task": "Write these three statements on paper: Only a few rivers are lakes. All lakes are ponds. No pond is a sea. Draw the minimal diagram. Then write six conclusions of your own, some definite and some possibility, and decide each one. Check every decision by trying to draw a diagram that breaks it.",
+    "questions": [
+      {
+        "q": "Statements: All pens are books. Some books are bags. Conclusions: I. Some pens are bags. II. Some books are pens. Which conclusion follows?",
+        "options": [
+          "Only I follows",
+          "Only II follows",
+          "Both I and II follow",
+          "Neither I nor II follows"
+        ],
+        "answer": 1,
+        "why": "'All pens are books' gives 'Some books are pens', so II follows. The books that are bags need not be pens, so I is not definite."
+      },
+      {
+        "q": "Statements: Some cups are plates. No plate is a spoon. Conclusions: I. Some cups are spoons. II. No cup is a spoon. Which conclusion follows?",
+        "options": [
+          "Only I follows",
+          "Only II follows",
+          "Either I or II follows",
+          "Both I and II follow"
+        ],
+        "answer": 2,
+        "why": "The cups that are not plates may or may not be spoons, so neither conclusion is definite alone. They form a Some-No pair about the same two groups, so one of them must be true."
+      },
+      {
+        "q": "Statements: Only a few roses are lilies. All lilies are tulips. Conclusions: I. All roses being tulips is a possibility. II. Some tulips are roses. Which conclusion follows?",
+        "options": [
+          "Only I follows",
+          "Only II follows",
+          "Neither I nor II follows",
+          "Both I and II follow"
+        ],
+        "answer": 3,
+        "why": "The roses that are lilies are tulips, so II follows. The roses that are not lilies can still be tulips, so I is possible. Only 'all roses are lilies' is ruled out."
+      },
+      {
+        "q": "Statements: Only doctors are surgeons. Some doctors are teachers. No teacher is a pilot. Conclusions: I. Some doctors are not pilots. II. Some surgeons are teachers. Which conclusion follows?",
+        "options": [
+          "Only I follows",
+          "Only II follows",
+          "Both I and II follow",
+          "Neither I nor II follows"
+        ],
+        "answer": 0,
+        "why": "The doctors who are teachers cannot be pilots, so I follows. 'Only doctors are surgeons' means all surgeons are doctors, but the doctors who are teachers need not be surgeons, so II is not definite."
+      },
+      {
+        "q": "Conclusions: I. Some chairs are tables. II. Some tables are not desks. From which set of statements do both conclusions definitely follow?",
+        "options": [
+          "Some chairs are tables. Some tables are desks.",
+          "All chairs are tables. No chair is a desk.",
+          "All tables are chairs. Some chairs are not desks.",
+          "No chair is a desk. All desks are tables."
+        ],
+        "answer": 1,
+        "why": "If all chairs are tables, some chairs are tables, and those tables are chairs, which are never desks, so some tables are not desks. In each of the other sets, at least one conclusion can be broken by a valid diagram."
+      }
+    ],
+    "prompt": "Give me five reverse syllogism questions at Mains level that use 'only a few' and possibility conclusions. Wait for my answers. For each wrong one, describe the diagram in words and show which statement I read wrongly."
+  }
+]

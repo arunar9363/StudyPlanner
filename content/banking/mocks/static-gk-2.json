@@ -1,0 +1,516 @@
+{
+  "id": "static-gk-2",
+  "title": "Static GK Mock 2",
+  "subject": "Static GK",
+  "level": "Mains",
+  "minutes": 20,
+  "count": 40,
+  "about": "A harder set with close options and match-the-pair questions, eight from each part of the syllabus, as asked in Mains.",
+  "groups": [
+    {
+      "topic": "Indian and world geography",
+      "questions": [
+        {
+          "q": "Match the dams with their rivers. Dams: 1. Tehri, 2. Nagarjuna Sagar, 3. Sardar Sarovar. Rivers: A. Krishna, B. Narmada, C. Bhagirathi.",
+          "options": [
+            "1-A, 2-B, 3-C",
+            "1-A, 2-C, 3-B",
+            "1-C, 2-A, 3-B",
+            "1-B, 2-A, 3-C",
+            "1-B, 2-C, 3-A"
+          ],
+          "answer": 2,
+          "why": "Tehri is on the Bhagirathi in Uttarakhand, Nagarjuna Sagar on the Krishna and Sardar Sarovar on the Narmada in Gujarat."
+        },
+        {
+          "q": "Match the national parks with their states. Parks: 1. Keoladeo, 2. Silent Valley, 3. Namdapha. States: A. Arunachal Pradesh, B. Rajasthan, C. Kerala.",
+          "options": [
+            "1-A, 2-B, 3-C",
+            "1-B, 2-C, 3-A",
+            "1-A, 2-C, 3-B",
+            "1-B, 2-A, 3-C",
+            "1-C, 2-A, 3-B"
+          ],
+          "answer": 1,
+          "why": "Keoladeo is at Bharatpur in Rajasthan, Silent Valley is in Kerala and Namdapha is in Arunachal Pradesh."
+        },
+        {
+          "q": "Zoji La pass lies on the road between which two places?",
+          "options": [
+            "Srinagar and Leh",
+            "Manali and Leh",
+            "Jammu and Srinagar",
+            "Shimla and Kaza",
+            "Gangtok and Lhasa"
+          ],
+          "answer": 0,
+          "why": "Zoji La links the Kashmir valley with Ladakh. Jammu and Srinagar are linked through Banihal."
+        },
+        {
+          "q": "The Durand Line is the boundary between which two countries?",
+          "options": [
+            "India and Afghanistan",
+            "Pakistan and Afghanistan",
+            "India and China",
+            "Afghanistan and Iran",
+            "India and Myanmar"
+          ],
+          "answer": 1,
+          "why": "The Durand Line, drawn in 1893, separates Pakistan and Afghanistan."
+        },
+        {
+          "q": "Which of these rivers joins the Ganga from its right (south) bank?",
+          "options": [
+            "Son",
+            "Gomti",
+            "Ghaghara",
+            "Gandak",
+            "Kosi"
+          ],
+          "answer": 0,
+          "why": "The Son comes from the south and joins the Ganga near Patna. The other four join from the north."
+        },
+        {
+          "q": "Which pair of country and capital is NOT correct?",
+          "options": [
+            "Turkey - Ankara",
+            "Brazil - Brasilia",
+            "Canada - Toronto",
+            "Switzerland - Bern",
+            "New Zealand - Wellington"
+          ],
+          "answer": 2,
+          "why": "The capital of Canada is Ottawa. Toronto is only its largest city."
+        },
+        {
+          "q": "Black soil of the Deccan was formed mainly from which material?",
+          "options": [
+            "Silt laid down by rivers",
+            "Granite and gneiss rock",
+            "Sand carried by wind",
+            "Basalt rock from old lava flows",
+            "Limestone under the sea"
+          ],
+          "answer": 3,
+          "why": "Black soil, also called regur, comes from the breaking down of basalt lava rock. It is good for cotton."
+        },
+        {
+          "q": "Which is the highest peak of South India?",
+          "options": [
+            "Doddabetta",
+            "Mahendragiri",
+            "Anamudi",
+            "Kalsubai",
+            "Mullayanagiri"
+          ],
+          "answer": 2,
+          "why": "Anamudi in Kerala is the highest. Doddabetta is the highest peak of the Nilgiris only."
+        }
+      ]
+    },
+    {
+      "topic": "Indian art and culture",
+      "questions": [
+        {
+          "q": "Match the classical dances with their states. Dances: 1. Kuchipudi, 2. Sattriya, 3. Mohiniyattam. States: A. Kerala, B. Andhra Pradesh, C. Assam.",
+          "options": [
+            "1-A, 2-B, 3-C",
+            "1-B, 2-C, 3-A",
+            "1-A, 2-C, 3-B",
+            "1-B, 2-A, 3-C",
+            "1-C, 2-A, 3-B"
+          ],
+          "answer": 1,
+          "why": "Kuchipudi is from Andhra Pradesh, Sattriya from Assam and Mohiniyattam from Kerala."
+        },
+        {
+          "q": "Which pair of folk dance and state is correctly matched?",
+          "options": [
+            "Ghoomar - Gujarat",
+            "Yakshagana - Kerala",
+            "Bhangra - Haryana",
+            "Bihu - Manipur",
+            "Lavani - Maharashtra"
+          ],
+          "answer": 4,
+          "why": "Lavani is from Maharashtra. Ghoomar is from Rajasthan, Yakshagana from Karnataka, Bhangra from Punjab and Bihu from Assam."
+        },
+        {
+          "q": "Who built the Brihadeeswara Temple at Thanjavur?",
+          "options": [
+            "Rajendra Chola I",
+            "Krishnadevaraya",
+            "Narasimhavarman I",
+            "Raja Raja Chola I",
+            "Narasimhadeva I"
+          ],
+          "answer": 3,
+          "why": "Raja Raja Chola I built it. Rajendra Chola I, his son, built the temple at Gangaikonda Cholapuram."
+        },
+        {
+          "q": "Match the books with their authors. Books: 1. Anandamath, 2. Godan, 3. Gitanjali. Authors: A. Premchand, B. Rabindranath Tagore, C. Bankim Chandra Chatterjee.",
+          "options": [
+            "1-A, 2-B, 3-C",
+            "1-A, 2-C, 3-B",
+            "1-B, 2-A, 3-C",
+            "1-B, 2-C, 3-A",
+            "1-C, 2-A, 3-B"
+          ],
+          "answer": 4,
+          "why": "Anandamath is by Bankim Chandra Chatterjee, Godan by Premchand and Gitanjali by Rabindranath Tagore."
+        },
+        {
+          "q": "Pandit Shivkumar Sharma is linked with which instrument?",
+          "options": [
+            "Sarod",
+            "Sitar",
+            "Sarangi",
+            "Santoor",
+            "Veena"
+          ],
+          "answer": 3,
+          "why": "Shivkumar Sharma brought the santoor into classical music. The sarod is linked with Amjad Ali Khan."
+        },
+        {
+          "q": "Which was the first product in India to get a GI tag?",
+          "options": [
+            "Basmati rice",
+            "Kanchipuram silk",
+            "Darjeeling tea",
+            "Mysore silk",
+            "Alphonso mango"
+          ],
+          "answer": 2,
+          "why": "Darjeeling tea was the first product to get a Geographical Indication tag in India."
+        },
+        {
+          "q": "Who built the Charminar in Hyderabad?",
+          "options": [
+            "Ibrahim Adil Shah II",
+            "Asaf Jah I",
+            "Tipu Sultan",
+            "Muhammad Quli Qutb Shah",
+            "Aurangzeb"
+          ],
+          "answer": 3,
+          "why": "Muhammad Quli Qutb Shah of the Qutb Shahi line built the Charminar in 1591."
+        },
+        {
+          "q": "Which of these UNESCO World Heritage Sites is in Madhya Pradesh?",
+          "options": [
+            "Group of Monuments at Hampi",
+            "Khajuraho Group of Monuments",
+            "Rani ki Vav",
+            "Elephanta Caves",
+            "Group of Monuments at Mahabalipuram"
+          ],
+          "answer": 1,
+          "why": "Khajuraho is in Madhya Pradesh. Hampi is in Karnataka, Rani ki Vav in Gujarat, Elephanta in Maharashtra and Mahabalipuram in Tamil Nadu."
+        }
+      ]
+    },
+    {
+      "topic": "Infrastructure and energy",
+      "questions": [
+        {
+          "q": "Match the nuclear power plants with their states. Plants: 1. Kakrapar, 2. Narora, 3. Kaiga. States: A. Karnataka, B. Gujarat, C. Uttar Pradesh.",
+          "options": [
+            "1-A, 2-B, 3-C",
+            "1-A, 2-C, 3-B",
+            "1-B, 2-A, 3-C",
+            "1-B, 2-C, 3-A",
+            "1-C, 2-A, 3-B"
+          ],
+          "answer": 3,
+          "why": "Kakrapar is in Gujarat, Narora in Uttar Pradesh and Kaiga in Karnataka."
+        },
+        {
+          "q": "Match the airports with their cities. Airports: 1. Lokpriya Gopinath Bordoloi, 2. Sardar Vallabhbhai Patel, 3. Chaudhary Charan Singh. Cities: A. Ahmedabad, B. Lucknow, C. Guwahati.",
+          "options": [
+            "1-C, 2-A, 3-B",
+            "1-A, 2-B, 3-C",
+            "1-A, 2-C, 3-B",
+            "1-B, 2-A, 3-C",
+            "1-B, 2-C, 3-A"
+          ],
+          "answer": 0,
+          "why": "Lokpriya Gopinath Bordoloi airport is at Guwahati, Sardar Vallabhbhai Patel at Ahmedabad and Chaudhary Charan Singh at Lucknow."
+        },
+        {
+          "q": "V. O. Chidambaranar Port is at which place?",
+          "options": [
+            "Thoothukudi",
+            "Ennore",
+            "Visakhapatnam",
+            "Kochi",
+            "Paradip"
+          ],
+          "answer": 0,
+          "why": "It is the port of Thoothukudi (Tuticorin) in Tamil Nadu. The port at Ennore is named after Kamarajar."
+        },
+        {
+          "q": "Which pair of stadium and city is correctly matched?",
+          "options": [
+            "M. Chinnaswamy Stadium - Chennai",
+            "M. A. Chidambaram Stadium - Bengaluru",
+            "Green Park Stadium - Lucknow",
+            "Barabati Stadium - Kolkata",
+            "Wankhede Stadium - Mumbai"
+          ],
+          "answer": 4,
+          "why": "Wankhede is in Mumbai. Chinnaswamy is in Bengaluru, Chidambaram in Chennai, Green Park in Kanpur and Barabati in Cuttack."
+        },
+        {
+          "q": "Where is the headquarters of the South East Central Railway zone?",
+          "options": [
+            "Bilaspur",
+            "Kolkata",
+            "Bhubaneswar",
+            "Secunderabad",
+            "Jabalpur"
+          ],
+          "answer": 0,
+          "why": "South East Central Railway is at Bilaspur. South Eastern is at Kolkata, East Coast at Bhubaneswar, South Central at Secunderabad and West Central at Jabalpur."
+        },
+        {
+          "q": "The Koyna hydroelectric project is in which state?",
+          "options": [
+            "Karnataka",
+            "Kerala",
+            "Andhra Pradesh",
+            "Maharashtra",
+            "Telangana"
+          ],
+          "answer": 3,
+          "why": "The Koyna project is on the Koyna river in Satara district of Maharashtra."
+        },
+        {
+          "q": "The Bogibeel rail-cum-road bridge is built across which river?",
+          "options": [
+            "Lohit",
+            "Brahmaputra",
+            "Ganga",
+            "Godavari",
+            "Chenab"
+          ],
+          "answer": 1,
+          "why": "Bogibeel Bridge crosses the Brahmaputra near Dibrugarh in Assam. The Dhola-Sadiya bridge is the one on the Lohit."
+        },
+        {
+          "q": "The Konkan Railway line runs between which two places?",
+          "options": [
+            "Roha and Mangaluru",
+            "Mumbai and Kochi",
+            "Pune and Madgaon",
+            "Panvel and Kozhikode",
+            "Ratnagiri and Kannur"
+          ],
+          "answer": 0,
+          "why": "The Konkan Railway runs from Roha in Maharashtra to Thokur near Mangaluru in Karnataka, passing through Goa."
+        }
+      ]
+    },
+    {
+      "topic": "Sports, awards and defence",
+      "questions": [
+        {
+          "q": "Match the trophies with their sports. Trophies: 1. Durand Cup, 2. Uber Cup, 3. Davis Cup. Sports: A. Tennis, B. Football, C. Badminton.",
+          "options": [
+            "1-B, 2-C, 3-A",
+            "1-A, 2-B, 3-C",
+            "1-A, 2-C, 3-B",
+            "1-B, 2-A, 3-C",
+            "1-C, 2-A, 3-B"
+          ],
+          "answer": 0,
+          "why": "Durand Cup is for football, Uber Cup for women's badminton and Davis Cup for men's tennis."
+        },
+        {
+          "q": "Match the army exercises with the country that joins India in them. Exercises: 1. Yudh Abhyas, 2. Garuda Shakti, 3. Nomadic Elephant. Countries: A. USA, B. Mongolia, C. Indonesia.",
+          "options": [
+            "1-A, 2-C, 3-B",
+            "1-A, 2-B, 3-C",
+            "1-B, 2-A, 3-C",
+            "1-B, 2-C, 3-A",
+            "1-C, 2-A, 3-B"
+          ],
+          "answer": 0,
+          "why": "Yudh Abhyas is with the USA, Garuda Shakti with Indonesia and Nomadic Elephant with Mongolia."
+        },
+        {
+          "q": "Which is the second highest wartime gallantry award of India?",
+          "options": [
+            "Vir Chakra",
+            "Kirti Chakra",
+            "Maha Vir Chakra",
+            "Ashoka Chakra",
+            "Shaurya Chakra"
+          ],
+          "answer": 2,
+          "why": "The wartime order is Param Vir Chakra, Maha Vir Chakra, Vir Chakra. Kirti Chakra is second in the peacetime series."
+        },
+        {
+          "q": "The Jnanpith Award is given for work in which field?",
+          "options": [
+            "Cinema",
+            "Classical music",
+            "Literature",
+            "Science",
+            "Journalism"
+          ],
+          "answer": 2,
+          "why": "The Jnanpith Award is for literature in Indian languages. The Dadasaheb Phalke Award is the one for cinema."
+        },
+        {
+          "q": "Where is the headquarters of the International Olympic Committee?",
+          "options": [
+            "Geneva",
+            "Zurich",
+            "Paris",
+            "Monaco",
+            "Lausanne"
+          ],
+          "answer": 4,
+          "why": "The IOC is at Lausanne in Switzerland. Zurich is the home of FIFA."
+        },
+        {
+          "q": "The terms birdie, bogey and eagle are used in which sport?",
+          "options": [
+            "Polo",
+            "Billiards",
+            "Baseball",
+            "Archery",
+            "Golf"
+          ],
+          "answer": 4,
+          "why": "These are scoring terms in golf. A birdie is one stroke under par and a bogey is one over."
+        },
+        {
+          "q": "The Indian Naval Academy is at which place?",
+          "options": [
+            "Kochi",
+            "Visakhapatnam",
+            "Karwar",
+            "Lonavala",
+            "Ezhimala"
+          ],
+          "answer": 4,
+          "why": "The Indian Naval Academy is at Ezhimala in Kerala."
+        },
+        {
+          "q": "Who was the first Indian to win an individual gold medal at the Olympic Games?",
+          "options": [
+            "Neeraj Chopra",
+            "Rajyavardhan Singh Rathore",
+            "Abhinav Bindra",
+            "Leander Paes",
+            "K. D. Jadhav"
+          ],
+          "answer": 2,
+          "why": "Abhinav Bindra won gold in the 10 metre air rifle event at Beijing in 2008."
+        }
+      ]
+    },
+    {
+      "topic": "Economy, organisations and reports",
+      "questions": [
+        {
+          "q": "Match the organisations with their headquarters. Organisations: 1. WTO, 2. UNESCO, 3. IAEA. Cities: A. Vienna, B. Geneva, C. Paris.",
+          "options": [
+            "1-A, 2-B, 3-C",
+            "1-A, 2-C, 3-B",
+            "1-B, 2-A, 3-C",
+            "1-C, 2-A, 3-B",
+            "1-B, 2-C, 3-A"
+          ],
+          "answer": 4,
+          "why": "The WTO is in Geneva, UNESCO in Paris and the IAEA in Vienna."
+        },
+        {
+          "q": "Match the reports with the bodies that publish them. Reports: 1. World Development Report, 2. Global Gender Gap Report, 3. World Economic Outlook. Bodies: A. World Economic Forum, B. IMF, C. World Bank.",
+          "options": [
+            "1-A, 2-B, 3-C",
+            "1-A, 2-C, 3-B",
+            "1-C, 2-A, 3-B",
+            "1-B, 2-A, 3-C",
+            "1-B, 2-C, 3-A"
+          ],
+          "answer": 2,
+          "why": "The World Development Report is from the World Bank, the Global Gender Gap Report from the World Economic Forum and the World Economic Outlook from the IMF."
+        },
+        {
+          "q": "Where is the secretariat of BIMSTEC?",
+          "options": [
+            "Kathmandu",
+            "Colombo",
+            "Bangkok",
+            "Dhaka",
+            "Jakarta"
+          ],
+          "answer": 3,
+          "why": "The BIMSTEC secretariat is in Dhaka. Kathmandu has SAARC and Jakarta has ASEAN."
+        },
+        {
+          "q": "NABARD was set up in 1982 on the advice of which committee?",
+          "options": [
+            "Narasimham Committee",
+            "Rangarajan Committee",
+            "Kelkar Committee",
+            "B. Sivaraman Committee",
+            "Malhotra Committee"
+          ],
+          "answer": 3,
+          "why": "The B. Sivaraman Committee advised a national bank for farm and rural credit, which became NABARD."
+        },
+        {
+          "q": "Which body regulates the National Pension System?",
+          "options": [
+            "IRDAI",
+            "PFRDA",
+            "SEBI",
+            "RBI",
+            "EPFO"
+          ],
+          "answer": 1,
+          "why": "The Pension Fund Regulatory and Development Authority regulates the National Pension System. IRDAI regulates insurance."
+        },
+        {
+          "q": "Article 280 of the Constitution deals with which body?",
+          "options": [
+            "Election Commission",
+            "Finance Commission",
+            "Comptroller and Auditor General",
+            "Union Public Service Commission",
+            "Attorney General of India"
+          ],
+          "answer": 1,
+          "why": "Article 280 is the Finance Commission. Election Commission is Article 324, CAG is 148, UPSC is 315 and Attorney General is 76."
+        },
+        {
+          "q": "Which pair of day and date is correctly matched?",
+          "options": [
+            "World Population Day - 11 June",
+            "International Day of Yoga - 21 July",
+            "World Food Day - 16 November",
+            "Human Rights Day - 10 November",
+            "World Health Day - 7 April"
+          ],
+          "answer": 4,
+          "why": "World Health Day is 7 April. Population Day is 11 July, Yoga Day 21 June, Food Day 16 October and Human Rights Day 10 December."
+        },
+        {
+          "q": "As per Census 2011, which state had the highest population density?",
+          "options": [
+            "West Bengal",
+            "Bihar",
+            "Kerala",
+            "Uttar Pradesh",
+            "Haryana"
+          ],
+          "answer": 1,
+          "why": "Bihar had the highest density among the states in Census 2011, ahead of West Bengal."
+        }
+      ]
+    }
+  ]
+}
